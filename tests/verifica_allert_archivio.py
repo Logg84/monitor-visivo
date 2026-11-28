@@ -67,6 +67,20 @@ check("errore di rete: False e nessuna eccezione", A.archivia("t", "altro", env=
 check("repo privato: stesso file", (ROOT.parent / "monitor-trading-marco" / "core" / "allert_archivio.py").read_text(encoding="utf-8") == (ROOT / "basewatch" / "allert_archivio.py").read_text(encoding="utf-8")
       if (ROOT.parent / "monitor-trading-marco" / "core").exists() else True)
 
+
+# helper per gli alert dello screening (usato dal repo privato; il file è identico nei due repo)
+check("tipi: REVERSAL/SIFREDIANA → segnale, REGIME_CHANGE → regime, INSIDER_* → insider, TRIMESTRALE_* → evento",
+      [A.tipo_da_alert(x) for x in ("REVERSAL_GREEN", "SIFREDIANA", "REGIME_CHANGE", "INSIDER_CLUSTER", "TRIMESTRALE_IMMINENTE")] == ["segnale", "segnale", "regime", "insider", "evento"])
+check("livelli personali (LIVELLO_*): mai archiviati", A.tipo_da_alert("LIVELLO_L1") is None)
+db, q, ch = nuovo_db()
+check("archivia_alert: salva con chiave tipo:ticker:regime:giorno",
+      A.archivia_alert({"type": "REVERSAL_GREEN", "ticker": "AAPL", "text": "AAPL 5/6"}, ora=ORA, env={}, q=q) is True
+      and db.execute("SELECT chiave, tipo FROM allert").fetchall() == [("AAPL:REVERSAL_GREEN::2026-11-28", "segnale")])
+check("lo stesso alert per un secondo utente nello stesso giorno: nessun doppione",
+      A.archivia_alert({"type": "REVERSAL_GREEN", "ticker": "AAPL", "text": "AAPL 5/6 (altra copia)"}, ora=ORA, env={}, q=q) is True and db.execute("SELECT COUNT(*) FROM allert").fetchone()[0] == 1)
+check("archivia_alert su un livello personale: False e nessuna riga",
+      A.archivia_alert({"type": "LIVELLO_L1", "ticker": "AAPL", "text": "livello personale"}, ora=ORA, env={}, q=q) is False and db.execute("SELECT COUNT(*) FROM allert").fetchone()[0] == 1)
+
 src = (ROOT / "scripts" / "run.py").read_text(encoding="utf-8")
 check("run.py: archivia dopo l'invio riuscito, con chiave tipo:ticker:tf:data", "aa.archivia(testo," in src and 'chiave=f"{e[\'tipo\']}:{e[\'ticker\']}:{e[\'tf\']}:{e[\'data\']}"' in src and "if ok:" in src)
 print("OK: verifica_allert_archivio")

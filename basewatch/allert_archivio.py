@@ -91,3 +91,29 @@ def archivia(testo: str, tipo: str = "altro", ticker: str | None = None, link: s
     except Exception as e:
         print(f"⚠️ archivio allert non aggiornato: {type(e).__name__}: {e}")
         return False
+
+
+# Tipo di archivio per i tipi di alert dello screening (alerts.py). I livelli personali («LIVELLO_*») NON vanno mai nell'archivio.
+def tipo_da_alert(t: str) -> str | None:
+    t = str(t or "")
+    if t.startswith("LIVELLO"):
+        return None
+    if t.startswith(("REVERSAL", "SIFREDIANA")):
+        return "segnale"
+    if t == "REGIME_CHANGE":
+        return "regime"
+    if t.startswith("INSIDER"):
+        return "insider"
+    if t.startswith("TRIMESTRALE"):
+        return "evento"
+    return "altro"
+
+
+def archivia_alert(a: dict, **kw) -> bool:
+    """Archivia un alert di alerts.py (dict con type/text/ticker/regime); salta i livelli personali. Best-effort."""
+    tipo = tipo_da_alert(a.get("type"))
+    if tipo is None:
+        return False
+    ora = kw.get("ora") or dt.datetime.now(dt.timezone.utc)
+    chiave = f"{a.get('ticker', '')}:{a.get('type')}:{a.get('regime', '')}:{ora.astimezone(dt.timezone.utc).date()}"
+    return archivia(a.get("text", ""), tipo, a.get("ticker") or None, chiave=chiave, **kw)
