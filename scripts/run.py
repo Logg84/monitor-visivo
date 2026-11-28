@@ -9,7 +9,7 @@ sys.path.insert(0, str(ROOT))
 
 import pandas as pd  # noqa: E402
 
-from basewatch import alert, detect, engine, grafico_alert as gf, io as bio, retest as rt  # noqa: E402
+from basewatch import alert, allert_archivio as aa, detect, engine, grafico_alert as gf, io as bio, retest as rt  # noqa: E402
 
 DATA = ROOT / "data"
 BARRE_GRAFICO = {"1W": 365, "1D": 780}   # ~7 anni di settimanali, ~3 di giornalieri
@@ -163,6 +163,9 @@ def main() -> int:
         except Exception as x:
             print(f"⚠️ grafico non creato per {e['ticker']}: {type(x).__name__}: {x}")
         ok = bio.invia_telegram(testo, foto)
+        if ok:    # copia nell'archivio del sito (pagina «Allert», 90 giorni); best-effort, non blocca nulla
+            aa.archivia(testo, "range" if e["tipo"] == "uscita_sopra" else "retest", e["ticker"], gf.url_tv(e["ticker"], mappa_us),
+                        chiave=f"{e['tipo']}:{e['ticker']}:{e['tf']}:{e['data']}")
         print(f"{e['tipo']} {e['ticker']} {e['tf']}: Telegram {'ok' if ok else 'NON inviato'} · grafico {'sì' if foto else 'no'} · punteggio {'sì' if e['ticker'] in punteggi else 'no'}")
     if avvisi:
         ogg, corpo = engine.email_uscite(uscite, os.environ.get("SITO_URL", ""), testi)

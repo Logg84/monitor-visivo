@@ -43,6 +43,7 @@ jobs:
           python tests/verifica_storico.py
           python tests/verifica_alert.py
           python tests/verifica_alert_grafico.py
+          python tests/verifica_allert_archivio.py
           python tests/verifica_retest.py
           node tests/verifica_worker.mjs
           node tests/verifica_access.mjs
@@ -62,6 +63,7 @@ jobs:
           node tests/verifica_alert_utenti.mjs
           node tests/verifica_personali.mjs
           node tests/verifica_live.mjs
+          node tests/verifica_allert.mjs
           python tests/verifica_prezzi_live.py
       - name: Giro basi
         env:
