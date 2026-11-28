@@ -22,6 +22,18 @@ def candidati_dal_vecchio_portale(repo: str, token: str, path: str = "data/watch
     return sorted(dict.fromkeys(out))
 
 
+def _colonne_titolo(raw: pd.DataFrame, t: str) -> pd.DataFrame:
+    """Colonne OHLC di UN titolo dal risultato di yf.download, in qualunque forma: colonne a più livelli con il ticker in alto
+    (lotto di più titoli, group_by="ticker") o in basso, oppure colonne piatte (un solo titolo). 28/11/2026: prima un lotto di UN solo
+    titolo veniva letto come piatto anche quando yfinance restituiva i due livelli → KeyError → titolo scartato in silenzio."""
+    if isinstance(raw.columns, pd.MultiIndex):
+        if t in raw.columns.get_level_values(0):
+            return raw[t]
+        if t in raw.columns.get_level_values(1):
+            return raw.xs(t, axis=1, level=1)
+    return raw
+
+
 def scarica_giornalieri(tickers: list[str], anni: int = 20, blocco: int = 60) -> dict[str, pd.DataFrame]:
     """{ticker: DataFrame OHLC giornaliero rettificato}. Un titolo che fallisce
     viene saltato (non ferma gli altri)."""
@@ -37,7 +49,7 @@ def scarica_giornalieri(tickers: list[str], anni: int = 20, blocco: int = 60) ->
             continue
         for t in lotto:
             try:
-                df = raw[t] if len(lotto) > 1 else raw
+                df = _colonne_titolo(raw, t)
                 df = df[["Open", "High", "Low", "Close"]].dropna(how="all")
                 if len(df) > 100:
                     df.index = pd.to_datetime(df.index).tz_localize(None)

@@ -103,6 +103,23 @@ check("foto e messaggio rifiutati → False", ris is False)
 os.environ.pop("TELEGRAM_BOT_TOKEN"); os.environ.pop("TELEGRAM_CHAT_ID")
 check("senza secret → False, nessuna chiamata", bio.invia_telegram("A", png) is False)
 
+# ── scarica_giornalieri: lotto di UN solo titolo, in tutte le forme di yfinance (bug trovato con la prova del 28/11) ──
+import types
+_i = pd.bdate_range("2025-01-01", periods=150)
+_ohlc = pd.DataFrame({"Open": 1.0, "High": 2.0, "Low": 0.5, "Close": 1.5}, index=_i)
+_forme = {"piatto": _ohlc,
+          "livelli (ticker, campo)": pd.concat({"AAA": _ohlc}, axis=1),
+          "livelli (campo, ticker)": pd.concat({c: _ohlc[[c]].rename(columns={c: "AAA"}) for c in _ohlc.columns}, axis=1)}
+for _nome, _raw in _forme.items():
+    sys.modules["yfinance"] = types.SimpleNamespace(download=lambda *a, _r=_raw, **k: _r)
+    bio.time.sleep = lambda *_a: None
+    _out = bio.scarica_giornalieri(["AAA"], anni=1)
+    check(f"scarica_giornalieri, lotto di un titolo, colonne {_nome}: titolo letto", list(_out) == ["AAA"] and list(_out["AAA"].columns) == ["Open", "High", "Low", "Close"] and len(_out["AAA"]) == 150)
+_due = pd.concat({"AAA": _ohlc, "BBB": _ohlc}, axis=1)
+sys.modules["yfinance"] = types.SimpleNamespace(download=lambda *a, **k: _due)
+check("scarica_giornalieri, due titoli: entrambi letti", sorted(bio.scarica_giornalieri(["AAA", "BBB"], anni=1)) == ["AAA", "BBB"])
+sys.modules.pop("yfinance", None)
+
 # ── run.py: il giro passa link e grafico agli avvisi ──
 src = (ROOT / "scripts" / "run.py").read_text(encoding="utf-8")
 check("run.py: link TradingView sempre passato al messaggio", "link=gf.url_tv(e[\"ticker\"], mappa_us)" in src)
