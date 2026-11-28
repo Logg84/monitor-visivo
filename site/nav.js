@@ -34,6 +34,7 @@
     if (nomeFile === corrente) a.setAttribute("aria-current", "page");
     nav.append(a);
   }
+  { const att = nav.querySelector('[aria-current]'); if (att) nav.scrollLeft = Math.max(0, att.offsetLeft - (nav.clientWidth - att.offsetWidth) / 2); }   // la pagina corrente resta visibile
   // Solo l'amministratore vede «Utenti» (richieste di accesso); per gli altri la voce non esiste.
   fetch("/api/utenti/me", { cache: "no-store" }).then((r) => (r.ok ? r.json() : null)).then((m) => {
     if (m && m.abilitato === false) { location.replace("richiedi.html"); return; }     // verificato da Access ma non ancora abilitato

@@ -16,6 +16,10 @@
   button.az{font:inherit;padding:6px 12px;border-radius:8px;border:1px solid var(--bordo);background:var(--superficie);color:var(--testo);cursor:pointer}button.az.pri{border-color:var(--accento);font-weight:600}
   tbody tr.cl{cursor:pointer}tbody tr.sel{outline:2px solid var(--accento);outline-offset:-2px}
   .msg{padding:8px 12px;border-radius:8px;margin:10px 0}.msg.ok{background:rgba(34,197,94,.15)}.msg.err{background:rgba(239,68,68,.18)}
+  .intro{margin:6px 0}.come{margin:0 0 10px;font-size:13px}.come summary{cursor:pointer;color:var(--accento);width:max-content}.come p{margin:6px 0 0;max-width:80ch}
+  tbody tr.sg-f td{background:color-mix(in srgb,var(--verde) 12%,transparent)}tbody tr.sg-m td{background:color-mix(in srgb,var(--ambra) 12%,transparent)}
+  tbody tr.sg-f td:first-child{box-shadow:inset 3px 0 0 var(--verde)}tbody tr.sg-m td:first-child{box-shadow:inset 3px 0 0 var(--ambra)}
+  .sg{font-weight:700}.sg.v{color:var(--verde)}.sg.a{color:var(--ambra)}.sg .pt{font-variant-numeric:tabular-nums;margin-left:4px}
   .pos{color:#16a34a}.neg{color:#dc2626}
 </style>
 </head>
@@ -25,7 +29,9 @@
   <nav class="menu" id="menu" aria-label="Pagine"></nav>
 </header>
 <main class="col">
-  <p class="muted">La tua watchlist personale: ognuno vede e modifica solo la propria (👤 manuale = inserito da te; 🤖 auto = aggiunto dal sistema). Puoi togliere qualsiasi titolo col pulsante 🗑️ in fondo alla riga. Le modifiche vengono salvate come commit nel repo privato. Lettura, mai ordine.</p>
+  <p class="muted intro">La tua watchlist personale: ognuno vede e modifica solo la propria. Lettura, mai ordine.</p>
+  <details class="come"><summary>ℹ️ Come funziona</summary>
+    <p class="muted">👤 manuale = inserito da te; 🤖 auto = aggiunto dal sistema. Puoi togliere qualsiasi titolo col pulsante 🗑️ in fondo alla riga. Le modifiche vengono salvate come commit nel repo privato. Clicca una riga per modificare livelli e data target.</p></details>
   <div id="esito"></div>
   <div class="box"><h3>➕ Aggiungi titolo (👤 manuale)</h3>
     <form id="f-add"><label>Ticker (es. CPR.MI o CPR)<input id="a-t" required></label><label>L1 (supporto forte)<input id="a-l1" type="number" step="any" min="0"></label><label>L2 (supporto medio)<input id="a-l2" type="number" step="any" min="0"></label><label>L3 (resistenza)<input id="a-l3" type="number" step="any" min="0"></label><label>Data target (alert)<input id="a-td" type="date"></label><button class="az pri" type="submit">Aggiungi</button></form>

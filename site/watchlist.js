@@ -23,6 +23,13 @@
   const live = (ex) => (num(ex.Prezzo_live) === null ? "–" : `${fmt(ex.Prezzo_live)}${num(ex["Var_oggi_%"]) === null ? "" : ` <span class="${ex["Var_oggi_%"] < 0 ? "neg" : ""}">(${ex["Var_oggi_%"] > 0 ? "+" : ""}${fmt(ex["Var_oggi_%"], 1)}%)</span>`}`);
   const taglia = (s) => { const t = String(s ?? ""); return t.length > 24 ? `<span class="taglia" title="${esc(t)}">${esc(t)}</span>` : esc(t); };
 
+  // Segnale più leggibile: pallino 🟢/🟡 e punteggio in evidenza; riga colorata se il punteggio è ≥ 4/6 (solo estetica, nessun calcolo).
+  const classeRiga = (x) => { const p = num(x.punti); return p === null ? "" : p >= 5 ? " sg-f" : p >= 4 ? " sg-m" : ""; };
+  const cellaSegnale = (x) => {
+    const t = String(x.segnale || "").trim(); if (!t || t === "–") return "–";
+    const c = t.includes("🟢") ? "v" : t.includes("🟡") ? "a" : "";
+    return `<span class="sg ${c}">${taglia(t)}</span>`;
+  };
   function filtrate() {
     const q = $("f-q").value.trim().toLowerCase(), o = $("f-or").value, s = $("f-se").value, st = $("f-st").checked;
     return W.entries.filter((e) => (!q || e.ticker.toLowerCase().includes(q)) && (!o || e.origin === o) && (!s || nomeSett(e) === s) && (!st || rivedere(e)))
@@ -36,8 +43,8 @@
     const testa = ["Ticker", "Orig.", "Settore", "Livelli personali", "Data target", "Rivisto", "Segnale", "Punti", "Prezzo", "Live", "DD%", "RSI", "Wyckoff", "Dati", ""];
     $("tab").innerHTML = `<thead><tr>${testa.map((t) => `<th>${t}</th>`).join("")}</tr></thead><tbody>` + (d.length ? d.map((e) => {
       const x = scr[e.ticker] || {}, ex = x.extra || {};
-      return `<tr class="cl${e.ticker === sel ? " sel" : ""}" data-t="${esc(e.ticker)}"><td><b class="tk" data-scheda="${esc(e.ticker)}">${esc(e.ticker)}</b></td><td>${e.origin === "manual" ? "👤" : "🤖"}</td><td>${taglia(nomeSett(e))}</td><td>${taglia(lv(e)) || "–"}${avvisoLivelli(e, ex)}</td>
-        <td>${esc(dmy(e.target_date))}</td><td>${esc(dmy(e.last_reviewed))}${rivedere(e) ? " ⏳" : ""}</td><td>${taglia(x.segnale || "–")}</td><td>${x.punti ?? "–"}</td>
+      return `<tr class="cl${classeRiga(x)}${e.ticker === sel ? " sel" : ""}" data-t="${esc(e.ticker)}"><td><b class="tk" data-scheda="${esc(e.ticker)}">${esc(e.ticker)}</b></td><td>${e.origin === "manual" ? "👤" : "🤖"}</td><td>${taglia(nomeSett(e))}</td><td>${taglia(lv(e)) || "–"}${avvisoLivelli(e, ex)}</td>
+        <td>${esc(dmy(e.target_date))}</td><td>${esc(dmy(e.last_reviewed))}${rivedere(e) ? " ⏳" : ""}</td><td>${cellaSegnale(x)}</td><td>${num(x.punti) === null ? "–" : `<b class="sg ${num(x.punti) >= 5 ? "v" : num(x.punti) >= 4 ? "a" : ""}">${x.punti}/6</b>`}</td>
         <td>${fmt(ex.Prezzo)}</td><td>${live(ex)}</td><td>${num(ex["DD%"]) === null ? "–" : fmt(ex["DD%"], 1) + "%"}</td><td>${num(ex.RSI) === null ? "–" : fmt(ex.RSI, 0)}</td><td>${taglia(ex.Wyckoff || "–")}</td><td>${badgeDati(ex)}</td><td><button type="button" class="az del" data-del="${esc(e.ticker)}" title="Rimuovi ${esc(e.ticker)} dalla watchlist" aria-label="Rimuovi ${esc(e.ticker)}">🗑️</button></td></tr>`;
     }).join("") : `<tr><td colspan="${testa.length}" class="vuoto">Nessun titolo con questi filtri.</td></tr>`) + "</tbody>";
     dettaglio();

@@ -96,7 +96,8 @@ body.blocca{overflow:hidden}
 .dettaglio h4{margin:0 0 4px;font-size:12px;text-transform:uppercase;color:var(--muto)}
 .dettaglio section div{display:flex;justify-content:space-between;gap:8px;font-size:12px;border-bottom:1px dotted var(--bordo);padding:2px 0}
 .dettaglio section div span{color:var(--muto)}
-.menu{display:flex;gap:8px;flex-wrap:wrap;width:100%}
+.menu{display:flex;gap:4px;flex-wrap:nowrap;width:100%;overflow-x:auto;scrollbar-width:thin;padding-bottom:4px;-webkit-overflow-scrolling:touch}
+.menu a.btn{flex:none;padding:5px 8px;font-size:12px;white-space:nowrap}
 .menu a.btn[aria-current]{pointer-events:none}
 .scheda-ov{position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:50;display:flex;align-items:flex-start;justify-content:center;overflow:auto;padding:24px 12px}
 .scheda{background:var(--superficie);border:1px solid var(--bordo);border-radius:14px;width:min(1100px,100%);padding:16px 20px}
