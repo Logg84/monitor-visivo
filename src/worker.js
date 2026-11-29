@@ -13,7 +13,7 @@ import * as ut from "./utenti.js";
 import * as al from "./allert.js";
 import { CHIAVE_PAGINA, corpoPagina, corpoScreening, eseguiCron, leggiPunteggi, ultimiLog, unisci } from "./dati.js";
 
-const SYSTEM = `Sei un assistente che riassume in italiano, in prosa chiara e discorsiva, dati di analisi tecnica e fondamentale già calcolati da un portale di monitoraggio personale. Regole assolute:
+export const SYSTEM = `Sei un assistente che riassume in italiano, in prosa chiara e discorsiva, dati di analisi tecnica e fondamentale già calcolati da un portale di monitoraggio personale. Regole assolute:
 - Usa SOLO i dati forniti. Non inventare numeri, notizie, eventi, date o dividendi. Se un dato manca, dillo.
 - Non dare MAI indicazioni operative (compra/vendi/target di prezzo). La decisione di aprire un trade spetta sempre e solo all'utente.
 - Niente previsioni non supportate dai numeri. Se i segnali sono in conflitto o ambigui, dillo.
@@ -21,7 +21,8 @@ const SYSTEM = `Sei un assistente che riassume in italiano, in prosa chiara e di
 - BILANCIO: gli anni indicati sono anni di chiusura dell'esercizio e sono dati CONSUNTIVI. Non esistono previsioni nei dati: non scrivere «previsione», «stima» o «atteso» per ricavi e utili. P/E e rapporti «forward» sono l'unica componente prospettica, e provengono da Yahoo.
 - GIUDIZI: valuta liquidità e indebitamento con le metriche fornite (current ratio sotto 1 NON è «adeguato»; per il debito preferisci debito netto/EBITDA se presente) e senza soglie inventate. Ricorda che le soglie dipendono dal settore e dillo. Se un dato contraddice il giudizio che stavi per dare, correggi il giudizio.
 - Chiama «tensione» solo una contraddizione reale tra segnali, non una situazione normale (es. prezzo vicino al top del range e lontano dall'ATH non è una contraddizione). Se un range è indicato «corretto a mano», specificalo: l'ha deciso l'utente.
-- Niente markdown, niente elenchi puntati: solo paragrafi con questi titoli in maiuscolo, ciascuno su una riga: TECNICA, FONDAMENTALE, PUNTI DI ATTENZIONE, COSA CAMBIEREBBE IL QUADRO.
+- Niente markdown, niente elenchi puntati: solo paragrafi con questi titoli in maiuscolo, ciascuno su una riga: PROFILO, TECNICA, FONDAMENTALE, PUNTI DI ATTENZIONE, COSA CAMBIEREBBE IL QUADRO.
+- PROFILO (sempre la prima sezione): 2-4 frasi che dicono cosa fa l'azienda (prodotti o servizi, clienti e mercati, dove opera) oppure, se è un ETF o un fondo, cosa investe o replica, la categoria, l'emittente e la dimensione se presenti. Ricavalo SOLO dalla descrizione del profilo presente nei dati (è in inglese: riscrivila in italiano semplice, senza copiarla e senza aggiungere nulla che non ci sia). Nessun giudizio e nessun dato di prezzo in questa sezione. Se il profilo non è nei dati scrivi in una frase che non è disponibile: non completarlo con ciò che «ricordi».
 - Se ricevi immagini dei grafici (candele; area colorata = range riconosciuto con linee top/bottom; linee blu = range dell'altro timeframe), guardale davvero: descrivi la struttura che vedi (discesa, rallentamento, oscillazioni, eventuale wedge/flag, ultimi movimenti rispetto al range). I livelli di prezzo precisi vengono SEMPRE dai numeri forniti, non dalla lettura dell'immagine; se immagine e numeri non coincidono, fidati dei numeri e segnalalo. I volumi non sono disponibili: non commentarli.
 - TECNICA: discesa precedente, base/range (top, bottom, ampiezza, durata, swing), posizione del prezzo nel range, distanza dall'ATH, e cosa dicono i due timeframe se presenti entrambi.
 - FONDAMENTALE: redditività, crescita, indebitamento e liquidità, valutazione, andamento di ricavi e utili sugli anni disponibili. Sii concreto e approfondito su ciò che i dati permettono.
@@ -52,7 +53,7 @@ const json = (obj, status = 200) =>
 const nomeFile = (t) => [...t].map((c) => (/[A-Za-z0-9\-_.]/.test(c) ? c : "_")).join("");
 
 const MONETARI = ["marketCap", "totalDebt", "totalCash", "freeCashflow", "operatingCashflow", "ebitda", "debito_netto"];
-const PERCENTUALI = ["profitMargins", "operatingMargins", "grossMargins", "returnOnEquity", "returnOnAssets", "revenueGrowth", "earningsGrowth", "dividendYield", "payoutRatio"];
+const PERCENTUALI = ["profitMargins", "operatingMargins", "grossMargins", "returnOnEquity", "returnOnAssets", "revenueGrowth", "earningsGrowth", "payoutRatio"];   // frazioni (0,2 = 20%); dividendYield è già in % (vedi descriviFond)
 
 function importo(v, valuta) {
   const a = Math.abs(v);
@@ -65,8 +66,13 @@ export function descriviFond(f) {
   const vf = f.financialCurrency || "valuta di rendicontazione non indicata";
   const out = [`Valuta di quotazione: ${f.currency || "n.d."} · valuta di rendicontazione del bilancio: ${vf}`];
   for (const k of ["longName", "sector", "industry"]) if (f[k]) out.push(`${k}: ${f[k]} (classificazione Yahoo, può essere approssimativa)`);
+  if (f.quoteType) out.push(`tipo di strumento (Yahoo): ${f.quoteType}${f.quoteType === "ETF" ? " (fondo indicizzato quotato)" : ""}`);
+  for (const [k, e] of [["country", "paese dell'emittente"], ["category", "categoria del fondo"], ["fundFamily", "emittente del fondo"]]) if (f[k]) out.push(`${e}: ${f[k]}`);
+  if (f.longBusinessSummary) out.push(`PROFILO — descrizione dell'attività (da Yahoo Finance, in inglese): ${f.longBusinessSummary}`);
   for (const [k, v] of Object.entries(f)) {
-    if (["longName", "sector", "industry", "currency", "financialCurrency", "bilancio_annuale"].includes(k)) continue;
+    if (["longName", "sector", "industry", "currency", "financialCurrency", "bilancio_annuale", "quoteType", "country", "category", "fundFamily", "longBusinessSummary"].includes(k)) continue;
+    if (k === "totalAssets" && typeof v === "number") { out.push(`patrimonio gestito dal fondo (totalAssets): ${importo(v, f.currency || vf)}`); continue; }   // i fondi non hanno valuta di bilancio: vale quella di quotazione
+    if (k === "dividendYield" && typeof v === "number") { out.push(`dividendYield: ${v.toFixed(2)}% (rendimento da dividendo, già in percentuale)`); continue; }
     if (typeof v !== "number") { out.push(`${k}: ${v}`); continue; }
     if (MONETARI.includes(k)) out.push(`${k}: ${importo(v, vf)}`);
     else if (PERCENTUALI.includes(k)) out.push(`${k}: ${(v * 100).toFixed(1)}%`);
@@ -113,9 +119,9 @@ export function costruisciPrompt(ticker, stati, titolo, fond) {
       `; swing minimi/massimi ${b.swing_minimi ?? "n.d."}/${b.swing_massimi ?? "n.d."}; calo prima della base ${Math.round((b.calo ?? 0) * 100)}%`;
   });
   const ath = titolo ? `ATH ${titolo.ath} del ${titolo.ath_data}; distanza dall'ATH ${(titolo.dist_ath * 100).toFixed(1)}%` : "ATH non disponibile";
-  const f = fond ? descriviFond(fond) : "NON DISPONIBILI per questo titolo: dichiaralo nella sezione FONDAMENTALE e non inventare nulla.";
+  const f = fond ? descriviFond(fond) : "NON DISPONIBILI per questo titolo (profilo compreso): dichiaralo nelle sezioni PROFILO e FONDAMENTALE e non inventare nulla.";
   return `Titolo: ${ticker}\n\nDATI TECNICI (solo prezzi di chiusura):\n${righe.join("\n")}\n${ath}\n\n` +
-    `DATI FONDAMENTALI (da Yahoo Finance):\n${f}`;
+    `DATI FONDAMENTALI E PROFILO (da Yahoo Finance):\n${f}`;
 }
 
 const CHIAVI_PROMPT = ["Segnale", "Seg_Punti", "Priorità", "Confluenza", "Trend", "Prezzo", "DD%", "DD_2a%", "RSI", "ATR%", "SMA50", "SMA200", "Dist_SMA200%", "Ret_4s%", "RS_4s%",
@@ -125,9 +131,9 @@ const CHIAVI_PROMPT = ["Segnale", "Seg_Punti", "Priorità", "Confluenza", "Trend
 export function costruisciPromptScreening(ticker, riga, fond) {
   const x = (riga && riga.extra) || {};
   const righe = CHIAVI_PROMPT.filter((k) => x[k] !== undefined && x[k] !== null && x[k] !== "" && x[k] !== "—").map((k) => `- ${k}: ${typeof x[k] === "number" ? Math.round(x[k] * 100) / 100 : x[k]}`);
-  const f = fond ? descriviFond(fond) : "NON DISPONIBILI come bilancio completo: usa solo gli indicatori di qualità presenti sopra (se ce ne sono) e dichiara il resto nella sezione FONDAMENTALE senza inventare nulla.";
+  const f = fond ? descriviFond(fond) : "NON DISPONIBILI come bilancio completo e profilo: nella sezione PROFILO scrivi che non è disponibile; per il resto usa solo gli indicatori di qualità presenti sopra (se ce ne sono) e dichiara il resto nella sezione FONDAMENTALE senza inventare nulla.";
   return `Titolo: ${ticker}\n\nPer questo titolo NON c'è una base di accumulo riconosciuta: nella sezione TECNICA descrivi la situazione con gli indicatori dello screening (data ${riga.data}; punteggio ${riga.punti ?? "n.d."}/6, segnale ${riga.segnale || "nessuno"}). Non inventare range.\n\n` +
-    `DATI DELLO SCREENING:\n${righe.join("\n") || "(nessuno)"}\n\nDATI FONDAMENTALI (da Yahoo Finance):\n${f}`;
+    `DATI DELLO SCREENING:\n${righe.join("\n") || "(nessuno)"}\n\nDATI FONDAMENTALI E PROFILO (da Yahoo Finance):\n${f}`;
 }
 async function rigaScreening(db, ticker) {
   try {

@@ -110,7 +110,10 @@ CHIAVI_FOND = ["longName", "sector", "industry", "currency", "financialCurrency"
                "returnOnEquity", "returnOnAssets", "revenueGrowth", "earningsGrowth", "debtToEquity",
                "currentRatio", "quickRatio", "totalDebt", "totalCash", "freeCashflow", "operatingCashflow",
                "dividendYield", "payoutRatio", "beta", "fiftyTwoWeekHigh", "fiftyTwoWeekLow",
-               "targetMeanPrice", "recommendationKey", "numberOfAnalystOpinions"]
+               "targetMeanPrice", "recommendationKey", "numberOfAnalystOpinions",
+               # Profilo (cosa fa l'emittente): azienda o ETF/fondo, solo da Yahoo Finance
+               "quoteType", "country", "category", "fundFamily", "totalAssets", "longBusinessSummary"]
+SINTESI_MAX = 1000     # caratteri della descrizione tenuti (token del motore AI limitati)
 
 
 def fondamentali(ticker: str) -> dict:
@@ -125,6 +128,9 @@ def fondamentali(ticker: str) -> dict:
             v = info.get(k)
             if v is not None and v == v:          # esclude None e NaN
                 out[k] = round(v, 4) if isinstance(v, float) else v
+        if isinstance(out.get("longBusinessSummary"), str):
+            t = " ".join(out["longBusinessSummary"].split())
+            out["longBusinessSummary"] = t if len(t) <= SINTESI_MAX else t[:SINTESI_MAX].rsplit(" ", 1)[0] + "…"
         if out.get("totalDebt") is not None and out.get("totalCash") is not None:
             out["debito_netto"] = round(out["totalDebt"] - out["totalCash"], 0)
             if out.get("ebitda"):

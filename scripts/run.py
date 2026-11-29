@@ -2,6 +2,7 @@
 import json
 import os
 import sys
+import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -9,7 +10,7 @@ sys.path.insert(0, str(ROOT))
 
 import pandas as pd  # noqa: E402
 
-from basewatch import alert, allert_archivio as aa, detect, engine, grafico_alert as gf, io as bio, retest as rt  # noqa: E402
+from basewatch import alert, allert_archivio as aa, detect, engine, fond, grafico_alert as gf, io as bio, retest as rt  # noqa: E402
 
 DATA = ROOT / "data"
 BARRE_GRAFICO = {"1W": 365, "1D": 780}   # ~7 anni di settimanali, ~3 di giornalieri
@@ -122,27 +123,32 @@ def main() -> int:
         (cartella / (bio.nome_file(t) + ".json")).write_text("{\n" + corpo + "\n}\n", encoding="utf-8")
     (sito / "serie.json").unlink(missing_ok=True)
 
-    # Fondamentali per il riassunto AI: solo titoli con una card visibile, rinnovati
-    # al massimo una volta ogni 7 giorni (Yahoo è lento e i bilanci cambiano di rado).
+    # Fondamentali e profilo per il riassunto AI: titoli con una card visibile + tutto l'elenco dello screening (D1),
+    # rinnovati al massimo una volta ogni 7 giorni e con un tetto di scaricamenti per giro (basewatch/fond.py).
     fond_dir = sito / "fond"
     fond_dir.mkdir(exist_ok=True)
     visibili = {k.split("|")[0] for k, v in stato.items() if not v.get("prima_vista")}
-    for f in fond_dir.glob("*.json"):
-        if f.stem not in {bio.nome_file(t) for t in visibili}:
-            f.unlink()
-    nuovi = 0
-    for t in sorted(visibili):
-        fp = fond_dir / (bio.nome_file(t) + ".json")
+    screening = alert.tickers_screening()
+    titoli = fond.ordine(visibili, screening)
+    tenere = {bio.nome_file(t) for t in titoli}
+    if screening:        # con D1 non raggiungibile NON si cancella nulla: l'elenco sarebbe incompleto
+        for f in fond_dir.glob("*.json"):
+            if f.stem not in tenere:
+                f.unlink()
+
+    def _vecchio(t):
         try:
-            vecchio = json.loads(fp.read_text(encoding="utf-8"))
-            if (oggi - pd.Timestamp(vecchio["aggiornato"]).date()).days < 7 and vecchio.get("dati") and vecchio.get("v") == 2:
-                continue
+            return json.loads((fond_dir / (bio.nome_file(t) + ".json")).read_text(encoding="utf-8"))
         except Exception:
-            pass
+            return None
+    nuovi = 0
+    for t in fond.da_scaricare(titoli, _vecchio, oggi):
         dati = bio.fondamentali(t)
-        fp.write_text(json.dumps({"v": 2, "aggiornato": str(oggi), "dati": dati}, indent=1, ensure_ascii=False, sort_keys=True), encoding="utf-8")
+        (fond_dir / (bio.nome_file(t) + ".json")).write_text(
+            json.dumps({"v": fond.VERSIONE, "aggiornato": str(oggi), "dati": dati}, indent=1, ensure_ascii=False, sort_keys=True), encoding="utf-8")
         nuovi += 1
-    print(f"Fondamentali aggiornati: {nuovi}/{len(visibili)}")
+        time.sleep(0.2)
+    print(f"Fondamentali aggiornati: {nuovi} (titoli coperti: {len(titoli)}, con card visibile: {len(visibili)})")
 
     # Avvisi SOLO per la rottura verso l'alto (scelta di Marco, 6/11/2026): l'uscita verso il basso resta
     # nello stato e nel sito, ma non genera Telegram né email.

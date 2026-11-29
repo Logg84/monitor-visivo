@@ -66,6 +66,7 @@ jobs:
           node tests/verifica_live.mjs
           node tests/verifica_allert.mjs
           python tests/verifica_prezzi_live.py
+          python tests/verifica_fondamentali.py
       - name: Giro basi
         env:
           OLD_REPO: ${{ secrets.OLD_REPO }}

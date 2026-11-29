@@ -1,6 +1,6 @@
 // Test senza rete del Worker: asset e motore AI simulati.
 import assert from "node:assert/strict";
-import worker, { costruisciPrompt } from "../src/worker.js";
+import worker, { costruisciPrompt, descriviFond, SYSTEM } from "../src/worker.js";
 import { ENV_ACCESSO, accesso } from "./_accesso.mjs";
 
 const index = { aggiornato: "2026-11-02T20:00:00+00:00",
@@ -41,6 +41,19 @@ await post({ ticker: "AAA", rigenera: true, immagini: [{ tf: "1D", img: png }, {
 assert.ok(Array.isArray(ultimoContenuto) && ultimoContenuto.length === 3 && ultimoContenuto[1].type === "image_url"); ok("max 2 immagini valide allegate");
 await post({ ticker: "AAA", rigenera: true, immagini: [{ tf: "1D", img: "https://evil.test/x.png" }] });
 assert.equal(typeof ultimoContenuto, "string"); ok("immagini non in data URL scartate");
+// Profilo (cosa fa l'azienda / l'ETF): prima sezione dell'analisi, solo dalla descrizione presente nei dati
+{
+  const azienda = { currency: "EUR", longName: "Alfa SpA", quoteType: "EQUITY", country: "Italy", longBusinessSummary: "Alfa designs and sells luxury knitwear worldwide.", dividendYield: 1.53, payoutRatio: 0.4 };
+  const d = descriviFond(azienda);
+  assert.ok(d.includes("PROFILO — descrizione dell'attività") && d.includes("Alfa designs and sells luxury knitwear") && d.includes("paese dell'emittente: Italy")); ok("il profilo dell'azienda entra nel prompt");
+  assert.ok(d.includes("dividendYield: 1.53%") && !d.includes("153")); ok("dividendYield già in % non viene moltiplicato per 100");
+  assert.ok(d.includes("payoutRatio: 40.0%")); ok("le frazioni restano in percentuale (payoutRatio)");
+  const etf = descriviFond({ currency: "EUR", quoteType: "ETF", category: "Large Blend", fundFamily: "Acme AM", totalAssets: 2.5e9, longBusinessSummary: "The fund tracks the Acme 100 index." });
+  assert.ok(etf.includes("(fondo indicizzato quotato)") && etf.includes("categoria del fondo: Large Blend") && etf.includes("emittente del fondo: Acme AM") && etf.includes("tracks the Acme 100 index") && etf.includes("patrimonio gestito dal fondo (totalAssets): 2.50 mld EUR")); ok("ETF: tipo, categoria, emittente, dimensione e descrizione");
+  const pe = costruisciPrompt("BBB", index.basi, null, null);
+  assert.ok(pe.includes("profilo compreso") && pe.includes("PROFILO")); ok("senza dati il prompt dice di dichiarare il profilo non disponibile");
+  assert.ok(SYSTEM.indexOf("PROFILO, TECNICA, FONDAMENTALE") > 0 && SYSTEM.includes("SOLO dalla descrizione del profilo") && SYSTEM.includes("non completarlo")); ok("istruzioni: PROFILO per primo, solo dai dati, mai dalla memoria");
+}
 const p2 = costruisciPrompt("BBB", index.basi, null, null);
 assert.ok(p2.includes("NON DISPONIBILI") && p2.includes("ATH non disponibile")); ok("senza fondamentali/ATH lo dichiara");
 await post({ ticker: "AAA", rigenera: true, immagini: [{ tf: "1D", img: png }] });

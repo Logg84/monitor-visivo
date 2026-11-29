@@ -52,6 +52,25 @@ def leggi_punteggi(tickers: list[str], env=None, post=requests.post) -> dict[str
     return out
 
 
+def tickers_screening(env=None, post=requests.post) -> list[str]:
+    """Tutti i ticker dell'ultimo screening in D1 (per scaricare i fondamentali di ogni titolo che si può spiegare con l'AI); [] se non raggiungibile."""
+    env = os.environ if env is None else env
+    acc, db, tok = env.get("CF_ACCOUNT_ID"), env.get("CF_D1_DATABASE_ID"), env.get("CF_API_TOKEN")
+    if not (acc and db and tok):
+        return []
+    url = f"https://api.cloudflare.com/client/v4/accounts/{acc}/d1/database/{db}/query"
+    try:
+        r = post(url, json={"sql": "SELECT ticker FROM punteggi WHERE data = (SELECT MAX(data) FROM punteggi)", "params": []}, timeout=30,
+                 headers={"Authorization": f"Bearer {tok}", "Content-Type": "application/json"})
+        j = r.json()
+        if not j.get("success"):
+            raise RuntimeError("risposta Cloudflare non riuscita")
+        return sorted({str(x["ticker"]) for x in ((j.get("result") or [{}])[0].get("results") or []) if x.get("ticker")})
+    except Exception as e:
+        print(f"⚠️ elenco screening da D1 non disponibile: {type(e).__name__}")
+        return []
+
+
 def riga_punteggio(p: dict | None, oggi: dt.date) -> str:
     if not p or p.get("punti") is None:
         return "Punteggio 1–6: non disponibile (titolo fuori dallo screening o database non raggiungibile)"
