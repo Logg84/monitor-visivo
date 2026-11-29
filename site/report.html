@@ -6,6 +6,7 @@
 <meta name="robots" content="noindex, nofollow">
 <title>Report · basewatch</title>
 <link rel="stylesheet" href="style.css">
+<script src="tema.js"></script>
 <style>
   main.col{max-width:980px;margin:0 auto}
   .hero{background:linear-gradient(120deg,var(--accento),#7c3aed);color:#fff;border-radius:14px;padding:18px 22px;margin:8px 0 14px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
@@ -27,7 +28,7 @@
   .nota-fin{font-size:13px;border-left:4px solid var(--bordo);padding:6px 12px;margin:0}
   @page{size:A4;margin:11mm}
   @media print{
-    :root{--bg:#fff;--superficie:#fff;--bordo:#cbd5e1;--testo:#111827;--muto:#475569;--accento:#2563eb;--verde:#15803d;--rosso:#be123c}
+    :root,:root[data-tema]{--bg:#fff;--superficie:#fff;--bordo:#cbd5e1;--testo:#111827;--muto:#475569;--accento:#2563eb;--verde:#15803d;--rosso:#be123c}
     *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
     .top .menu,#azioni,.piede,.btn{display:none !important}
     html,body{height:auto;background:#fff;color:#111827}

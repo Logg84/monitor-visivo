@@ -283,6 +283,7 @@
     g.chart = creaGrafico(box, b, barre, altro, null, livelliDi(g));
   }
   function osserva(g) { g.disegnato = false; if (g.chart) { g.chart.remove(); g.chart = null; } osservatore.observe(g.card); montaGrafico(g); }
+  addEventListener("tema-cambiato", () => { for (const g of gruppi) if (g.chart) montaGrafico(g); });   // nuovi colori del tema nei grafici già disegnati
 
   // ── Analisi AI (tecnica + fondamentale), generata su richiesta dal Worker ──
   const AVVISO_AI = "Testo generato automaticamente da un modello linguistico a partire dai soli dati del portale (grafici, prezzi di chiusura e fondamentali Yahoo Finance): può contenere errori, non include notizie. Non è un consiglio di investimento né un ordine: la decisione di aprire un trade è solo tua.";

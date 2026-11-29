@@ -218,6 +218,8 @@ window.Scheda = (() => {
       if (w && w.levels && Object.keys(w.levels).length) voci.push(["miei", "Miei livelli"]);
       barraLiv.append(el("span", "muted", "Sul grafico:"));
       for (const [k, n] of voci) { const l = el("label"), cb = el("input"); cb.type = "checkbox"; cb.checked = !!lv[k]; cb.addEventListener("change", () => { lv[k] = cb.checked; disegna(); }); l.append(cb, document.createTextNode(" " + n)); barraLiv.append(l); }
+      const ridisegna = () => { if (!box.isConnected) { removeEventListener("tema-cambiato", ridisegna); return; } disegna().catch(() => {}); };
+      addEventListener("tema-cambiato", ridisegna);   // nuovi colori del tema nel grafico aperto
       corpo.append(barraTf, box, barraLiv); disegna().catch(() => box.replaceChildren(el("p", "nota", "Grafico non disponibile.")));
       const b = basi[tf]; if (b) corpo.append(el("p", "nota", `Range ${tf === "1W" ? "settimanale" : "giornaliero"}: ${fmt(b.bottom)} – ${fmt(b.top)} · ampiezza ${nz(b.ampiezza) !== null ? Math.round(b.ampiezza * 100) + "%" : "–"} · ${b.barre ?? "–"} barre${ritTxt(b) ? " · " + ritTxt(b) : ""}`));
     } else corpo.append(el("p", "nota", "Grafico non disponibile: questo titolo non è nell'universo dei range di basewatch (le serie si generano solo per i titoli in watchlist con un range)."));

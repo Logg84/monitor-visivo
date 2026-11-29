@@ -1,14 +1,20 @@
 :root {
   --bg: #0e1116; --superficie: #151a22; --bordo: #263040; --testo: #e6edf3; --muto: #8b98a9;
   --accento: #4c8dff; --altro: #5aa0ff; --verde: #2ea66f; --rosso: #e0524d; --ambra: #d9a23b; --grigio: #6b7686;
-  --griglia-chart: #1d2531;
+  --griglia-chart: #1d2531; color-scheme: dark;
 }
+/* Tema: senza scelta dell'utente segue il sistema; la scelta (pulsante ☀️/🌙, salvata nel browser) mette data-tema su <html>. */
 @media (prefers-color-scheme: light) {
-  :root {
+  :root:not([data-tema="scuro"]) {
     --bg: #f5f7fa; --superficie: #ffffff; --bordo: #d8dee6; --testo: #1b2430; --muto: #5d6b7c;
     --accento: #2563eb; --altro: #2f6fe0; --verde: #1b8a58; --rosso: #c63a35; --ambra: #a8741a; --grigio: #8793a3;
-    --griglia-chart: #eef1f5;
+    --griglia-chart: #eef1f5; color-scheme: light;
   }
+}
+:root[data-tema="chiaro"] {
+  --bg: #f5f7fa; --superficie: #ffffff; --bordo: #d8dee6; --testo: #1b2430; --muto: #5d6b7c;
+    --accento: #2563eb; --altro: #2f6fe0; --verde: #1b8a58; --rosso: #c63a35; --ambra: #a8741a; --grigio: #8793a3;
+    --griglia-chart: #eef1f5; color-scheme: light;
 }
 * { box-sizing: border-box; }
 html { background: var(--bg); }
@@ -165,3 +171,8 @@ main.col>p.muted{max-width:none}
 .su:hover{border-color:var(--accento)}
 @media print{.su{display:none!important}}
 .menu a .nb{display:inline-block;margin-left:5px;min-width:16px;padding:0 5px;border-radius:999px;background:var(--rosso,#ef4444);color:#fff;font-size:11px;line-height:16px;text-align:center;font-weight:700}
+
+.tema{position:fixed;right:16px;bottom:68px;z-index:40;width:44px;height:44px;border-radius:50%;border:1px solid var(--bordo);background:var(--superficie);color:var(--testo);font-size:19px;line-height:1;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.3)}
+.tema:hover{border-color:var(--accento)}
+.tema:focus-visible{outline:2px solid var(--accento);outline-offset:2px}
+@media print{.tema{display:none!important}}
