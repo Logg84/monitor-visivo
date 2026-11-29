@@ -8,10 +8,20 @@
   const testoLink = (t) => esc(t).replace(/https?:\/\/[^\s<]+/g, (u) => `<a href="${u}" target="_blank" rel="noopener noreferrer">${u.length > 60 ? u.slice(0, 57) + "…" : u}</a>`);
   const linkSicuro = (l) => (/^https:\/\/www\.tradingview\.com\//.test(l || "") ? l : "");
   const comm = (c) => `<div class="cm1"><b>${esc(c.nome)}</b><span class="quando">${esc(quando(c.creato))}</span>${c.eliminabile ? `<button type="button" data-del="${c.id}" title="Elimina il commento">🗑️</button>` : ""}<div class="testo">${esc(c.testo)}</div></div>`;
+  const pct = (r) => `${r > 0 ? "+" : ""}${r.toFixed(2).replace(".", ",")}%`;
+  const esiti = (a) => {
+    if (!a.ticker) return "";
+    const eta = (Date.now() - new Date(a.creato).getTime()) / 864e5;
+    if (!a.esiti.length && eta < 6) return '<div class="al-esiti muted">Esito: disponibile dopo 5 sedute.</div>';
+    const per = Object.fromEntries(a.esiti.map((e) => [e.giorni, e]));
+    const voci = [5, 20, 60].map((g) => per[g] ? `<span title="barra del ${esc(per[g].data)}"><b class="${per[g].rend >= 0 ? "es-su" : "es-giu"}">${pct(per[g].rend)}</b> dopo ${g} sedute</span>` : `<span class="muted">${g} sedute: –</span>`);
+    return `<div class="al-esiti">Esito del titolo: ${voci.join(" · ")}<div class="muted" style="font-size:12px">Rendimento semplice dal prezzo di riferimento dell'allert, senza costi né confronto con l'indice: informazione, non una previsione né un consiglio.</div></div>`;
+  };
   const scheda = (a) => `<article class="al" data-id="${a.id}">
     <div class="al-testa"><span class="al-tipo t-${esc(a.tipo)}">${esc(TIPO[a.tipo] || TIPO.altro)}</span>${a.ticker ? `<span class="al-tk">${esc(a.ticker)}</span>` : ""}<span>${esc(quando(a.creato))}</span></div>
     <div class="al-testo">${testoLink(linkSicuro(a.link) ? a.testo.replace(/^📈 Grafico su TradingView:.*\n?/m, "").trim() : a.testo)}</div>
     ${linkSicuro(a.link) ? `<a class="al-tv btn sec" href="${esc(a.link)}" target="_blank" rel="noopener noreferrer">📈 Grafico su TradingView</a>` : ""}
+    ${esiti(a)}
     <details class="al-com" data-id="${a.id}"${aperti.has(a.id) ? " open" : ""}><summary>💬 ${a.commenti.length ? a.commenti.length + (a.commenti.length === 1 ? " commento" : " commenti") : "Commenta"}</summary>
       ${a.commenti.map(comm).join("")}
       <form data-id="${a.id}"><textarea maxlength="500" placeholder="Scrivi un commento…" aria-label="Commento"></textarea><button class="az pri" type="submit">Invia</button></form>
@@ -27,6 +37,7 @@
     $("lista").insertAdjacentHTML("beforeend", d.allert.map(scheda).join(""));
     if (!altri && !d.allert.length) $("lista").innerHTML = '<p class="vuoto muted">Nessun allert con questi filtri.</p>';
     ultimo = d.ultimo_id; $("b-altri").hidden = !d.altri;
+    if (!altri && !$("f-q").value.trim() && !$("f-tipo").value && d.allert.length) { try { localStorage.setItem("allert_visto", String(d.allert[0].id)); } catch (e) { /* senza memoria locale: nessun contatore */ } }
     $("sottotitolo").textContent = `Ultimi ${d.giorni} giorni · ${$("lista").querySelectorAll("article").length} allert mostrati`;
   }
   const esito = (t, tipo = "ok") => { $("esito").innerHTML = t ? `<div class="msg ${tipo}" role="status">${esc(t)}</div>` : ""; };

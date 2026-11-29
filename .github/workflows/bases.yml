@@ -44,6 +44,7 @@ jobs:
           python tests/verifica_alert.py
           python tests/verifica_alert_grafico.py
           python tests/verifica_allert_archivio.py
+          python tests/verifica_esiti_allert.py
           python tests/verifica_retest.py
           node tests/verifica_worker.mjs
           node tests/verifica_access.mjs
@@ -81,6 +82,13 @@ jobs:
           TEST_EMAIL: ${{ inputs.test_email }}
           TEST_TELEGRAM: ${{ inputs.test_telegram }}
         run: python scripts/run.py
+      - name: Esiti allert (5/20/60 sedute, solo informazione)
+        continue-on-error: true
+        env:
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          CF_D1_DATABASE_ID: ${{ secrets.CF_D1_DATABASE_ID }}
+        run: python scripts/esiti_allert.py
       - name: Commit stato
         run: |
           git config user.name "basewatch-bot"

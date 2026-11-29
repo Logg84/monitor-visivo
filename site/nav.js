@@ -35,6 +35,18 @@
     nav.append(a);
   }
   { const att = nav.querySelector('[aria-current]'); if (att) nav.scrollLeft = Math.max(0, att.offsetLeft - (nav.clientWidth - att.offsetWidth) / 2); }   // la pagina corrente resta visibile
+  // Contatore degli allert non letti accanto alla voce «Allert» (l'ultimo visto sta nella memoria del browser; senza, nessun contatore).
+  { const voce = [...nav.querySelectorAll("a")].find((x) => /allert\.html$/.test(x.getAttribute("href") || ""));
+    if (voce) {
+      let visto = null; try { visto = parseInt(localStorage.getItem("allert_visto"), 10); } catch (e) { visto = null; }
+      fetch("/api/allert/nuovi" + (visto > 0 ? "?dopo=" + visto : ""), { credentials: "same-origin", cache: "no-store" })
+        .then((r) => (r.ok ? r.json() : null))
+        .then((j) => {
+          if (!j) return;
+          if (!(visto > 0)) { try { localStorage.setItem("allert_visto", String(j.max)); } catch (e) { /* ignora */ } return; }
+          if (j.nuovi > 0 && corrente !== "allert") { const b = document.createElement("span"); b.className = "nb"; b.textContent = j.nuovi > 99 ? "99+" : String(j.nuovi); b.title = "Allert non letti"; voce.append(b); }
+        }).catch(() => {});
+    } }
   // Pulsante «torna su»: compare dopo un po' di scorrimento, in basso a destra (tutte le pagine).
   { const b = document.createElement("button"); b.type = "button"; b.id = "su"; b.className = "su"; b.hidden = true; b.textContent = "↑"; b.title = "Torna su"; b.setAttribute("aria-label", "Torna in cima alla pagina");
     const ridotto = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;

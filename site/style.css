@@ -164,3 +164,4 @@ main.col>p.muted{max-width:none}
 .su{position:fixed;right:16px;bottom:16px;z-index:40;width:44px;height:44px;border-radius:50%;border:1px solid var(--bordo);background:var(--superficie);color:var(--testo);font-size:20px;line-height:1;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.3)}
 .su:hover{border-color:var(--accento)}
 @media print{.su{display:none!important}}
+.menu a .nb{display:inline-block;margin-left:5px;min-width:16px;padding:0 5px;border-radius:999px;background:var(--rosso,#ef4444);color:#fff;font-size:11px;line-height:16px;text-align:center;font-weight:700}

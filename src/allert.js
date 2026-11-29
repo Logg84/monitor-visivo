@@ -13,6 +13,7 @@ export async function schema(db) {
     db.prepare("CREATE INDEX IF NOT EXISTS idx_allert_creato ON allert (creato)"),
     db.prepare("CREATE TABLE IF NOT EXISTS allert_commenti (id INTEGER PRIMARY KEY AUTOINCREMENT, allert_id INTEGER NOT NULL, email TEXT NOT NULL, nome TEXT NOT NULL, testo TEXT NOT NULL, creato TEXT NOT NULL)"),
     db.prepare("CREATE INDEX IF NOT EXISTS idx_allert_commenti ON allert_commenti (allert_id)"),
+    db.prepare("CREATE TABLE IF NOT EXISTS allert_esiti (allert_id INTEGER NOT NULL, giorni INTEGER NOT NULL, rend REAL NOT NULL, base REAL, chiuso REAL, data TEXT, PRIMARY KEY (allert_id, giorni))"),
   ]);
   pronto = true;
 }
@@ -37,13 +38,26 @@ export async function elenco(db, { prima, tipo, q, limite: n } = {}, io = {}, or
   if (pag.length) {
     com = (await db.prepare(`SELECT id, allert_id, email, nome, testo, creato FROM allert_commenti WHERE allert_id IN (${pag.map(() => "?").join(",")}) ORDER BY id`).bind(...pag.map((r) => r.id)).all()).results || [];
   }
+  let esiti = [];
+  if (pag.length) {
+    esiti = (await db.prepare(`SELECT allert_id, giorni, rend, data FROM allert_esiti WHERE allert_id IN (${pag.map(() => "?").join(",")}) ORDER BY giorni`).bind(...pag.map((r) => r.id)).all()).results || [];
+  }
+  const esPer = new Map();
+  for (const e of esiti) (esPer.get(e.allert_id) || esPer.set(e.allert_id, []).get(e.allert_id)).push({ giorni: e.giorni, rend: e.rend, data: e.data });
   const mia = String(io.email || "").toLowerCase();
   const per = new Map();
   for (const c of com) {
     const m = c.email.toLowerCase() === mia;
     (per.get(c.allert_id) || per.set(c.allert_id, []).get(c.allert_id)).push({ id: c.id, nome: c.nome, testo: c.testo, creato: c.creato, mio: m, eliminabile: m || Boolean(io.admin) });
   }
-  return { allert: pag.map((r) => ({ ...r, commenti: per.get(r.id) || [] })), altri, ultimo_id: pag.length ? pag[pag.length - 1].id : null, giorni: GIORNI_MEMORIA };
+  return { allert: pag.map((r) => ({ ...r, commenti: per.get(r.id) || [], esiti: esPer.get(r.id) || [] })), altri, ultimo_id: pag.length ? pag[pag.length - 1].id : null, giorni: GIORNI_MEMORIA };
+}
+
+/** Quanti allert sono arrivati dopo l'ultimo visto (`dopo` = id) e qual è l'ultimo id: serve al contatore nel menu. */
+export async function nuovi(db, dopo, ora = new Date()) {
+  await schema(db);
+  const r = await db.prepare("SELECT COALESCE(MAX(id),0) AS max, COALESCE(SUM(CASE WHEN id > ? THEN 1 ELSE 0 END),0) AS nuovi FROM allert WHERE creato >= ?").bind(Number.isInteger(dopo) && dopo > 0 ? dopo : 2147483647, limite(ora)).first();
+  return { max: r ? r.max : 0, nuovi: r ? r.nuovi : 0 };
 }
 
 async function nomeDi(db, io) {
@@ -84,6 +98,7 @@ export async function pulizia(db, ora = new Date()) {
   const l = limite(ora);
   await db.batch([
     db.prepare("DELETE FROM allert_commenti WHERE allert_id IN (SELECT id FROM allert WHERE creato < ?)").bind(l),
+    db.prepare("DELETE FROM allert_esiti WHERE allert_id IN (SELECT id FROM allert WHERE creato < ?)").bind(l),
     db.prepare("DELETE FROM allert WHERE creato < ?").bind(l),
   ]);
 }

@@ -68,10 +68,26 @@ r = await chiama("admin@x.it", "POST", "/api/allert/commento/elimina", { id: cu 
 r = await chiama("u@x.it", "POST", "/api/allert/commento/elimina", { id: 123456 }); assert.equal(r.status, 404);
 r = await chiama("u@x.it", "PUT", "/api/allert/commento", {}); assert.equal(r.status, 405);
 
+// contatore dei non letti e esiti a 5/20/60 sedute
+r = await chiama("u@x.it", "GET", "/api/allert/nuovi"); j = await r.json(); assert.equal(r.status, 200); assert.ok(j.max > 0); assert.equal(j.nuovi, 0); ok("nuovi senza «dopo»: restituisce solo l'ultimo id, contatore 0");
+r = await chiama("u@x.it", "GET", "/api/allert/nuovi?dopo=" + (j.max - 3)); const jn = await r.json(); assert.equal(jn.nuovi, 3); assert.equal(jn.max, j.max); ok("nuovi dopo un id: conta solo gli allert più recenti");
+r = await chiama("u@x.it", "GET", "/api/allert/nuovi?dopo=" + j.max); assert.equal((await r.json()).nuovi, 0);
+r = await chiama(null, "GET", "/api/allert/nuovi"); assert.equal(r.status, 401); r = await chiama("w@x.it", "GET", "/api/allert/nuovi"); assert.equal(r.status, 403); ok("contatore: senza login 401, non abilitato 403");
+r = await chiama("u@x.it", "POST", "/api/allert/nuovi", {}); assert.equal(r.status, 405);
+sq.prepare("INSERT INTO allert_esiti (allert_id, giorni, rend, base, chiuso, data) VALUES (?,?,?,?,?,?)").run(idA, 5, 4.55, 110, 115, "2026-01-22");
+sq.prepare("INSERT INTO allert_esiti (allert_id, giorni, rend, base, chiuso, data) VALUES (?,?,?,?,?,?)").run(idA, 20, -3.1, 110, 106.6, "2026-02-12");
+r = await chiama("u@x.it", "GET", "/api/allert?q=AAA"); j = await r.json();
+assert.deepEqual(j.allert[0].esiti.map((e) => [e.giorni, e.rend]), [[5, 4.55], [20, -3.1]]); assert.equal(j.allert[0].esiti[0].data, "2026-01-22"); ok("esiti nell'elenco: 5 e 20 sedute, in ordine, con la data della barra");
+r = await chiama("u@x.it", "GET", "/api/allert?tipo=range"); j = await r.json(); assert.deepEqual(j.allert[0].esiti, []); ok("allert senza esiti: lista vuota");
+sq.prepare("INSERT INTO allert (chiave, creato, tipo, ticker, testo) VALUES (?,?,?,?,?)").run("vecchio2", iso(120), "segnale", "OLD2", "x");
+const idV = sq.prepare("SELECT id FROM allert WHERE chiave='vecchio2'").get().id;
+sq.prepare("INSERT INTO allert_esiti (allert_id, giorni, rend) VALUES (?,?,?)").run(idV, 5, 1.0);
+
 // pulizia oltre 90 giorni (con i relativi commenti)
 sq.prepare("INSERT INTO allert_commenti (allert_id, email, nome, testo, creato) VALUES (?,?,?,?,?)").run(idOld, "u@x.it", "U", "commento su vecchio", iso(120));
 await al.pulizia(db);
 assert.equal(sq.prepare("SELECT COUNT(*) n FROM allert WHERE chiave='vecchio'").get().n, 0);
 assert.equal(sq.prepare("SELECT COUNT(*) n FROM allert_commenti WHERE allert_id=?").get(idOld).n, 0);
+assert.equal(sq.prepare("SELECT COUNT(*) n FROM allert_esiti WHERE allert_id=?").get(idV).n, 0);
 assert.equal(sq.prepare("SELECT COUNT(*) n FROM allert_commenti WHERE allert_id=?").get(idA).n > 0, true); ok("pulizia: via allert e commenti oltre 90 giorni, il resto resta");
 console.log("OK: verifica_allert");

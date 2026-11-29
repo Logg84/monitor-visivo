@@ -293,11 +293,15 @@ export default {
       catch (e) { return json({ errore: "database non raggiungibile: " + e.message }, 502); }
     }
 
-    if (url.pathname === "/api/allert" || url.pathname === "/api/allert/commento" || url.pathname === "/api/allert/commento/elimina") {   // archivio allert Telegram (90 giorni) + commenti: solo con login
+    if (url.pathname === "/api/allert" || url.pathname === "/api/allert/nuovi" || url.pathname === "/api/allert/commento" || url.pathname === "/api/allert/commento/elimina") {   // archivio allert Telegram (90 giorni) + commenti: solo con login
       const io = await identita(request, env);
       if (!io) return json({ errore: "non autenticato" }, 401);
       if (!env.DB) return json({ errore: "database non collegato" }, 503);
       try {
+        if (url.pathname === "/api/allert/nuovi") {
+          if (request.method !== "GET") return json({ errore: "metodo non consentito" }, 405);
+          return new Response(JSON.stringify(await al.nuovi(env.DB, parseInt(url.searchParams.get("dopo"), 10))), { headers: { "content-type": "application/json", "cache-control": "no-store" } });
+        }
         if (url.pathname === "/api/allert") {
           if (request.method !== "GET") return json({ errore: "metodo non consentito" }, 405);
           const g = url.searchParams;

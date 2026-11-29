@@ -23,6 +23,7 @@ DDL = [
     "CREATE INDEX IF NOT EXISTS idx_allert_creato ON allert (creato)",
     "CREATE TABLE IF NOT EXISTS allert_commenti (id INTEGER PRIMARY KEY AUTOINCREMENT, allert_id INTEGER NOT NULL, email TEXT NOT NULL, nome TEXT NOT NULL, testo TEXT NOT NULL, creato TEXT NOT NULL)",
     "CREATE INDEX IF NOT EXISTS idx_allert_commenti ON allert_commenti (allert_id)",
+    "CREATE TABLE IF NOT EXISTS allert_esiti (allert_id INTEGER NOT NULL, giorni INTEGER NOT NULL, rend REAL NOT NULL, base REAL, chiuso REAL, data TEXT, PRIMARY KEY (allert_id, giorni))",
 ]
 _URL_TV = re.compile(r"https://www\.tradingview\.com/[^\s)\]>]+")
 _pronto: set[str] = set()      # database già preparati (schema + pulizia) in questo processo
@@ -86,6 +87,7 @@ def archivia(testo: str, tipo: str = "altro", ticker: str | None = None, link: s
           [k, iso, tipo, (ticker or None), testo, link])
         limite = (ora - dt.timedelta(days=GIORNI_MEMORIA)).astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z")
         q("DELETE FROM allert_commenti WHERE allert_id IN (SELECT id FROM allert WHERE creato < ?)", [limite])
+        q("DELETE FROM allert_esiti WHERE allert_id IN (SELECT id FROM allert WHERE creato < ?)", [limite])
         q("DELETE FROM allert WHERE creato < ?", [limite])
         return True
     except Exception as e:
