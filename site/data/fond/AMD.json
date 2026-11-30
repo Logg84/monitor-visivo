@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-11-30",
+ "dati": {
+  "beta": 2.542,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 23601000000.0,
+    "2023": 22680000000.0,
+    "2024": 25785000000.0,
+    "2025": 34639000000.0
+   },
+   "utile_netto": {
+    "2022": 1320000000.0,
+    "2023": 854000000.0,
+    "2024": 1641000000.0,
+    "2025": 4335000000.0
+   },
+   "utile_operativo": {
+    "2022": 1264000000.0,
+    "2023": 401000000.0,
+    "2024": 2086000000.0,
+    "2025": 3694000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 2.725,
+  "debito_netto": -6565000192,
+  "debito_netto_su_ebitda": -0.59,
+  "debtToEquity": 13.469,
+  "dividendYield": 0.0,
+  "earningsGrowth": 0.938,
+  "ebitda": 11143000064,
+  "enterpriseToEbitda": 61.897,
+  "fiftyTwoWeekHigh": 658.52,
+  "fiftyTwoWeekLow": 188.22,
+  "financialCurrency": "USD",
+  "forwardPE": 24.253,
+  "freeCashflow": 7357125120,
+  "grossMargins": 0.56,
+  "industry": "Semiconductors",
+  "longBusinessSummary": "Advanced Micro Devices, Inc. operates as a semiconductor company internationally. It operates in three segments: Data Center, Client and Gaming, and Embedded. The company offers artificial intelligence (AI) accelerators, microprocessors, and graphics processing units (GPUs) as standalone devices or as incorporated into accelerated processing units, chipsets, and data center and professional GPUs; and embedded processors and semi-custom system-on-chip (SoC) products, microprocessor and SoC development services and technology, data processing units, field programmable gate arrays (FPGA), system on modules, AI network interface cards, and adaptive SoC products. It provides processors under the AMD Ryzen, AMD Ryzen AI, AMD Ryzen PRO, AMD Ryzen Threadripper, AMD Ryzen Threadripper PRO, AMD Athlon, and AMD PRO A-Series brands; graphics under the AMD Radeon graphics and AMD Embedded Radeon graphics; professional graphics under the AMD Radeon Pro graphics brand; and AI and general-purpose…",
+  "longName": "Advanced Micro Devices, Inc.",
+  "marketCap": 708003954688,
+  "numberOfAnalystOpinions": 49,
+  "operatingCashflow": 9123000320,
+  "operatingMargins": 0.1782,
+  "payoutRatio": 0.0,
+  "priceToBook": 10.2583,
+  "profitMargins": 0.1677,
+  "quickRatio": 1.725,
+  "quoteType": "EQUITY",
+  "recommendationKey": "strong_buy",
+  "returnOnAssets": 0.059,
+  "returnOnEquity": 0.1196,
+  "revenueGrowth": 0.447,
+  "sector": "Technology",
+  "targetMeanPrice": 646.8245,
+  "totalCash": 15776000000,
+  "totalDebt": 9210999808,
+  "trailingPE": 91.406
+ },
+ "v": 3
+}

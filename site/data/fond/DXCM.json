@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-23",
+ "aggiornato": "2026-11-30",
  "dati": {
   "beta": 1.443,
   "bilancio_annuale": {
@@ -22,6 +22,7 @@
     "2025": 911800000.0
    }
   },
+  "country": "United States",
   "currency": "USD",
   "currentRatio": 1.738,
   "debito_netto": -425000064,
@@ -30,23 +31,25 @@
   "dividendYield": 0.0,
   "earningsGrowth": 0.026,
   "ebitda": 1498800000,
-  "enterpriseToEbitda": 19.454,
+  "enterpriseToEbitda": 20.905,
   "fiftyTwoWeekHigh": 92.59,
   "fiftyTwoWeekLow": 56.72,
   "financialCurrency": "USD",
-  "forwardPE": 26.2917,
+  "forwardPE": 26.2735,
   "freeCashflow": 811900032,
   "grossMargins": 0.6342,
   "industry": "Medical Devices",
+  "longBusinessSummary": "DexCom, Inc., a medical device company, focuses on the design, development, and commercialization of continuous glucose monitoring (CGM) systems for the management of diabetes and metabolic health in the United States and internationally. The company offers Dexcom G7 and G7 15 Day, an integrated continuous glucose monitoring system; Dexcom G6, a CGM system; Dexcom ONE+ to replace fingerstick blood glucose testing for diabetes treatment decisions; Stelo, a biosensor designed for adults with prediabetes and Type 2 diabetes who do not use insulin; Dexcom Share, a remote monitoring system; and Dexcom Follow application. It markets its products directly to endocrinologists, physicians, and diabetes educators. The company was incorporated in 1999 and is headquartered in San Diego, California.",
   "longName": "DexCom, Inc.",
-  "marketCap": 30738614272,
+  "marketCap": 30772180992,
   "numberOfAnalystOpinions": 26,
   "operatingCashflow": 1414400000,
   "operatingMargins": 0.2397,
   "payoutRatio": 0.0,
-  "priceToBook": 12.1259,
+  "priceToBook": 12.1392,
   "profitMargins": 0.1942,
   "quickRatio": 1.342,
+  "quoteType": "EQUITY",
   "recommendationKey": "strong_buy",
   "returnOnAssets": 0.1114,
   "returnOnEquity": 0.3767,
@@ -55,7 +58,7 @@
   "targetMeanPrice": 98.5769,
   "totalCash": 1817900032,
   "totalDebt": 1392899968,
-  "trailingPE": 32.4488
+  "trailingPE": 32.3569
  },
- "v": 2
+ "v": 3
 }

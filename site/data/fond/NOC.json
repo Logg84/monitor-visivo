@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-23",
+ "aggiornato": "2026-11-30",
  "dati": {
   "beta": -0.136,
   "bilancio_annuale": {
@@ -22,40 +22,43 @@
     "2025": 4280000000.0
    }
   },
+  "country": "United States",
   "currency": "USD",
   "currentRatio": 1.234,
   "debito_netto": 13654999040,
   "debito_netto_su_ebitda": 1.87,
   "debtToEquity": 93.127,
-  "dividendYield": 1.85,
+  "dividendYield": 1.76,
   "earningsGrowth": 0.029,
   "ebitda": 7312999936,
-  "enterpriseToEbitda": 12.247,
+  "enterpriseToEbitda": 12.775,
   "fiftyTwoWeekHigh": 774.0,
   "fiftyTwoWeekLow": 470.06,
   "financialCurrency": "USD",
-  "forwardPE": 18.1071,
+  "forwardPE": 18.6565,
   "freeCashflow": 3143124992,
   "grossMargins": 0.2003,
   "industry": "Aerospace & Defense",
+  "longBusinessSummary": "Northrop Grumman Corporation operates as an aerospace and defense technology company in the United States, Asia/Pacific, Europe, and internationally. It operates through four segments: Aeronautics Systems, Defense Systems, Mission Systems and Space Systems. The Aeronautics Systems segment designs, develops, produces, integrates, sustains, and modernizes aircraft systems. This segment also offers unmanned autonomous aircraft systems, including high-altitude long-endurance strategic, surveillance and reconnaissance systems; and strategic long-range strike aircraft, tactical fighter and air dominance aircraft, and airborne battle management and command and control systems. Its Defense Systems segment designs, develops, integrates, and produces strategic deterrent systems, tactical weapons, and missile defense solutions; and provides sustainment, modernization, and training services for manned and unmanned aircraft and electronics systems. This segment also offers strategic missiles;…",
   "longName": "Northrop Grumman Corporation",
-  "marketCap": 77018849280,
-  "numberOfAnalystOpinions": 24,
+  "marketCap": 79355813888,
+  "numberOfAnalystOpinions": 25,
   "operatingCashflow": 5265999872,
   "operatingMargins": 0.1328,
   "payoutRatio": 0.3018,
-  "priceToBook": 4.1224,
+  "priceToBook": 4.2475,
   "profitMargins": 0.1037,
   "quickRatio": 1.071,
+  "quoteType": "EQUITY",
   "recommendationKey": "buy",
   "returnOnAssets": 0.0711,
   "returnOnEquity": 0.2607,
   "revenueGrowth": 0.067,
   "sector": "Industrials",
-  "targetMeanPrice": 636.5,
+  "targetMeanPrice": 638.24,
   "totalCash": 3744000000,
   "totalDebt": 17398999040,
-  "trailingPE": 17.113
+  "trailingPE": 17.6323
  },
- "v": 2
+ "v": 3
 }

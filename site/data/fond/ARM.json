@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-23",
+ "aggiornato": "2026-11-30",
  "dati": {
   "beta": 3.939,
   "bilancio_annuale": {
@@ -22,6 +22,7 @@
     "2026": 908000000.0
    }
   },
+  "country": "United Kingdom",
   "currency": "USD",
   "currentRatio": 6.349,
   "debito_netto": -3120999936,
@@ -30,32 +31,34 @@
   "dividendYield": 0.0,
   "earningsGrowth": -0.455,
   "ebitda": 1127699968,
-  "enterpriseToEbitda": 141.645,
+  "enterpriseToEbitda": 160.005,
   "fiftyTwoWeekHigh": 452.7,
   "fiftyTwoWeekLow": 100.02,
   "financialCurrency": "USD",
-  "forwardPE": 57.2322,
+  "forwardPE": 55.499,
   "freeCashflow": 1137250048,
   "grossMargins": 0.9744,
   "industry": "Semiconductors",
+  "longBusinessSummary": "Arm Holdings plc researches, develops, licenses, and markets central processing unit (CPU) intellectual property (IP), graphics processing unit IP, systems IP, compute subsystems (CSS), and associated software, tools and related services. The company provides a product portfolio, including CPU IP, GPU and neural processing unit (NPU) accelerators, system IP such as interconnects, compute platform products including pre-integrated CSSs, and development tools and software. The company serves semiconductor companies, original equipment manufacturers (OEMs), cloud service providers (CSPs), and organizations developing chips for end markets such as smartphones, consumer electronics, industrial IoT, embedded systems, cloud data centers, networking, automotive, and robotics. It provides its products and services in the United States, China, Japan, Taiwan, Korea, and internationally. The company was founded in 1990 and is based in Cambridge, United Kingdom. Arm Holdings plc operates as a…",
   "longName": "Arm Holdings plc",
-  "marketCap": 189036904448,
-  "numberOfAnalystOpinions": 40,
+  "marketCap": 183312400384,
+  "numberOfAnalystOpinions": 41,
   "operatingCashflow": 1734000000,
   "operatingMargins": 0.1702,
   "payoutRatio": 0.0,
-  "priceToBook": 20.8018,
+  "priceToBook": 20.1719,
   "profitMargins": 0.1713,
   "quickRatio": 6.123,
+  "quoteType": "EQUITY",
   "recommendationKey": "buy",
   "returnOnAssets": 0.055,
   "returnOnEquity": 0.1135,
   "revenueGrowth": 0.271,
   "sector": "Technology",
-  "targetMeanPrice": 272.43,
+  "targetMeanPrice": 267.4195,
   "totalCash": 3620999936,
   "totalDebt": 500000000,
-  "trailingPE": 203.069
+  "trailingPE": 196.9195
  },
- "v": 2
+ "v": 3
 }

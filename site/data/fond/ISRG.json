@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-23",
+ "aggiornato": "2026-11-30",
  "dati": {
   "beta": 1.439,
   "bilancio_annuale": {
@@ -16,6 +16,7 @@
     "2025": 2945500000.0
    }
   },
+  "country": "United States",
   "currency": "USD",
   "currentRatio": 3.327,
   "debito_netto": -4042500096,
@@ -23,32 +24,34 @@
   "dividendYield": 0.0,
   "earningsGrowth": -0.236,
   "ebitda": 4470700032,
-  "enterpriseToEbitda": 30.066,
+  "enterpriseToEbitda": 32.48,
   "fiftyTwoWeekHigh": 603.88,
   "fiftyTwoWeekLow": 328.57,
   "financialCurrency": "USD",
-  "forwardPE": 33.3818,
+  "forwardPE": 34.3902,
   "freeCashflow": 3434800128,
   "grossMargins": 0.6664,
   "industry": "Medical Instruments & Supplies",
+  "longBusinessSummary": "Intuitive Surgical, Inc. develops, manufactures, and markets products that enable physicians and healthcare providers to enhance the quality of and access to minimally invasive care in the United States and internationally. It offers the da Vinci Surgical System that enables surgical procedures using a minimally invasive approach; and Ion endoluminal system, which extends its commercial offerings beyond surgery into diagnostic endoluminal procedures enabling minimally invasive biopsies in the lung. The company also provides a suite of stapling, energy, and core instrumentation for its multi-port da Vinci surgical systems; progressive learning pathways to support the use of its technology; infrastructure of customer service and support specialists, a complement of services to its customers, including installation, repair, maintenance, 24/7 technical support, and proactive system health monitoring; and integrated digital capabilities providing connected offerings, streamlining…",
   "longName": "Intuitive Surgical, Inc.",
-  "marketCap": 144283516928,
-  "numberOfAnalystOpinions": 30,
+  "marketCap": 148651212800,
+  "numberOfAnalystOpinions": 31,
   "operatingCashflow": 4089499904,
   "operatingMargins": 0.317,
   "payoutRatio": 0.0,
-  "priceToBook": 9.0243,
+  "priceToBook": 9.2975,
   "profitMargins": 0.2554,
   "quickRatio": 2.316,
+  "quoteType": "EQUITY",
   "recommendationKey": "buy",
   "returnOnAssets": 0.1185,
   "returnOnEquity": 0.1793,
   "revenueGrowth": 0.217,
   "sector": "Healthcare",
-  "targetMeanPrice": 488.5333,
+  "targetMeanPrice": 487.7181,
   "totalCash": 4042500096,
   "totalDebt": 0,
-  "trailingPE": 50.3301
+  "trailingPE": 51.8537
  },
- "v": 2
+ "v": 3
 }

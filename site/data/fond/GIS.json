@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-26",
+ "aggiornato": "2026-11-30",
  "dati": {
   "beta": -0.012,
   "bilancio_annuale": {
@@ -22,31 +22,34 @@
     "2026": 2807200000.0
    }
   },
+  "country": "United States",
   "currency": "USD",
   "currentRatio": 0.704,
   "debito_netto": 13182499616,
   "debito_netto_su_ebitda": 3.86,
   "debtToEquity": 182.422,
-  "dividendYield": 6.73,
+  "dividendYield": 6.81,
   "earningsGrowth": -0.667,
   "ebitda": 3415000064,
-  "enterpriseToEbitda": 9.54,
+  "enterpriseToEbitda": 9.477,
   "fiftyTwoWeekHigh": 49.59,
   "fiftyTwoWeekLow": 31.18,
   "financialCurrency": "USD",
-  "forwardPE": 11.5324,
+  "forwardPE": 10.9513,
   "freeCashflow": 1302612480,
   "grossMargins": 0.3373,
   "industry": "Packaged Foods",
+  "longBusinessSummary": "General Mills, Inc. manufactures and markets branded consumer food in the United States and internationally. The company operates through four segments: North America Retail; International; North America Pet; and North America Foodservice. It offers snacks, including grain, fruit and savory snacks, nutrition bars, and frozen hot snacks; ready-to-eat cereal; convenient meals comprising meal kits, ethnic meals, pizza, soup, side dish mixes, frozen breakfast, and frozen entrees; wholesome natural pet food; refrigerated and frozen dough; baking mixes and ingredients; and ice cream products. The company also offers dog and cat food, such as dry food, wet food, fresh food, and treats. In addition, it operates 232 and franchises 376 ice cream parlors. The company markets its products under the Annie's, Betty Crocker, Bisquick, Blue Buffalo, Bugles, Cascadian Farm, Cheerios, Chex, Cinnamon Toast Crunch, Cocoa Puffs, Cookie Crisp, Dunkaroos, Edgard & Cooper, Fiber One, Fruit by the Foot, Fruit…",
   "longName": "General Mills, Inc.",
-  "marketCap": 19382409216,
+  "marketCap": 18387890176,
   "numberOfAnalystOpinions": 17,
   "operatingCashflow": 2067000064,
   "operatingMargins": 0.1562,
   "payoutRatio": 0.5941,
-  "priceToBook": 2.6016,
+  "priceToBook": 2.4681,
   "profitMargins": -0.0489,
   "quickRatio": 0.318,
+  "quoteType": "EQUITY",
   "recommendationKey": "hold",
   "returnOnAssets": 0.0565,
   "returnOnEquity": -0.1049,
@@ -56,5 +59,5 @@
   "totalCash": 433100000,
   "totalDebt": 13615599616
  },
- "v": 2
+ "v": 3
 }

@@ -1,0 +1,58 @@
+{
+ "aggiornato": "2026-11-30",
+ "dati": {
+  "beta": 0.194,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 9613000000.0,
+    "2023": 13297000000.0,
+    "2024": 16930000000.0,
+    "2025": 19294000000.0
+   },
+   "utile_netto": {
+    "2022": 1476000000.0,
+    "2023": 4443000000.0,
+    "2024": 4312000000.0,
+    "2025": 4399000000.0
+   }
+  },
+  "country": "Bermuda",
+  "currency": "USD",
+  "currentRatio": 0.577,
+  "debito_netto": -178999808,
+  "debito_netto_su_ebitda": -0.03,
+  "debtToEquity": 18.641,
+  "dividendYield": 0.0,
+  "earningsGrowth": -0.157,
+  "ebitda": 5224999936,
+  "enterpriseToEbitda": 6.969,
+  "fiftyTwoWeekHigh": 113.63,
+  "fiftyTwoWeekLow": 87.05,
+  "financialCurrency": "USD",
+  "forwardPE": 10.9333,
+  "freeCashflow": 3900875008,
+  "grossMargins": 0.3764,
+  "industry": "Insurance - Diversified",
+  "longBusinessSummary": "Arch Capital Group Ltd., together with its subsidiaries, provides insurance, reinsurance, and mortgage insurance products in the United States, Canada, Bermuda, the United Kingdom, Europe, and Australia. The company operates through three segments: Insurance, Reinsurance, and Mortgage. The Insurance segment offers commercial automobile; commercial multiperil; financial and professional line liability; admitted, excess, and surplus casualty lines; property and short-tail specialty; workers compensation; and casualty insurance. Its Reinsurance segment provides reinsurance products for casualty; marine and aviation; property catastrophe; property excluding property catastrophe; and other specialty products. The Mortgage segment offers U.S. primary mortgage insurance business written predominantly on loans sold to the Federal National Mortgage Association and Federal Home Loan Mortgage Corporation; reinsurance and underwriting services related to the U.S. credit-risk transfer business and…",
+  "longName": "Arch Capital Group Ltd.",
+  "marketCap": 35518070784,
+  "numberOfAnalystOpinions": 19,
+  "operatingCashflow": 5672999936,
+  "operatingMargins": 0.271,
+  "payoutRatio": 0.0,
+  "priceToBook": 1.6,
+  "profitMargins": 0.2331,
+  "quickRatio": 0.275,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.039,
+  "returnOnEquity": 0.1874,
+  "revenueGrowth": -0.089,
+  "sector": "Financial Services",
+  "targetMeanPrice": 114.2632,
+  "totalCash": 4464999936,
+  "totalDebt": 4286000128,
+  "trailingPE": 8.9215
+ },
+ "v": 3
+}

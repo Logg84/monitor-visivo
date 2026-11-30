@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-26",
+ "aggiornato": "2026-11-30",
  "dati": {
   "beta": 1.738,
   "bilancio_annuale": {
@@ -22,6 +22,7 @@
     "2025": 585311000.0
    }
   },
+  "country": "United States",
   "currency": "USD",
   "currentRatio": 1.425,
   "debito_netto": -998471936,
@@ -30,23 +31,25 @@
   "dividendYield": 0.0,
   "earningsGrowth": 1.436,
   "ebitda": 962401984,
-  "enterpriseToEbitda": 11.077,
+  "enterpriseToEbitda": 11.118,
   "fiftyTwoWeekHigh": 200.44,
   "fiftyTwoWeekLow": 138.05,
   "financialCurrency": "USD",
-  "forwardPE": 13.4605,
+  "forwardPE": 13.1594,
   "freeCashflow": 573700352,
   "grossMargins": 0.7153,
   "industry": "Medical Instruments & Supplies",
+  "longBusinessSummary": "Align Technology, Inc. provides Invisalign clear aligners, Vivera retainers, and iTero intraoral scanners and services in the United States, Switzerland, and internationally. The company's Clear Aligner segment offers Invisalign comprehensive package to treat adults and teens malocclusion and features, and orthodontic needs of teenage or younger patients; and Invisalign First Phase I and Invisalign First Comprehensive Phase 2 package for younger patients between the ages of six and ten years with a mixture of primary/baby and permanent teeth. This segment also provides Invisalign express, Invisalign lite, and Invisalign moderate; Invisalign Go, Invisalign Go express, and Invisalign Go Plus; retention products, Invisalign training, adjusting tools used by dental professionals during treatment, ancillary Invisalign accessory products, and other oral health products; Invisalign Professional Whitening system; Invisalign Palatal Expander, a 3D printed orthodontic device; and 3D printing…",
   "longName": "Align Technology, Inc.",
-  "marketCap": 11658558464,
+  "marketCap": 11397756928,
   "numberOfAnalystOpinions": 14,
   "operatingCashflow": 749892992,
   "operatingMargins": 0.1964,
   "payoutRatio": 0.0,
-  "priceToBook": 2.7156,
+  "priceToBook": 2.6548,
   "profitMargins": 0.1183,
   "quickRatio": 1.228,
+  "quoteType": "EQUITY",
   "recommendationKey": "buy",
   "returnOnAssets": 0.0801,
   "returnOnEquity": 0.119,
@@ -55,7 +58,7 @@
   "targetMeanPrice": 185.7857,
   "totalCash": 1144930944,
   "totalDebt": 146459008,
-  "trailingPE": 24.1108
+  "trailingPE": 23.5029
  },
- "v": 2
+ "v": 3
 }

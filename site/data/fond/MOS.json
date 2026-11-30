@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-27",
+ "aggiornato": "2026-11-30",
  "dati": {
   "beta": 0.858,
   "bilancio_annuale": {
@@ -22,30 +22,33 @@
     "2025": 1078700000.0
    }
   },
+  "country": "United States",
   "currency": "USD",
   "currentRatio": 1.498,
   "debito_netto": 5852400192,
   "debito_netto_su_ebitda": 4.78,
   "debtToEquity": 53.371,
-  "dividendYield": 4.32,
+  "dividendYield": 4.18,
   "ebitda": 1223900032,
   "enterpriseToEbitda": 10.392,
   "fiftyTwoWeekHigh": 32.25,
   "fiftyTwoWeekLow": 16.99,
   "financialCurrency": "USD",
-  "forwardPE": 16.8235,
+  "forwardPE": 18.9663,
   "freeCashflow": -512462496,
   "grossMargins": 0.0763,
   "industry": "Agricultural Inputs",
+  "longBusinessSummary": "The Mosaic Company, through its subsidiaries, produces and markets concentrated phosphate and potash crop nutrients. It operates in three segments: Phosphates, Potash, and Mosaic Fertilizantes. The company owns and operates mines and production facilities, which produce concentrated phosphate crop nutrients and phosphate-based animal feed ingredients, as well as concentrated phosphate crop nutrients, such as diammonium phosphate, monoammonium phosphate, and MicroEssentials, a value-added ammoniated phosphate product. It also mines, processes, and sells potash to crop nutrient manufacturers, distributors, retailers, and to customers for industrial use; and owns and operates mines, chemical plants, crop nutrient blending and bagging facilities, port terminals and warehouses, which produce and sell concentrated phosphate and potash-based crop nutrients, and phosphate-based animal feed ingredients. In addition, the company produces a double sulfate of potash magnesia product under the…",
   "longName": "The Mosaic Company",
-  "marketCap": 6688693248,
+  "marketCap": 6685513728,
   "numberOfAnalystOpinions": 18,
   "operatingCashflow": 499900000,
   "operatingMargins": -0.002,
   "payoutRatio": 6.2857,
-  "priceToBook": 0.592,
+  "priceToBook": 0.5917,
   "profitMargins": -0.0943,
   "quickRatio": 0.445,
+  "quoteType": "EQUITY",
   "recommendationKey": "buy",
   "returnOnAssets": -0.0006,
   "returnOnEquity": -0.0904,
@@ -55,5 +58,5 @@
   "totalCash": 272600000,
   "totalDebt": 6125000192
  },
- "v": 2
+ "v": 3
 }

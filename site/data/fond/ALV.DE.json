@@ -1,0 +1,55 @@
+{
+ "aggiornato": "2026-11-30",
+ "dati": {
+  "beta": 0.671,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 79860000000.0,
+    "2023": 119667000000.0,
+    "2024": 139947000000.0,
+    "2025": 137450000000.0
+   },
+   "utile_netto": {
+    "2022": 6421000000.0,
+    "2023": 8541000000.0,
+    "2024": 9931000000.0,
+    "2025": 10775000000.0
+   }
+  },
+  "country": "Germany",
+  "currency": "EUR",
+  "currentRatio": 173.083,
+  "debito_netto": -25653999616,
+  "debito_netto_su_ebitda": -1.28,
+  "dividendYield": 3.69,
+  "earningsGrowth": 0.002,
+  "ebitda": 19975249920,
+  "enterpriseToEbitda": 7.64,
+  "fiftyTwoWeekHigh": 479.1,
+  "fiftyTwoWeekLow": 338.8,
+  "financialCurrency": "EUR",
+  "forwardPE": 13.8602,
+  "grossMargins": 0.2373,
+  "industry": "Insurance - Diversified",
+  "longBusinessSummary": "Allianz SE, together with its subsidiaries, provides property-casualty insurance, life/health insurance, and asset management products and services worldwide. The company's Property-Casualty segment offers various insurance products, including motor liability, accident, fire and property, general liability, credit, and travel, and assistance services to private and corporate customers. Its Life/Health segment provides a range of life and health insurance products on an individual and a group basis, such as annuities, endowment and term insurance, and unit-linked and investment-oriented products, as well as private and supplemental health, and long-term care insurance products. The company's Asset Management segment offers institutional and retail asset management products and services to third-party investors comprising equity and fixed income funds, cash, and multi-assets; and alternative investment products that include real estate, infrastructure debt/equity, real assets, liquid…",
+  "longName": "Allianz SE",
+  "marketCap": 174580514816,
+  "numberOfAnalystOpinions": 17,
+  "operatingMargins": 0.1605,
+  "payoutRatio": 0.5603,
+  "priceToBook": 2.8812,
+  "profitMargins": 0.0981,
+  "quickRatio": 82.808,
+  "quoteType": "EQUITY",
+  "recommendationKey": "hold",
+  "returnOnAssets": 0.0116,
+  "returnOnEquity": 0.1939,
+  "revenueGrowth": 0.082,
+  "sector": "Financial Services",
+  "targetMeanPrice": 456.9554,
+  "totalCash": 25653999616,
+  "totalDebt": 0,
+  "trailingPE": 15.2949
+ },
+ "v": 3
+}

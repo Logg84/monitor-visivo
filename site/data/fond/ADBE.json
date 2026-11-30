@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-23",
+ "aggiornato": "2026-11-30",
  "dati": {
   "beta": 1.383,
   "bilancio_annuale": {
@@ -22,6 +22,7 @@
     "2025": 8706000000.0
    }
   },
+  "country": "United States",
   "currency": "USD",
   "currentRatio": 0.77,
   "debito_netto": 1144999936,
@@ -30,23 +31,25 @@
   "dividendYield": 0.0,
   "earningsGrowth": 0.105,
   "ebitda": 9916999680,
-  "enterpriseToEbitda": 8.66,
+  "enterpriseToEbitda": 9.33,
   "fiftyTwoWeekHigh": 362.71,
   "fiftyTwoWeekLow": 190.12,
   "financialCurrency": "USD",
-  "forwardPE": 8.1723,
+  "forwardPE": 8.2617,
   "freeCashflow": 9345125376,
   "grossMargins": 0.8925,
   "industry": "Software - Application",
+  "longBusinessSummary": "Adobe Inc. operates as a technology company worldwide. The Digital Media segment offers products and services that enable individuals, teams, and enterprises to create, publish, and promote content. This segment serves photographers, video editors, graphic and experience designers, game developers, content creators, students, marketers, business owners, knowledge workers, and consumers. The Digital Experience segment provides an integrated platform; and products, services, and solutions that enable brands and businesses to create, manage, execute, measure, monetize, and optimize customer experiences from analytics to commerce. This segment serves marketers, advertisers, agencies, publishers, merchandisers, merchants, web analysts, data scientists, developers, and executives across the C-suite. The Publishing and Advertising segment offers e-learning, technical document publishing, web conferencing, document and forms platform, web application development, printing, and Adobe…",
   "longName": "Adobe Inc.",
-  "marketCap": 87173013504,
+  "marketCap": 88126554112,
   "numberOfAnalystOpinions": 33,
   "operatingCashflow": 10805999616,
   "operatingMargins": 0.3632,
   "payoutRatio": 0.0,
-  "priceToBook": 7.4444,
+  "priceToBook": 7.5258,
   "profitMargins": 0.2805,
   "quickRatio": 0.65,
+  "quoteType": "EQUITY",
   "recommendationKey": "hold",
   "returnOnAssets": 0.2008,
   "returnOnEquity": 0.619,
@@ -55,7 +58,7 @@
   "targetMeanPrice": 266.9097,
   "totalCash": 5641999872,
   "totalDebt": 6786999808,
-  "trailingPE": 12.5059
+  "trailingPE": 12.5377
  },
- "v": 2
+ "v": 3
 }

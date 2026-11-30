@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-23",
+ "aggiornato": "2026-11-30",
  "dati": {
   "beta": 1.508,
   "bilancio_annuale": {
@@ -22,40 +22,43 @@
     "2025": 26075000000.0
    }
   },
+  "country": "United States",
   "currency": "USD",
   "currentRatio": 2.504,
   "debito_netto": 35444000768,
   "debito_netto_su_ebitda": 0.68,
   "debtToEquity": 59.604,
-  "dividendYield": 0.85,
+  "dividendYield": 0.83,
   "earningsGrowth": 2.153,
   "ebitda": 52259999744,
-  "enterpriseToEbitda": 28.484,
+  "enterpriseToEbitda": 29.209,
   "fiftyTwoWeekHigh": 495.0,
-  "fiftyTwoWeekLow": 289.77,
+  "fiftyTwoWeekLow": 278.0,
   "financialCurrency": "USD",
-  "forwardPE": 16.174,
+  "forwardPE": 16.78,
   "freeCashflow": 30596499456,
   "grossMargins": 0.7551,
   "industry": "Semiconductors",
+  "longBusinessSummary": "Broadcom Inc. designs, develops, and supplies various semiconductor devices and infrastructure software solutions internationally. The company operates in two segments: Semiconductor Solutions and Infrastructure Software. The company offers networking connectivity, such as custom silicon solutions, ethernet switching & routing, ethernet NIC controllers, physical layer devices, and fiber optic components; wireless device connectivity, including RF semiconductor devices, connectivity solutions, custom touch controllers, and inductive charging ASICS; servers and storage system solutions, such as PCIE switches, SAS & raid products, fibre channel products, and HDD & SSD solutions; broadband solutions, includes set-top box, and broadband access; and industrial. The company also offers a private cloud software portfolio, including the VMware Cloud Foundation, Edge, vSphere foundation, telco cloud platform, private AI, live recovery, application networking and security, application…",
   "longName": "Broadcom Inc.",
-  "marketCap": 1496771592192,
+  "marketCap": 1548088115200,
   "numberOfAnalystOpinions": 47,
   "operatingCashflow": 40653000704,
   "operatingMargins": 0.4881,
   "payoutRatio": 0.3244,
-  "priceToBook": 15.0153,
+  "priceToBook": 15.5301,
   "profitMargins": 0.4294,
   "quickRatio": 2.153,
+  "quoteType": "EQUITY",
   "recommendationKey": "strong_buy",
   "returnOnAssets": 0.1537,
   "returnOnEquity": 0.4425,
   "revenueGrowth": 0.855,
   "sector": "Technology",
-  "targetMeanPrice": 526.4721,
+  "targetMeanPrice": 522.2168,
   "totalCash": 23975000064,
   "totalDebt": 59419000832,
-  "trailingPE": 40.0447
+  "trailingPE": 41.4176
  },
- "v": 2
+ "v": 3
 }

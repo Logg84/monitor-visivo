@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-25",
+ "aggiornato": "2026-11-30",
  "dati": {
   "beta": 0.841,
   "bilancio_annuale": {
@@ -22,6 +22,7 @@
     "2026": 2210615000.0
    }
   },
+  "country": "Canada",
   "currency": "USD",
   "currentRatio": 2.19,
   "debito_netto": 751390080,
@@ -30,23 +31,25 @@
   "dividendYield": 0.0,
   "earningsGrowth": -0.059,
   "ebitda": 2383926016,
-  "enterpriseToEbitda": 5.24,
+  "enterpriseToEbitda": 5.331,
   "fiftyTwoWeekHigh": 225.98,
   "fiftyTwoWeekLow": 90.38,
   "financialCurrency": "USD",
-  "forwardPE": 12.4655,
+  "forwardPE": 11.7252,
   "freeCashflow": 1148515840,
   "grossMargins": 0.549,
   "industry": "Apparel Retail",
+  "longBusinessSummary": "lululemon athletica inc., together with its subsidiaries, designs, distributes, and retails technical athletic apparel, footwear, and accessories for women and men under the lululemon brand in the United States, Canada, Mexico, China, Hong Kong, Taiwan, Macau, Greece, and internationally. It offers pants, shorts, tops, and jackets for athletic activities, such as yoga, running, training, and other activities. The company also provides fitness-inspired accessories. It sells its products through company-operated stores; seasonal stores, pop-ups, university campus retailers, and yoga and fitness studios; outlets; Like New, a re-commerce program; and its e-commerce website. The company was founded in 1998 and is based in Vancouver, Canada.",
   "longName": "lululemon athletica inc.",
-  "marketCap": 12444344320,
+  "marketCap": 11705373696,
   "numberOfAnalystOpinions": 29,
   "operatingCashflow": 1982033024,
   "operatingMargins": 0.1662,
   "payoutRatio": 0.0,
-  "priceToBook": 2.5044,
+  "priceToBook": 2.3557,
   "profitMargins": 0.1278,
   "quickRatio": 0.866,
+  "quoteType": "EQUITY",
   "recommendationKey": "hold",
   "returnOnAssets": 0.144,
   "returnOnEquity": 0.309,
@@ -55,7 +58,7 @@
   "targetMeanPrice": 104.4,
   "totalCash": 1389736960,
   "totalDebt": 2141127040,
-  "trailingPE": 8.8428
+  "trailingPE": 8.2768
  },
- "v": 2
+ "v": 3
 }

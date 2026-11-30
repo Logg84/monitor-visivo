@@ -1,0 +1,63 @@
+{
+ "aggiornato": "2026-11-30",
+ "dati": {
+  "beta": 1.358,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 7320104000.0,
+    "2023": 9617203000.0,
+    "2024": 5377526000.0,
+    "2025": 5142733000.0
+   },
+   "utile_netto": {
+    "2022": 2689816000.0,
+    "2023": 1573476000.0,
+    "2024": -1179449000.0,
+    "2025": -510628000.0
+   },
+   "utile_operativo": {
+    "2022": 2478461000.0,
+    "2023": 190182000.0,
+    "2024": -642229000.0,
+    "2025": 67285000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 2.344,
+  "debito_netto": 152169088,
+  "debito_netto_su_ebitda": 0.09,
+  "debtToEquity": 18.467,
+  "dividendYield": 1.98,
+  "ebitda": 1696167936,
+  "enterpriseToEbitda": 7.341,
+  "fiftyTwoWeekHigh": 221.0,
+  "fiftyTwoWeekLow": 76.34,
+  "financialCurrency": "USD",
+  "forwardPE": 10.7598,
+  "freeCashflow": 1250136064,
+  "grossMargins": 0.2617,
+  "industry": "Specialty Chemicals",
+  "longBusinessSummary": "Albemarle Corporation provides energy storage solutions worldwide. It operates through three segments: Energy Storage, Specialties, and Ketjen. The Energy Storage segment offers lithium compounds, including lithium carbonate, lithium hydroxide, and lithium chloride for use in lithium batteries used in consumer electronics and electric vehicles; power grids and solar panels; high-performance greases; and specialty glass used in consumer appliances and electronics. The Specialties segment provides bromine and highly specialized lithium solutions for various industries, such as energy, mobility, connectivity, and health comprising fire safety compounds; bromine-based specialty chemical products, including elemental bromine, alkyl bromides, inorganic bromides, brominated powdered activated carbon, and various bromine fine chemicals; lithium specialties, such as butyllithium and lithium aluminum hydride; cesium products for the chemical and pharmaceutical industries; and zirconium, barium,…",
+  "longName": "Albemarle Corporation",
+  "marketCap": 9729911808,
+  "numberOfAnalystOpinions": 21,
+  "operatingCashflow": 1850521984,
+  "operatingMargins": 0.1707,
+  "payoutRatio": 0.3916,
+  "priceToBook": 1.1714,
+  "profitMargins": 0.1108,
+  "quickRatio": 1.438,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0395,
+  "returnOnEquity": 0.0705,
+  "revenueGrowth": 0.188,
+  "sector": "Basic Materials",
+  "targetMeanPrice": 139.7895,
+  "totalCash": 1845998976,
+  "totalDebt": 1998168064,
+  "trailingPE": 19.5379
+ },
+ "v": 3
+}

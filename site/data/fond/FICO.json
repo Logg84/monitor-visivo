@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-23",
+ "aggiornato": "2026-11-30",
  "dati": {
   "beta": 1.338,
   "bilancio_annuale": {
@@ -22,6 +22,7 @@
     "2026": 1292987000.0
    }
   },
+  "country": "United States",
   "currency": "USD",
   "currentRatio": 0.991,
   "debito_netto": 5072404960,
@@ -29,31 +30,33 @@
   "dividendYield": 0.0,
   "earningsGrowth": 0.265,
   "ebitda": 1309704960,
-  "enterpriseToEbitda": 15.208,
+  "enterpriseToEbitda": 15.44,
   "fiftyTwoWeekHigh": 1858.91,
   "fiftyTwoWeekLow": 586.05,
   "financialCurrency": "USD",
-  "forwardPE": 14.1979,
+  "forwardPE": 13.8807,
   "freeCashflow": 843796608,
   "grossMargins": 0.8613,
   "industry": "Software - Application",
+  "longBusinessSummary": "Fair Isaac Corporation provides analytics software in the Americas, Europe, the Middle East, Africa, and the Asia Pacific. It operates through two segments, Scores and Software. The Scores segment offers business-to-business scoring solutions and services that give clients access to predictive credit and other scores that can be integrated into their transaction streams and decision-making processes, as well as business-to-consumer scoring solutions comprising myFICO.com subscription offerings. Its Software segment provides pre-configured analytic and decision management solution designed for various business needs or processes, such as account origination, customer management, customer engagement, fraud detection, and marketing, as well as associated professional services. This segment also offers FICO Platform, a modular software offering designed to support advanced analytic and decision use cases, as well as stand-alone analytic and decisioning software that can be configured by…",
   "longName": "Fair Isaac Corporation",
-  "marketCap": 15465893888,
+  "marketCap": 15120378880,
   "numberOfAnalystOpinions": 19,
   "operatingCashflow": 1072065024,
   "operatingMargins": 0.5101,
   "payoutRatio": 0.0,
-  "priceToBook": -3.9931,
+  "priceToBook": -3.9038,
   "profitMargins": 0.3294,
   "quickRatio": 0.944,
+  "quoteType": "EQUITY",
   "recommendationKey": "buy",
   "returnOnAssets": 0.4099,
   "revenueGrowth": 0.274,
   "sector": "Technology",
-  "targetMeanPrice": 821.3668,
+  "targetMeanPrice": 814.3142,
   "totalCash": 217599008,
   "totalDebt": 5290003968,
-  "trailingPE": 19.916
+  "trailingPE": 19.4711
  },
- "v": 2
+ "v": 3
 }

@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-11-30",
+ "dati": {
+  "beta": 0.417,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 26323000000.0,
+    "2023": 28190000000.0,
+    "2024": 33424000000.0,
+    "2025": 36751000000.0
+   },
+   "utile_netto": {
+    "2022": 6552000000.0,
+    "2023": 6717000000.0,
+    "2024": 4090000000.0,
+    "2025": 7711000000.0
+   },
+   "utile_operativo": {
+    "2022": 9566000000.0,
+    "2023": 7897000000.0,
+    "2024": 7258000000.0,
+    "2025": 9080000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.479,
+  "debito_netto": 40817001472,
+  "debito_netto_su_ebitda": 2.31,
+  "debtToEquity": 376.303,
+  "dividendYield": 2.13,
+  "earningsGrowth": 0.194,
+  "ebitda": 17632000000,
+  "enterpriseToEbitda": 16.859,
+  "fiftyTwoWeekHigh": 483.99,
+  "fiftyTwoWeekLow": 312.39,
+  "financialCurrency": "USD",
+  "forwardPE": 18.5675,
+  "freeCashflow": 7376750080,
+  "grossMargins": 0.7246,
+  "industry": "Drug Manufacturers - General",
+  "longBusinessSummary": "Amgen Inc. discovers, develops, manufactures, and delivers human therapeutics worldwide. The company's principal products include Enbrel for the treatment of rheumatoid arthritis, plaque psoriasis, and psoriatic arthritis; Otezla for the treatment of adult patients with plaque psoriasis, psoriatic arthritis, and oral ulcers associated with Behçet's disease; Prolia to treat postmenopausal women with osteoporosis; XGEVA for skeletal-related events prevention; Repatha, which reduces the risks of myocardial infarction, stroke, and coronary revascularization; Nplate for the treatment of patients with immune thrombocytopenia; KYPROLIS to treat patients with relapsed or refractory multiple myeloma; Aranesp to treat a lower-than-normal number of red blood cells and anemia; EVENITY for the treatment of osteoporosis in postmenopausal for women; Vectibix to treat patients with wild-type RAS metastatic colorectal cancer; BLINCYTO for the treatment of patients with acute lymphoblastic leukemia;…",
+  "longName": "Amgen Inc.",
+  "marketCap": 252346023936,
+  "numberOfAnalystOpinions": 30,
+  "operatingCashflow": 12035000320,
+  "operatingMargins": 0.3412,
+  "payoutRatio": 0.5762,
+  "priceToBook": 17.582,
+  "profitMargins": 0.2414,
+  "quickRatio": 1.013,
+  "quoteType": "EQUITY",
+  "recommendationKey": "hold",
+  "returnOnAssets": 0.0891,
+  "returnOnEquity": 0.7835,
+  "revenueGrowth": 0.085,
+  "sector": "Healthcare",
+  "targetMeanPrice": 440.779,
+  "totalCash": 13189999616,
+  "totalDebt": 54007001088,
+  "trailingPE": 26.7653
+ },
+ "v": 3
+}

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-23",
+ "aggiornato": "2026-11-30",
  "dati": {
   "beta": 0.188,
   "bilancio_annuale": {
@@ -22,31 +22,34 @@
     "2025": 1989000000.0
    }
   },
+  "country": "Canada",
   "currency": "USD",
   "currentRatio": 1.084,
   "debito_netto": 2619000064,
   "debito_netto_su_ebitda": 1.11,
   "debtToEquity": 36.957,
-  "dividendYield": 2.58,
+  "dividendYield": 2.35,
   "earningsGrowth": -0.187,
   "ebitda": 2355000064,
-  "enterpriseToEbitda": 19.805,
+  "enterpriseToEbitda": 21.675,
   "fiftyTwoWeekHigh": 135.93,
   "fiftyTwoWeekLow": 76.28,
   "financialCurrency": "USD",
-  "forwardPE": 21.8206,
+  "forwardPE": 22.9535,
   "freeCashflow": 1178000000,
   "grossMargins": 0.3974,
   "industry": "Specialty Business Services",
+  "longBusinessSummary": "Thomson Reuters Corporation operates as a content and technology company in the Americas, Europe, the Middle East, Africa, and the Asia Pacific. It operates through five segments: Legal Professionals, Corporates, Tax, Audit & Accounting Professionals, Reuters News, and Global Print. The Legal Professionals segment offers research and workflow products focusing on legal research and integrated legal workflow solutions that combine content, tools, and analytics to law firms and governments. The Corporates segment provides a suite of content-driven technologies, including generative AI and integrated compliance workflow solutions to small businesses and multinational organizations. Tax, Audit & Accounting Professionals segment offers research and workflow products to tax, audit, and accounting firms. The Reuters News segment provides business, financial, and international news to media organizations, professional, and news consumers through Reuters News Agency, Reuters.com, Reuters…",
   "longName": "Thomson Reuters Corporation",
-  "marketCap": 44412194816,
+  "marketCap": 46718197760,
   "numberOfAnalystOpinions": 13,
   "operatingCashflow": 2820000000,
   "operatingMargins": 0.2758,
   "payoutRatio": 0.7909,
-  "priceToBook": 3.9569,
+  "priceToBook": 4.1624,
   "profitMargins": 0.1969,
   "quickRatio": 0.841,
+  "quoteType": "EQUITY",
   "recommendationKey": "buy",
   "returnOnAssets": 0.0751,
   "returnOnEquity": 0.1411,
@@ -55,7 +58,7 @@
   "targetMeanPrice": 128.4231,
   "totalCash": 1528999936,
   "totalDebt": 4148000000,
-  "trailingPE": 31.4294
+  "trailingPE": 32.3664
  },
- "v": 2
+ "v": 3
 }

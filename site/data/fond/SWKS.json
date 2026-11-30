@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-23",
+ "aggiornato": "2026-11-30",
  "dati": {
   "beta": 1.493,
   "bilancio_annuale": {
@@ -22,6 +22,7 @@
     "2026": 340900000.0
    }
   },
+  "country": "United States",
   "currency": "USD",
   "currentRatio": 5.012,
   "debito_netto": 45100032,
@@ -30,23 +31,25 @@
   "dividendYield": 0.0,
   "earningsGrowth": -0.841,
   "ebitda": 888099968,
-  "enterpriseToEbitda": 19.596,
+  "enterpriseToEbitda": 22.968,
   "fiftyTwoWeekHigh": 93.24,
   "fiftyTwoWeekLow": 51.93,
   "financialCurrency": "USD",
-  "forwardPE": 10.2251,
+  "forwardPE": 11.2858,
   "freeCashflow": 307487488,
   "grossMargins": 0.4078,
   "industry": "Semiconductors",
+  "longBusinessSummary": "Skyworks Solutions, Inc., together with its subsidiaries, develops, manufactures, and markets analog and mixed-signal semiconductor products and solutions in the United States, Taiwan, China, South Korea, Europe, the Middle East, Africa, and the Asia Pacific. The company offers amplifiers, antenna tuners, attenuators, automotive tuners and digital radios, wireless ASoC, DC/DC converters, demodulators, detectors, digital power isolators, diodes, directional couplers, diversity receive modules, filters, front-end modules, hybrids, light emitting diode drivers, low noise amplifiers, mixers, modulators, and optocouplers/optoisolators. It also provides phase locked loops, phase shifters, power dividers/combiners, power over ethernet, power isolators, ProSLIC family of subscriber line interface circuits, receivers, system in package, switches, synthesizers, timing devices, voltage-controlled oscillators/synthesizers, and voltage regulators. The company sells its products through direct…",
   "longName": "Skyworks Solutions, Inc.",
-  "marketCap": 18111989760,
+  "marketCap": 19990827008,
   "numberOfAnalystOpinions": 18,
   "operatingCashflow": 549900032,
   "operatingMargins": 0.1075,
   "payoutRatio": 1.8684,
-  "priceToBook": 2.0117,
+  "priceToBook": 2.2204,
   "profitMargins": 0.0435,
   "quickRatio": 3.318,
+  "quoteType": "EQUITY",
   "recommendationKey": "hold",
   "returnOnAssets": 0.0307,
   "returnOnEquity": 0.03,
@@ -55,7 +58,7 @@
   "targetMeanPrice": 79.1111,
   "totalCash": 2606099968,
   "totalDebt": 2651200000,
-  "trailingPE": 67.6491
+  "trailingPE": 74.6667
  },
- "v": 2
+ "v": 3
 }

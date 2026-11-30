@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-24",
+ "aggiornato": "2026-11-30",
  "dati": {
   "beta": 0.834,
   "bilancio_annuale": {
@@ -22,31 +22,34 @@
     "2025": 588441000.0
    }
   },
+  "country": "Italy",
   "currency": "EUR",
   "currentRatio": 0.422,
   "debito_netto": 5314749112,
   "debito_netto_su_ebitda": 7.01,
   "debtToEquity": 168.085,
-  "dividendYield": 7.63,
+  "dividendYield": 7.49,
   "earningsGrowth": -0.09,
   "ebitda": 758305984,
-  "enterpriseToEbitda": 16.06,
+  "enterpriseToEbitda": 16.054,
   "fiftyTwoWeekHigh": 9.09,
   "fiftyTwoWeekLow": 5.975,
   "financialCurrency": "EUR",
-  "forwardPE": 20.854,
+  "forwardPE": 20.9186,
   "freeCashflow": 500129376,
   "grossMargins": 0.9215,
   "industry": "Real Estate Services",
+  "longBusinessSummary": "Infrastrutture Wireless Italiane S.p.A. operates in the electronic communications infrastructure sector in Italy. The company builds and manages digital and shared infrastructure elements, that hosts logic, the radio equipment of mobile, fixed wireless access (FWA), and IoT markets. Its infrastructure includes integrated ecosystem of tower infrastructure, such as towers, poles, masts, related technology systems, gateways, IoT sensors, fibre, and land; smart infrastructure comprising distributed antenna systems (DAS) antennas, small cells, and repeaters; and real estate infrastructure, including land and production of renewable energy. In addition, the company provides indoor and outdoor coverage services through small cells and distributed antenna system to operators and owners of public and private buildings multi-operator infrastructures, as well as in the tests technologies to support operators; and hosting and connectivity services. It serves mobile network operators; fixed…",
   "longName": "Infrastrutture Wireless Italiane S.p.A.",
-  "marketCap": 6646844416,
+  "marketCap": 6642332160,
   "numberOfAnalystOpinions": 17,
   "operatingCashflow": 778408000,
   "operatingMargins": 0.5228,
   "payoutRatio": 1.4808,
-  "priceToBook": 2.1335,
+  "priceToBook": 2.1321,
   "profitMargins": 0.3054,
   "quickRatio": 0.399,
+  "quoteType": "EQUITY",
   "recommendationKey": "hold",
   "returnOnAssets": 0.0372,
   "returnOnEquity": 0.0956,
@@ -55,7 +58,7 @@
   "targetMeanPrice": 7.5882,
   "totalCash": 103005000,
   "totalDebt": 5417754112,
-  "trailingPE": 20.4583
+  "trailingPE": 20.4444
  },
- "v": 2
+ "v": 3
 }

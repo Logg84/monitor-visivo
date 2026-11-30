@@ -1,0 +1,30 @@
+{
+ "aggiornato": "2026-11-30",
+ "dati": {
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": -229098000.0,
+    "2023": 609165000.0,
+    "2024": 507171000.0,
+    "2025": 241902000.0
+   },
+   "utile_netto": {
+    "2022": -242645000.0,
+    "2023": 599669000.0,
+    "2024": 490703000.0,
+    "2025": 224464000.0
+   }
+  },
+  "currency": "GBp",
+  "fiftyTwoWeekHigh": 1412.03,
+  "fiftyTwoWeekLow": 1178.0,
+  "financialCurrency": "GBP",
+  "longName": "Alliance Witan Ord",
+  "marketCap": 4865877504,
+  "priceToBook": 0.9631,
+  "quoteType": "EQUITY",
+  "recommendationKey": "none",
+  "trailingPE": 19.0157
+ },
+ "v": 3
+}

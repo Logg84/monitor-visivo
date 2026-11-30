@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-27",
+ "aggiornato": "2026-11-30",
  "dati": {
   "bilancio_annuale": {
    "ricavi": {
@@ -18,36 +18,39 @@
     "2025": 3257000000.0
    }
   },
+  "country": "United States",
   "currency": "USD",
   "currentRatio": 1.643,
   "debito_netto": 14621000320,
   "debito_netto_su_ebitda": 3.43,
-  "dividendYield": 1.01,
+  "dividendYield": 0.95,
   "earningsGrowth": 0.128,
   "ebitda": 4260000000,
-  "enterpriseToEbitda": 15.926,
+  "enterpriseToEbitda": 15.925,
   "fiftyTwoWeekHigh": 297.5,
   "fiftyTwoWeekLow": 147.4,
   "financialCurrency": "USD",
-  "forwardPE": 19.1807,
+  "forwardPE": 18.8534,
   "grossMargins": 0.3464,
   "industry": "Aerospace & Defense",
+  "longBusinessSummary": "Honeywell Aerospace Inc. supplies mission critical systems and technologies that enable the production, maintenance, and safe operation of aerospace and defense platforms. It operates through three segments: Electronic Solutions (ES), Engines & Power Systems (E&PS), and Control Systems (CS). The ES segment provides avionics, radars, flight management systems, precision inertial navigation systems, and space components; solutions that enable complex sensing protection, targeting, and communications operations in the electromagnetic spectrum; and electronic warfare solutions, as well as solutions that focus on in-flight connectivity, cockpit safety, defense radiofrequency, and counter unmanned aerial systems. It serves OEMs, airlines, defense prime contractors, and space-system integrators, as well as aftermarket maintenance, repair, and overhaul providers. The E&PS segment offers propulsion engines, small and military auxiliary power units (APUs), narrowbody and widebody APUs, electric…",
   "longName": "Honeywell Aerospace Inc.",
-  "marketCap": 53134536704,
+  "marketCap": 52227825664,
   "numberOfAnalystOpinions": 16,
   "operatingCashflow": 2855000064,
   "operatingMargins": 0.2106,
   "payoutRatio": 0.0,
-  "priceToBook": -20.6582,
+  "priceToBook": -20.3057,
   "profitMargins": 0.1125,
   "quickRatio": 0.835,
+  "quoteType": "EQUITY",
   "recommendationKey": "hold",
   "revenueGrowth": 0.024,
   "sector": "Industrials",
   "targetMeanPrice": 191.8125,
   "totalCash": 1558000000,
   "totalDebt": 16179000320,
-  "trailingPE": 47.4788
+  "trailingPE": 43.9307
  },
- "v": 2
+ "v": 3
 }

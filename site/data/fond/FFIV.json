@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-27",
+ "aggiornato": "2026-11-30",
  "dati": {
   "beta": 1.086,
   "bilancio_annuale": {
@@ -22,6 +22,7 @@
     "2026": 825227000.0
    }
   },
+  "country": "United States",
   "currency": "USD",
   "currentRatio": 1.731,
   "debito_netto": -1344943008,
@@ -30,23 +31,25 @@
   "dividendYield": 0.0,
   "earningsGrowth": -0.01,
   "ebitda": 921758016,
-  "enterpriseToEbitda": 18.473,
+  "enterpriseToEbitda": 18.484,
   "fiftyTwoWeekHigh": 483.3,
   "fiftyTwoWeekLow": 233.96,
   "financialCurrency": "USD",
-  "forwardPE": 16.0804,
+  "forwardPE": 16.451,
   "freeCashflow": 605018880,
   "grossMargins": 0.8188,
   "industry": "Software - Infrastructure",
+  "longBusinessSummary": "F5, Inc. provides multi-cloud application security and delivery solutions in the United States, Europe, the Middle East, Africa, and the Asia Pacific region. The company's distributed cloud services enable its customers to deploy, secure, and operate applications in architecture, from on-premises to the public cloud. It also offers unified, security, networking, and application management solutions, such as web app and API protection; multi-cloud networking; application delivery and deployment; domain name system; content delivery network; and application deployment and orchestration. In addition, the company provides application security and delivery products, including NGINX Plus; NGINX One Console; NGINX Ingress Controller; WAF for NGINX; BIG-IP Packaged Software; and BIG-IP Systems. Further, it provides a range of professional services, including maintenance, consulting, training, and other technical support services. The company sells its products to large enterprise businesses,…",
   "longName": "F5, Inc.",
-  "marketCap": 18382385152,
+  "marketCap": 18711476224,
   "numberOfAnalystOpinions": 9,
   "operatingCashflow": 959489024,
   "operatingMargins": 0.2415,
   "payoutRatio": 0.0,
-  "priceToBook": 4.5795,
+  "priceToBook": 4.6615,
   "profitMargins": 0.2114,
   "quickRatio": 1.458,
+  "quoteType": "EQUITY",
   "recommendationKey": "hold",
   "returnOnAssets": 0.0771,
   "returnOnEquity": 0.1901,
@@ -55,7 +58,7 @@
   "targetMeanPrice": 436.3333,
   "totalCash": 1590528000,
   "totalDebt": 245584992,
-  "trailingPE": 25.7875
+  "trailingPE": 26.2492
  },
- "v": 2
+ "v": 3
 }

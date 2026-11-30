@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-25",
+ "aggiornato": "2026-11-30",
  "dati": {
   "beta": 0.818,
   "bilancio_annuale": {
@@ -22,6 +22,7 @@
     "2025": 682900000.0
    }
   },
+  "country": "United States",
   "currency": "USD",
   "currentRatio": 1.222,
   "debito_netto": 2646500128,
@@ -30,23 +31,25 @@
   "dividendYield": 0.0,
   "earningsGrowth": 3.571,
   "ebitda": 932000000,
-  "enterpriseToEbitda": 15.351,
+  "enterpriseToEbitda": 15.547,
   "fiftyTwoWeekHigh": 89.83,
   "fiftyTwoWeekLow": 51.01,
   "financialCurrency": "USD",
-  "forwardPE": 13.2743,
+  "forwardPE": 12.9611,
   "freeCashflow": 542649984,
   "grossMargins": 0.6593,
   "industry": "Medical Instruments & Supplies",
+  "longBusinessSummary": "The Cooper Companies, Inc., together with its subsidiaries, develops, manufactures, and markets contact lens wearers. The company operates in two segments, CooperVision and CooperSurgical. The CooperVision segment offers spherical, toric, and multifocal contact lenses that address vision challenges, such as astigmatism, presbyopia, and myopia. Its CooperSurgical segment focuses on family and women's health care, which provides fertility products and services, medical devices, and contraception, as well as cryostorage, such as cord blood and cord tissue storage. This segment offers Paragard, a hormone-free intrauterine device; and fertility consumables and equipment, donor gamete services, and genomic services, including genetic testing. The company sells its products to distributors, group purchasing organizations, eye care and health care professionals, including independent practices, corporate retailers, hospitals and clinics, and authorized resellers. The Cooper Companies, Inc.…",
   "longName": "The Cooper Companies, Inc.",
-  "marketCap": 11844773888,
+  "marketCap": 11565245440,
   "numberOfAnalystOpinions": 15,
   "operatingCashflow": 1033299968,
   "operatingMargins": 0.1293,
   "payoutRatio": 0.0,
-  "priceToBook": 1.4218,
+  "priceToBook": 1.3883,
   "profitMargins": 0.1346,
   "quickRatio": 0.506,
+  "quoteType": "EQUITY",
   "recommendationKey": "hold",
   "returnOnAssets": 0.0273,
   "returnOnEquity": 0.0684,
@@ -55,7 +58,7 @@
   "targetMeanPrice": 65.8,
   "totalCash": 154700000,
   "totalDebt": 2801200128,
-  "trailingPE": 21.4055
+  "trailingPE": 20.9003
  },
- "v": 2
+ "v": 3
 }

@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-11-30",
+ "dati": {
+  "beta": 0.441,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 1037418000.0,
+    "2023": 1828292000.0,
+    "2024": 2248243000.0,
+    "2025": 3713937000.0
+   },
+   "utile_netto": {
+    "2022": -1131156000.0,
+    "2023": -440242000.0,
+    "2024": -278157000.0,
+    "2025": 313747000.0
+   },
+   "utile_operativo": {
+    "2022": -785072000.0,
+    "2023": -282175000.0,
+    "2024": -176885000.0,
+    "2025": 501578000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 2.478,
+  "debito_netto": -590396928,
+  "debito_netto_su_ebitda": -0.57,
+  "debtToEquity": 83.157,
+  "dividendYield": 0.0,
+  "earningsGrowth": 6.335,
+  "ebitda": 1033027008,
+  "enterpriseToEbitda": 20.523,
+  "fiftyTwoWeekHigh": 479.79,
+  "fiftyTwoWeekLow": 143.4,
+  "financialCurrency": "USD",
+  "forwardPE": 16.4123,
+  "freeCashflow": 327232512,
+  "grossMargins": 0.7728,
+  "industry": "Biotechnology",
+  "longBusinessSummary": "Alnylam Pharmaceuticals, Inc. discovers, develops, manufactures, and commercializes therapeutics based on ribonucleic acid interference in the United States, Europe, and internationally. The company offers ONPATTRO for hereditary transthyretin-mediated (hATTR) amyloidosis; AMVUTTRA for ATTR and hATTR amyloidosis; Leqvio for hypercholesterolemia; Qfitlia for hemophilia A or B; GIVLAARI for acute hepatic porphyria; and OXLUMO for primary hyperoxaluria type 1. It also develops a range of products in Phase 3 trial, such as Nucresiran for ATTR amyloidosis; Zilebesiran for hypertension; Cemdisiran for myasthenia gravis, paroxysmal nocturnal hemoglobinuria, and geographic atrophy; and Elebsiran for hepatitis D virus infections. In addition, the company is developing various products in Phase 2 trial, including Rapirosiran for metabolic dysfunction-associated steatohepatitis; ALN-ANG3 for diabetic kidney disease; ALN-4324 for type 2 diabetes mellitus; Mivelsiran for cerebral amyloid…",
+  "longName": "Alnylam Pharmaceuticals, Inc.",
+  "marketCap": 21782267904,
+  "numberOfAnalystOpinions": 27,
+  "operatingCashflow": 955942976,
+  "operatingMargins": 0.195,
+  "payoutRatio": 0.0,
+  "priceToBook": 6.0412,
+  "profitMargins": 0.5285,
+  "quickRatio": 2.265,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0951,
+  "returnOnEquity": 1.3807,
+  "revenueGrowth": 0.167,
+  "sector": "Healthcare",
+  "targetMeanPrice": 285.0,
+  "totalCash": 3587255040,
+  "totalDebt": 2996858112,
+  "trailingPE": 8.3144
+ },
+ "v": 3
+}

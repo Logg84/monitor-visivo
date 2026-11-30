@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-27",
+ "aggiornato": "2026-11-30",
  "dati": {
   "beta": 1.102,
   "bilancio_annuale": {
@@ -22,6 +22,7 @@
     "2025": 1649781000.0
    }
   },
+  "country": "United States",
   "currency": "USD",
   "currentRatio": 1.36,
   "debito_netto": 1269304064,
@@ -34,19 +35,21 @@
   "fiftyTwoWeekHigh": 416.69,
   "fiftyTwoWeekLow": 262.75,
   "financialCurrency": "USD",
-  "forwardPE": 30.8686,
+  "forwardPE": 31.1744,
   "freeCashflow": 1746447872,
   "grossMargins": 0.8568,
   "industry": "Software - Application",
+  "longBusinessSummary": "Cadence Design Systems, Inc. develops computational, AI-driven software, hardware, and silicon intellectual property products and solutions. The company offers functional verification services, such as Jasper, a formal verification platform; Xcelium, a parallel logic simulation platform; Verisium, a generative AI solution; Palladium, an enterprise emulation platform; and Protium, a prototyping platform for chip verification, as well as digital IC design and sign off products, including Innovus platform; and custom IC design and simulation product include Virtuoso, a platform to design and verify analog. It also provides Xcelium logic simulator and other front-end verification and virtual prototyping technologies; controllers and physical interfaces; PCI Express, universal accelerator and compute express links, and multiple memory interfaces; and Tensilica, a digital signal processor. In addition, the company's design IP portfolio includes serializer/deserializer, peripheral component…",
   "longName": "Cadence Design Systems, Inc.",
-  "marketCap": 83386523648,
+  "marketCap": 84212408320,
   "numberOfAnalystOpinions": 25,
   "operatingCashflow": 1967931008,
   "operatingMargins": 0.2994,
   "payoutRatio": 0.0,
-  "priceToBook": 12.1287,
+  "priceToBook": 12.2489,
   "profitMargins": 0.2251,
   "quickRatio": 1.093,
+  "quoteType": "EQUITY",
   "recommendationKey": "strong_buy",
   "returnOnAssets": 0.1052,
   "returnOnEquity": 0.2287,
@@ -55,7 +58,7 @@
   "targetMeanPrice": 411.89,
   "totalCash": 1543213056,
   "totalDebt": 2812517120,
-  "trailingPE": 60.4195
+  "trailingPE": 59.251
  },
- "v": 2
+ "v": 3
 }

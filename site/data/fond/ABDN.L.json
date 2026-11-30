@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-11-30",
+ "dati": {
+  "beta": 1.404,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 1538000000.0,
+    "2023": 1474000000.0,
+    "2024": 1370000000.0,
+    "2025": 1341000000.0
+   },
+   "utile_netto": {
+    "2022": -547000000.0,
+    "2023": 12000000.0,
+    "2024": 248000000.0,
+    "2025": 399000000.0
+   },
+   "utile_operativo": {
+    "2022": 120000000.0,
+    "2023": 150000000.0,
+    "2024": 101000000.0,
+    "2025": 163000000.0
+   }
+  },
+  "country": "United Kingdom",
+  "currency": "GBp",
+  "currentRatio": 238.909,
+  "debito_netto": -780999936,
+  "debito_netto_su_ebitda": -2.82,
+  "debtToEquity": 10.765,
+  "dividendYield": 6.53,
+  "earningsGrowth": -0.022,
+  "ebitda": 277000000,
+  "enterpriseToEbitda": 11.687,
+  "fiftyTwoWeekHigh": 265.0,
+  "fiftyTwoWeekLow": 179.6,
+  "financialCurrency": "GBP",
+  "forwardPE": 14.4533,
+  "freeCashflow": 967750016,
+  "grossMargins": 0.9464,
+  "industry": "Asset Management",
+  "longBusinessSummary": "Aberdeen Group Plc provides asset management services in the United Kingdom, Europe, North America, and Asia. It makes traditional, private equity/ buyout, venture capital, secondary (direct), secondary (indirect), real estate investments & blend investments in early venture, middle market, growth capital & buyout investments. The company offers investment solutions and funds; long-term savings and investment products to individual and corporate customers; and life insurance and savings products. It provides its products through institutional, wholesale, and retail distribution channels. It invests in healthcare, information technology, telecommunication services, media & real estate investments. The firm invests globally. It prefers to have majority stakes in its portfolio companies. Aberdeen Group Plc was founded in 1825 and is based in Edinburgh, United Kingdom with additional offices across Europe, Middle East, Asia Pacific, North America and South America.",
+  "longName": "Aberdeen Group Plc",
+  "marketCap": 4015296000,
+  "numberOfAnalystOpinions": 16,
+  "operatingCashflow": 347000000,
+  "operatingMargins": 0.1447,
+  "payoutRatio": 0.6986,
+  "priceToBook": 0.7984,
+  "profitMargins": 0.2807,
+  "quickRatio": 130.182,
+  "quoteType": "EQUITY",
+  "recommendationKey": "hold",
+  "returnOnAssets": 0.011,
+  "returnOnEquity": 0.076,
+  "revenueGrowth": 0.03,
+  "sector": "Financial Services",
+  "targetMeanPrice": 241.625,
+  "totalCash": 1344999936,
+  "totalDebt": 564000000,
+  "trailingPE": 10.6762
+ },
+ "v": 3
+}

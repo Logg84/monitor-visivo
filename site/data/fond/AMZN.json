@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-11-30",
+ "dati": {
+  "beta": 1.503,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 513983000000.0,
+    "2023": 574785000000.0,
+    "2024": 637959000000.0,
+    "2025": 716924000000.0
+   },
+   "utile_netto": {
+    "2022": -2722000000.0,
+    "2023": 30425000000.0,
+    "2024": 59248000000.0,
+    "2025": 77670000000.0
+   },
+   "utile_operativo": {
+    "2022": 12248000000.0,
+    "2023": 36852000000.0,
+    "2024": 68593000000.0,
+    "2025": 79975000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 0.989,
+  "debito_netto": 190614994944,
+  "debito_netto_su_ebitda": 1.04,
+  "debtToEquity": 49.681,
+  "dividendYield": 0.0,
+  "earningsGrowth": -0.031,
+  "ebitda": 183719002112,
+  "enterpriseToEbitda": 15.994,
+  "fiftyTwoWeekHigh": 287.2,
+  "fiftyTwoWeekLow": 196.0,
+  "financialCurrency": "USD",
+  "forwardPE": 23.681,
+  "freeCashflow": -34731749376,
+  "grossMargins": 0.5137,
+  "industry": "Internet Retail",
+  "longBusinessSummary": "Amazon.com, Inc. engages in the retail sale of consumer products, advertising, and subscriptions service through online and physical stores in North America and internationally. The company operates through three segments: North America, International, and Amazon Web Services (AWS). It also manufactures and sells electronic devices, including Kindle, fire tablets, fire TVs, echo, ring, blink, and eero; and develops and produces media content. In addition, the company offers programs that enable sellers to sell their products in its stores; and programs that allow authors, independent publishers, musicians, filmmakers, Twitch streamers, skill and app developers, and others to publish and sell content. Further, it provides compute, storage, Artificial intelligence, database, analytics, machine learning, and other services, as well as advertising services through programs, such as sponsored ads, display, and video advertising. Additionally, the company offers Amazon Prime, a membership…",
+  "longName": "Amazon.com, Inc.",
+  "marketCap": 2797791084544,
+  "numberOfAnalystOpinions": 60,
+  "operatingCashflow": 168300003328,
+  "operatingMargins": 0.1309,
+  "payoutRatio": 0.0,
+  "priceToBook": 4.5587,
+  "profitMargins": 0.169,
+  "quickRatio": 0.793,
+  "quoteType": "EQUITY",
+  "recommendationKey": "strong_buy",
+  "returnOnAssets": 0.0662,
+  "returnOnEquity": 0.2742,
+  "revenueGrowth": 0.121,
+  "sector": "Consumer Cyclical",
+  "targetMeanPrice": 326.3403,
+  "totalCash": 114226003968,
+  "totalDebt": 304840998912,
+  "trailingPE": 20.9167
+ },
+ "v": 3
+}

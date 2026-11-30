@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-23",
+ "aggiornato": "2026-11-30",
  "dati": {
   "beta": 1.158,
   "bilancio_annuale": {
@@ -22,31 +22,34 @@
     "2025": 1255400000.0
    }
   },
+  "country": "United States",
   "currency": "USD",
   "currentRatio": 1.42,
   "debito_netto": 4408899968,
   "debito_netto_su_ebitda": 2.69,
   "debtToEquity": 58.249,
-  "dividendYield": 3.15,
+  "dividendYield": 3.03,
   "earningsGrowth": 4.388,
   "ebitda": 1640800000,
-  "enterpriseToEbitda": 12.349,
+  "enterpriseToEbitda": 12.739,
   "fiftyTwoWeekHigh": 122.68,
-  "fiftyTwoWeekLow": 65.5,
+  "fiftyTwoWeekLow": 65.76,
   "financialCurrency": "USD",
-  "forwardPE": 16.8296,
+  "forwardPE": 16.7216,
   "freeCashflow": 1942300032,
   "grossMargins": 0.3216,
   "industry": "Tools & Accessories",
+  "longBusinessSummary": "Stanley Black & Decker, Inc. provides hand tools, power tools, outdoor products, and related accessories in the United States, Canada, Other Americas, Europe, and Asia. Its Tools & Outdoor segment offers professional grade corded and cordless electric power tools and equipment, including drills, impact wrenches and drivers, grinders, saws, routers, concrete prep and placement tools, and sanders; pneumatic tools and fasteners; corded and cordless electric power tools; household power tools, hand-held vacuums, and small appliances; leveling and layout tools, planes, hammers, demolition tools, clamps, vises, knives, saws, chisels, and industrial and automotive tools; drill, screwdriver, router bits, abrasives, saw blades, and threading products; tool boxes, sawhorses, medical cabinets, and engineered storage solutions; and electric and gas-powered lawn and garden products. This segment sells its products under the DEWALT, CRAFTSMAN, CUB CADET, STANLEY, BLACK+DECKER, and HUSTLER brands…",
   "longName": "Stanley Black & Decker, Inc.",
-  "marketCap": 16466619392,
+  "marketCap": 16375914496,
   "numberOfAnalystOpinions": 11,
   "operatingCashflow": 1988499968,
   "operatingMargins": 0.0765,
   "payoutRatio": 0.5968,
-  "priceToBook": 1.8623,
+  "priceToBook": 1.852,
   "profitMargins": 0.0553,
   "quickRatio": 0.467,
+  "quoteType": "EQUITY",
   "recommendationKey": "hold",
   "returnOnAssets": 0.0348,
   "returnOnEquity": 0.0944,
@@ -55,7 +58,7 @@
   "targetMeanPrice": 115.2727,
   "totalCash": 741200000,
   "totalDebt": 5150099968,
-  "trailingPE": 19.8459
+  "trailingPE": 19.4233
  },
- "v": 2
+ "v": 3
 }

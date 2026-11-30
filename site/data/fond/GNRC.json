@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-23",
+ "aggiornato": "2026-11-30",
  "dati": {
   "beta": 1.845,
   "bilancio_annuale": {
@@ -22,6 +22,7 @@
     "2025": 289191000.0
    }
   },
+  "country": "United States",
   "currency": "USD",
   "currentRatio": 1.973,
   "debito_netto": 1024720032,
@@ -30,23 +31,25 @@
   "dividendYield": 0.0,
   "earningsGrowth": 0.634,
   "ebitda": 621225024,
-  "enterpriseToEbitda": 19.997,
+  "enterpriseToEbitda": 22.461,
   "fiftyTwoWeekHigh": 296.44,
   "fiftyTwoWeekLow": 134.8,
   "financialCurrency": "USD",
-  "forwardPE": 14.5103,
+  "forwardPE": 15.5542,
   "freeCashflow": 335098368,
   "grossMargins": 0.3818,
   "industry": "Specialty Industrial Machinery",
+  "longBusinessSummary": "Generac Holdings Inc. designs, manufactures, and distributes energy technology products and solutions worldwide. The company offers residential automatic standby generators, automatic transfer switch, air-cooled engine home standby generators, and liquid-cooled engine generators; Mobile Link, a remote monitoring system for home standby generators; propane tank monitoring solution; and smart home solutions, such as smart thermostats and a suite of home monitoring products. It also provides smart home energy management devices and sensors for heating and cooling system; smart doorbell cameras; and portable and inverter generators; multiple portable battery solutions; manual transfer switches; outdoor power equipment, including trimmers, field and brush mowers, log splitters, stump grinders, chipper shredders, lawn and leaf vacuums, and pressure washers and water pumps; and home energy storage systems. In addition, the company offers commercial and industrial products comprising…",
   "longName": "Generac Holdings Inc.",
-  "marketCap": 12077993984,
+  "marketCap": 12946902016,
   "numberOfAnalystOpinions": 18,
   "operatingCashflow": 600744000,
   "operatingMargins": 0.0862,
   "payoutRatio": 0.0,
-  "priceToBook": 4.0098,
+  "priceToBook": 4.2982,
   "profitMargins": 0.0652,
   "quickRatio": 0.906,
+  "quoteType": "EQUITY",
   "recommendationKey": "buy",
   "returnOnAssets": 0.0424,
   "returnOnEquity": 0.1064,
@@ -55,7 +58,7 @@
   "targetMeanPrice": 289.0556,
   "totalCash": 396656992,
   "totalDebt": 1421377024,
-  "trailingPE": 40.3846
+  "trailingPE": 43.2899
  },
- "v": 2
+ "v": 3
 }

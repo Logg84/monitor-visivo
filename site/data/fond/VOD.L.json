@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-26",
+ "aggiornato": "2026-11-30",
  "dati": {
   "beta": 0.321,
   "bilancio_annuale": {
@@ -22,38 +22,41 @@
     "2026": 3743000000.0
    }
   },
+  "country": "United Kingdom",
   "currency": "GBp",
   "currentRatio": 1.04,
   "debito_netto": 47881000960,
   "debito_netto_su_ebitda": 5.08,
   "debtToEquity": 126.373,
-  "dividendYield": 3.88,
+  "dividendYield": 3.81,
   "ebitda": 9420000256,
-  "enterpriseToEbitda": 8.009,
+  "enterpriseToEbitda": 8.068,
   "fiftyTwoWeekHigh": 132.072,
   "fiftyTwoWeekLow": 92.08,
   "financialCurrency": "EUR",
-  "forwardPE": 10.329,
+  "forwardPE": 10.4543,
   "freeCashflow": 6395375104,
   "grossMargins": 0.3174,
   "industry": "Telecom Services",
+  "longBusinessSummary": "Vodafone Group Public Limited Company provides telecommunication services in Germany, the United Kingdom, rest of Europe, Turkey, and South Africa. It offers mobile and fixed services; connectivity business solutions, such as digital services, the Internet of Things (IoT) and financial services; and IoT platforms. The company also provides cloud, multi-cloud, and edge computing solutions; M-PESA, an African mobile money platform to make payments and offer financial services; and international voice and roaming services. In addition, it offers unified communications, mobile connectivity, IoT connectivity, cloud and edge, E2E solutions, and security services; leases fibre and other fixed connectivity services; and engages in infrastructure assets, shared operations, growth platforms, retail, and service operations. The company serves private and public sector customers in health, banking and finance, transport and logistics, retail, utilities, and agriculture industries. Vodafone Group…",
   "longName": "Vodafone Group Public Limited Company",
-  "marketCap": 23875282944,
+  "marketCap": 24164890624,
   "numberOfAnalystOpinions": 16,
   "operatingCashflow": 15553000448,
   "operatingMargins": 0.0753,
-  "payoutRatio": 1.0107,
-  "priceToBook": 0.6634,
+  "payoutRatio": 1.0171,
+  "priceToBook": 0.6715,
   "profitMargins": -0.1409,
   "quickRatio": 1.0,
+  "quoteType": "EQUITY",
   "recommendationKey": "hold",
   "returnOnAssets": 0.0157,
   "returnOnEquity": -0.0888,
   "revenueGrowth": 0.114,
   "sector": "Communication Services",
-  "targetMeanPrice": 120.9882,
+  "targetMeanPrice": 120.7915,
   "totalCash": 11239999488,
   "totalDebt": 59121000448
  },
- "v": 2
+ "v": 3
 }

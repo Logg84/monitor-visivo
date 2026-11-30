@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-27",
+ "aggiornato": "2026-11-30",
  "dati": {
   "beta": 1.191,
   "bilancio_annuale": {
@@ -22,30 +22,33 @@
     "2025": 555045000.0
    }
   },
+  "country": "United States",
   "currency": "USD",
   "currentRatio": 2.152,
   "debito_netto": 12742168864,
   "debito_netto_su_ebitda": 7.5,
   "debtToEquity": 71.945,
-  "dividendYield": 6.68,
+  "dividendYield": 6.64,
   "ebitda": 1698887936,
   "enterpriseToEbitda": 14.072,
   "fiftyTwoWeekHigh": 59.76,
   "fiftyTwoWeekLow": 38.34,
   "financialCurrency": "USD",
-  "forwardPE": -46.1383,
+  "forwardPE": -45.8298,
   "freeCashflow": 1289590528,
   "grossMargins": 0.6768,
   "industry": "REIT - Office",
+  "longBusinessSummary": "Alexandria Real Estate Equities, Inc., is a mission-driven life science REIT. The firm is pioneered the life science real estate niche. The firm is the preeminent and longest-tenured owner, operator and developer of collaborative Megacampus ecosystems in AAA life science and advanced technology innovation cluster locations, including Greater Boston, the San Francisco Bay Area, San Diego, Seattle, Maryland, Research Triangle and New York City. Alexandria Real Estate Equities, Inc. was established on 5th January 1994 and was incorporated in Maryland.",
   "longName": "Alexandria Real Estate Equities, Inc.",
-  "marketCap": 7553346560,
+  "marketCap": 7502840832,
   "numberOfAnalystOpinions": 14,
   "operatingCashflow": 1187788032,
   "operatingMargins": 0.1778,
   "payoutRatio": 6.8947,
-  "priceToBook": 0.5004,
+  "priceToBook": 0.4971,
   "profitMargins": -0.5181,
   "quickRatio": 1.796,
+  "quoteType": "EQUITY",
   "recommendationKey": "hold",
   "returnOnAssets": 0.0086,
   "returnOnEquity": -0.0625,
@@ -55,5 +58,5 @@
   "totalCash": 508855008,
   "totalDebt": 13251023872
  },
- "v": 2
+ "v": 3
 }

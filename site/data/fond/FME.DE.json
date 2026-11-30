@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-23",
+ "aggiornato": "2026-11-30",
  "dati": {
   "beta": 0.794,
   "bilancio_annuale": {
@@ -22,40 +22,43 @@
     "2025": 1826824000.0
    }
   },
+  "country": "Germany",
   "currency": "EUR",
   "currentRatio": 0.992,
   "debito_netto": 9803240960,
   "debito_netto_su_ebitda": 3.63,
   "debtToEquity": 79.247,
-  "dividendYield": 3.96,
+  "dividendYield": 3.89,
   "earningsGrowth": -0.354,
   "ebitda": 2697829888,
-  "enterpriseToEbitda": 7.655,
+  "enterpriseToEbitda": 7.595,
   "fiftyTwoWeekHigh": 45.9,
   "fiftyTwoWeekLow": 34.57,
   "financialCurrency": "EUR",
-  "forwardPE": 10.0025,
+  "forwardPE": 9.837,
   "freeCashflow": 1493011968,
   "grossMargins": 0.2646,
   "industry": "Medical Care Facilities",
+  "longBusinessSummary": "Fresenius Medical Care AG provides dialysis and related services for individuals with renal diseases in Germany, the United States, and internationally. The company offers dialysis treatment and related laboratory and diagnostic services through a network of outpatient dialysis clinics; materials, training, and patient support services comprising clinical monitoring, follow-up assistance, and arranging for delivery of the supplies to the patient's residence; and dialysis services under contract to hospitals in the United States for the hospitalized end-stage renal disease (ESRD) patients and for patients suffering from acute kidney failure. The company operates through Care Delivery and Care Enablement segments. It also develops, manufactures, and distributes various health care products, including hemodialysis machines, peritoneal dialysis cyclers, peritoneal dialysis solutions, hemodialysis concentrates, solutions and granulates, bloodlines, renal pharmaceuticals, systems for water…",
   "longName": "Fresenius Medical Care AG",
-  "marketCap": 9884711936,
+  "marketCap": 9721220096,
   "numberOfAnalystOpinions": 17,
   "operatingCashflow": 2886429952,
   "operatingMargins": 0.101,
   "payoutRatio": 0.5,
-  "priceToBook": 0.7727,
+  "priceToBook": 0.7599,
   "profitMargins": 0.0422,
   "quickRatio": 0.575,
+  "quoteType": "EQUITY",
   "recommendationKey": "hold",
   "returnOnAssets": 0.0394,
   "returnOnEquity": 0.0784,
   "revenueGrowth": 0.011,
   "sector": "Healthcare",
-  "targetMeanPrice": 39.3882,
+  "targetMeanPrice": 39.3294,
   "totalCash": 1099113984,
   "totalDebt": 10902354944,
-  "trailingPE": 12.4072
+  "trailingPE": 12.202
  },
- "v": 2
+ "v": 3
 }

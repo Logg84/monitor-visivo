@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-26",
+ "aggiornato": "2026-11-30",
  "dati": {
   "beta": 0.391,
   "bilancio_annuale": {
@@ -22,30 +22,33 @@
     "2025": 771000000.0
    }
   },
+  "country": "United Kingdom",
   "currency": "GBp",
   "currentRatio": 1.431,
   "debito_netto": -673999872,
   "debito_netto_su_ebitda": -0.15,
   "debtToEquity": 74.075,
-  "dividendYield": 3.91,
+  "dividendYield": 3.81,
   "ebitda": 4646000128,
-  "enterpriseToEbitda": 1.377,
+  "enterpriseToEbitda": 1.394,
   "fiftyTwoWeekHigh": 220.3,
   "fiftyTwoWeekLow": 144.0,
   "financialCurrency": "GBP",
-  "forwardPE": 11.3053,
+  "forwardPE": 11.4356,
   "freeCashflow": 2141874944,
   "grossMargins": 0.3586,
   "industry": "Utilities - Independent Power Producers",
+  "longBusinessSummary": "Centrica plc operates as an integrated energy company in the United Kingdom, Ireland, Scandinavia, North America, and internationally. The company operates through British Gas Services & Solutions, British Gas Energy, Centrica Business Solutions, Bord Gáis Energy, Energy Marketing & Trading, and Upstream segments. It supplies gas and electricity to residential, commercial, industrial customers, and small businesses, as well as offers energy-related services; and generates power from nuclear assets. The company also provides installation, repair, and maintenance services for domestic central heating, plumbing and drains, electrical appliances; and heating, ventilation, and air conditioning systems, as well as offers breakdown services. In addition, it is involved in the procurement, trading, and optimization of energy; procurement and sale of LNG; and supply of energy efficiency solutions and technologies. Further, the company produces and processes gas and oil; develops new fields to…",
   "longName": "Centrica plc",
-  "marketCap": 6680539136,
+  "marketCap": 6757534720,
   "numberOfAnalystOpinions": 13,
   "operatingCashflow": 428000000,
   "operatingMargins": 0.2311,
   "payoutRatio": 0.3642,
-  "priceToBook": 1.9667,
+  "priceToBook": 1.9893,
   "profitMargins": 0.0364,
   "quickRatio": 1.094,
+  "quoteType": "EQUITY",
   "recommendationKey": "buy",
   "returnOnAssets": 0.1775,
   "returnOnEquity": 0.1987,
@@ -54,7 +57,7 @@
   "targetMeanPrice": 207.385,
   "totalCash": 3476999936,
   "totalDebt": 2803000064,
-  "trailingPE": 9.8333
+  "trailingPE": 9.9467
  },
- "v": 2
+ "v": 3
 }

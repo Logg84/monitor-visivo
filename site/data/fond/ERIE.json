@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-24",
+ "aggiornato": "2026-11-30",
  "dati": {
   "beta": 0.22,
   "bilancio_annuale": {
@@ -16,30 +16,33 @@
     "2025": 559335000.0
    }
   },
+  "country": "United States",
   "currency": "USD",
   "currentRatio": 1.306,
   "debito_netto": -329529992,
   "debito_netto_su_ebitda": -0.4,
   "debtToEquity": 2.127,
-  "dividendYield": 2.18,
+  "dividendYield": 2.09,
   "earningsGrowth": -0.005,
   "ebitda": 834124992,
-  "enterpriseToEbitda": 16.445,
+  "enterpriseToEbitda": 17.18,
   "fiftyTwoWeekHigh": 301.14,
   "fiftyTwoWeekLow": 204.63,
   "financialCurrency": "USD",
-  "forwardPE": 20.7082,
+  "forwardPE": 20.808,
   "freeCashflow": 509237888,
   "grossMargins": 0.1785,
   "industry": "Insurance Brokers",
+  "longBusinessSummary": "Erie Indemnity Company operates as a managing attorney-in-fact for the subscribers at the Erie Insurance Exchange in the United States. It provides issuance and renewal services; sales related services, including agent compensation and sales and advertising support services; underwriting services that include underwriting and policy processing; and other services consist of customer services and administrative support services, as well as information technology services. The company was incorporated in 1925 and is based in Erie, Pennsylvania.",
   "longName": "Erie Indemnity Company",
-  "marketCap": 14434095104,
+  "marketCap": 14503640064,
   "operatingCashflow": 691776000,
   "operatingMargins": 0.1828,
   "payoutRatio": 0.5313,
-  "priceToBook": 5.6545,
+  "priceToBook": 5.6817,
   "profitMargins": 0.1398,
   "quickRatio": 1.174,
+  "quoteType": "EQUITY",
   "recommendationKey": "none",
   "returnOnAssets": 0.1348,
   "returnOnEquity": 0.237,
@@ -47,7 +50,7 @@
   "sector": "Financial Services",
   "totalCash": 383836992,
   "totalDebt": 54307000,
-  "trailingPE": 25.0718
+  "trailingPE": 25.1469
  },
- "v": 2
+ "v": 3
 }

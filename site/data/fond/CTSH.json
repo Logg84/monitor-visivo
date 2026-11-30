@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-23",
+ "aggiornato": "2026-11-30",
  "dati": {
   "beta": 0.827,
   "bilancio_annuale": {
@@ -22,31 +22,34 @@
     "2025": 3327000000.0
    }
   },
+  "country": "United States",
   "currency": "USD",
   "currentRatio": 2.224,
   "debito_netto": 580000000,
   "debito_netto_su_ebitda": 0.14,
   "debtToEquity": 14.478,
-  "dividendYield": 2.27,
+  "dividendYield": 2.08,
   "earningsGrowth": 1.482,
   "ebitda": 4107000064,
-  "enterpriseToEbitda": 6.461,
+  "enterpriseToEbitda": 7.044,
   "fiftyTwoWeekHigh": 87.03,
   "fiftyTwoWeekLow": 37.08,
   "financialCurrency": "USD",
-  "forwardPE": 9.33,
+  "forwardPE": 10.0978,
   "freeCashflow": 2079250048,
   "grossMargins": 0.3342,
   "industry": "Information Technology Services",
+  "longBusinessSummary": "Cognizant Technology Solutions Corporation, a professional services company, provides consulting and technology, and outsourcing services in North America, Europe, and internationally. It operates through four segments: Financial Services; Health Sciences; Products and Resources; and Communications, Media and Technology. It provides services, such as artificial intelligence (AI) and other technology services and solutions, consulting, application development, systems integration, quality engineering and assurance, engineering research and development, application maintenance, infrastructure, security, and business process services and automation. It also offers AI-led automation, which includes advisory, and process and IT automation solutions designed to simplify and accelerate automation adoption; business process outsourcing services, which help deliver business outcomes including revenue growth, increased customer and employee satisfaction, and cost savings; and Cognizant Moment,…",
   "longName": "Cognizant Technology Solutions Corporation",
-  "marketCap": 26182572032,
+  "marketCap": 28337258496,
   "numberOfAnalystOpinions": 25,
   "operatingCashflow": 2694000128,
   "operatingMargins": 0.1634,
   "payoutRatio": 0.2372,
-  "priceToBook": 1.7818,
+  "priceToBook": 1.9284,
   "profitMargins": 0.1175,
   "quickRatio": 1.76,
+  "quoteType": "EQUITY",
   "recommendationKey": "buy",
   "returnOnAssets": 0.1078,
   "returnOnEquity": 0.1737,
@@ -55,7 +58,7 @@
   "targetMeanPrice": 69.424,
   "totalCash": 1552000000,
   "totalDebt": 2132000000,
-  "trailingPE": 10.688
+  "trailingPE": 11.5675
  },
- "v": 2
+ "v": 3
 }

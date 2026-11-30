@@ -1,6 +1,7 @@
 {
- "aggiornato": "2026-11-23",
+ "aggiornato": "2026-11-30",
  "dati": {
+  "beta": 1.171,
   "bilancio_annuale": {
    "ricavi": {
     "2023": 4712000000.0,
@@ -15,18 +16,40 @@
     "2026": 5294000000.0
    }
   },
+  "country": "United Kingdom",
   "currency": "GBp",
+  "currentRatio": 0.627,
+  "debito_netto": 1383000000,
+  "debtToEquity": 4.79,
+  "dividendYield": 3.21,
+  "earningsGrowth": -0.53,
   "fiftyTwoWeekHigh": 3626.0,
   "fiftyTwoWeekLow": 1825.0,
   "financialCurrency": "GBP",
-  "forwardPE": 4.3589,
+  "forwardPE": 4.686,
+  "freeCashflow": 2308000000,
+  "grossMargins": 1.0,
+  "industry": "Asset Management",
+  "longBusinessSummary": "3i Group plc is a private equity firm specializing in mature companies, growth capital, middle markets, infrastructure, and management leveraged buyouts and buy-ins. The firm also provides infrastructure financing and debt management. For debt management, it invests in senior and mezzanine corporate debt in typically large and private companies in United Kingdom, Europe, Asia, and North America. It makes private equity investments in business and technology services, financial services, consumer and private label, software and service, healthcare, consumption and distribution, media and telecom, renewable energy, wind, and industrial technology sector. Within business and technology services, the firm seeks to invest in sub sectors such as testing, inspection and certification; intelligent outsourcing, BPO and consultancy; human capital including staffing, governance, risk and compliance, services to pharmaceutical companies, vertical application software, education and training…",
   "longName": "3i Group Ord",
-  "marketCap": 26193467392,
+  "marketCap": 28117254144,
   "numberOfAnalystOpinions": 12,
-  "priceToBook": 0.8182,
+  "operatingCashflow": 948000000,
+  "operatingMargins": 0.967,
+  "payoutRatio": 0.2357,
+  "priceToBook": 0.8797,
+  "profitMargins": 0.9421,
+  "quickRatio": 0.445,
+  "quoteType": "EQUITY",
   "recommendationKey": "buy",
+  "returnOnAssets": 0.0733,
+  "returnOnEquity": 0.1201,
+  "revenueGrowth": -0.493,
+  "sector": "Financial Services",
   "targetMeanPrice": 3253.5,
-  "trailingPE": 7.2817
+  "totalCash": 157000000,
+  "totalDebt": 1540000000,
+  "trailingPE": 7.8282
  },
- "v": 2
+ "v": 3
 }

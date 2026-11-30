@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-24",
+ "aggiornato": "2026-11-30",
  "dati": {
   "beta": 0.948,
   "bilancio_annuale": {
@@ -22,31 +22,34 @@
     "2025": 7867000000.0
    }
   },
+  "country": "United States",
   "currency": "USD",
   "currentRatio": 1.239,
   "debito_netto": 23683000320,
   "debito_netto_su_ebitda": 1.94,
   "debtToEquity": 203.115,
-  "dividendYield": 6.05,
+  "dividendYield": 5.82,
   "earningsGrowth": -0.116,
   "ebitda": 12177999872,
-  "enterpriseToEbitda": 9.534,
+  "enterpriseToEbitda": 9.822,
   "fiftyTwoWeekHigh": 122.41,
   "fiftyTwoWeekLow": 91.56,
   "financialCurrency": "USD",
-  "forwardPE": 13.6899,
+  "forwardPE": 14.0284,
   "freeCashflow": 6259624960,
   "grossMargins": 0.2237,
   "industry": "Integrated Freight & Logistics",
+  "longBusinessSummary": "United Parcel Service, Inc., a package delivery and logistics provider, offers transportation and delivery services. It operates through two segments, U.S. Domestic Package and International Package. The U.S. Domestic Package segment offers time-definite delivery services for express letters, documents, packages and palletized freight through air and ground services. The International Package segment provides small package operations in Europe, the Middle East and Africa, Canada and Latin America, and Asia. The company offers a range of guaranteed day- and time-definite international transportation services; day-definite services; cross-border ground package delivery; contract-only, e-commerce solutions for non-urgent, and cross-border shipments; and international service for urgent and palletized shipments. It also provides international air and ocean freight forwarding, contract logistics, customs brokerage and insurance, mail services, healthcare logistics, distribution, and…",
   "longName": "United Parcel Service, Inc.",
-  "marketCap": 94368350208,
+  "marketCap": 96701374464,
   "numberOfAnalystOpinions": 26,
   "operatingCashflow": 9287999488,
   "operatingMargins": 0.0912,
   "payoutRatio": 1.264,
-  "priceToBook": 6.2904,
+  "priceToBook": 6.4459,
   "profitMargins": 0.0484,
   "quickRatio": 1.123,
+  "quoteType": "EQUITY",
   "recommendationKey": "buy",
   "returnOnAssets": 0.0723,
   "returnOnEquity": 0.2864,
@@ -55,7 +58,7 @@
   "targetMeanPrice": 115.8461,
   "totalCash": 6837000192,
   "totalDebt": 30520000512,
-  "trailingPE": 21.3545
+  "trailingPE": 21.6737
  },
- "v": 2
+ "v": 3
 }

@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-11-30",
+ "dati": {
+  "beta": 0.537,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 43653000000.0,
+    "2023": 40109000000.0,
+    "2024": 41950000000.0,
+    "2025": 44328000000.0
+   },
+   "utile_netto": {
+    "2022": 6933000000.0,
+    "2023": 5723000000.0,
+    "2024": 13402000000.0,
+    "2025": 6524000000.0
+   },
+   "utile_operativo": {
+    "2022": 8362000000.0,
+    "2023": 6478000000.0,
+    "2024": 6825000000.0,
+    "2025": 8053000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.455,
+  "debito_netto": 27140000256,
+  "debito_netto_su_ebitda": 2.37,
+  "debtToEquity": 60.899,
+  "dividendYield": 2.33,
+  "earningsGrowth": -0.436,
+  "ebitda": 11457999872,
+  "enterpriseToEbitda": 18.756,
+  "fiftyTwoWeekHigh": 129.85,
+  "fiftyTwoWeekLow": 81.97,
+  "financialCurrency": "USD",
+  "forwardPE": 17.9131,
+  "freeCashflow": 6066999808,
+  "grossMargins": 0.5717,
+  "industry": "Medical Devices",
+  "longBusinessSummary": "Abbott Laboratories, together with its subsidiaries, discovers, develops, manufactures, and sells health care products worldwide. It operates in four segments: Established Pharmaceutical Products, Diagnostic Products, Nutritional Products, and Medical Devices. The company offers generic pharmaceuticals for the treatment of pancreatic exocrine insufficiency, irritable bowel syndrome or biliary spasm, intrahepatic cholestasis or depressive symptoms, gynecological disorder, hormone replacement therapy, dyslipidemia, hypertension, hypothyroidism, hypertriglyceridemia, Ménière's disease and vestibular vertigo, pain, fever, inflammation, and migraine, as well as provides anti-infective clarithromycin, influenza vaccine, and products to regulate physiological rhythm of the colon. It also provides laboratory and transfusion medicine systems in the areas of immunoassay, clinical chemistry, hematology, and transfusion serology testing; molecular diagnostics polymerase chain reaction instrument…",
+  "longName": "Abbott Laboratories",
+  "marketCap": 183984160768,
+  "numberOfAnalystOpinions": 26,
+  "operatingCashflow": 8855000064,
+  "operatingMargins": 0.1565,
+  "payoutRatio": 0.9254,
+  "priceToBook": 3.6057,
+  "profitMargins": 0.0975,
+  "quickRatio": 0.825,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.049,
+  "returnOnEquity": 0.0914,
+  "revenueGrowth": 0.145,
+  "sector": "Healthcare",
+  "targetMeanPrice": 119.2465,
+  "totalCash": 4297999872,
+  "totalDebt": 31438000128,
+  "trailingPE": 39.6381
+ },
+ "v": 3
+}

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-27",
+ "aggiornato": "2026-11-30",
  "dati": {
   "beta": 0.297,
   "bilancio_annuale": {
@@ -22,31 +22,34 @@
     "2025": 17407000000.0
    }
   },
+  "country": "United States",
   "currency": "USD",
   "currentRatio": 1.419,
   "debito_netto": 49129000960,
   "debito_netto_su_ebitda": 1.97,
   "debtToEquity": 71.006,
-  "dividendYield": 6.04,
+  "dividendYield": 6.03,
   "earningsGrowth": -0.097,
   "ebitda": 24937000960,
   "enterpriseToEbitda": 8.501,
   "fiftyTwoWeekHigh": 31.44,
   "fiftyTwoWeekLow": 23.62,
   "financialCurrency": "USD",
-  "forwardPE": 9.6572,
+  "forwardPE": 9.6781,
   "freeCashflow": 13006999552,
   "grossMargins": 0.749,
   "industry": "Drug Manufacturers - General",
+  "longBusinessSummary": "Pfizer Inc. discovers, develops, manufactures, markets, distributes, and sells biopharmaceutical products in the United States and internationally. It operates in three segments: Biopharma, PC1, and Pfizer Ignite. The company offers internal medicine products, including cardiovascular metabolic diseases products under the Eliquis brand; migraine products under the Nurtec ODT/Vydura and Zavzpret brand; vaccines under the Prevnar family, Abrysvo, Nimenrix, FSME/IMMUN-TicoVac, and Trumenba brands; and Paxlovid for the treatment of COVID-19. It also provides inflammation and immunology products, such as Xeljanz, Enbrel, Cibinqo, Litfulo, Eucrisa, and Velsipity; rare disease products for therapeutic areas comprising amyloidosis, hemophilia, and endocrine diseases under the Vyndaqel family, Genotropin, BeneFIX, Xyntha, Somavert, Ngenla, and Hympavzi brands; and anti-infective and immunoglobulin medicines under the Zavicefta, Octagam, and Panzyga brands. In addition, the company offers…",
   "longName": "Pfizer Inc.",
-  "marketCap": 162559836160,
+  "marketCap": 162958819328,
   "numberOfAnalystOpinions": 26,
   "operatingCashflow": 14172999680,
   "operatingMargins": 0.2907,
   "payoutRatio": 2.4571,
-  "priceToBook": 1.8266,
+  "priceToBook": 1.831,
   "profitMargins": 0.0634,
   "quickRatio": 1.004,
+  "quoteType": "EQUITY",
   "recommendationKey": "buy",
   "returnOnAssets": 0.0559,
   "returnOnEquity": 0.0447,
@@ -55,7 +58,7 @@
   "targetMeanPrice": 30.2212,
   "totalCash": 14279000064,
   "totalDebt": 63408001024,
-  "trailingPE": 40.7429
+  "trailingPE": 40.8429
  },
- "v": 2
+ "v": 3
 }

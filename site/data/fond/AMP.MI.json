@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-11-30",
+ "dati": {
+  "beta": 0.986,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 2119126000.0,
+    "2023": 2260084000.0,
+    "2024": 2409241000.0,
+    "2025": 2395705000.0
+   },
+   "utile_netto": {
+    "2022": 178525000.0,
+    "2023": 155139000.0,
+    "2024": 145374000.0,
+    "2025": 91334000.0
+   },
+   "utile_operativo": {
+    "2022": 267163000.0,
+    "2023": 250641000.0,
+    "2024": 253290000.0,
+    "2025": 204778000.0
+   }
+  },
+  "country": "Italy",
+  "currency": "EUR",
+  "currentRatio": 0.78,
+  "debito_netto": 1074492032,
+  "debito_netto_su_ebitda": 3.14,
+  "debtToEquity": 116.033,
+  "dividendYield": 2.46,
+  "earningsGrowth": 0.002,
+  "ebitda": 342017984,
+  "enterpriseToEbitda": 12.272,
+  "fiftyTwoWeekHigh": 14.39,
+  "fiftyTwoWeekLow": 7.836,
+  "financialCurrency": "EUR",
+  "forwardPE": 13.1532,
+  "freeCashflow": 354601248,
+  "grossMargins": 0.2411,
+  "industry": "Medical Distribution",
+  "longBusinessSummary": "Amplifon S.p.A. distributes hearing solutions and the fitting of customized products that helps people to rediscover various emotions of sound in Europe, the Middle East, Africa, the Americas, and the Asia Pacific. It operates Ampli-care, a platform to deliver audiological care experience; and Amplifon App to manage the device functions in real-time directly from smartphone. The company also offers Ampli-power and Ampli-mini hearing devices. Amplifon S.p.A. was founded in 1950 and is headquartered in Milan, Italy.",
+  "longName": "Amplifon S.p.A.",
+  "marketCap": 3122544384,
+  "numberOfAnalystOpinions": 17,
+  "operatingCashflow": 416847008,
+  "operatingMargins": 0.1066,
+  "payoutRatio": 0.9348,
+  "priceToBook": 2.0318,
+  "profitMargins": 0.0312,
+  "quickRatio": 0.719,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0395,
+  "returnOnEquity": 0.0603,
+  "revenueGrowth": 0.021,
+  "sector": "Healthcare",
+  "targetMeanPrice": 14.0647,
+  "totalCash": 708982016,
+  "totalDebt": 1783474048,
+  "trailingPE": 37.9032
+ },
+ "v": 3
+}

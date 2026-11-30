@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-11-30",
+ "dati": {
+  "beta": 0.464,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 8550600000.0,
+    "2023": 10072000000.0,
+    "2024": 11555000000.0,
+    "2025": 13942000000.0
+   },
+   "utile_netto": {
+    "2022": 1114200000.0,
+    "2023": 970000000.0,
+    "2024": 1463000000.0,
+    "2025": 1494000000.0
+   },
+   "utile_operativo": {
+    "2022": 1666900000.0,
+    "2023": 1860000000.0,
+    "2024": 2282000000.0,
+    "2025": 2556000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.053,
+  "debito_netto": 12276000512,
+  "debito_netto_su_ebitda": 2.67,
+  "debtToEquity": 56.038,
+  "dividendYield": 0.96,
+  "earningsGrowth": 0.49,
+  "ebitda": 4604000256,
+  "enterpriseToEbitda": 18.963,
+  "fiftyTwoWeekHigh": 294.62,
+  "fiftyTwoWeekLow": 190.75,
+  "financialCurrency": "USD",
+  "forwardPE": 19.6186,
+  "freeCashflow": 2761325056,
+  "grossMargins": 0.4396,
+  "industry": "Insurance Brokers",
+  "longBusinessSummary": "Arthur J. Gallagher & Co., together with its subsidiaries, provides insurance and reinsurance brokerage, consulting, and third-party property/casualty claims settlement and administration services to entities and individuals worldwide. The company operates in Brokerage and Risk Management segments. Its Brokerage segment offers retail and wholesale insurance and reinsurance brokerage services; assists retail brokers and other non-affiliated brokers in the placement of specialized and hard-to-place insurance; and acts as a brokerage wholesaler, managing general agent, and managing general underwriter for distributing specialized insurance coverages to underwriting enterprises. This segment performs activities, including marketing, underwriting, issuing policies, collecting premiums, appointing and supervising other agents, paying claims, and negotiating reinsurance; and offers services in the areas of insurance and reinsurance placement, risk of loss management, and management of…",
+  "longName": "Arthur J. Gallagher & Co.",
+  "marketCap": 74416766976,
+  "numberOfAnalystOpinions": 18,
+  "operatingCashflow": 3063000064,
+  "operatingMargins": 0.2061,
+  "payoutRatio": 0.4198,
+  "priceToBook": 3.0956,
+  "profitMargins": 0.1077,
+  "quickRatio": 0.179,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0257,
+  "returnOnEquity": 0.0721,
+  "revenueGrowth": 0.209,
+  "sector": "Financial Services",
+  "targetMeanPrice": 301.5,
+  "totalCash": 1212999936,
+  "totalDebt": 13489000448,
+  "trailingPE": 44.3084
+ },
+ "v": 3
+}

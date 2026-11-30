@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-23",
+ "aggiornato": "2026-11-30",
  "dati": {
   "beta": -0.079,
   "bilancio_annuale": {
@@ -22,6 +22,7 @@
     "2025": 93102131000.0
    }
   },
+  "country": "Ireland",
   "currency": "USD",
   "currentRatio": 2.686,
   "debito_netto": -450600008704,
@@ -30,32 +31,34 @@
   "dividendYield": 0.0,
   "earningsGrowth": 0.016,
   "ebitda": 105212157952,
-  "enterpriseToEbitda": -3.163,
+  "enterpriseToEbitda": -3.1,
   "fiftyTwoWeekHigh": 125.36,
   "fiftyTwoWeekLow": 71.94,
   "financialCurrency": "CNY",
-  "forwardPE": 6.9297,
+  "forwardPE": 6.9889,
   "freeCashflow": 55053578240,
   "grossMargins": 0.5668,
   "industry": "Internet Retail",
+  "longBusinessSummary": "PDD Holdings Inc., a multinational commerce group that owns and operates a portfolio of businesses. The company operates Pinduoduo platform, which provides various product categories and interactive shopping experiences; and Temu, an online platform, which enables merchants to streamline their manufacturing and commercial operations. The company was formerly known as Pinduoduo Inc. and changed its name to PDD Holdings Inc. in February 2023. PDD Holdings Inc. was incorporated in 2015 and is based in Dublin, Ireland.",
   "longName": "PDD Holdings Inc.",
-  "marketCap": 124034768896,
+  "marketCap": 125486637056,
   "numberOfAnalystOpinions": 33,
   "operatingCashflow": 109253689344,
   "operatingMargins": 0.2322,
   "payoutRatio": 0.0,
-  "priceToBook": 1.7223,
+  "priceToBook": 1.7424,
   "profitMargins": 0.2047,
   "quickRatio": 2.25,
+  "quoteType": "EQUITY",
   "recommendationKey": "buy",
   "returnOnAssets": 0.1005,
   "returnOnEquity": 0.2129,
   "revenueGrowth": 0.001,
   "sector": "Consumer Cyclical",
-  "targetMeanPrice": 114.0403,
+  "targetMeanPrice": 114.1378,
   "totalCash": 455380008960,
   "totalDebt": 4780000256,
-  "trailingPE": 9.6075
+  "trailingPE": 9.6035
  },
- "v": 2
+ "v": 3
 }

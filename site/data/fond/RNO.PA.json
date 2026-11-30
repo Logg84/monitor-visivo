@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-23",
+ "aggiornato": "2026-11-30",
  "dati": {
   "beta": 0.834,
   "bilancio_annuale": {
@@ -22,39 +22,42 @@
     "2025": 3632000000.0
    }
   },
+  "country": "France",
   "currency": "EUR",
   "currentRatio": 1.033,
   "debito_netto": 51081000960,
   "debito_netto_su_ebitda": 8.23,
   "debtToEquity": 327.722,
-  "dividendYield": 8.42,
+  "dividendYield": 7.51,
   "ebitda": 6209999872,
-  "enterpriseToEbitda": 9.741,
+  "enterpriseToEbitda": 9.838,
   "fiftyTwoWeekHigh": 37.97,
   "fiftyTwoWeekLow": 24.38,
   "financialCurrency": "EUR",
-  "forwardPE": 4.3359,
+  "forwardPE": 4.6893,
   "freeCashflow": 3082249984,
   "grossMargins": 0.1786,
   "industry": "Auto Manufacturers",
+  "longBusinessSummary": "Renault SA engages in the design, manufacture, sale, repair, maintenance, and leasing of motor vehicles in Europe, Eurasia, Africa, the Middle East, the Asia Pacific, and the Americas. The company operates through Automotive, Sales Financing, and Mobility Services segments. The Automotive segment produces, sells, and distributes passenger cars and light commercial vehicles. The Sale Financing segment is involved in the sales financing, rental, maintenance, and service contracts under the Mobilize Financial Services trade name. The Mobility Services segment provides mobility and energy solutions for electric vehicle users under the Mobilize Beyond Automotive brand. It offers used vehicles and spare parts; and engages in the business-to-business powertrain activities, and research and advanced engineering activities. The company also engages in the design and production of parts and equipment used for manufacturing and operation of vehicles. It serves commercial, light commercial and…",
   "longName": "Renault SA",
-  "marketCap": 7868063232,
+  "marketCap": 8472853504,
   "numberOfAnalystOpinions": 19,
   "operatingCashflow": 4945999872,
   "operatingMargins": 0.0576,
   "payoutRatio": 0.6728,
-  "priceToBook": 0.3835,
+  "priceToBook": 0.413,
   "profitMargins": 0.0158,
   "quickRatio": 0.889,
+  "quoteType": "EQUITY",
   "recommendationKey": "buy",
   "returnOnAssets": 0.0181,
   "returnOnEquity": 0.05,
   "revenueGrowth": 0.094,
   "sector": "Consumer Cyclical",
-  "targetMeanPrice": 38.0263,
+  "targetMeanPrice": 37.6579,
   "totalCash": 21280000000,
   "totalDebt": 72361000960,
-  "trailingPE": 8.315
+  "trailingPE": 8.9541
  },
- "v": 2
+ "v": 3
 }

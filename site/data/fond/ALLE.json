@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-11-30",
+ "dati": {
+  "beta": 0.824,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 3271900000.0,
+    "2023": 3650800000.0,
+    "2024": 3772200000.0,
+    "2025": 4067300000.0
+   },
+   "utile_netto": {
+    "2022": 458000000.0,
+    "2023": 540400000.0,
+    "2024": 597500000.0,
+    "2025": 643800000.0
+   },
+   "utile_operativo": {
+    "2022": 586400000.0,
+    "2023": 715900000.0,
+    "2024": 780700000.0,
+    "2025": 859500000.0
+   }
+  },
+  "country": "Ireland",
+  "currency": "USD",
+  "currentRatio": 1.899,
+  "debito_netto": 1836299872,
+  "debito_netto_su_ebitda": 1.67,
+  "debtToEquity": 102.394,
+  "dividendYield": 1.15,
+  "earningsGrowth": 0.188,
+  "ebitda": 1099000064,
+  "enterpriseToEbitda": 16.385,
+  "fiftyTwoWeekHigh": 195.42,
+  "fiftyTwoWeekLow": 125.0,
+  "financialCurrency": "USD",
+  "forwardPE": 18.893,
+  "freeCashflow": 580987520,
+  "grossMargins": 0.4509,
+  "industry": "Security & Protection Services",
+  "longBusinessSummary": "Allegion plc engages in the provision of security products and solutions worldwide. It is operating through two segments: Allegion Americas and Allegion International. The company offers door controls, door control system, and exit devices; doors, glass and door systems, and accessories; electronic security products and access control systems, including time, attendance, and workforce productivity; and locks, locksets, portable locks, and key systems. It also provides services and software, such as inspection, maintenance, and repair services for its automatic entrance solutions; software as a service, including access control, platform integration, and workforce management solutions; and ongoing aftermarket services, and design and installation offerings. In addition, the company sells its products and solutions to end-users in commercial, institutional, and residential facilities, including education, healthcare, government, hospitality, retail, commercial office, and single and…",
+  "longName": "Allegion plc",
+  "marketCap": 16116356096,
+  "numberOfAnalystOpinions": 11,
+  "operatingCashflow": 844099968,
+  "operatingMargins": 0.218,
+  "payoutRatio": 0.2687,
+  "priceToBook": 7.4185,
+  "profitMargins": 0.1574,
+  "quickRatio": 1.142,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.1119,
+  "returnOnEquity": 0.3356,
+  "revenueGrowth": 0.096,
+  "sector": "Industrials",
+  "targetMeanPrice": 193.6363,
+  "totalCash": 388100000,
+  "totalDebt": 2224399872,
+  "trailingPE": 23.7724
+ },
+ "v": 3
+}

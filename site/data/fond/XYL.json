@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-23",
+ "aggiornato": "2026-11-30",
  "dati": {
   "beta": 0.994,
   "bilancio_annuale": {
@@ -22,31 +22,34 @@
     "2025": 1326000000.0
    }
   },
+  "country": "United States",
   "currency": "USD",
   "currentRatio": 1.391,
   "debito_netto": 2317999872,
   "debito_netto_su_ebitda": 1.18,
   "debtToEquity": 28.789,
-  "dividendYield": 1.82,
+  "dividendYield": 1.79,
   "earningsGrowth": 0.344,
   "ebitda": 1964999936,
-  "enterpriseToEbitda": 12.351,
+  "enterpriseToEbitda": 12.491,
   "fiftyTwoWeekHigh": 146.55,
   "fiftyTwoWeekLow": 87.4,
   "financialCurrency": "USD",
-  "forwardPE": 16.6624,
+  "forwardPE": 16.5039,
   "freeCashflow": 1210375040,
   "grossMargins": 0.3932,
   "industry": "Specialty Industrial Machinery",
+  "longBusinessSummary": "Xylem Inc., together with its subsidiaries, engages in the design, manufacture, and servicing of engineered products and solutions for utility, industrial, and residential and commercial building services settings worldwide. It operates through Water Infrastructure; Applied Water; Measurement and Control Solutions; and Water Solutions and Services segments. The company offers water, wastewater, and storm water pumps and controls and systems; filtration, disinfection, and biological treatment equipment under the Flygt, Ionpure, Leopold, Neptune Benson, Sanitare, Wallace & Tiernan, and Wedeco brands; and pumps, valves, heat exchangers, controls, and dispensing equipment used for water and focuses on the residential, commercial and industrial markets under the Rule, Bell & Gossett, Flojet, Goulds Water Technology, Jabsco, and Lowara brands. It also provides smart meters, network communication devices, data analytics, test instruments, controls, sensor devices, software and managed…",
   "longName": "Xylem Inc.",
-  "marketCap": 22188122112,
+  "marketCap": 21977135104,
   "numberOfAnalystOpinions": 16,
   "operatingCashflow": 1272000000,
   "operatingMargins": 0.1551,
   "payoutRatio": 0.3747,
-  "priceToBook": 2.1698,
+  "priceToBook": 2.1491,
   "profitMargins": 0.1194,
   "quickRatio": 0.943,
+  "quoteType": "EQUITY",
   "recommendationKey": "buy",
   "returnOnAssets": 0.0507,
   "returnOnEquity": 0.0976,
@@ -55,7 +58,7 @@
   "targetMeanPrice": 124.5,
   "totalCash": 708000000,
   "totalDebt": 3025999872,
-  "trailingPE": 21.4523
+  "trailingPE": 21.2483
  },
- "v": 2
+ "v": 3
 }

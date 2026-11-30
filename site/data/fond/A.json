@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-11-30",
+ "dati": {
+  "beta": 1.237,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 6848000000.0,
+    "2023": 6833000000.0,
+    "2024": 6510000000.0,
+    "2025": 6948000000.0
+   },
+   "utile_netto": {
+    "2022": 1254000000.0,
+    "2023": 1240000000.0,
+    "2024": 1289000000.0,
+    "2025": 1303000000.0
+   },
+   "utile_operativo": {
+    "2022": 1618000000.0,
+    "2023": 1350000000.0,
+    "2024": 1488000000.0,
+    "2025": 1479000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.729,
+  "debito_netto": 1802999808,
+  "debito_netto_su_ebitda": 0.91,
+  "debtToEquity": 46.759,
+  "dividendYield": 0.58,
+  "earningsGrowth": 0.042,
+  "ebitda": 1978000000,
+  "enterpriseToEbitda": 26.567,
+  "fiftyTwoWeekHigh": 188.99,
+  "fiftyTwoWeekLow": 108.35,
+  "financialCurrency": "USD",
+  "forwardPE": 24.0076,
+  "freeCashflow": 1019875008,
+  "grossMargins": 0.5456,
+  "industry": "Diagnostics & Research",
+  "longBusinessSummary": "Agilent Technologies, Inc. provides application focused solutions to the life sciences, diagnostics, and applied chemical markets worldwide. The company operates through three segments: Life Sciences and Diagnostics Markets, Agilent CrossLab, and Applied Markets. The Life Sciences and Diagnostics Markets segment offers liquid chromatography systems and components; and liquid chromatography mass spectrometry systems. This segment is also involved in the genomics, contract development and manufacturing organization, pathology, companion diagnostics, and biomolecular analysis businesses. The Agilent CrossLab segment provides various services, including repairs, parts, maintenance, installations, training, compliance support, software as a service, asset management, consulting, and other custom services. This segment also offers consumables, including gas chromatography and liquid chromatography columns, sample preparation products, custom chemistries, and various laboratory supplies;…",
+  "longName": "Agilent Technologies, Inc.",
+  "marketCap": 51085205504,
+  "numberOfAnalystOpinions": 20,
+  "operatingCashflow": 1651000064,
+  "operatingMargins": 0.2258,
+  "payoutRatio": 0.1998,
+  "priceToBook": 6.5443,
+  "profitMargins": 0.193,
+  "quickRatio": 1.218,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0787,
+  "returnOnEquity": 0.2003,
+  "revenueGrowth": 0.096,
+  "sector": "Healthcare",
+  "targetMeanPrice": 199.337,
+  "totalCash": 1847000064,
+  "totalDebt": 3649999872,
+  "trailingPE": 34.8558
+ },
+ "v": 3
+}

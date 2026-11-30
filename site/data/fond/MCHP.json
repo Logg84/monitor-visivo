@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-23",
+ "aggiornato": "2026-11-30",
  "dati": {
   "beta": 1.852,
   "bilancio_annuale": {
@@ -22,40 +22,43 @@
     "2026": 529800000.0
    }
   },
+  "country": "United States",
   "currency": "USD",
   "currentRatio": 2.242,
   "debito_netto": 5097800128,
   "debito_netto_su_ebitda": 2.73,
   "debtToEquity": 83.647,
-  "dividendYield": 3.28,
+  "dividendYield": 3.01,
   "earningsGrowth": 25.418,
   "ebitda": 1866300032,
-  "enterpriseToEbitda": 18.898,
+  "enterpriseToEbitda": 20.336,
   "fiftyTwoWeekHigh": 105.91,
-  "fiftyTwoWeekLow": 49.8,
+  "fiftyTwoWeekLow": 52.62,
   "financialCurrency": "USD",
-  "forwardPE": 13.8094,
+  "forwardPE": 13.9718,
   "freeCashflow": 1538937472,
   "grossMargins": 0.627,
   "industry": "Semiconductors",
+  "longBusinessSummary": "Microchip Technology Incorporated develops, manufactures, and sells smart, connected, and secure embedded control solutions in the Americas, Europe, and Asia. It operates in two segments, Semiconductor Products and Technology Licensing. The company offers general-purpose 8-bit, 16-bit, 32-bit, and 64-bit mixed-signal microcontrollers; 32-bit and 64-bit embedded mixed-signal microprocessors; and specialized mixed-signal microcontrollers for automotive, industrial, computing, communications, lighting, power supplies, motor control, human-machine interface, security, wired connectivity, and wireless connectivity applications. It also provides analog products, including power management, linear, mixed-signal, high voltage, thermal management, discrete diodes and MOSFETs, radio frequency (RF), gate drivers, safety, security, timing, application-specific standard products, USB, Ethernet, wireless, and other interface products; field-programmable gate array (FPGA) products; and application…",
   "longName": "Microchip Technology Incorporated",
-  "marketCap": 33317369856,
+  "marketCap": 33709209600,
   "numberOfAnalystOpinions": 25,
   "operatingCashflow": 1529100032,
   "operatingMargins": 0.2157,
   "payoutRatio": 1.3684,
-  "priceToBook": 5.0172,
+  "priceToBook": 5.0762,
   "profitMargins": 0.1496,
   "quickRatio": 1.16,
+  "quoteType": "EQUITY",
   "recommendationKey": "strong_buy",
   "returnOnAssets": 0.0519,
   "returnOnEquity": 0.1257,
   "revenueGrowth": 0.422,
   "sector": "Technology",
-  "targetMeanPrice": 86.48,
+  "targetMeanPrice": 85.08,
   "totalCash": 457000000,
   "totalDebt": 5554800128,
-  "trailingPE": 46.0301
+  "trailingPE": 46.5714
  },
- "v": 2
+ "v": 3
 }

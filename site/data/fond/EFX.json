@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-25",
+ "aggiornato": "2026-11-30",
  "dati": {
   "beta": 1.274,
   "bilancio_annuale": {
@@ -22,40 +22,43 @@
     "2025": 1095200000.0
    }
   },
+  "country": "United States",
   "currency": "USD",
   "currentRatio": 1.087,
   "debito_netto": 5013800032,
   "debito_netto_su_ebitda": 2.47,
   "debtToEquity": 112.843,
-  "dividendYield": 1.23,
+  "dividendYield": 1.21,
   "earningsGrowth": 0.388,
   "ebitda": 2026599936,
-  "enterpriseToEbitda": 13.091,
+  "enterpriseToEbitda": 13.252,
   "fiftyTwoWeekHigh": 228.67,
   "fiftyTwoWeekLow": 137.01,
   "financialCurrency": "USD",
-  "forwardPE": 19.5808,
+  "forwardPE": 18.832,
   "freeCashflow": 944600000,
   "grossMargins": 0.5518,
   "industry": "Consulting Services",
+  "longBusinessSummary": "Equifax Inc. operates as a data, analytics, and technology company. The company operates through three segments: Workforce Solutions, U.S. Information Solutions (USIS), and International. The Workforce Solutions segment offers services that enables customers to verify income, employment, educational history, criminal justice data, healthcare professional licensure, and sanctions of people in the United States; and employer customers with services that assist them in complying with and automating certain payroll-related and human resource management processes throughout the entire cycle of the employment relationship. The U.S. Information Solutions segment provides consumer and commercial information services, such as credit information and credit scoring, credit modeling and portfolio analytics, locate, fraud detection and prevention, identity verification, and other consulting services; mortgage services; financial marketing services; identity management services; and credit…",
   "longName": "Equifax Inc.",
-  "marketCap": 21727748096,
+  "marketCap": 20896927744,
   "numberOfAnalystOpinions": 20,
   "operatingCashflow": 1612899968,
   "operatingMargins": 0.1923,
   "payoutRatio": 0.3528,
-  "priceToBook": 4.8612,
+  "priceToBook": 4.6754,
   "profitMargins": 0.1127,
   "quickRatio": 0.93,
+  "quoteType": "EQUITY",
   "recommendationKey": "buy",
   "returnOnAssets": 0.0667,
   "returnOnEquity": 0.1544,
   "revenueGrowth": 0.096,
   "sector": "Industrials",
-  "targetMeanPrice": 205.1,
+  "targetMeanPrice": 204.6,
   "totalCash": 192900000,
   "totalDebt": 5206700032,
-  "trailingPE": 30.0453
+  "trailingPE": 28.8964
  },
- "v": 2
+ "v": 3
 }

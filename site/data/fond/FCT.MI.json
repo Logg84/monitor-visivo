@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-23",
+ "aggiornato": "2026-11-30",
  "dati": {
   "beta": 0.742,
   "bilancio_annuale": {
@@ -22,6 +22,7 @@
     "2025": 160635000.0
    }
   },
+  "country": "Italy",
   "currency": "EUR",
   "currentRatio": 0.922,
   "debito_netto": 1919478016,
@@ -30,23 +31,25 @@
   "dividendYield": 0.0,
   "earningsGrowth": 1.548,
   "ebitda": 606740992,
-  "enterpriseToEbitda": 9.82,
+  "enterpriseToEbitda": 10.226,
   "fiftyTwoWeekHigh": 20.44,
   "fiftyTwoWeekLow": 9.618,
   "financialCurrency": "EUR",
-  "forwardPE": 14.5192,
+  "forwardPE": 15.4022,
   "freeCashflow": 655885760,
   "grossMargins": 0.2268,
   "industry": "Aerospace & Defense",
+  "longBusinessSummary": "Fincantieri S.p.A. operates in the shipbuilding industry worldwide. It operates through four segments: Shipbuilding; Offshore and Specialized Vessels; Underwater; and Equipment, Systems, and Infrastructure. The company designs and constructs cruise ships, submarines, offshore support vessels, specialized vessels, and offshore wind plant vessels, as well as semi-submersible drilling ships and platforms products; cable-laying vessels and ferries; unmanned vessels; expedition cruise vessels; and aircraft carriers, destroyers, frigates, corvettes, patrol vessels, amphibious and logistic support ships, multirole and research vessels, and special vessels. It also provides product lifecycle management, and training and assistance services; cabins, wet units, public areas, catering, glazing, and interior design solutions; and ship repairs, refitting, conversions, and refurbishment services, as well as products that reduce environmental impact. In addition, the company offers technologies in…",
   "longName": "Fincantieri S.p.A.",
-  "marketCap": 4296491520,
+  "marketCap": 4557803008,
   "numberOfAnalystOpinions": 10,
   "operatingCashflow": 684734976,
   "operatingMargins": 0.044,
   "payoutRatio": 0.0,
-  "priceToBook": 2.5166,
+  "priceToBook": 2.6697,
   "profitMargins": 0.0217,
   "quickRatio": 0.739,
+  "quoteType": "EQUITY",
   "recommendationKey": "strong_buy",
   "returnOnAssets": 0.0229,
   "returnOnEquity": 0.1494,
@@ -55,7 +58,7 @@
   "targetMeanPrice": 17.47,
   "totalCash": 590689024,
   "totalDebt": 2510167040,
-  "trailingPE": 21.4057
+  "trailingPE": 22.7075
  },
- "v": 2
+ "v": 3
 }

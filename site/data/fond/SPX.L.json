@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-24",
+ "aggiornato": "2026-11-30",
  "dati": {
   "beta": 1.134,
   "bilancio_annuale": {
@@ -22,40 +22,43 @@
     "2025": 265400000.0
    }
   },
+  "country": "United Kingdom",
   "currency": "GBp",
   "currentRatio": 2.143,
   "debito_netto": 707499936,
   "debito_netto_su_ebitda": 1.83,
   "debtToEquity": 86.781,
-  "dividendYield": 2.27,
+  "dividendYield": 2.24,
   "earningsGrowth": 0.557,
   "ebitda": 386600000,
-  "enterpriseToEbitda": 15.938,
+  "enterpriseToEbitda": 16.577,
   "fiftyTwoWeekHigh": 8050.0,
   "fiftyTwoWeekLow": 5950.0,
   "financialCurrency": "GBP",
-  "forwardPE": 20.3462,
+  "forwardPE": 21.2095,
   "freeCashflow": 162750000,
   "grossMargins": 0.7533,
   "industry": "Specialty Industrial Machinery",
+  "longBusinessSummary": "Spirax Group plc provides thermal energy and fluid technology solutions in Europe, the Middle East, Africa, the Asia Pacific, and the Americas. It operates through three segments: Steam Thermal Solutions, Electric Thermal Solutions, and Watson-Marlow Fluid Technology Solutions. The company offers industrial and commercial steam systems, including condensate management, controls, and thermal energy management products and solutions for heating, curing, cooking, drying, cleaning, sterilizing, space heating, humidifying, vacuum packing, and producing hot water; electrical process heating and temperature management solutions, such as industrial heaters and systems, heat tracing, and various component technologies; and designs and manufactures peristaltic and niche pumps and associated fluid path technologies, including tubing, specialised filling systems and products for single use applications. The company serves food and beverage, pharmaceutical and biotechnology, oil and gas, chemical,…",
   "longName": "Spirax Group plc",
-  "marketCap": 5453515776,
+  "marketCap": 5700731392,
   "numberOfAnalystOpinions": 19,
   "operatingCashflow": 283000000,
   "operatingMargins": 0.1815,
   "payoutRatio": 0.6334,
-  "priceToBook": 4.3596,
+  "priceToBook": 4.5573,
   "profitMargins": 0.1136,
   "quickRatio": 1.405,
+  "quoteType": "EQUITY",
   "recommendationKey": "buy",
   "returnOnAssets": 0.0747,
   "returnOnEquity": 0.1662,
   "revenueGrowth": 0.051,
   "sector": "Industrials",
-  "targetMeanPrice": 8200.0,
+  "targetMeanPrice": 8221.054,
   "totalCash": 378300000,
   "totalDebt": 1085799936,
-  "trailingPE": 27.5746
+  "trailingPE": 28.8246
  },
- "v": 2
+ "v": 3
 }

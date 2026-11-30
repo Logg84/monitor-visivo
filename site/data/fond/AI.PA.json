@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-11-30",
+ "dati": {
+  "beta": 0.618,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 29934000000.0,
+    "2023": 27607600000.0,
+    "2024": 27057800000.0,
+    "2025": 26940200000.0
+   },
+   "utile_netto": {
+    "2022": 2758800000.0,
+    "2023": 3078000000.0,
+    "2024": 3306100000.0,
+    "2025": 3517900000.0
+   },
+   "utile_operativo": {
+    "2022": 4861800000.0,
+    "2023": 5068000000.0,
+    "2024": 5157400000.0,
+    "2025": 5234300000.0
+   }
+  },
+  "country": "France",
+  "currency": "EUR",
+  "currentRatio": 0.875,
+  "debito_netto": 15197699456,
+  "debito_netto_su_ebitda": 1.99,
+  "debtToEquity": 63.307,
+  "dividendYield": 1.75,
+  "earningsGrowth": 0.007,
+  "ebitda": 7624500224,
+  "enterpriseToEbitda": 18.142,
+  "fiftyTwoWeekHigh": 194.7,
+  "fiftyTwoWeekLow": 140.7818,
+  "financialCurrency": "EUR",
+  "forwardPE": 26.7102,
+  "freeCashflow": 243312496,
+  "grossMargins": 0.646,
+  "industry": "Specialty Chemicals",
+  "longBusinessSummary": "L'Air Liquide S.A. provides gases, technologies, and services for the industrial and health sectors in Europe, the Americas, the Asia Pacific, the Middle East, and Africa. It operates in Gas & Services, and Engineering & Construction segments. The Gas & Services segment comprises large industries business, which offers gas and energy solutions including oxygen, nitrogen, argon, hydrogen, and carbon monoxide, as well as operates cogeneration plants to supply steam and electricity to metals, chemicals, refining, and energy industries; and industrial merchant business line provides industrial gases, equipment, hardgoods, and associated services to materials and energy, materials and chemicals, food and pharmaceuticals, technology and research, and fabrication and construction sectors. This segment also includes healthcare business, which provides medical gases, home healthcare services, medical equipment, and specialty ingredient; healthcare professionals, and hospitals; and electronic…",
+  "longName": "L'Air Liquide S.A.",
+  "marketCap": 122707050496,
+  "numberOfAnalystOpinions": 20,
+  "operatingCashflow": 5495900160,
+  "operatingMargins": 0.1968,
+  "payoutRatio": 0.6053,
+  "priceToBook": 4.6151,
+  "profitMargins": 0.1309,
+  "quickRatio": 0.585,
+  "quoteType": "EQUITY",
+  "recommendationKey": "strong_buy",
+  "returnOnAssets": 0.063,
+  "returnOnEquity": 0.1397,
+  "revenueGrowth": 0.008,
+  "sector": "Basic Materials",
+  "targetMeanPrice": 204.325,
+  "totalCash": 2061200000,
+  "totalDebt": 17258899456,
+  "trailingPE": 34.645
+ },
+ "v": 3
+}

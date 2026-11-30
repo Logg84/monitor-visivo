@@ -1,0 +1,63 @@
+{
+ "aggiornato": "2026-11-30",
+ "dati": {
+  "beta": 1.637,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 4381310000.0,
+    "2023": 5860200000.0,
+    "2024": 7003100000.0,
+    "2025": 9005700000.0
+   },
+   "utile_netto": {
+    "2022": 1352446000.0,
+    "2023": 2087300000.0,
+    "2024": 2852100000.0,
+    "2025": 3511400000.0
+   },
+   "utile_operativo": {
+    "2022": 1527106000.0,
+    "2023": 2257300000.0,
+    "2024": 2944600000.0,
+    "2025": 3856100000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 3.293,
+  "debito_netto": -14359000064,
+  "debito_netto_su_ebitda": -2.71,
+  "dividendYield": 0.0,
+  "earningsGrowth": 0.821,
+  "ebitda": 5304200192,
+  "enterpriseToEbitda": 38.912,
+  "fiftyTwoWeekHigh": 217.41,
+  "fiftyTwoWeekLow": 115.42,
+  "financialCurrency": "USD",
+  "forwardPE": 30.169,
+  "freeCashflow": 3001337600,
+  "grossMargins": 0.6288,
+  "industry": "Computer Hardware",
+  "longBusinessSummary": "Arista Networks, Inc. engages in the development, marketing, and sale of data-driven, client to cloud networking solutions for AI, data center, campus, and routing environments in the Americas, Europe, the Middle East, Africa, and the Asia-Pacific. Its cloud networking solutions consist of Extensible Operating System (EOS), a publish-subscribe state-sharing networking operating system offered in combination with a set of network applications. The company offers data center, cloud and AI networking, cognitive adjacencies, and cognitive network software and services. It also provides post contract customer support services, such as technical support, hardware repair and replacement parts beyond standard warranty, bug fixes, patches, and upgrade services. The company serves a range of industries comprising internet companies, cloud service providers, financial services organizations, government agencies, media and entertainment, healthcare, oil and gas, education, manufacturing,…",
+  "longName": "Arista Networks, Inc.",
+  "marketCap": 230103482368,
+  "numberOfAnalystOpinions": 29,
+  "operatingCashflow": 5239300096,
+  "operatingMargins": 0.4383,
+  "payoutRatio": 0.0,
+  "priceToBook": 13.9906,
+  "profitMargins": 0.3997,
+  "quickRatio": 2.482,
+  "quoteType": "EQUITY",
+  "recommendationKey": "strong_buy",
+  "returnOnAssets": 0.1504,
+  "returnOnEquity": 0.3352,
+  "revenueGrowth": 0.585,
+  "sector": "Technology",
+  "targetMeanPrice": 248.6121,
+  "totalCash": 14359000064,
+  "totalDebt": 0,
+  "trailingPE": 48.8284
+ },
+ "v": 3
+}

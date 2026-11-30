@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-26",
+ "aggiornato": "2026-11-30",
  "dati": {
   "beta": 0.496,
   "bilancio_annuale": {
@@ -22,40 +22,43 @@
     "2025": 614700000.0
    }
   },
+  "country": "Germany",
   "currency": "EUR",
   "currentRatio": 1.864,
   "debito_netto": 2937000000,
   "debito_netto_su_ebitda": 2.7,
   "debtToEquity": 84.192,
-  "dividendYield": 3.43,
+  "dividendYield": 3.36,
   "earningsGrowth": 0.141,
   "ebitda": 1087500032,
-  "enterpriseToEbitda": 10.099,
+  "enterpriseToEbitda": 10.258,
   "fiftyTwoWeekHigh": 66.86,
   "fiftyTwoWeekLow": 43.72,
   "financialCurrency": "EUR",
-  "forwardPE": 13.7944,
+  "forwardPE": 13.8574,
   "freeCashflow": 296212512,
   "grossMargins": 0.258,
   "industry": "Specialty Chemicals",
+  "longBusinessSummary": "Brenntag SE distributes chemicals and ingredients in Germany, the United States, the United Kingdom, China, Canada, Italy, Poland, France, and internationally. The company operates in two segments, Brenntag Essentials and Brenntag Specialties. It provides just-in-time delivery, product mixing, blending, repackaging, inventory management, and drum return handling, as well as application, marketing and supply chain solutions, technical and formulation support, comprehensive regulatory know-how, and digital solutions, such as digital sales channels and product platforms. The company serves customers in various industries, including nutrition, pharma, beauty and care, and water treatment; and industrial markets, as well as coatings, adhesives, sealants and elastomers, and constructions, polymers, and rubber industries. The company was founded in 1874 and is headquartered in Essen, Germany.",
   "longName": "Brenntag SE",
-  "marketCap": 8166436864,
+  "marketCap": 8177987584,
   "numberOfAnalystOpinions": 15,
   "operatingCashflow": 683699968,
   "operatingMargins": 0.0527,
   "payoutRatio": 0.7224,
-  "priceToBook": 1.7769,
+  "priceToBook": 1.7794,
   "profitMargins": 0.0242,
   "quickRatio": 1.316,
+  "quoteType": "EQUITY",
   "recommendationKey": "hold",
   "returnOnAssets": 0.0454,
   "returnOnEquity": 0.0865,
   "revenueGrowth": 0.147,
   "sector": "Basic Materials",
-  "targetMeanPrice": 59.3333,
+  "targetMeanPrice": 59.2667,
   "totalCash": 967000000,
   "totalDebt": 3904000000,
-  "trailingPE": 21.5057
+  "trailingPE": 21.5361
  },
- "v": 2
+ "v": 3
 }

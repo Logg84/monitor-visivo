@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-23",
+ "aggiornato": "2026-11-30",
  "dati": {
   "beta": 0.585,
   "bilancio_annuale": {
@@ -22,6 +22,7 @@
     "2025": 3971000000.0
    }
   },
+  "country": "United States",
   "currency": "USD",
   "currentRatio": 1.365,
   "debito_netto": 11344000448,
@@ -30,23 +31,25 @@
   "dividendYield": 0.0,
   "earningsGrowth": -0.215,
   "ebitda": 5569999872,
-  "enterpriseToEbitda": 13.005,
+  "enterpriseToEbitda": 13.856,
   "fiftyTwoWeekHigh": 101.91,
   "fiftyTwoWeekLow": 39.57,
   "financialCurrency": "USD",
-  "forwardPE": 13.5238,
+  "forwardPE": 14.3325,
   "freeCashflow": 2491875072,
   "grossMargins": 0.6798,
   "industry": "Medical Devices",
+  "longBusinessSummary": "Boston Scientific Corporation develops, manufactures, and markets medical devices for use in various interventional medical specialties worldwide. The company operates in two segments, MedSurg and Cardiovascular. It offers devices to diagnose and treat a range of gastrointestinal conditions, such as resolution clips, biliary stent systems, stents and electrocautery enhanced delivery systems, SpyGlass, single-use scopes used for diagnostic and therapeutic procedures in the pancreaticobiliary system, in endoscopic retrograde cholangiopancreatography procedures, and single-use duodenoscopes, as well as endoluminal surgery and infection prevention products; devices to treat urological conditions, including ureteral stents, catheters, baskets, guidewires, urinary and bowel dysfunction, sheaths, balloons, single-use digital flexible ureteroscopes, holmium laser systems, penile implants, artificial urinary sphincter, laser system, and hydrogel systems; and devices to treat neurological…",
   "longName": "Boston Scientific Corporation",
-  "marketCap": 61356208128,
+  "marketCap": 64936402944,
   "numberOfAnalystOpinions": 28,
   "operatingCashflow": 4233999872,
   "operatingMargins": 0.1964,
   "payoutRatio": 0.0,
-  "priceToBook": 2.394,
+  "priceToBook": 2.5337,
   "profitMargins": 0.1662,
   "quickRatio": 0.622,
+  "quoteType": "EQUITY",
   "recommendationKey": "buy",
   "returnOnAssets": 0.0587,
   "returnOnEquity": 0.1412,
@@ -55,7 +58,7 @@
   "targetMeanPrice": 49.5986,
   "totalCash": 609000000,
   "totalDebt": 11953000448,
-  "trailingPE": 17.8608
+  "trailingPE": 18.8235
  },
- "v": 2
+ "v": 3
 }

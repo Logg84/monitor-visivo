@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-27",
+ "aggiornato": "2026-11-30",
  "dati": {
   "beta": 0.941,
   "bilancio_annuale": {
@@ -22,38 +22,41 @@
     "2025": -10000000.0
    }
   },
+  "country": "United States",
   "currency": "USD",
   "currentRatio": 0.987,
   "debito_netto": 9537000000,
   "debito_netto_su_ebitda": 2.4,
   "debtToEquity": 78.746,
-  "dividendYield": 5.77,
+  "dividendYield": 5.4,
   "ebitda": 3974000128,
   "enterpriseToEbitda": 6.97,
   "fiftyTwoWeekHigh": 50.25,
   "fiftyTwoWeekLow": 28.42,
   "financialCurrency": "USD",
-  "forwardPE": 12.4691,
+  "forwardPE": 12.8744,
   "freeCashflow": 2291000064,
   "grossMargins": 0.2978,
   "industry": "Packaging & Containers",
+  "longBusinessSummary": "International Paper Company produces and sells renewable fiber-based packaging in North America, Latin America, Europe, South America, and North Africa. It operates through two segments, Packaging Solutions North America and Packaging Solutions EMEA. The company offers linerboard, medium, whitetop, and saturating kraft; and converts containerboard into corrugated boxes, bulk bins, shipping containers and specialty packaging through its converting facilities. Its products support customers in various industries, such as food and beverage, agriculture, industrial manufacturing, personal care pharmaceuticals and consumer goods. The company was founded in 1898 and is headquartered in Memphis, Tennessee.",
   "longName": "International Paper Company",
-  "marketCap": 18160070656,
+  "marketCap": 17688725504,
   "numberOfAnalystOpinions": 10,
   "operatingCashflow": 2380999936,
   "operatingMargins": 0.0403,
   "payoutRatio": 4.0217,
-  "priceToBook": 1.3812,
+  "priceToBook": 1.3453,
   "profitMargins": -0.1432,
   "quickRatio": 0.59,
+  "quoteType": "EQUITY",
   "recommendationKey": "buy",
   "returnOnAssets": 0.016,
   "returnOnEquity": -0.223,
   "revenueGrowth": -0.004,
   "sector": "Consumer Cyclical",
-  "targetMeanPrice": 42.3,
+  "targetMeanPrice": 41.6,
   "totalCash": 815000000,
   "totalDebt": 10352000000
  },
- "v": 2
+ "v": 3
 }

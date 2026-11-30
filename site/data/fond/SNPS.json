@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-27",
+ "aggiornato": "2026-11-30",
  "dati": {
   "beta": 1.184,
   "bilancio_annuale": {
@@ -22,6 +22,7 @@
     "2025": 914927000.0
    }
   },
+  "country": "United States",
   "currency": "USD",
   "currentRatio": 1.337,
   "debito_netto": 7234120448,
@@ -30,23 +31,25 @@
   "dividendYield": 0.0,
   "earningsGrowth": 0.893,
   "ebitda": 2075485952,
-  "enterpriseToEbitda": 42.312,
+  "enterpriseToEbitda": 42.271,
   "fiftyTwoWeekHigh": 539.48,
   "fiftyTwoWeekLow": 362.55,
   "financialCurrency": "USD",
-  "forwardPE": 22.4551,
+  "forwardPE": 22.8464,
   "freeCashflow": 3425542400,
   "grossMargins": 0.8292,
   "industry": "Software - Infrastructure",
+  "longBusinessSummary": "Synopsys, Inc. provides design IP solutions in the semiconductor and electronics industries. It operates in two segments, Design Automation and Design IP. The company offers Digital and Custom IC Design solution that provides digital design implementation solutions; Verification solution that offers virtual prototyping, static and formal verification, simulation, emulation, field programmable gate array (FPGA)-based prototyping, and debug solutions; FPGA design products that are programmed to perform specific functions; synopsys technology computer-aided design (TCAD), mask synthesis, and manufacturing analytic solutions; and AI-driven EDA solutions. It also provides pre-verified and silicon-proven IP solutions, logic libraries and embedded memories, processor and security solutions, IP Offerings for the automotive market, SOC infrastructure IP, data path and building block IP, and mathematical and floating-point components. Synopsys, Inc. has a strategic collaboration with Arm…",
   "longName": "Synopsys, Inc.",
-  "marketCap": 80500801536,
+  "marketCap": 81903583232,
   "numberOfAnalystOpinions": 26,
   "operatingCashflow": 2938341120,
   "operatingMargins": 0.1103,
   "payoutRatio": 0.0,
-  "priceToBook": 2.5837,
+  "priceToBook": 2.6287,
   "profitMargins": 0.1143,
   "quickRatio": 1.166,
+  "quoteType": "EQUITY",
   "recommendationKey": "strong_buy",
   "returnOnAssets": 0.0135,
   "returnOnEquity": 0.0366,
@@ -55,7 +58,7 @@
   "targetMeanPrice": 591.4865,
   "totalCash": 3607668992,
   "totalDebt": 10841789440,
-  "trailingPE": 74.2173
+  "trailingPE": 72.8092
  },
- "v": 2
+ "v": 3
 }

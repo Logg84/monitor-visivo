@@ -1,0 +1,62 @@
+{
+ "aggiornato": "2026-11-30",
+ "dati": {
+  "bilancio_annuale": {
+   "ricavi": {
+    "2023": 10084000000.0,
+    "2024": 9424000000.0,
+    "2025": 8892000000.0,
+    "2026": 8795000000.0
+   },
+   "utile_netto": {
+    "2023": 1581000000.0,
+    "2024": 1574000000.0,
+    "2025": 1346000000.0,
+    "2026": 655000000.0
+   },
+   "utile_operativo": {
+    "2023": 1894000000.0,
+    "2024": 1753000000.0,
+    "2025": 1404000000.0,
+    "2026": 1032000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.517,
+  "debito_netto": 5874000128,
+  "debito_netto_su_ebitda": 5.94,
+  "dividendYield": 0.0,
+  "earningsGrowth": -0.497,
+  "ebitda": 989000000,
+  "enterpriseToEbitda": 24.243,
+  "fiftyTwoWeekHigh": 200.0,
+  "fiftyTwoWeekLow": 103.48,
+  "financialCurrency": "USD",
+  "forwardPE": 24.4097,
+  "freeCashflow": -511124992,
+  "grossMargins": 0.2928,
+  "industry": "Integrated Freight & Logistics",
+  "longBusinessSummary": "FedEx Freight Holding Company, Inc. provides less-than-truckload freight transportation services in the United States and internationally. The company offers FedEx Freight Priority services, including next-business-day service for shipments traveling up to 600 miles and second-business-day service for shipments traveling up to 1,600 miles and backed by a money-back service guarantee if published delivery commitments are not met; and FedEx Freight Economy. It also provides surface expedite and white glove services; and LTL Select, a cloud-based transportation management system. In addition, the company offers volume and custom critical services, FedEx Freight Direct, and Retail Flex. It provides its services under the FedEx and FedEx Freight names. The company was incorporated in 2025 and is headquartered in Memphis, Tennessee.",
+  "longName": "FedEx Freight Holding Company, Inc.",
+  "marketCap": 18796318720,
+  "numberOfAnalystOpinions": 15,
+  "operatingCashflow": 167000000,
+  "operatingMargins": 0.0614,
+  "payoutRatio": 0.0,
+  "priceToBook": -74.8274,
+  "profitMargins": 0.0745,
+  "quickRatio": 1.415,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0567,
+  "returnOnEquity": 0.6909,
+  "revenueGrowth": 0.081,
+  "sector": "Industrials",
+  "targetMeanPrice": 146.0667,
+  "totalCash": 388000000,
+  "totalDebt": 6262000128,
+  "trailingPE": 36.1236
+ },
+ "v": 3
+}

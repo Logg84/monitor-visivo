@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-23",
+ "aggiornato": "2026-11-30",
  "dati": {
   "beta": 0.521,
   "bilancio_annuale": {
@@ -22,31 +22,34 @@
     "2025": 1502000000.0
    }
   },
+  "country": "United States",
   "currency": "USD",
   "currentRatio": 1.142,
   "debito_netto": 6996000000,
   "debito_netto_su_ebitda": 2.97,
   "debtToEquity": 64.241,
-  "dividendYield": 0.9,
+  "dividendYield": 0.84,
   "earningsGrowth": -0.01,
   "ebitda": 2352999936,
-  "enterpriseToEbitda": 13.281,
+  "enterpriseToEbitda": 14.03,
   "fiftyTwoWeekHigh": 82.58,
   "fiftyTwoWeekLow": 53.81,
   "financialCurrency": "USD",
-  "forwardPE": 15.3006,
+  "forwardPE": 16.1379,
   "freeCashflow": 1209750016,
   "grossMargins": 0.498,
   "industry": "Insurance Brokers",
+  "longBusinessSummary": "Brown & Brown, Inc. markets and sells insurance products and services in the United States, the United Kingdom, and internationally. It operates through Retail and Specialty Distribution segments. The Retail segment provides property and casualty insurance products, employee benefits insurance products, personal insurance products, specialties insurance products, risk management strategies, loss control surveys and analysis, consulting, and claims processing services. This segment also offers non-insurance services and products through automobile and recreational vehicle dealer services businesses. It serves commercial, public and quasi-public entities, professionals, and individual customers. The Specialty Distribution segment comprises wholesale brokerage and specialty businesses. This segment offers professional liability and related package insurance products for dentistry, legal, eyecare, financial services, physicians, and real estate title professionals, as well as…",
   "longName": "Brown & Brown, Inc.",
-  "marketCap": 24123949056,
+  "marketCap": 25444081664,
   "numberOfAnalystOpinions": 18,
   "operatingCashflow": 1584000000,
   "operatingMargins": 0.2684,
   "payoutRatio": 0.2089,
-  "priceToBook": 1.8901,
+  "priceToBook": 1.9935,
   "profitMargins": 0.1787,
   "quickRatio": 0.453,
+  "quoteType": "EQUITY",
   "recommendationKey": "buy",
   "returnOnAssets": 0.0389,
   "returnOnEquity": 0.098,
@@ -55,7 +58,7 @@
   "targetMeanPrice": 76.0,
   "totalCash": 1099000064,
   "totalDebt": 8095000064,
-  "trailingPE": 23.0158
+  "trailingPE": 24.2753
  },
- "v": 2
+ "v": 3
 }

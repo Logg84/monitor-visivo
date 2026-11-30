@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-24",
+ "aggiornato": "2026-11-30",
  "dati": {
   "beta": 0.64,
   "bilancio_annuale": {
@@ -22,31 +22,34 @@
     "2025": 2501000000.0
    }
   },
+  "country": "France",
   "currency": "EUR",
   "currentRatio": 1.279,
   "debito_netto": 7907000320,
   "debito_netto_su_ebitda": 2.56,
   "debtToEquity": 87.509,
-  "dividendYield": 2.89,
+  "dividendYield": 2.79,
   "earningsGrowth": -0.307,
   "ebitda": 3083000064,
-  "enterpriseToEbitda": 9.122,
+  "enterpriseToEbitda": 9.098,
   "fiftyTwoWeekHigh": 153.05,
   "fiftyTwoWeekLow": 85.62,
   "financialCurrency": "EUR",
-  "forwardPE": 8.5696,
+  "forwardPE": 8.5374,
   "freeCashflow": 1901874944,
   "grossMargins": 0.2683,
   "industry": "Information Technology Services",
+  "longBusinessSummary": "Capgemini SE, together with its subsidiaries, provides consulting, digital transformation, technology, and engineering services primarily in North America, France, the United Kingdom, Ireland, the rest of Europe, the Asia-Pacific, and Latin America. It offers strategy and transformation services in strategy, technology, engineering, data science, and creative design fields to support companies and organizations in creating new models and new products within the digital economy. The company provides applications and technology services to help clients to develop, modernize, extend, and secure IT and digital environment, as well as designs and develops technological solutions in data strategy and architecture, data engineering, information governance, data science and analytics, artificial intelligence, and data-driven innovation fields. In addition, it offers cloud infrastructure services for its clients to build an optimal, agile, and secure foundation for business transformations;…",
   "longName": "Capgemini SE",
-  "marketCap": 19588100096,
+  "marketCap": 19514613760,
   "numberOfAnalystOpinions": 17,
   "operatingCashflow": 2468999936,
   "operatingMargins": 0.112,
   "payoutRatio": 0.432,
-  "priceToBook": 1.7385,
+  "priceToBook": 1.7319,
   "profitMargins": 0.0587,
   "quickRatio": 1.14,
+  "quoteType": "EQUITY",
   "recommendationKey": "buy",
   "returnOnAssets": 0.0599,
   "returnOnEquity": 0.122,
@@ -55,7 +58,7 @@
   "targetMeanPrice": 150.9076,
   "totalCash": 2279000064,
   "totalDebt": 10186000384,
-  "trailingPE": 15.2414
+  "trailingPE": 14.9749
  },
- "v": 2
+ "v": 3
 }

@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-11-30",
+ "dati": {
+  "beta": 0.788,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2023": 18012200000.0,
+    "2024": 19202600000.0,
+    "2025": 20560900000.0,
+    "2026": 21947400000.0
+   },
+   "utile_netto": {
+    "2023": 3412000000.0,
+    "2024": 3752000000.0,
+    "2025": 4079700000.0,
+    "2026": 4413500000.0
+   },
+   "utile_operativo": {
+    "2023": 4507400000.0,
+    "2024": 4947000000.0,
+    "2025": 5411900000.0,
+    "2026": 5779000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.028,
+  "debito_netto": 2262300160,
+  "debito_netto_su_ebitda": 0.35,
+  "debtToEquity": 109.764,
+  "dividendYield": 2.38,
+  "earningsGrowth": 0.137,
+  "ebitda": 6547400192,
+  "enterpriseToEbitda": 19.605,
+  "fiftyTwoWeekHigh": 319.92,
+  "fiftyTwoWeekLow": 188.16,
+  "financialCurrency": "USD",
+  "forwardPE": 23.3063,
+  "freeCashflow": 6463450112,
+  "grossMargins": 0.4883,
+  "industry": "Software - Application",
+  "longBusinessSummary": "Automatic Data Processing, Inc. provides cloud-based human capital management (HCM) solutions worldwide. It operates in two segments, Employer Services and Professional Employer Organization (PEO). The Employer Services segment offers strategic, cloud-based platforms, and human resources (HR) outsourcing solutions. This segment's offerings include RUN Powered by ADP, a software platform for small business payroll, HR, and compliance; ADP Workforce Now, a HCM solution used across mid-sized and large businesses to manage employees; and ADP Lyric HCM, a solution for HR management, payroll, workforce management, talent, and data analytics. Its PEO Services segment provides HR outsourcing solutions under ADP TotalSource name to businesses through a co-employment model. This segment also provides guidance, user-friendly technology, comprehensive employee benefits, and a risk management, safety, and workers' compensation program. The company was founded in 1949 and is headquartered in…",
+  "longName": "Automatic Data Processing, Inc.",
+  "marketCap": 124412379136,
+  "numberOfAnalystOpinions": 17,
+  "operatingCashflow": 5449900032,
+  "operatingMargins": 0.2674,
+  "payoutRatio": 0.6028,
+  "priceToBook": 24.4842,
+  "profitMargins": 0.2033,
+  "quickRatio": 0.133,
+  "quoteType": "EQUITY",
+  "recommendationKey": "hold",
+  "returnOnAssets": 0.0632,
+  "returnOnEquity": 0.7894,
+  "revenueGrowth": 0.061,
+  "sector": "Technology",
+  "targetMeanPrice": 304.9412,
+  "totalCash": 3327000064,
+  "totalDebt": 5589300224,
+  "trailingPE": 27.6942
+ },
+ "v": 3
+}

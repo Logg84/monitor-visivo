@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-11-30",
+ "dati": {
+  "beta": 1.272,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 8399000000.0,
+    "2023": 9917000000.0,
+    "2024": 11102000000.0,
+    "2025": 12241000000.0
+   },
+   "utile_netto": {
+    "2022": 1893000000.0,
+    "2023": 4792000000.0,
+    "2024": 2648000000.0,
+    "2025": 2511000000.0
+   },
+   "utile_operativo": {
+    "2022": 1891000000.0,
+    "2023": 1518000000.0,
+    "2024": 2553000000.0,
+    "2025": 2544000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.734,
+  "debito_netto": -10075000064,
+  "debito_netto_su_ebitda": -3.2,
+  "debtToEquity": 27.008,
+  "dividendYield": 0.0,
+  "earningsGrowth": 0.427,
+  "ebitda": 3148999936,
+  "enterpriseToEbitda": 30.228,
+  "fiftyTwoWeekHigh": 197.87,
+  "fiftyTwoWeekLow": 115.53,
+  "financialCurrency": "USD",
+  "forwardPE": 28.0087,
+  "freeCashflow": 3249999872,
+  "grossMargins": 0.8312,
+  "industry": "Travel Services",
+  "longBusinessSummary": "Airbnb, Inc., together with its subsidiaries, operates a platform for stays, experiences, and services worldwide. The company's marketplace connects hosts and guests online or through mobile devices to book spaces, experiences, and services. It also offers gift cards. The company was formerly known as AirBed & Breakfast, Inc. and changed its name to Airbnb, Inc. in November 2010. Airbnb, Inc. was founded in 2007 and is headquartered in San Francisco, California.",
+  "longName": "Airbnb, Inc.",
+  "marketCap": 106285752320,
+  "numberOfAnalystOpinions": 39,
+  "operatingCashflow": 5011999744,
+  "operatingMargins": 0.2249,
+  "payoutRatio": 0.0,
+  "priceToBook": 11.2657,
+  "profitMargins": 0.2302,
+  "quickRatio": 1.052,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0826,
+  "returnOnEquity": 0.3579,
+  "revenueGrowth": 0.189,
+  "sector": "Consumer Cyclical",
+  "targetMeanPrice": 207.1072,
+  "totalCash": 12590000128,
+  "totalDebt": 2515000064,
+  "trailingPE": 32.0919
+ },
+ "v": 3
+}

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-27",
+ "aggiornato": "2026-11-30",
  "dati": {
   "beta": 0.678,
   "bilancio_annuale": {
@@ -22,6 +22,7 @@
     "2025": 3597000000.0
    }
   },
+  "country": "United States",
   "currency": "USD",
   "currentRatio": 2.346,
   "debito_netto": 7724000000,
@@ -34,19 +35,21 @@
   "fiftyTwoWeekHigh": 132.49,
   "fiftyTwoWeekLow": 68.77,
   "financialCurrency": "USD",
-  "forwardPE": 12.9378,
+  "forwardPE": 12.7652,
   "freeCashflow": 2053124992,
   "grossMargins": 0.7165,
   "industry": "Drug Manufacturers - Specialty & Generic",
+  "longBusinessSummary": "Zoetis Inc. engages in the discovery, development, manufacture, and commercialization of medicines, vaccines, diagnostic products and services, biodevices, genetic tests, and precision animal health solutions for the animal health industry in the United States and internationally. The company commercializes products primarily across companion animals comprising dogs, cats, and horses; and species, including livestock, such as cattle, swine, poultry, fish, and sheep. It also offers parasiticides, vaccines, dermatology, anti-infectives, pain and sedation, other pharmaceutical, and animal health diagnostics. In addition, the company provides animal health diagnostics, including point-of-care diagnostic products, instruments and reagents, rapid immunoassay tests, reference laboratory kits and services, and blood glucose monitors; and other non-pharmaceutical products, which include nutritionals, as well as products and services in biodevices, genetic tests, and precision animal health. It…",
   "longName": "Zoetis Inc.",
-  "marketCap": 33500766208,
+  "marketCap": 33053818880,
   "numberOfAnalystOpinions": 13,
   "operatingCashflow": 2728000000,
   "operatingMargins": 0.3791,
   "payoutRatio": 0.3524,
-  "priceToBook": 10.1715,
+  "priceToBook": 10.0358,
   "profitMargins": 0.2641,
   "quickRatio": 1.202,
+  "quoteType": "EQUITY",
   "recommendationKey": "buy",
   "returnOnAssets": 0.1487,
   "returnOnEquity": 0.5763,
@@ -55,7 +58,7 @@
   "targetMeanPrice": 89.6923,
   "totalCash": 1532999936,
   "totalDebt": 9256999936,
-  "trailingPE": 14.0221
+  "trailingPE": 13.835
  },
- "v": 2
+ "v": 3
 }

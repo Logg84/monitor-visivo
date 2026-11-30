@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-23",
+ "aggiornato": "2026-11-30",
  "dati": {
   "beta": 1.002,
   "bilancio_annuale": {
@@ -22,6 +22,7 @@
     "2026": 1652590000.0
    }
   },
+  "country": "United States",
   "currency": "USD",
   "currentRatio": 7.912,
   "debito_netto": -4401435240,
@@ -30,32 +31,34 @@
   "dividendYield": 0.0,
   "earningsGrowth": -0.15,
   "ebitda": 1866263040,
-  "enterpriseToEbitda": 13.082,
+  "enterpriseToEbitda": 14.129,
   "fiftyTwoWeekHigh": 41.79,
   "fiftyTwoWeekLow": 25.72,
   "financialCurrency": "USD",
-  "forwardPE": 17.9523,
+  "forwardPE": 18.1227,
   "freeCashflow": 885121728,
   "grossMargins": 0.4529,
   "industry": "Specialty Business Services",
+  "longBusinessSummary": "Copart, Inc. provides online auctions and vehicle remarketing services in the United States, the United Kingdom, Germany, Brazil, Canada, the United Arab Emirates, Spain, Finland, Oman, the Republic of Ireland, and Bahrain. The company provides a range of services to process and sell vehicles over the internet through its virtual bidding third generation internet auction-style sales technology. It offers services, such as online seller access; salvage estimation; estimating; end-of-life vehicle processing; transportation; vehicle inspection stations; on-demand reporting; title processing and express; loan payoff; flexible vehicle processing programs; buy it now and make an offer; sales process; and dealer services. In addition, the company provides IntelliSeller, an automated tool that leverages its vehicle and sales data to assist its sellers in making vital auction decisions; BluCar to sell vehicles of financial institutions, fleet, and rental car companies; CashForCars.com,…",
   "longName": "Copart, Inc.",
-  "marketCap": 29292072960,
-  "numberOfAnalystOpinions": 10,
+  "marketCap": 29597777920,
+  "numberOfAnalystOpinions": 11,
   "operatingCashflow": 1604492032,
   "operatingMargins": 0.3542,
   "payoutRatio": 0.0,
-  "priceToBook": 3.2196,
+  "priceToBook": 3.2532,
   "profitMargins": 0.3181,
   "quickRatio": 6.806,
+  "quoteType": "EQUITY",
   "recommendationKey": "buy",
   "returnOnAssets": 0.1027,
   "returnOnEquity": 0.1616,
   "revenueGrowth": 0.024,
   "sector": "Industrials",
-  "targetMeanPrice": 39.0,
+  "targetMeanPrice": 38.7273,
   "totalCash": 4489802240,
   "totalDebt": 88367000,
-  "trailingPE": 20.4
+  "trailingPE": 20.6129
  },
- "v": 2
+ "v": 3
 }

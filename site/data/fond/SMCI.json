@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-27",
+ "aggiornato": "2026-11-30",
  "dati": {
   "beta": 2.181,
   "bilancio_annuale": {
@@ -22,6 +22,7 @@
     "2026": 2770486000.0
    }
   },
+  "country": "United States",
   "currency": "USD",
   "currentRatio": 3.024,
   "debito_netto": 2265954304,
@@ -34,19 +35,21 @@
   "fiftyTwoWeekHigh": 51.4,
   "fiftyTwoWeekLow": 19.48,
   "financialCurrency": "USD",
-  "forwardPE": 3.4211,
+  "forwardPE": 3.424,
   "freeCashflow": -8191506944,
   "grossMargins": 0.1138,
   "industry": "Computer Hardware",
+  "longBusinessSummary": "Super Micro Computer, Inc., together with its subsidiaries, develops and sells server and storage solutions based on modular and open-standard architecture in the United States, Asia, Europe, and internationally. The company offers liquid and air-cooled AI servers for training and inferencing with integrated graphics processing units (GPUs) or PCIe based architectures; SuperBlade, MicroBlade, FlexTwin, GrandTwin, and BigTwin blade and multi-node systems; SuperStorage systems; Hyper, CloudDC, and WIO and rackmount systems; embedded (5G/IoT/Edge) systems; and MicroCloud server systems. It also provides workstations and networking devices; and modular server subsystems and accessories, including server boards, chassis, power supplies, and other accessories. In addition, the company offers remote system management solutions, such as Server Management suite comprising Supermicro Server Manager, Supermicro Power Management software, Supermicro Update Manager, SuperCloud Composer, SuperCloud…",
   "longName": "Super Micro Computer, Inc.",
-  "marketCap": 15663243264,
+  "marketCap": 15676428288,
   "numberOfAnalystOpinions": 15,
   "operatingCashflow": -6326384128,
   "operatingMargins": 0.0833,
   "payoutRatio": 0.0,
-  "priceToBook": 1.3226,
+  "priceToBook": 1.3237,
   "profitMargins": 0.0677,
   "quickRatio": 1.526,
+  "quoteType": "EQUITY",
   "recommendationKey": "hold",
   "returnOnAssets": 0.1121,
   "returnOnEquity": 0.3237,
@@ -55,7 +58,7 @@
   "targetMeanPrice": 43.6,
   "totalCash": 6912595968,
   "totalDebt": 9178550272,
-  "trailingPE": 5.0127
+  "trailingPE": 4.9234
  },
- "v": 2
+ "v": 3
 }

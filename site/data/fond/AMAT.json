@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-11-30",
+ "dati": {
+  "beta": 1.673,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 25785000000.0,
+    "2023": 26517000000.0,
+    "2024": 27176000000.0,
+    "2025": 28368000000.0
+   },
+   "utile_netto": {
+    "2022": 6525000000.0,
+    "2023": 6856000000.0,
+    "2024": 7177000000.0,
+    "2025": 6998000000.0
+   },
+   "utile_operativo": {
+    "2022": 7784000000.0,
+    "2023": 7654000000.0,
+    "2024": 7867000000.0,
+    "2025": 8470000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 2.344,
+  "debito_netto": -2807000064,
+  "debito_netto_su_ebitda": -0.24,
+  "debtToEquity": 25.021,
+  "dividendYield": 0.66,
+  "earningsGrowth": 0.431,
+  "ebitda": 11918999552,
+  "enterpriseToEbitda": 21.191,
+  "fiftyTwoWeekHigh": 739.67,
+  "fiftyTwoWeekLow": 246.92,
+  "financialCurrency": "USD",
+  "forwardPE": 13.386,
+  "freeCashflow": 2520250112,
+  "grossMargins": 0.4999,
+  "industry": "Semiconductor Equipment & Materials",
+  "longBusinessSummary": "Applied Materials, Inc. provides materials engineering solutions, equipment, services, and software to the semiconductor and related industries in the United States, China, Korea, Taiwan, Japan, Southeast Asia, Europe, and internationally. The company operates through Semiconductor Systems and Applied Global Services (AGS) segments. The Semiconductor Systems segment includes semiconductor capital equipment to enable materials engineering steps, including etch, rapid thermal processing, deposition, chemical mechanical planarization, metrology and inspection, wafer packaging, and ion implantation. The AGS segment offers integrated solutions to optimize equipment and fab performance and productivity comprising spares, upgrades, services, and 200 millimeter and other equipment and factory automation software for semiconductor and other products. It serves manufacturers of semiconductor wafers and chips, and other electronic devices. Applied Materials, Inc. was incorporated in 1967 and is…",
+  "longName": "Applied Materials, Inc.",
+  "marketCap": 263180730368,
+  "numberOfAnalystOpinions": 35,
+  "operatingCashflow": 8867999744,
+  "operatingMargins": 0.3294,
+  "payoutRatio": 0.1648,
+  "priceToBook": 10.0735,
+  "profitMargins": 0.2929,
+  "quickRatio": 1.584,
+  "quoteType": "EQUITY",
+  "recommendationKey": "strong_buy",
+  "returnOnAssets": 0.1736,
+  "returnOnEquity": 0.4337,
+  "revenueGrowth": 0.531,
+  "sector": "Technology",
+  "targetMeanPrice": 557.3715,
+  "totalCash": 9338999808,
+  "totalDebt": 6531999744,
+  "trailingPE": 25.3928
+ },
+ "v": 3
+}

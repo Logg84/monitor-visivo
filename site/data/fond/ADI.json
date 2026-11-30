@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-11-30",
+ "dati": {
+  "beta": 1.256,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 12013953000.0,
+    "2023": 12305539000.0,
+    "2024": 9427157000.0,
+    "2025": 11019707000.0
+   },
+   "utile_netto": {
+    "2022": 2748561000.0,
+    "2023": 3314579000.0,
+    "2024": 1635273000.0,
+    "2025": 2267342000.0
+   },
+   "utile_operativo": {
+    "2022": 3553209000.0,
+    "2023": 3983822000.0,
+    "2024": 2070056000.0,
+    "2025": 3002476000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.845,
+  "debito_netto": 6593091072,
+  "debito_netto_su_ebitda": 0.84,
+  "debtToEquity": 34.796,
+  "dividendYield": 1.27,
+  "earningsGrowth": 1.125,
+  "ebitda": 7871700992,
+  "enterpriseToEbitda": 22.054,
+  "fiftyTwoWeekHigh": 445.91,
+  "fiftyTwoWeekLow": 262.0,
+  "financialCurrency": "USD",
+  "forwardPE": 17.6707,
+  "freeCashflow": 4429537280,
+  "grossMargins": 0.6736,
+  "industry": "Semiconductors",
+  "longBusinessSummary": "Analog Devices, Inc. design, manufacture, tests, and markets portfolio of solutions, including integrated circuits (ICs); software and subsystems; analog and mixed signal; and digital technologies products in the United States, rest of North and South America, Europe, Japan, China, and rest of Asia. The company provides data converter products, which translate real-world analog signals into digital data, as well as translates digital data into analog signals; power management and reference products for power conversion, driver monitoring, sequencing, and energy management applications in the automotive, communications, industrial, and consumer markets; and power ICs that include performance, integration, and software design simulation tools for accurate power supply designs. It offers amplifiers to condition analog signals; and radio frequency and microwave ICs to support cellular infrastructure; and micro-electro-mechanical systems technology solutions, including accelerometers used…",
+  "longName": "Analog Devices, Inc.",
+  "marketCap": 169356673024,
+  "numberOfAnalystOpinions": 32,
+  "operatingCashflow": 6185545216,
+  "operatingMargins": 0.3871,
+  "payoutRatio": 0.4202,
+  "priceToBook": 4.9945,
+  "profitMargins": 0.3292,
+  "quickRatio": 1.38,
+  "quoteType": "EQUITY",
+  "recommendationKey": "strong_buy",
+  "returnOnAssets": 0.0738,
+  "returnOnEquity": 0.1476,
+  "revenueGrowth": 0.422,
+  "sector": "Technology",
+  "targetMeanPrice": 441.3438,
+  "totalCash": 5205701120,
+  "totalDebt": 11798792192,
+  "trailingPE": 33.0697
+ },
+ "v": 3
+}

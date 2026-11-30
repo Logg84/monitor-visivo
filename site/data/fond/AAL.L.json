@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-26",
+ "aggiornato": "2026-11-30",
  "dati": {
   "beta": 0.978,
   "bilancio_annuale": {
@@ -22,38 +22,41 @@
     "2025": 3990000000.0
    }
   },
+  "country": "United Kingdom",
   "currency": "GBp",
   "currentRatio": 2.768,
   "debito_netto": 8396000256,
   "debito_netto_su_ebitda": 1.23,
   "debtToEquity": 73.759,
-  "dividendYield": 0.93,
+  "dividendYield": 0.86,
   "ebitda": 6808999936,
-  "enterpriseToEbitda": 7.204,
+  "enterpriseToEbitda": 7.471,
   "fiftyTwoWeekHigh": 4643.8,
   "fiftyTwoWeekLow": 2757.0,
   "financialCurrency": "USD",
-  "forwardPE": 18.3926,
+  "forwardPE": 19.3666,
   "freeCashflow": 2612250112,
   "grossMargins": 0.6695,
   "industry": "Other Industrial Metals & Mining",
+  "longBusinessSummary": "Anglo American plc, a mining company, produces copper, iron ore, and crop nutrients in the United Kingdom and internationally. The company operates through the Premium Iron Ore and the Copper segments. It also explores for nickel, diamonds, steelmaking coal, and manganese ore. The company was founded in 1917 and is headquartered in London, the United Kingdom.",
   "longName": "Anglo American plc",
-  "marketCap": 34394763264,
+  "marketCap": 36216291328,
   "numberOfAnalystOpinions": 17,
   "operatingCashflow": 5798000128,
   "operatingMargins": 0.2417,
   "payoutRatio": 5.5199,
-  "priceToBook": 2.686,
+  "priceToBook": 2.8283,
   "profitMargins": -0.1394,
   "quickRatio": 1.762,
+  "quoteType": "EQUITY",
   "recommendationKey": "buy",
   "returnOnAssets": 0.0513,
   "returnOnEquity": -0.0307,
   "revenueGrowth": 0.109,
   "sector": "Basic Materials",
-  "targetMeanPrice": 4287.018,
+  "targetMeanPrice": 4301.617,
   "totalCash": 8865000448,
   "totalDebt": 17261000704
  },
- "v": 2
+ "v": 3
 }

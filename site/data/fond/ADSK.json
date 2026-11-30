@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-11-30",
+ "dati": {
+  "beta": 1.245,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2023": 5005000000.0,
+    "2024": 5497000000.0,
+    "2025": 6131000000.0,
+    "2026": 7206000000.0
+   },
+   "utile_netto": {
+    "2023": 823000000.0,
+    "2024": 906000000.0,
+    "2025": 1112000000.0,
+    "2026": 1124000000.0
+   },
+   "utile_operativo": {
+    "2023": 989000000.0,
+    "2024": 1128000000.0,
+    "2025": 1369000000.0,
+    "2026": 1794000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 0.526,
+  "debito_netto": 2990000128,
+  "debito_netto_su_ebitda": 1.26,
+  "debtToEquity": 123.147,
+  "dividendYield": 0.0,
+  "earningsGrowth": 0.675,
+  "ebitda": 2379000064,
+  "enterpriseToEbitda": 23.279,
+  "fiftyTwoWeekHigh": 312.62,
+  "fiftyTwoWeekLow": 185.5,
+  "financialCurrency": "USD",
+  "forwardPE": 17.0111,
+  "freeCashflow": 3178249984,
+  "grossMargins": 0.925,
+  "industry": "Software - Application",
+  "longBusinessSummary": "Autodesk, Inc. engages in the provision of 3D design, engineering, and entertainment technology solutions worldwide. The company offers AutoCAD Civil 3D, a surveying, design, analysis, and documentation solution; Autodesk Build, a toolset for managing, sharing, and accessing project documents for streamlined workflows between the office, trailer, and jobsite; Revit, a software built for building information modeling to help professionals design, build, and maintain energy-efficient buildings; Autodesk BIM Collaborate Pro, cloud-based design collaboration and design management software; BuildingConnected, a SaaS preconstruction solution; and Tandem, a cloud-based platform that transforms the built asset lifecycle. It also provides AutoCAD software, a customizable and extensible CAD application for professional design, drafting, detailing, and visualization; AutoCAD LT, a drafting and detailing software; Fusion, a 3D CAD, computer-aided manufacturing, and computer-aided engineering…",
+  "longName": "Autodesk, Inc.",
+  "marketCap": 50244481024,
+  "numberOfAnalystOpinions": 34,
+  "operatingCashflow": 2975000064,
+  "operatingMargins": 0.2797,
+  "payoutRatio": 0.0,
+  "priceToBook": 14.9231,
+  "profitMargins": 0.23,
+  "quickRatio": 0.392,
+  "quoteType": "EQUITY",
+  "recommendationKey": "strong_buy",
+  "returnOnAssets": 0.11,
+  "returnOnEquity": 0.5548,
+  "revenueGrowth": 0.166,
+  "sector": "Technology",
+  "targetMeanPrice": 307.6885,
+  "totalCash": 1712999936,
+  "totalDebt": 4703000064,
+  "trailingPE": 30.0075
+ },
+ "v": 3
+}

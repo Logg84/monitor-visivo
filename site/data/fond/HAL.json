@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-27",
+ "aggiornato": "2026-11-30",
  "dati": {
   "beta": 0.749,
   "bilancio_annuale": {
@@ -22,31 +22,34 @@
     "2025": 3091000000.0
    }
   },
+  "country": "United States",
   "currency": "USD",
   "currentRatio": 2.019,
   "debito_netto": 6355000064,
   "debito_netto_su_ebitda": 1.54,
   "debtToEquity": 73.452,
-  "dividendYield": 2.15,
+  "dividendYield": 2.1,
   "earningsGrowth": 24.0,
   "ebitda": 4139000064,
   "enterpriseToEbitda": 8.019,
   "fiftyTwoWeekHigh": 43.59,
-  "fiftyTwoWeekLow": 25.63,
+  "fiftyTwoWeekLow": 26.04,
   "financialCurrency": "USD",
-  "forwardPE": 11.0343,
+  "forwardPE": 11.0513,
   "freeCashflow": 1632999936,
   "grossMargins": 0.1482,
   "industry": "Oil & Gas Equipment & Services",
+  "longBusinessSummary": "Halliburton Company provides products and services to the energy industry worldwide. It operates in two segments, Completion and Production, and Drilling and Evaluation. The Completion and Production segment offers production enhancement services that include stimulation and sand control services; cementing services, such as well bonding and casing, and casing equipment; and completion tools that offer downhole solutions and services, including well completion products and services, intelligent well completions, liner hanger systems, sand control systems, multilateral systems, and service tools. This segment also provides electrical submersible pumps, as well as artificial lift services; production solutions comprising coiled tubing, hydraulic workover units, downhole tools, and pumping and nitrogen services; pipeline and process services, such as pre-commissioning, commissioning, maintenance, and decommissioning; and specialty chemicals and services. The Drilling and Evaluation…",
   "longName": "Halliburton Company",
-  "marketCap": 26790621184,
+  "marketCap": 26831976448,
   "numberOfAnalystOpinions": 25,
   "operatingCashflow": 2630000128,
   "operatingMargins": 0.1318,
   "payoutRatio": 0.2857,
-  "priceToBook": 2.4093,
+  "priceToBook": 2.413,
   "profitMargins": 0.089,
   "quickRatio": 1.224,
+  "quoteType": "EQUITY",
   "recommendationKey": "buy",
   "returnOnAssets": 0.0723,
   "returnOnEquity": 0.1878,
@@ -55,7 +58,7 @@
   "targetMeanPrice": 43.56,
   "totalCash": 1843000064,
   "totalDebt": 8198000128,
-  "trailingPE": 13.6092
+  "trailingPE": 13.2951
  },
- "v": 2
+ "v": 3
 }

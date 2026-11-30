@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-25",
+ "aggiornato": "2026-11-30",
  "dati": {
   "beta": 0.477,
   "bilancio_annuale": {
@@ -22,31 +22,34 @@
     "2025": 3856000000.0
    }
   },
+  "country": "United States",
   "currency": "USD",
   "currentRatio": 0.704,
   "debito_netto": 10849000448,
   "debito_netto_su_ebitda": 1.06,
   "debtToEquity": 26.661,
-  "dividendYield": 3.1,
+  "dividendYield": 2.99,
   "earningsGrowth": -0.193,
   "ebitda": 10204000256,
-  "enterpriseToEbitda": 5.679,
+  "enterpriseToEbitda": 5.848,
   "fiftyTwoWeekHigh": 52.71,
   "fiftyTwoWeekLow": 34.23,
   "financialCurrency": "USD",
-  "forwardPE": 8.2295,
+  "forwardPE": 8.5458,
   "freeCashflow": 1330875008,
   "grossMargins": 0.5348,
   "industry": "Oil & Gas E&P",
+  "longBusinessSummary": "Devon Energy Corporation, an independent energy company, engages in the exploration, development, and production of oil, natural gas, and natural gas liquids in the United States. The company operates in Delaware Basin located in southeast New Mexico and west Texas, Eagle Ford located in North America, Anadarko Basin located in western Oklahoma, Williston Basin located in North Dakota, and Powder River Basin located in Wyoming. Devon Energy Corporation was founded in 1971 and is headquartered in Houston, Texas.",
   "longName": "Devon Energy Corporation",
-  "marketCap": 48380874752,
+  "marketCap": 50067648512,
   "numberOfAnalystOpinions": 27,
   "operatingCashflow": 9671000064,
   "operatingMargins": 0.2401,
   "payoutRatio": 0.2629,
-  "priceToBook": 1.1528,
+  "priceToBook": 1.193,
   "profitMargins": 0.1628,
   "quickRatio": 0.568,
+  "quoteType": "EQUITY",
   "recommendationKey": "strong_buy",
   "returnOnAssets": 0.065,
   "returnOnEquity": 0.1255,
@@ -55,7 +58,7 @@
   "targetMeanPrice": 59.8148,
   "totalCash": 352000000,
   "totalDebt": 11201000448,
-  "trailingPE": 9.9648
+  "trailingPE": 10.3122
  },
- "v": 2
+ "v": 3
 }
