@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-01",
+ "dati": {
+  "beta": 1.279,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 12623000000.0,
+    "2023": 12554700000.0,
+    "2024": 15222700000.0,
+    "2025": 23094700000.0
+   },
+   "utile_netto": {
+    "2022": 1902300000.0,
+    "2023": 1928000000.0,
+    "2024": 2424000000.0,
+    "2025": 4270300000.0
+   },
+   "utile_operativo": {
+    "2022": 2607300000.0,
+    "2023": 2594200000.0,
+    "2024": 3284300000.0,
+    "2025": 5972000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.941,
+  "debito_netto": 12569400832,
+  "debito_netto_su_ebitda": 1.15,
+  "debtToEquity": 103.47,
+  "dividendYield": 0.76,
+  "earningsGrowth": 0.612,
+  "ebitda": 10917799936,
+  "enterpriseToEbitda": 19.095,
+  "fiftyTwoWeekHigh": 89.93,
+  "fiftyTwoWeekLow": 59.005,
+  "financialCurrency": "USD",
+  "forwardPE": 22.8698,
+  "freeCashflow": 4296674816,
+  "grossMargins": 0.3921,
+  "industry": "Electronic Components",
+  "longBusinessSummary": "Amphenol Corporation, together with its subsidiaries, designs, manufactures, and markets electrical, electronic, and fiber optic connectors in the United States, China, and internationally. It operates through three segments: Communications Solutions, Harsh Environment Solutions, and Interconnect and Sensor Systems. The company offers connectors and connector systems, including high speed, radio frequency, power, fiber optic and other interconnect products; busbars and power distribution systems; power interconnect products; and other products. It also provides value-add products, such as backplane interconnect systems, cable assemblies and harnesses, and cable management products; and other products comprising flexible and rigid printed circuit boards, hinges, other mechanical, and production related products. In addition, the company offers consumer device, network infrastructure, and other antennas; coaxial, power, and specialty cables; and sensors and sensor-based products. It…",
+  "longName": "Amphenol Corporation",
+  "marketCap": 206948777984,
+  "numberOfAnalystOpinions": 19,
+  "operatingCashflow": 6479399936,
+  "operatingMargins": 0.2873,
+  "payoutRatio": 0.2174,
+  "priceToBook": 12.0816,
+  "profitMargins": 0.1795,
+  "quickRatio": 1.303,
+  "quoteType": "EQUITY",
+  "recommendationKey": "strong_buy",
+  "returnOnAssets": 0.16,
+  "returnOnEquity": 0.4008,
+  "revenueGrowth": 0.651,
+  "sector": "Technology",
+  "targetMeanPrice": 105.7895,
+  "totalCash": 5301400064,
+  "totalDebt": 17870800896,
+  "trailingPE": 36.4391
+ },
+ "v": 3
+}

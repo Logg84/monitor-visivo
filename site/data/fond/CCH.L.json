@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-01",
+ "dati": {
+  "beta": 0.477,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 9198400000.0,
+    "2023": 10184000000.0,
+    "2024": 10754400000.0,
+    "2025": 11604500000.0
+   },
+   "utile_netto": {
+    "2022": 415400000.0,
+    "2023": 636500000.0,
+    "2024": 820600000.0,
+    "2025": 940400000.0
+   },
+   "utile_operativo": {
+    "2022": 881200000.0,
+    "2023": 959200000.0,
+    "2024": 1177000000.0,
+    "2025": 1342500000.0
+   }
+  },
+  "country": "Switzerland",
+  "currency": "GBp",
+  "currentRatio": 1.371,
+  "debito_netto": 1430500352,
+  "debito_netto_su_ebitda": 0.8,
+  "debtToEquity": 147.142,
+  "dividendYield": 2.43,
+  "earningsGrowth": 0.111,
+  "ebitda": 1797500032,
+  "enterpriseToEbitda": 9.611,
+  "fiftyTwoWeekHigh": 5195.0,
+  "fiftyTwoWeekLow": 3604.0,
+  "financialCurrency": "EUR",
+  "forwardPE": 15.9774,
+  "freeCashflow": 1593175040,
+  "grossMargins": 0.374,
+  "industry": "Beverages - Non-Alcoholic",
+  "longBusinessSummary": "Coca-Cola HBC AG engages in the production, sale, and distribution of non-alcoholic ready-to-drink beverages under franchise in Switzerland, West Coast of Ireland, Central and Eastern Europe, Nigeria, and internationally. It offers sparkling soft drinks, adult sparkling, hydration drinks, juices, ready-to-drink tea and coffee, sports and energy drinks, plant-based drinks, hard seltzers, premium spirit, dairy, and snacks; and distributes third-party products. The company markets and sells its products under several brands, including Coca-Cola, Fanta, Sprite, Adez, Averna, Amita, Aquarius, Aperol, Avra, Deep RiverRock, Fruice, Kinley, Schweppes, and various other brands. It serves various consumer channels, such as supermarkets, convenience stores, vending machines, hotels, cafés, and restaurants, as well as e-commerce channels. Coca-Cola HBC AG was incorporated in 1969 and is headquartered in Steinhausen, Switzerland.",
+  "longName": "Coca-Cola HBC AG",
+  "marketCap": 16676393984,
+  "numberOfAnalystOpinions": 15,
+  "operatingCashflow": 1579200000,
+  "operatingMargins": 0.1194,
+  "payoutRatio": 0.4396,
+  "priceToBook": 4.5843,
+  "profitMargins": 0.0814,
+  "quickRatio": 1.165,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0681,
+  "returnOnEquity": 0.2596,
+  "revenueGrowth": 0.108,
+  "sector": "Consumer Defensive",
+  "targetMeanPrice": 4941.049,
+  "totalCash": 4738299904,
+  "totalDebt": 6168800256,
+  "trailingPE": 18.2532
+ },
+ "v": 3
+}

@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-01",
+ "dati": {
+  "beta": 0.332,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 12039500000.0,
+    "2023": 11797100000.0,
+    "2024": 11776400000.0,
+    "2025": 11845400000.0
+   },
+   "utile_netto": {
+    "2022": 474400000.0,
+    "2023": 526200000.0,
+    "2024": 500400000.0,
+    "2025": 459200000.0
+   },
+   "utile_operativo": {
+    "2022": 757600000.0,
+    "2023": 806900000.0,
+    "2024": 820800000.0,
+    "2025": 758300000.0
+   }
+  },
+  "country": "United Kingdom",
+  "currency": "GBp",
+  "currentRatio": 1.377,
+  "debito_netto": 2178400000,
+  "debito_netto_su_ebitda": 2.2,
+  "debtToEquity": 97.83,
+  "dividendYield": 2.54,
+  "earningsGrowth": 0.182,
+  "ebitda": 990099968,
+  "enterpriseToEbitda": 11.822,
+  "fiftyTwoWeekHigh": 2968.0,
+  "fiftyTwoWeekLow": 1981.0,
+  "financialCurrency": "GBP",
+  "forwardPE": 14.9875,
+  "freeCashflow": 701812480,
+  "grossMargins": 0.2874,
+  "industry": "Specialty Business Services",
+  "longBusinessSummary": "Bunzl plc operates as a distribution and services company in the North America, Continental Europe, the United Kingdom, Ireland, and internationally. It provides personal protection and safety equipment, including gloves, boots, hard hats, ear and eye protection, other workwear, as well as cleaning and hygiene supplies and asset protection products; and healthcare consumables, such as gloves, masks, swabs, gowns, bandages, healthcare devices, and other healthcare related equipment. The company also offers cleaning and hygiene materials comprising chemicals and hygiene paper; goods-not-for-resale, including food packaging, films, labels, and other store supplies; non-food consumables, such as food packaging, disposable tableware, guest amenities, catering equipment, and agricultural supplies; and other products. It serves its products to industrial, construction, e-commerce, hospitals, care homes and other facilities serving the healthcare, public sector customers, grocery stores,…",
+  "longName": "Bunzl plc",
+  "marketCap": 9206757376,
+  "numberOfAnalystOpinions": 18,
+  "operatingCashflow": 996700032,
+  "operatingMargins": 0.0661,
+  "payoutRatio": 0.4907,
+  "priceToBook": 3.3602,
+  "profitMargins": 0.0406,
+  "quickRatio": 0.801,
+  "quoteType": "EQUITY",
+  "recommendationKey": "hold",
+  "returnOnAssets": 0.0584,
+  "returnOnEquity": 0.1816,
+  "revenueGrowth": 0.03,
+  "sector": "Industrials",
+  "targetMeanPrice": 2815.222,
+  "totalCash": 598099968,
+  "totalDebt": 2776499968,
+  "trailingPE": 19.6159
+ },
+ "v": 3
+}

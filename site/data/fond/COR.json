@@ -1,0 +1,63 @@
+{
+ "aggiornato": "2026-12-01",
+ "dati": {
+  "beta": 0.571,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 238587006000.0,
+    "2023": 262173411000.0,
+    "2024": 293958599000.0,
+    "2025": 321332819000.0
+   },
+   "utile_netto": {
+    "2022": 1698820000.0,
+    "2023": 1745293000.0,
+    "2024": 1509120000.0,
+    "2025": 1554169000.0
+   },
+   "utile_operativo": {
+    "2022": 2753510000.0,
+    "2023": 2685605000.0,
+    "2024": 3156949000.0,
+    "2025": 3933622000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 0.937,
+  "debito_netto": 8580647936,
+  "debito_netto_su_ebitda": 1.5,
+  "debtToEquity": 365.664,
+  "dividendYield": 0.76,
+  "ebitda": 5734837760,
+  "enterpriseToEbitda": 13.111,
+  "fiftyTwoWeekHigh": 376.92,
+  "fiftyTwoWeekLow": 244.82,
+  "financialCurrency": "USD",
+  "forwardPE": 15.8401,
+  "freeCashflow": 1613417472,
+  "grossMargins": 0.0409,
+  "industry": "Medical Distribution",
+  "longBusinessSummary": "Cencora, Inc. sources and distributes pharmaceutical products in the United States and internationally. The company's U.S. Healthcare Solutions segment distributes brand-name and generic pharmaceuticals, over-the-counter healthcare products, home healthcare supplies and equipment, and related services to acute care hospitals and health systems, independent and chain retail pharmacies, mail order pharmacies, medical clinics, long-term care and alternate site pharmacies, and other customers; distributes plasma and other blood products, injectable pharmaceuticals, vaccines, and other specialty pharmaceutical products; provides pharmacy management, staffing, and other consulting services; supply management software to retail and institutional healthcare providers; packaging solutions to institutional and retail healthcare providers; clinical trial support, product post-approval, and commercialization support services; data analytics, outcomes research, and other services for biotechnology…",
+  "longName": "Cencora, Inc.",
+  "marketCap": 65553465344,
+  "numberOfAnalystOpinions": 12,
+  "operatingCashflow": 4790167040,
+  "operatingMargins": 0.0138,
+  "payoutRatio": 0.1337,
+  "priceToBook": 18.8436,
+  "profitMargins": 0.0103,
+  "quickRatio": 0.5,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0357,
+  "returnOnEquity": 1.2901,
+  "revenueGrowth": 0.055,
+  "sector": "Healthcare",
+  "targetMeanPrice": 388.25,
+  "totalCash": 4880334848,
+  "totalDebt": 13460982784,
+  "trailingPE": 19.1827
+ },
+ "v": 3
+}

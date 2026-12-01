@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-01",
+ "dati": {
+  "beta": 1.005,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 1285718000.0,
+    "2023": 1206905000.0,
+    "2024": 1332650000.0,
+    "2025": 1407370000.0
+   },
+   "utile_netto": {
+    "2022": 406461000.0,
+    "2023": 434567000.0,
+    "2024": 576165000.0,
+    "2025": 525666000.0
+   },
+   "utile_operativo": {
+    "2022": 570001000.0,
+    "2023": 588703000.0,
+    "2024": 638760000.0,
+    "2025": 625394000.0
+   }
+  },
+  "country": "Italy",
+  "currency": "EUR",
+  "currentRatio": 6.491,
+  "debito_netto": -212502016,
+  "debito_netto_su_ebitda": -0.31,
+  "debtToEquity": 12.492,
+  "dividendYield": 5.44,
+  "earningsGrowth": -0.097,
+  "ebitda": 690785024,
+  "enterpriseToEbitda": 7.324,
+  "fiftyTwoWeekHigh": 40.39,
+  "fiftyTwoWeekLow": 30.74,
+  "financialCurrency": "EUR",
+  "forwardPE": 10.2099,
+  "freeCashflow": 95920624,
+  "grossMargins": 0.5995,
+  "industry": "Asset Management",
+  "longBusinessSummary": "Azimut Holding S.p.A. provides asset management and advisory solutions in Italy, Europe, the Middle East, the Americas, and the Asia-Pacific. It offers public and private markets, discretionary portfolio management, and token and digital asset solutions; advisory services; corporate investment banking and fintech solutions; mutual funds harmonized with the UCITS directive; alternative investment funds and open pension funds; and individual management of investment portfolios on behalf of third parties. The company also provides private insurance, unit linked insurance plans, and optional coverage; and pensions for individuals and companies. Azimut Holding S.p.A. was incorporated in 1990 and is headquartered in Milan, Italy.",
+  "longName": "Azimut Holding S.p.A.",
+  "marketCap": 5097928192,
+  "numberOfAnalystOpinions": 7,
+  "operatingCashflow": 834867968,
+  "operatingMargins": 0.4303,
+  "payoutRatio": 0.5525,
+  "priceToBook": 2.6296,
+  "profitMargins": 0.325,
+  "quickRatio": 3.8,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.039,
+  "returnOnEquity": 0.2739,
+  "revenueGrowth": 0.011,
+  "sector": "Financial Services",
+  "targetMeanPrice": 42.6143,
+  "totalCash": 464423008,
+  "totalDebt": 251920992,
+  "trailingPE": 10.3564
+ },
+ "v": 3
+}

@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-01",
+ "dati": {
+  "beta": 0.545,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 3792000000.0,
+    "2023": 4234000000.0,
+    "2024": 4684000000.0,
+    "2025": 5140000000.0
+   },
+   "utile_netto": {
+    "2022": 820000000.0,
+    "2023": 944000000.0,
+    "2024": 1051000000.0,
+    "2025": 1111000000.0
+   },
+   "utile_operativo": {
+    "2022": 1273000000.0,
+    "2023": 1504000000.0,
+    "2024": 1718000000.0,
+    "2025": 1879000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 0.392,
+  "debito_netto": 16276999808,
+  "debito_netto_su_ebitda": 5.49,
+  "debtToEquity": 137.683,
+  "dividendYield": 2.35,
+  "earningsGrowth": 0.0,
+  "ebitda": 2966000128,
+  "enterpriseToEbitda": 15.727,
+  "fiftyTwoWeekHigh": 154.06,
+  "fiftyTwoWeekLow": 120.57,
+  "financialCurrency": "USD",
+  "forwardPE": 22.8784,
+  "freeCashflow": -1630749952,
+  "grossMargins": 0.6186,
+  "industry": "Utilities - Regulated Water",
+  "longBusinessSummary": "American Water Works Company, Inc., through its subsidiaries, provides water and wastewater services in the United States. It offers water and wastewater services on military installations; and undertakes contracts with municipal customers, primarily to operate and manage water and wastewater facilities, as well as offers other related services. The company also operates approximately 80 surface water treatment plants; 520 groundwater treatment plants; 170 wastewater treatment plants; 55,000 miles of transmission, distribution, and collection mains and pipes; 1,200 groundwater wells; 1,800 water and wastewater pumping stations; 1,100 treated water storage facilities; and 75 dams. In addition, it offers water and wastewater services to 14 states serving approximately 3.6 million active customers. The company serves residential customers; commercial customers, including food and beverage providers, commercial property developers and proprietors, and energy suppliers; fire service and…",
+  "longName": "American Water Works Company, Inc.",
+  "marketCap": 30052857856,
+  "numberOfAnalystOpinions": 10,
+  "operatingCashflow": 2297999872,
+  "operatingMargins": 0.3767,
+  "payoutRatio": 0.596,
+  "priceToBook": 2.5189,
+  "profitMargins": 0.2126,
+  "quickRatio": 0.289,
+  "quoteType": "EQUITY",
+  "recommendationKey": "hold",
+  "returnOnAssets": 0.035,
+  "returnOnEquity": 0.0995,
+  "revenueGrowth": 0.041,
+  "sector": "Utilities",
+  "targetMeanPrice": 141.4,
+  "totalCash": 150000000,
+  "totalDebt": 16426999808,
+  "trailingPE": 26.1142
+ },
+ "v": 3
+}

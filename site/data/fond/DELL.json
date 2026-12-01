@@ -1,0 +1,62 @@
+{
+ "aggiornato": "2026-12-01",
+ "dati": {
+  "beta": 1.436,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2023": 102301000000.0,
+    "2024": 88425000000.0,
+    "2025": 95567000000.0,
+    "2026": 113538000000.0
+   },
+   "utile_netto": {
+    "2023": 2442000000.0,
+    "2024": 3388000000.0,
+    "2025": 4592000000.0,
+    "2026": 5936000000.0
+   },
+   "utile_operativo": {
+    "2023": 5771000000.0,
+    "2024": 5933000000.0,
+    "2025": 6656000000.0,
+    "2026": 8446000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.049,
+  "debito_netto": 24143998976,
+  "debito_netto_su_ebitda": 1.06,
+  "dividendYield": 0.77,
+  "earningsGrowth": 2.868,
+  "ebitda": 22805000192,
+  "enterpriseToEbitda": 10.203,
+  "fiftyTwoWeekHigh": 595.51,
+  "fiftyTwoWeekLow": 110.22,
+  "financialCurrency": "USD",
+  "forwardPE": 11.5192,
+  "freeCashflow": -462500000,
+  "grossMargins": 0.2012,
+  "industry": "Computer Hardware",
+  "longBusinessSummary": "Dell Technologies Inc. designs, develops, manufactures, markets, sells, and supports various comprehensive and integrated solutions, products, and services in the Americas, Europe, the Middle East, Asia, and internationally. The company operates through Infrastructure Solutions Group (ISG) and Client Solutions Group (CSG) segments. The ISG segment provides modern and traditional storage solutions, including all-flash, purpose-built, hyper-converged infrastructure, software-defined storage, and general-purpose and AI-optimized servers. This segment also offers networking products and services comprising wide area network infrastructure, data center and edge networking switches, and cables and optics that help its business customers to transform and modernize their infrastructure and complementing its server and storage solutions; and software, peripherals, and services, including consulting and support, and deployment. The CSG segment provides notebooks, desktops, and workstations and…",
+  "longName": "Dell Technologies Inc.",
+  "marketCap": 224448266240,
+  "numberOfAnalystOpinions": 25,
+  "operatingCashflow": 15438999552,
+  "operatingMargins": 0.1125,
+  "payoutRatio": 0.1343,
+  "priceToBook": -158.3005,
+  "profitMargins": 0.0866,
+  "quickRatio": 0.594,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.1082,
+  "revenueGrowth": 1.034,
+  "sector": "Technology",
+  "targetMeanPrice": 476.16,
+  "totalCash": 13553000448,
+  "totalDebt": 37696999424,
+  "trailingPE": 20.5238
+ },
+ "v": 3
+}

@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-01",
+ "dati": {
+  "beta": 0.678,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 67232000000.0,
+    "2023": 59540000000.0,
+    "2024": 53108000000.0,
+    "2025": 70329000000.0
+   },
+   "utile_netto": {
+    "2022": 1610000000.0,
+    "2023": 2243000000.0,
+    "2024": 1137000000.0,
+    "2025": 816000000.0
+   },
+   "utile_operativo": {
+    "2022": 2313000000.0,
+    "2023": 3130000000.0,
+    "2024": 1617000000.0,
+    "2025": 1296000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.503,
+  "debito_netto": 17837000064,
+  "debito_netto_su_ebitda": 5.14,
+  "debtToEquity": 104.737,
+  "dividendYield": 3.22,
+  "earningsGrowth": 0.947,
+  "ebitda": 3471000064,
+  "enterpriseToEbitda": 10.546,
+  "fiftyTwoWeekHigh": 134.87,
+  "fiftyTwoWeekLow": 83.6,
+  "financialCurrency": "USD",
+  "forwardPE": 8.3617,
+  "freeCashflow": -3016875008,
+  "grossMargins": 0.0521,
+  "industry": "Farm Products",
+  "longBusinessSummary": "Bunge Global SA operates as an agribusiness and food company worldwide. It operates through four segments: Soybean Processing and Refining, Softseed Processing and Refining, Other Oilseeds Processing and Refining, and Grain Merchandising and Milling. The Soybean Processing and Refining segment is involved in the purchase, storage, transportation, processing, distribution, refining, marketing, and sale of soybeans and soybean related products, as well as biodiesel and fertilizer production and distribution for the food, animal feed and biofuel industries. The Softseed Processing and Refining segment is involved in the purchase, storage, transportation, processing, distribution, refining, marketing, and sale of softseeds and softseed related products, as well as biodiesel production and distribution. The Other Oilseeds Processing and Refining Segment is involved in products of a specialty nature, including the purchase, storage, transportation, processing, distribution, refining,…",
+  "longName": "Bunge Global SA",
+  "marketCap": 17709758464,
+  "numberOfAnalystOpinions": 9,
+  "operatingCashflow": -955000000,
+  "operatingMargins": 0.0268,
+  "payoutRatio": 0.488,
+  "priceToBook": 1.0868,
+  "profitMargins": 0.0124,
+  "quickRatio": 0.302,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0326,
+  "returnOnEquity": 0.0692,
+  "revenueGrowth": 0.074,
+  "sector": "Consumer Defensive",
+  "targetMeanPrice": 139.2222,
+  "totalCash": 890000000,
+  "totalDebt": 18727000064,
+  "trailingPE": 15.2852
+ },
+ "v": 3
+}

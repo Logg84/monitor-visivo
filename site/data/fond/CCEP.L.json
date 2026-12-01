@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-01",
+ "dati": {
+  "beta": 0.456,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 17320000000.0,
+    "2023": 18302000000.0,
+    "2024": 20438000000.0,
+    "2025": 20901000000.0
+   },
+   "utile_netto": {
+    "2022": 1508000000.0,
+    "2023": 1669000000.0,
+    "2024": 1418000000.0,
+    "2025": 1942000000.0
+   },
+   "utile_operativo": {
+    "2022": 2233000000.0,
+    "2023": 2329000000.0,
+    "2024": 2535000000.0,
+    "2025": 2792000000.0
+   }
+  },
+  "country": "United Kingdom",
+  "currency": "GBp",
+  "currentRatio": 0.889,
+  "debito_netto": 10194999680,
+  "debito_netto_su_ebitda": 2.89,
+  "debtToEquity": 139.064,
+  "dividendYield": 2.13,
+  "earningsGrowth": 0.09,
+  "ebitda": 3531000064,
+  "enterpriseToEbitda": 14.189,
+  "fiftyTwoWeekHigh": 9120.0,
+  "fiftyTwoWeekLow": 6280.0,
+  "financialCurrency": "EUR",
+  "forwardPE": 21.3115,
+  "freeCashflow": 1583000064,
+  "grossMargins": 0.3557,
+  "industry": "Beverages - Non-Alcoholic",
+  "longBusinessSummary": "Coca-Cola Europacific Partners PLC, together with its subsidiaries, produces, distributes, and sells a range of non-alcoholic ready-to-drink beverages. It offers flavours, mixers, energy drinks, soft drinks, water, enhanced water, isotonic drinks, tea and coffee, juices, and other drinks. The company provides its products under the Coca-Cola Original Taste, Coca-Cola Zero Sugar, Diet Coke, Sprite, Sprite Zero Sugar, Fanta, Fanta Zero Sugar, Monster Energy, A&W, Absolut Vodka & SPRITE, Ades, Appletiser, aquaBona, Aquarius, BACARDÍ Mixed with Coca Cola RTD, Barista Bros, Bonaqua, BURN, Deep Spring, Dr Pepper, Dr Pepper Zero Sugar, Feral Brewing Co, Fuze Tea, Giancarlo Coffee, GLACEAU smartwater, Grinders, HALO, Jack Daniel's & Coca-Cola ready-to-drink, Kristal, L&P, MER, Minute Maid, Mother, Mount Franklin, Nordic Mist, Nutriboost, Oasis, Pulpy, pump, pumped, Reign, Rekorderlig Cider, Relentless, Royal, Royal Bliss, Schweppes, Schweppes Mix, SOCO, URGE, Vilas del Turbón, Voyage, Wilkins…",
+  "longName": "Coca-Cola Europacific Partners PLC",
+  "marketCap": 39000944640,
+  "numberOfAnalystOpinions": 4,
+  "operatingCashflow": 3001999872,
+  "operatingMargins": 0.1357,
+  "payoutRatio": 0.4662,
+  "priceToBook": 5.6776,
+  "profitMargins": 0.0935,
+  "quickRatio": 0.592,
+  "quoteType": "EQUITY",
+  "recommendationKey": "hold",
+  "returnOnAssets": 0.0564,
+  "returnOnEquity": 0.2354,
+  "revenueGrowth": 0.044,
+  "sector": "Consumer Defensive",
+  "targetMeanPrice": 8347.322,
+  "totalCash": 1994000000,
+  "totalDebt": 12188999680,
+  "trailingPE": 22.8663
+ },
+ "v": 3
+}

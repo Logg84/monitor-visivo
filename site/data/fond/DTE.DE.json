@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-01",
+ "dati": {
+  "beta": 0.344,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 113608000000.0,
+    "2023": 111308000000.0,
+    "2024": 115111000000.0,
+    "2025": 118343000000.0
+   },
+   "utile_netto": {
+    "2022": 8001000000.0,
+    "2023": 17788000000.0,
+    "2024": 11209000000.0,
+    "2025": 9609000000.0
+   },
+   "utile_operativo": {
+    "2022": 14066000000.0,
+    "2023": 21166000000.0,
+    "2024": 24208000000.0,
+    "2025": 25612000000.0
+   }
+  },
+  "country": "Germany",
+  "currency": "EUR",
+  "currentRatio": 0.992,
+  "debito_netto": 137473998848,
+  "debito_netto_su_ebitda": 3.13,
+  "debtToEquity": 160.346,
+  "dividendYield": 3.66,
+  "earningsGrowth": 0.155,
+  "ebitda": 43863998464,
+  "enterpriseToEbitda": 6.761,
+  "fiftyTwoWeekHigh": 34.36,
+  "fiftyTwoWeekLow": 23.53,
+  "financialCurrency": "EUR",
+  "forwardPE": 10.6747,
+  "freeCashflow": 28694249472,
+  "grossMargins": 0.4393,
+  "industry": "Telecom Services",
+  "longBusinessSummary": "Deutsche Telekom AG, together with its subsidiaries, provides integrated telecommunication services worldwide. It operates through Germany, United States, Europe, Systems Solutions, and Group Development segments. The company offers fixed-network services, including voice and data communication services based on fixed-network and broadband technology; and sells terminal equipment and other hardware products, as well as services to resellers. It also provides mobile voice and data services to consumers and business customers; sells mobile devices and other hardware products; and sells mobile services to resellers and to companies that buys and markets network services to third parties, such as mobile virtual network operators. In addition, the company offers internet services; internet-based TV products and services; and information and communication technology systems for multinational corporations and public sector institutions with an infrastructure of data centers and network…",
+  "longName": "Deutsche Telekom AG",
+  "marketCap": 130852225024,
+  "numberOfAnalystOpinions": 18,
+  "operatingCashflow": 40988000256,
+  "operatingMargins": 0.2215,
+  "payoutRatio": 0.5376,
+  "priceToBook": 2.0993,
+  "profitMargins": 0.0732,
+  "quickRatio": 0.726,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0585,
+  "returnOnEquity": 0.154,
+  "revenueGrowth": 0.075,
+  "sector": "Communication Services",
+  "targetMeanPrice": 35.5333,
+  "totalCash": 8220000256,
+  "totalDebt": 145693999104,
+  "trailingPE": 14.7097
+ },
+ "v": 3
+}

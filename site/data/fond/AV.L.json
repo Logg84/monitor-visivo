@@ -1,0 +1,58 @@
+{
+ "aggiornato": "2026-12-01",
+ "dati": {
+  "beta": 0.636,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": -19538000000.0,
+    "2023": 40456000000.0,
+    "2024": 39904000000.0,
+    "2025": 57436000000.0
+   },
+   "utile_netto": {
+    "2022": -1051000000.0,
+    "2023": 1085000000.0,
+    "2024": 683000000.0,
+    "2025": 1033000000.0
+   }
+  },
+  "country": "United Kingdom",
+  "currency": "GBp",
+  "currentRatio": 2.837,
+  "debito_netto": -15141999616,
+  "debito_netto_su_ebitda": -4.9,
+  "debtToEquity": 60.722,
+  "dividendYield": 5.38,
+  "earningsGrowth": -0.437,
+  "ebitda": 3092000000,
+  "enterpriseToEbitda": 2.511,
+  "fiftyTwoWeekHigh": 768.6,
+  "fiftyTwoWeekLow": 590.6,
+  "financialCurrency": "GBP",
+  "forwardPE": 10.7371,
+  "freeCashflow": -2287000064,
+  "grossMargins": 0.1731,
+  "industry": "Insurance - Diversified",
+  "longBusinessSummary": "Aviva plc provides various insurance, retirement, and wealth products in the United Kingdom, Ireland, Canada, India, and China. It operates through General Insurance; Insurance, Wealth & Retirement; Aviva Investors; and International Investments segments. The company offers gadget, home, motor, pet, and health insurance, as well as commercial, specialty insurance and protection. It also provides life insurance, long-term health and accident insurance, savings, pension, and annuity products, as well as pension fund and lifetime mortgage products; insurance cover to individuals, small and medium-sized businesses for risks associated with motor vehicles and medical expenses, as well as property and liability, such as employers' and professional indemnity liabilities; and personal and commercial lines insurance products for risks associated motor, property, and liability. In addition, the company offers investment management services for institutional pension fund mandates; and manages…",
+  "longName": "Aviva plc",
+  "marketCap": 22546540544,
+  "numberOfAnalystOpinions": 14,
+  "operatingCashflow": 5047000064,
+  "operatingMargins": 0.0931,
+  "payoutRatio": 2.2982,
+  "priceToBook": 2.3059,
+  "profitMargins": 0.0206,
+  "quickRatio": 1.608,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0046,
+  "returnOnEquity": 0.0708,
+  "revenueGrowth": 0.169,
+  "sector": "Financial Services",
+  "targetMeanPrice": 756.178,
+  "totalCash": 21198999552,
+  "totalDebt": 6056999936,
+  "trailingPE": 44.3412
+ },
+ "v": 3
+}

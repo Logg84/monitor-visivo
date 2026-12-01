@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-01",
+ "dati": {
+  "beta": 0.541,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 11186000000.0,
+    "2023": 6631000000.0,
+    "2024": 5936000000.0,
+    "2025": 7084000000.0
+   },
+   "utile_netto": {
+    "2022": 3346000000.0,
+    "2023": 1525000000.0,
+    "2024": 1218000000.0,
+    "2025": 1455000000.0
+   },
+   "utile_operativo": {
+    "2022": 5571000000.0,
+    "2023": 2252000000.0,
+    "2024": 1711000000.0,
+    "2025": 2375000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 2.984,
+  "debito_netto": 836000000,
+  "debito_netto_su_ebitda": 0.21,
+  "debtToEquity": 41.083,
+  "dividendYield": 2.02,
+  "earningsGrowth": 0.311,
+  "ebitda": 3960000000,
+  "enterpriseToEbitda": 5.395,
+  "fiftyTwoWeekHigh": 141.96,
+  "fiftyTwoWeekLow": 75.42,
+  "financialCurrency": "USD",
+  "forwardPE": 10.1808,
+  "freeCashflow": 1589750016,
+  "grossMargins": 0.4252,
+  "industry": "Agricultural Inputs",
+  "longBusinessSummary": "CF Industries Holdings, Inc., together with its subsidiaries, engages in the production of ammonia in North America, Europe, and internationally. It operates through Ammonia, Granular Urea, UAN, AN, and Other segments. The company offers ammonia products; nitrogen products, such as granular urea, urea ammonium nitrate solution, and ammonium nitrate; diesel exhaust fluid, urea liquor, and nitric acid products. It serves cooperatives, retailers, independent fertilizer distributors, traders, wholesalers, and industrial users. The company was founded in 1946 and is headquartered in Northbrook, Illinois.",
+  "longName": "CF Industries Holdings, Inc.",
+  "marketCap": 17620017152,
+  "numberOfAnalystOpinions": 20,
+  "operatingCashflow": 3083000064,
+  "operatingMargins": 0.3849,
+  "payoutRatio": 0.1481,
+  "priceToBook": 3.1251,
+  "profitMargins": 0.2748,
+  "quickRatio": 2.527,
+  "quoteType": "EQUITY",
+  "recommendationKey": "hold",
+  "returnOnAssets": 0.1261,
+  "returnOnEquity": 0.3085,
+  "revenueGrowth": 0.121,
+  "sector": "Basic Materials",
+  "targetMeanPrice": 130.086,
+  "totalCash": 2820000000,
+  "totalDebt": 3656000000,
+  "trailingPE": 8.4944
+ },
+ "v": 3
+}

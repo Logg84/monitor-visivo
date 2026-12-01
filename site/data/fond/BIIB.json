@@ -1,0 +1,63 @@
+{
+ "aggiornato": "2026-12-01",
+ "dati": {
+  "beta": 0.086,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 10173400000.0,
+    "2023": 9835600000.0,
+    "2024": 9675900000.0,
+    "2025": 9890600000.0
+   },
+   "utile_netto": {
+    "2022": 3046900000.0,
+    "2023": 1161100000.0,
+    "2024": 1632200000.0,
+    "2025": 1292900000.0
+   },
+   "utile_operativo": {
+    "2022": 2901900000.0,
+    "2023": 1847700000.0,
+    "2024": 2280400000.0,
+    "2025": 2469000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.946,
+  "debito_netto": 6497399936,
+  "debito_netto_su_ebitda": 1.97,
+  "debtToEquity": 41.229,
+  "dividendYield": 0.0,
+  "ebitda": 3302099968,
+  "enterpriseToEbitda": 13.647,
+  "fiftyTwoWeekHigh": 269.98,
+  "fiftyTwoWeekLow": 160.36,
+  "financialCurrency": "USD",
+  "forwardPE": 15.7381,
+  "freeCashflow": 808124992,
+  "grossMargins": 0.7577,
+  "industry": "Drug Manufacturers - General",
+  "longBusinessSummary": "Biogen Inc. discovers, develops, manufactures, and delivers therapies in the United States, Europe, Germany, Asia, and internationally. The company provides TECFIDERA, VUMERITY, AVONEX, PLEGRIDY, and TYSABRI for multiple sclerosis (MS); SPINRAZA for spinal muscular atrophy; SKYCLARYS to treat Friedreich's Ataxia; QALSODY for treating amyotrophic lateral sclerosis; FUMADERM to treat plaque psoriasis; BENEPALI, an etanercept biosimilar referencing ENBREL; IMRALDI, an adalimumab biosimilar referencing HUMIRA; FLIXABI, an infliximab biosimilar referencing REMICADE. It offers LEQEMBI for the treatment of Alzheimer's disease; ZURZUVAE for the treatment of postpartum depression; RITUXAN to treat non-Hodgkin's lymphoma, chronic lymphocytic leukemia (CLL), rheumatoid arthritis, two forms of ANCA-associated vasculitis, and pemphigus vulgaris; RITUXAN HYCELA for non-Hodgkin's lymphoma and CLL; GAZYVA to treat CLL and follicular lymphoma; OCREVUS for relapsing MS and primary progressive MS;…",
+  "longName": "Biogen Inc.",
+  "marketCap": 37781368832,
+  "numberOfAnalystOpinions": 32,
+  "operatingCashflow": 2247099904,
+  "operatingMargins": 0.235,
+  "payoutRatio": 0.0,
+  "priceToBook": 1.9964,
+  "profitMargins": 0.0338,
+  "quickRatio": 0.946,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0494,
+  "returnOnEquity": 0.0187,
+  "revenueGrowth": 0.106,
+  "sector": "Healthcare",
+  "targetMeanPrice": 269.4478,
+  "totalCash": 1303900032,
+  "totalDebt": 7801299968,
+  "trailingPE": 110.645
+ },
+ "v": 3
+}

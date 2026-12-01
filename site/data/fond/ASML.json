@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-01",
+ "dati": {
+  "beta": 1.333,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 21173400000.0,
+    "2023": 27558500000.0,
+    "2024": 28262900000.0,
+    "2025": 32667300000.0
+   },
+   "utile_netto": {
+    "2022": 5624200000.0,
+    "2023": 7839000000.0,
+    "2024": 7571600000.0,
+    "2025": 9609400000.0
+   },
+   "utile_operativo": {
+    "2022": 6500700000.0,
+    "2023": 9042300000.0,
+    "2024": 9022600000.0,
+    "2025": 11301400000.0
+   }
+  },
+  "country": "Netherlands",
+  "currency": "USD",
+  "currentRatio": 1.487,
+  "debito_netto": -10772099840,
+  "debito_netto_su_ebitda": -0.67,
+  "debtToEquity": 8.897,
+  "dividendYield": 0.71,
+  "earningsGrowth": 1.359,
+  "ebitda": 16181000192,
+  "enterpriseToEbitda": 1730.478,
+  "fiftyTwoWeekHigh": 1999.96,
+  "fiftyTwoWeekLow": 1010.01,
+  "financialCurrency": "EUR",
+  "forwardPE": 20.8291,
+  "freeCashflow": 10374124544,
+  "grossMargins": 0.5434,
+  "industry": "Semiconductor Equipment & Materials",
+  "longBusinessSummary": "ASML Holding N.V. provides lithography solutions for the development, production, marketing, sales, upgrading, and servicing of advanced semiconductor equipment systems. The company offers lithography, metrology, and inspection systems. It also provides extreme ultraviolet lithography systems; and deep ultraviolet lithography systems comprising immersion and dry lithography systems solutions to manufacture various range of semiconductor nodes and technologies. In addition, the company offers metrology and inspection systems, including YieldStar optical metrology systems, a diffraction-based wafer metrology platform to assess the quality of patterns on the wafers; and HMI electron beam solutions to locate and analyze individual chip defects. Further, it provides computational lithography solutions, and lithography systems and control software solutions; and refurbishes and upgrades lithography systems, as well as offers customer support and related services. Additionally, the company…",
+  "longName": "ASML Holding N.V.",
+  "marketCap": 513569128448,
+  "numberOfAnalystOpinions": 16,
+  "operatingCashflow": 22725300224,
+  "operatingMargins": 0.3855,
+  "payoutRatio": 0.2226,
+  "priceToBook": 1144.1498,
+  "profitMargins": 0.3413,
+  "quickRatio": 0.934,
+  "quoteType": "EQUITY",
+  "recommendationKey": "strong_buy",
+  "returnOnAssets": 0.1828,
+  "returnOnEquity": 0.6564,
+  "revenueGrowth": 0.552,
+  "sector": "Technology",
+  "targetMeanPrice": 2073.3242,
+  "totalCash": 12735099904,
+  "totalDebt": 1963000064,
+  "trailingPE": 32.2249
+ },
+ "v": 3
+}

@@ -1,0 +1,62 @@
+{
+ "aggiornato": "2026-12-01",
+ "dati": {
+  "beta": 0.808,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 50739000000.0,
+    "2023": 47637000000.0,
+    "2024": 46606000000.0,
+    "2025": 45575000000.0
+   },
+   "utile_netto": {
+    "2022": 4150000000.0,
+    "2023": -2941000000.0,
+    "2024": -2552000000.0,
+    "2025": -3620000000.0
+   },
+   "utile_operativo": {
+    "2022": 7333000000.0,
+    "2023": 8036000000.0,
+    "2024": 3327000000.0,
+    "2025": 6139000000.0
+   }
+  },
+  "country": "Germany",
+  "currency": "EUR",
+  "currentRatio": 1.347,
+  "debito_netto": 30823001088,
+  "debito_netto_su_ebitda": 2.69,
+  "debtToEquity": 134.434,
+  "dividendYield": 0.21,
+  "ebitda": 11452000256,
+  "enterpriseToEbitda": 7.626,
+  "fiftyTwoWeekHigh": 57.84,
+  "fiftyTwoWeekLow": 32.96,
+  "financialCurrency": "EUR",
+  "forwardPE": 11.1949,
+  "freeCashflow": 5840000000,
+  "grossMargins": 0.5935,
+  "industry": "Drug Manufacturers - General",
+  "longBusinessSummary": "Bayer Aktiengesellschaft operates as a life science company in Europe, the Middle East, Africa, Germany, Switzerland, North America, the United States, the Asia Pacific, China, Latin America, and Brazil. It operates through Pharmaceuticals, Consumer Health, and Crop Science segments. The Pharmaceuticals segment provides prescription products primarily for cardiology and women's health care; specialty therapeutics in the areas of oncology, hematology, and ophthalmology; and diagnostic imaging equipment and contrast agents, as well as cell and gene therapy. The Consumer Health segment offers nonprescription over-the-counter medicines for self-medication and self-care; nutritional supplements; allergy, cough, and cold; dermatology; pain and cardiovascular risk prevention; and digestive health products. The Crop Science segment offers chemical and biological crop protection products, improved plant traits, seeds, digital solutions, and pest and weed management products, as well as…",
+  "longName": "Bayer Aktiengesellschaft",
+  "marketCap": 53365276672,
+  "numberOfAnalystOpinions": 18,
+  "operatingCashflow": 3728999936,
+  "operatingMargins": 0.1653,
+  "payoutRatio": 1.6216,
+  "priceToBook": 1.8291,
+  "profitMargins": -0.0316,
+  "quickRatio": 0.926,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0434,
+  "returnOnEquity": -0.0456,
+  "revenueGrowth": 0.041,
+  "sector": "Healthcare",
+  "targetMeanPrice": 61.9722,
+  "totalCash": 12602000384,
+  "totalDebt": 43425001472
+ },
+ "v": 3
+}

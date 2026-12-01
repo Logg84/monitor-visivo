@@ -1,0 +1,63 @@
+{
+ "aggiornato": "2026-12-01",
+ "dati": {
+  "beta": 0.78,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 2182400000.0,
+    "2023": 2455000000.0,
+    "2024": 2736000000.0,
+    "2025": 3247000000.0
+   },
+   "utile_netto": {
+    "2022": 369500000.0,
+    "2023": 375000000.0,
+    "2024": 139000000.0,
+    "2025": 7000000.0
+   },
+   "utile_operativo": {
+    "2022": 451000000.0,
+    "2023": 282000000.0,
+    "2024": 5000000.0,
+    "2025": -72000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.321,
+  "debito_netto": 672000000,
+  "debito_netto_su_ebitda": 1.2,
+  "debtToEquity": 14.665,
+  "dividendYield": 0.0,
+  "ebitda": 558000000,
+  "enterpriseToEbitda": 25.274,
+  "fiftyTwoWeekHigh": 70.57,
+  "fiftyTwoWeekLow": 25.89,
+  "financialCurrency": "USD",
+  "forwardPE": 18.1847,
+  "freeCashflow": 442449984,
+  "grossMargins": 0.7831,
+  "industry": "Real Estate Services",
+  "longBusinessSummary": "CoStar Group, Inc. provides information, analytics, and online marketplace services to real estate and related business communities in the United States, Australia, Canada, Europe, the Asia Pacific, and Latin America. It offers CoStar Property that provides inventory of office, industrial, retail, multifamily, hospitality, and student housing, and land properties; CoStar Leasing, a data on lease transactions and tools to manage user-entered lease data; CoStar Sales, a database of commercial real estate sales transactions; CoStar Owners provides detailed portfolio information; CoStar Markets to view and report on market and submarket trends; and CoStar Tenant that provides tenant information. The company also provides hospitality benchmarking that allows hotels to measure performance against competitors; Debt Solutions, a tool for lenders to manage loan portfolios and risk; and real estate and lease management technology solutions, such as lease administration, lease accounting, and…",
+  "longName": "CoStar Group, Inc.",
+  "marketCap": 12919052288,
+  "numberOfAnalystOpinions": 20,
+  "operatingCashflow": 617000000,
+  "operatingMargins": 0.0577,
+  "payoutRatio": 0.0,
+  "priceToBook": 1.6182,
+  "profitMargins": 0.0487,
+  "quickRatio": 1.131,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0126,
+  "returnOnEquity": 0.0215,
+  "revenueGrowth": 0.141,
+  "sector": "Real Estate",
+  "targetMeanPrice": 35.85,
+  "totalCash": 500000000,
+  "totalDebt": 1172000000,
+  "trailingPE": 74.6744
+ },
+ "v": 3
+}

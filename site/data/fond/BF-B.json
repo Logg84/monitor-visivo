@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-01",
+ "dati": {
+  "beta": 0.31,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2023": 4228000000.0,
+    "2024": 4178000000.0,
+    "2025": 3975000000.0,
+    "2026": 3928000000.0
+   },
+   "utile_netto": {
+    "2023": 783000000.0,
+    "2024": 1024000000.0,
+    "2025": 869000000.0,
+    "2026": 715000000.0
+   },
+   "utile_operativo": {
+    "2023": 1127000000.0,
+    "2024": 1154000000.0,
+    "2025": 1214000000.0,
+    "2026": 1152000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 3.263,
+  "debito_netto": 2139999936,
+  "debito_netto_su_ebitda": 1.8,
+  "debtToEquity": 61.502,
+  "dividendYield": 3.33,
+  "earningsGrowth": 0.057,
+  "ebitda": 1186000000,
+  "enterpriseToEbitda": 12.758,
+  "fiftyTwoWeekHigh": 31.92,
+  "fiftyTwoWeekLow": 22.61,
+  "financialCurrency": "USD",
+  "forwardPE": 16.7537,
+  "freeCashflow": 685625024,
+  "grossMargins": 0.6066,
+  "industry": "Beverages - Wineries & Distilleries",
+  "longBusinessSummary": "Brown-Forman Corporation, together with its subsidiaries, manufactures, distills, bottles, imports, exports, markets, and sells a variety of alcohol beverages. The company provides spirits, wines, whiskey spirits, whiskey-based flavored liqueurs, ready-to-drink cocktails, ready-to-pour products, vodkas, tequilas, gin, brandy, rum, bourbons, and liqueurs. The company offers its products primarily under the Jack Daniel's, Woodford Reserve, Old Forester, Gentleman Jack, Herradura, el Jimador, Fords Gin, The Glendronach, Chambord, Coopers' Craft, Diplomático, Benriach, Glenglassaugh, and Slane brands. It is also involved in the sale of used barrels, and bulk whiskey and wine; and provision of contract bottling services. The company serves retail customers and consumers through distributors and state governments; and retailers, wholesalers, and provincial governments directly. It operates in the United States, Germany, Australia, the United Kingdom, Canada, Spain, France, Mexico, Poland,…",
+  "longName": "Brown-Forman Corporation",
+  "marketCap": 13137283072,
+  "numberOfAnalystOpinions": 17,
+  "operatingCashflow": 1013000000,
+  "operatingMargins": 0.282,
+  "payoutRatio": 0.5932,
+  "priceToBook": 3.3087,
+  "profitMargins": 0.1842,
+  "quickRatio": 0.926,
+  "quoteType": "EQUITY",
+  "recommendationKey": "hold",
+  "returnOnAssets": 0.0863,
+  "returnOnEquity": 0.1812,
+  "revenueGrowth": -0.014,
+  "sector": "Consumer Defensive",
+  "targetMeanPrice": 29.0529,
+  "totalCash": 301000000,
+  "totalDebt": 2440999936,
+  "trailingPE": 18.471
+ },
+ "v": 3
+}

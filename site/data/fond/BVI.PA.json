@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-01",
+ "dati": {
+  "beta": 0.735,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 5650600000.0,
+    "2023": 5867800000.0,
+    "2024": 6240900000.0,
+    "2025": 6466400000.0
+   },
+   "utile_netto": {
+    "2022": 466700000.0,
+    "2023": 503700000.0,
+    "2024": 569400000.0,
+    "2025": 588000000.0
+   },
+   "utile_operativo": {
+    "2022": 795700000.0,
+    "2023": 820700000.0,
+    "2024": 912100000.0,
+    "2025": 938700000.0
+   }
+  },
+  "country": "France",
+  "currency": "EUR",
+  "currentRatio": 1.286,
+  "debito_netto": 2100000000,
+  "debito_netto_su_ebitda": 1.71,
+  "debtToEquity": 178.527,
+  "dividendYield": 2.87,
+  "earningsGrowth": -0.25,
+  "ebitda": 1224600064,
+  "enterpriseToEbitda": 13.535,
+  "fiftyTwoWeekHigh": 33.31,
+  "fiftyTwoWeekLow": 24.58,
+  "financialCurrency": "EUR",
+  "forwardPE": 20.0671,
+  "freeCashflow": -12262500,
+  "grossMargins": 0.2938,
+  "industry": "Consulting Services",
+  "longBusinessSummary": "Bureau Veritas SA provides laboratory testing, inspection, and certification services. It operates through six segments: Marine & Offshore; Agri-Food & Commodities; Industry; Buildings & Infrastructure; Certification; and Consumer Products services. The company engages in inspecting, analyzing, auditing, and certifying the products, assets, and management systems of its clients in relation to regulatory or self-imposed standards, as well as issues compliance reports. It also provides technical services, including asset integrity management for marine and offshore; post accident expertise, risk assessment for the offshore industry, marine accident investigations, pre- and post salvage advice, and refloating of vessels; inspection, audit, certification, and testing services for oil and petrochemicals, metals and minerals, and agri commodities; technical control, code compliance, independent technical assistance, quality assurance/quality control, construction management, and project…",
+  "longName": "Bureau Veritas SA",
+  "marketCap": 14364691456,
+  "numberOfAnalystOpinions": 17,
+  "operatingCashflow": 986099968,
+  "operatingMargins": 0.156,
+  "payoutRatio": 0.8142,
+  "priceToBook": 8.7035,
+  "profitMargins": 0.0746,
+  "quickRatio": 1.101,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0971,
+  "returnOnEquity": 0.3293,
+  "revenueGrowth": 0.02,
+  "sector": "Industrials",
+  "targetMeanPrice": 34.23,
+  "totalCash": 942099968,
+  "totalDebt": 3042099968,
+  "trailingPE": 28.7522
+ },
+ "v": 3
+}

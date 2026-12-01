@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-01",
+ "dati": {
+  "beta": 0.503,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2023": 20681000000.0,
+    "2024": 20797000000.0,
+    "2025": 20358000000.0,
+    "2026": 19654000000.0
+   },
+   "utile_netto": {
+    "2023": 1905000000.0,
+    "2024": 855000000.0,
+    "2025": 1054000000.0,
+    "2026": 1077000000.0
+   },
+   "utile_operativo": {
+    "2023": 3346000000.0,
+    "2024": 3435000000.0,
+    "2025": 3485000000.0,
+    "2026": 3531000000.0
+   }
+  },
+  "country": "United Kingdom",
+  "currency": "GBp",
+  "currentRatio": 0.849,
+  "debito_netto": 21430999680,
+  "debito_netto_su_ebitda": 3.27,
+  "debtToEquity": 179.853,
+  "dividendYield": 4.12,
+  "earningsGrowth": 0.24,
+  "ebitda": 6554999808,
+  "enterpriseToEbitda": 6.313,
+  "fiftyTwoWeekHigh": 247.3,
+  "fiftyTwoWeekLow": 175.25,
+  "financialCurrency": "GBP",
+  "forwardPE": 10.7092,
+  "freeCashflow": 195624992,
+  "grossMargins": 0.4728,
+  "industry": "Telecom Services",
+  "longBusinessSummary": "BT Group plc provides communications products and services in the United Kingdom, Europe, the Middle East, Africa, the Americas, and the Asia Pacific. The company operates through Consumer, Business, International, and Openreach segments. It builds, owns, and operates fixed and mobile networks; and designs, builds, markets, sells, and supports network access, connectivity, and related products. The company also offers mobile, broadband, and landline, as well as entertainment services to individuals and households; connectivity, networking, cybersecurity, collaboration tools, cloud connectivity, and cloud services to private and public sector businesses; and managed solutions for larger businesses and public sector customers. In addition, it provides fixed and IP voice; unified communications; mobile; fixed and networking; managed services; and security, and cloud and IoT solutions. Further, the company develops, manages, and leases network infrastructure, including mobile cell and…",
+  "longName": "BT Group plc",
+  "marketCap": 19924021248,
+  "numberOfAnalystOpinions": 17,
+  "operatingCashflow": 6774000128,
+  "operatingMargins": 0.1633,
+  "payoutRatio": 0.7051,
+  "priceToBook": 1.5602,
+  "profitMargins": 0.0627,
+  "quickRatio": 0.593,
+  "quoteType": "EQUITY",
+  "recommendationKey": "hold",
+  "returnOnAssets": 0.0408,
+  "returnOnEquity": 0.0928,
+  "revenueGrowth": 0.006,
+  "sector": "Communication Services",
+  "targetMeanPrice": 228.765,
+  "totalCash": 1574000000,
+  "totalDebt": 23004999680,
+  "trailingPE": 15.5538
+ },
+ "v": 3
+}

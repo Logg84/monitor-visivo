@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-01",
+ "dati": {
+  "beta": 0.297,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 8596000000.0,
+    "2023": 7462000000.0,
+    "2024": 7515000000.0,
+    "2025": 8539000000.0
+   },
+   "utile_netto": {
+    "2022": 837000000.0,
+    "2023": 887000000.0,
+    "2024": 1003000000.0,
+    "2025": 1071000000.0
+   },
+   "utile_operativo": {
+    "2022": 1224000000.0,
+    "2023": 1235000000.0,
+    "2024": 1487000000.0,
+    "2025": 1727000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 0.946,
+  "debito_netto": 19755999552,
+  "debito_netto_su_ebitda": 6.33,
+  "debtToEquity": 196.28,
+  "dividendYield": 3.22,
+  "earningsGrowth": -0.579,
+  "ebitda": 3120000000,
+  "enterpriseToEbitda": 13.706,
+  "fiftyTwoWeekHigh": 80.36,
+  "fiftyTwoWeekLow": 62.29,
+  "financialCurrency": "USD",
+  "forwardPE": 16.9855,
+  "freeCashflow": -2069750016,
+  "grossMargins": 0.4076,
+  "industry": "Utilities - Regulated Electric",
+  "longBusinessSummary": "CMS Energy Corporation operates as an energy company primarily in Michigan. The company operates through three segments: Electric Utility; Gas Utility; and NorthStar Clean Energy. The Electric Utility segment is involved in the generation, purchase, distribution, and sale of electricity. This segment generates electricity through coal, wind, gas, renewable energy, oil, and nuclear sources. Its distribution system comprises 263 miles of high-voltage distribution overhead lines; 4 miles of high-voltage distribution underground lines; 4,619 miles of high-voltage distribution overhead lines; 18 miles of high-voltage distribution underground lines; 82,854 miles of electric distribution overhead lines; 10,027 miles of underground distribution lines; and 1,102 substations. The Gas Utility segment engages in the purchase, transmission, storage, distribution, and sale of natural gas, which includes 2,337 miles of transmission lines; 14 gas storage fields; 28,433 miles of distribution mains;…",
+  "longName": "CMS Energy Corporation",
+  "marketCap": 22120015872,
+  "numberOfAnalystOpinions": 13,
+  "operatingCashflow": 2276000000,
+  "operatingMargins": 0.2184,
+  "payoutRatio": 0.8045,
+  "priceToBook": 2.3277,
+  "profitMargins": 0.0972,
+  "quickRatio": 0.473,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0307,
+  "returnOnEquity": 0.0531,
+  "revenueGrowth": 0.08,
+  "sector": "Utilities",
+  "targetMeanPrice": 74.8846,
+  "totalCash": 451000000,
+  "totalDebt": 20206999552,
+  "trailingPE": 25.0996
+ },
+ "v": 3
+}

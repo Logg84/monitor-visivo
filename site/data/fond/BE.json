@@ -1,0 +1,63 @@
+{
+ "aggiornato": "2026-12-01",
+ "dati": {
+  "beta": 3.618,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 1199125000.0,
+    "2023": 1333470000.0,
+    "2024": 1473856000.0,
+    "2025": 2023994000.0
+   },
+   "utile_netto": {
+    "2022": -301408000.0,
+    "2023": -302116000.0,
+    "2024": -29227000.0,
+    "2025": -88434000.0
+   },
+   "utile_operativo": {
+    "2022": -260992000.0,
+    "2023": -208907000.0,
+    "2024": 22909000.0,
+    "2025": 72802000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 3.742,
+  "debito_netto": 299891968,
+  "debito_netto_su_ebitda": 0.5,
+  "debtToEquity": 141.948,
+  "dividendYield": 0.0,
+  "ebitda": 602988032,
+  "enterpriseToEbitda": 94.895,
+  "fiftyTwoWeekHigh": 351.28,
+  "fiftyTwoWeekLow": 75.7,
+  "financialCurrency": "USD",
+  "forwardPE": 42.4388,
+  "freeCashflow": -1706500,
+  "grossMargins": 0.3177,
+  "industry": "Electrical Equipment & Parts",
+  "longBusinessSummary": "Bloom Energy Corporation designs, manufactures, sells, and installs solid oxide fuel cell systems for on-site power generation in the United States and internationally. It offers Bloom Energy Server, an energy server platform to convert fuel, such as natural gas, biogas, hydrogen, or a blend of these fuels, into electricity through a non-combustion electrochemical process. The company also provides Bloom Electrolyzer for producing hydrogen. It sells its products through direct and indirect sales channels to utilities, data centers, retail, healthcare, education, telecom, manufacturing, and other industries. The company was formerly known as Ion America Corp. and changed its name to Bloom Energy Corporation in 2006. Bloom Energy Corporation was incorporated in 2001 and is headquartered in San Jose, California.",
+  "longName": "Bloom Energy Corporation",
+  "marketCap": 67179118592,
+  "numberOfAnalystOpinions": 26,
+  "operatingCashflow": 690968000,
+  "operatingMargins": 0.1433,
+  "payoutRatio": 0.0,
+  "priceToBook": 34.7431,
+  "profitMargins": 0.1353,
+  "quickRatio": 2.84,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0745,
+  "returnOnEquity": 0.3961,
+  "revenueGrowth": 1.381,
+  "sector": "Industrials",
+  "targetMeanPrice": 279.3077,
+  "totalCash": 2486702080,
+  "totalDebt": 2786594048,
+  "trailingPE": 137.7091
+ },
+ "v": 3
+}

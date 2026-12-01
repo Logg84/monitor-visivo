@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-01",
+ "dati": {
+  "beta": 1.439,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 5862000000.0,
+    "2023": 6324500000.0,
+    "2024": 6613400000.0,
+    "2025": 8620300000.0
+   },
+   "utile_netto": {
+    "2022": 1533000000.0,
+    "2023": 835100000.0,
+    "2024": 829400000.0,
+    "2025": 1328900000.0
+   },
+   "utile_operativo": {
+    "2022": 1653400000.0,
+    "2023": 1808500000.0,
+    "2024": 1662700000.0,
+    "2025": 3402600000.0
+   }
+  },
+  "country": "United Kingdom",
+  "currency": "GBp",
+  "currentRatio": 2.578,
+  "debito_netto": 3966099712,
+  "debito_netto_su_ebitda": 0.73,
+  "debtToEquity": 53.875,
+  "dividendYield": 2.1,
+  "earningsGrowth": 0.624,
+  "ebitda": 5425399808,
+  "enterpriseToEbitda": 6.697,
+  "fiftyTwoWeekHigh": 4475.0,
+  "fiftyTwoWeekLow": 2467.0,
+  "financialCurrency": "USD",
+  "forwardPE": 19.4085,
+  "freeCashflow": 574662528,
+  "grossMargins": 0.5383,
+  "industry": "Copper",
+  "longBusinessSummary": "Antofagasta plc operates as a mining company. It operates through Los Pelambres, Centinela, Antucoya, Zaldívar, Exploration and Evaluation, and Transport Division segments. The company produces copper cathodes and copper concentrates; molybdenum concentrates; and gold and silver by-products. It also provides rail and road cargo services to mining customers in northern Chile. In addition, the company has exploration projects in various countries. It has operations in the United Kingdom, Switzerland, Spain, Germany, rest of Europe, Chile, rest of Latin America, the United States, Japan, China, Singapore, South Korea, Hong Kong, and rest of Asia. The company was incorporated in 1888 and is headquartered in London, the United Kingdom. Antofagasta plc is a subsidiary of Metalinvest Anstalt.",
+  "longName": "Antofagasta plc",
+  "marketCap": 28037763072,
+  "numberOfAnalystOpinions": 21,
+  "operatingCashflow": 3511200000,
+  "operatingMargins": 0.4263,
+  "payoutRatio": 0.3821,
+  "priceToBook": 3.4925,
+  "profitMargins": 0.1779,
+  "quickRatio": 2.203,
+  "quoteType": "EQUITY",
+  "recommendationKey": "hold",
+  "returnOnAssets": 0.0963,
+  "returnOnEquity": 0.1785,
+  "revenueGrowth": 0.179,
+  "sector": "Basic Materials",
+  "targetMeanPrice": 3731.6868,
+  "totalCash": 4160100096,
+  "totalDebt": 8126199808,
+  "trailingPE": 22.752
+ },
+ "v": 3
+}

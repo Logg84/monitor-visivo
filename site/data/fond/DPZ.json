@@ -1,0 +1,62 @@
+{
+ "aggiornato": "2026-12-01",
+ "dati": {
+  "beta": 0.967,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 4537158000.0,
+    "2023": 4479358000.0,
+    "2024": 4706416000.0,
+    "2025": 4939994000.0
+   },
+   "utile_netto": {
+    "2022": 452263000.0,
+    "2023": 519118000.0,
+    "2024": 584170000.0,
+    "2025": 601704000.0
+   },
+   "utile_operativo": {
+    "2022": 746752000.0,
+    "2023": 819668000.0,
+    "2024": 879157000.0,
+    "2025": 949946000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 0.488,
+  "debito_netto": 4892788224,
+  "debito_netto_su_ebitda": 4.69,
+  "dividendYield": 2.27,
+  "earningsGrowth": 0.127,
+  "ebitda": 1042630016,
+  "enterpriseToEbitda": 15.732,
+  "fiftyTwoWeekHigh": 442.35,
+  "fiftyTwoWeekLow": 282.0,
+  "financialCurrency": "USD",
+  "forwardPE": 17.0613,
+  "freeCashflow": 566022976,
+  "grossMargins": 0.2887,
+  "industry": "Restaurants",
+  "longBusinessSummary": "Domino's Pizza, Inc. operates as a pizza company worldwide. The company operates through three segments: U.S. Stores, International Franchise, and Supply Chain. It offers pizzas under the Domino's brand name through company-owned and franchised stores. The company also provides bread products, wings, boneless chicken, pastas, oven-baked sandwiches, soft drink products and desserts. In addition, it offers parmesan stuffed crust pizza; spicy chicken bacon ranch specialty pizza; and garlic, and cinnamon bread bites, as well as croissant, chocolate volcano, and chicken burst pizzas. Domino's Pizza, Inc. was founded in 1960 and is based in Ann Arbor, Michigan.",
+  "longName": "Domino's Pizza, Inc.",
+  "marketCap": 11569214464,
+  "numberOfAnalystOpinions": 28,
+  "operatingCashflow": 760406976,
+  "operatingMargins": 0.195,
+  "payoutRatio": 0.4248,
+  "priceToBook": -2.925,
+  "profitMargins": 0.1203,
+  "quickRatio": 0.274,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.3604,
+  "revenueGrowth": 0.034,
+  "sector": "Consumer Cyclical",
+  "targetMeanPrice": 357.4286,
+  "totalCash": 229035008,
+  "totalDebt": 5121823232,
+  "trailingPE": 19.5492
+ },
+ "v": 3
+}

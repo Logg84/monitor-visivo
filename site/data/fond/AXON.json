@@ -1,0 +1,63 @@
+{
+ "aggiornato": "2026-12-01",
+ "dati": {
+  "beta": 1.468,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 1187143000.0,
+    "2023": 1560699000.0,
+    "2024": 2082526000.0,
+    "2025": 2779536000.0
+   },
+   "utile_netto": {
+    "2022": 146930000.0,
+    "2023": 175783000.0,
+    "2024": 377034000.0,
+    "2025": 124656000.0
+   },
+   "utile_operativo": {
+    "2022": 92973000.0,
+    "2023": 156850000.0,
+    "2024": 58540000.0,
+    "2025": -62076000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 3.001,
+  "debito_netto": 1332963072,
+  "debito_netto_su_ebitda": 7.59,
+  "debtToEquity": 79.409,
+  "dividendYield": 0.0,
+  "ebitda": 175544000,
+  "enterpriseToEbitda": 177.59,
+  "fiftyTwoWeekHigh": 665.07,
+  "fiftyTwoWeekLow": 289.69,
+  "financialCurrency": "USD",
+  "forwardPE": 37.2112,
+  "freeCashflow": 66092000,
+  "grossMargins": 0.5726,
+  "industry": "Aerospace & Defense",
+  "longBusinessSummary": "Axon Enterprise, Inc. provides public safety technology solutions in the United States and internationally. The company operates in two segments, Software and Services, and Connected Devices. The Software and Services segment develops, manufactures, and sells cloud-based software-as-a-service solutions to capture, store, manage, share, and analyze video and other digital evidence. This segment also offers Axon Evidence, Draft One, Axon Records, Axon Standards, Axon Fusus, Axon Assistant, and others. The Connected Devices segment engages in the development, manufacture, and sale of integrated hardware solutions, such as conducted energy devices under the TASER brand, body cameras, fixed and in-car cameras, drone and counter-drone technologies, accessories, extended warranties, and related hardware products, as well as virtual reality training hardware. The company serves first responders across international, federal, state, and local governments, international governmental entities,…",
+  "longName": "Axon Enterprise, Inc.",
+  "marketCap": 28618713088,
+  "numberOfAnalystOpinions": 19,
+  "operatingCashflow": 225482000,
+  "operatingMargins": 0.0154,
+  "payoutRatio": 0.0,
+  "priceToBook": 7.6035,
+  "profitMargins": 0.0756,
+  "quickRatio": 2.355,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0042,
+  "returnOnEquity": 0.0761,
+  "revenueGrowth": 0.279,
+  "sector": "Industrials",
+  "targetMeanPrice": 541.3158,
+  "totalCash": 1655154944,
+  "totalDebt": 2988118016,
+  "trailingPE": 113.0032
+ },
+ "v": 3
+}

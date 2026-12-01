@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-01",
+ "dati": {
+  "beta": 0.588,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2023": 15094475000.0,
+    "2024": 14862913000.0,
+    "2025": 15940899000.0,
+    "2026": 17561101000.0
+   },
+   "utile_netto": {
+    "2023": 446691000.0,
+    "2024": 501972000.0,
+    "2025": 546520000.0,
+    "2026": 714448000.0
+   },
+   "utile_operativo": {
+    "2023": 639333000.0,
+    "2024": 709601000.0,
+    "2025": 796400000.0,
+    "2026": 1033657000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.019,
+  "debito_netto": 2364088960,
+  "debito_netto_su_ebitda": 1.51,
+  "debtToEquity": 70.547,
+  "dividendYield": 0.38,
+  "earningsGrowth": 0.277,
+  "ebitda": 1564246016,
+  "enterpriseToEbitda": 17.745,
+  "fiftyTwoWeekHigh": 927.85,
+  "fiftyTwoWeekLow": 529.84,
+  "financialCurrency": "USD",
+  "forwardPE": 29.3949,
+  "freeCashflow": 503306880,
+  "grossMargins": 0.2382,
+  "industry": "Specialty Retail",
+  "longBusinessSummary": "Casey's General Stores, Inc., together with its subsidiaries, operates convenience stores under the Casey's and Casey's General Store names in the United States. Its stores offer pizza, donuts, hot breakfast items, and sandwiches; and beverages, tobacco and nicotine products. The company's stores also provide soft drinks, energy, water, sports drinks, juices, coffee, and tea and dairy products; beer, wine, and spirits; snacks, candy, packaged bakery, and other food items; ice, ice cream, meals, and appetizers; health and beauty aids, automotive products, electronic accessories, and housewares. In addition, its stores offer motor fuel for sale on a self-service basis; gasoline and diesel fuel; and ATM, lotto/lottery, and prepaid cards, as well as car wash services. The company also operates distribution centers. Casey's General Stores, Inc. was founded in 1959 and is headquartered in Ankeny, Iowa.",
+  "longName": "Casey's General Stores, Inc.",
+  "marketCap": 25559803904,
+  "numberOfAnalystOpinions": 21,
+  "operatingCashflow": 1389195008,
+  "operatingMargins": 0.0593,
+  "payoutRatio": 0.1137,
+  "priceToBook": 6.2466,
+  "profitMargins": 0.0414,
+  "quickRatio": 0.565,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0791,
+  "returnOnEquity": 0.1998,
+  "revenueGrowth": 0.243,
+  "sector": "Consumer Cyclical",
+  "targetMeanPrice": 788.6667,
+  "totalCash": 524059008,
+  "totalDebt": 2888147968,
+  "trailingPE": 33.3117
+ },
+ "v": 3
+}

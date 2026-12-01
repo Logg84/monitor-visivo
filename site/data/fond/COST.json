@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-01",
+ "dati": {
+  "beta": 0.852,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2023": 242290000000.0,
+    "2024": 254453000000.0,
+    "2025": 275235000000.0,
+    "2026": 303154000000.0
+   },
+   "utile_netto": {
+    "2023": 6292000000.0,
+    "2024": 7367000000.0,
+    "2025": 8099000000.0,
+    "2026": 9226000000.0
+   },
+   "utile_operativo": {
+    "2023": 8114000000.0,
+    "2024": 9285000000.0,
+    "2025": 10383000000.0,
+    "2026": 11685000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.06,
+  "debito_netto": -11120000000,
+  "debito_netto_su_ebitda": -0.78,
+  "debtToEquity": 28.436,
+  "dividendYield": 0.54,
+  "earningsGrowth": 0.15,
+  "ebitda": 14184999936,
+  "enterpriseToEbitda": 32.946,
+  "fiftyTwoWeekHigh": 1123.67,
+  "fiftyTwoWeekLow": 844.06,
+  "financialCurrency": "USD",
+  "forwardPE": 43.0076,
+  "freeCashflow": 6752750080,
+  "grossMargins": 0.1277,
+  "industry": "Discount Stores",
+  "longBusinessSummary": "Costco Wholesale Corporation, together with its subsidiaries, engages in the operation of membership warehouses in the United States, Puerto Rico, Canada, Mexico, Japan, the United Kingdom, Korea, Australia, Taiwan, China, Spain, France, Sweden, Iceland, and New Zealand. It offers merchandise, including sundries, dry groceries, candies, coolers, freezers, liquor, and tobacco; non-food merchandise comprising consumer electronics, appliances, small electrics, health and beauty aids, hardware, lawn and garden, sporting goods, tires, toys and seasonal, automotive, stamps, tickets, apparel, furniture, domestics, housewares, special order kiosks, and jewelry; and fresh food, such as meat, produce, deli, and bakery products. The company is also involved in warehouse ancillary operations, which include gasoline, pharmacies, food courts, optical, hearing aids, and tire installation centers. In addition, it engages in e-commerce, business centers, travel, and other businesses. Further, the…",
+  "longName": "Costco Wholesale Corporation",
+  "marketCap": 477276930048,
+  "numberOfAnalystOpinions": 36,
+  "operatingCashflow": 15816999936,
+  "operatingMargins": 0.038,
+  "payoutRatio": 0.2669,
+  "priceToBook": 13.3347,
+  "profitMargins": 0.0304,
+  "quickRatio": 0.575,
+  "quoteType": "EQUITY",
+  "recommendationKey": "none",
+  "returnOnAssets": 0.0866,
+  "returnOnEquity": 0.284,
+  "revenueGrowth": 0.111,
+  "sector": "Consumer Defensive",
+  "targetMeanPrice": 1087.8611,
+  "totalCash": 21301000192,
+  "totalDebt": 10181000192,
+  "trailingPE": 51.8815
+ },
+ "v": 3
+}

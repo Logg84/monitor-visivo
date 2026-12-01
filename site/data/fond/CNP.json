@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-01",
+ "dati": {
+  "beta": 0.421,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 9321000000.0,
+    "2023": 8696000000.0,
+    "2024": 8643000000.0,
+    "2025": 9357000000.0
+   },
+   "utile_netto": {
+    "2022": 1057000000.0,
+    "2023": 917000000.0,
+    "2024": 1019000000.0,
+    "2025": 1052000000.0
+   },
+   "utile_operativo": {
+    "2022": 1566000000.0,
+    "2023": 1760000000.0,
+    "2024": 1990000000.0,
+    "2025": 2110000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.149,
+  "debito_netto": 24346000064,
+  "debito_netto_su_ebitda": 5.98,
+  "debtToEquity": 212.085,
+  "dividendYield": 2.38,
+  "earningsGrowth": 0.114,
+  "ebitda": 4072999936,
+  "enterpriseToEbitda": 12.531,
+  "fiftyTwoWeekHigh": 45.26,
+  "fiftyTwoWeekLow": 36.37,
+  "financialCurrency": "USD",
+  "forwardPE": 19.5641,
+  "freeCashflow": -4986250240,
+  "grossMargins": 0.4839,
+  "industry": "Utilities - Regulated Electric",
+  "longBusinessSummary": "CenterPoint Energy, Inc. operates as a public utility holding company in the United States. The company operates through Electric; Natural Gas; and Corporate and Other segments. The Electric segment provides electric transmission and distribution services to electric customers and electric generation assets, as well as optimizes assets in the wholesale power market in Indiana Electric's service territory. The Natural Gas segment engages in the intrastate natural gas sales, and natural gas transportation and distribution for residential, commercial, and industrial customers in Indiana, Minnesota, Ohio, and Texas; permanent pipeline connections through interconnects with various interstate and intrastate pipeline companies; and provides home appliance maintenance and repair services to customers in Minnesota and home repair protection plans to natural gas customers in Indiana, Mississippi, Ohio, and Texas through a third party. As of December 31, 2025, it served approximately 2,859,313…",
+  "longName": "CenterPoint Energy, Inc.",
+  "marketCap": 27105146880,
+  "numberOfAnalystOpinions": 19,
+  "operatingCashflow": 2824999936,
+  "operatingMargins": 0.2425,
+  "payoutRatio": 0.5287,
+  "priceToBook": 2.3083,
+  "profitMargins": 0.1176,
+  "quickRatio": 0.367,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0315,
+  "returnOnEquity": 0.1014,
+  "revenueGrowth": 0.102,
+  "sector": "Utilities",
+  "targetMeanPrice": 44.1316,
+  "totalCash": 557000000,
+  "totalDebt": 24903000064,
+  "trailingPE": 23.5
+ },
+ "v": 3
+}

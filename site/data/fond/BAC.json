@@ -1,0 +1,51 @@
+{
+ "aggiornato": "2026-12-01",
+ "dati": {
+  "beta": 1.192,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 94950000000.0,
+    "2023": 102769000000.0,
+    "2024": 105856000000.0,
+    "2025": 113097000000.0
+   },
+   "utile_netto": {
+    "2022": 27528000000.0,
+    "2023": 26305000000.0,
+    "2024": 26973000000.0,
+    "2025": 30509000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "debito_netto": -61472047104,
+  "dividendYield": 2.63,
+  "earningsGrowth": -0.125,
+  "fiftyTwoWeekHigh": 65.23,
+  "fiftyTwoWeekLow": 46.12,
+  "financialCurrency": "USD",
+  "forwardPE": 9.4014,
+  "grossMargins": 0.0,
+  "industry": "Banks - Diversified",
+  "longBusinessSummary": "Bank of America Corporation, through its subsidiaries, provides various financial products and services for individual consumers, small and middle-market businesses, institutional investors, large corporations, and governments worldwide. It operates through four segments: Consumer Banking, Global Wealth & Investment Management (GWIM), Global Banking, and Global Markets. The Consumer Banking segment offers traditional and money market savings accounts, certificates of deposit and IRAs, checking accounts, and investment accounts and products; credit and debit cards; residential mortgages and home equity loans; and direct and indirect loans. The GWIM segment provides investment management, brokerage, banking, and trust and retirement products and services; wealth management solutions; and customized solutions, including specialty asset management services. The Global Banking segment offers lending products and services, including commercial loans, leases, commitment facilities, trade…",
+  "longName": "Bank of America Corporation",
+  "marketCap": 336040198144,
+  "numberOfAnalystOpinions": 23,
+  "operatingCashflow": 41369001984,
+  "operatingMargins": 0.3531,
+  "payoutRatio": 0.2762,
+  "priceToBook": 1.2406,
+  "profitMargins": 0.2806,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0094,
+  "returnOnEquity": 0.1073,
+  "revenueGrowth": 0.034,
+  "sector": "Financial Services",
+  "targetMeanPrice": 62.1087,
+  "totalCash": 820671021056,
+  "totalDebt": 759198973952,
+  "trailingPE": 11.4858
+ },
+ "v": 3
+}

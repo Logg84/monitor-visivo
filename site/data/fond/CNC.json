@@ -1,0 +1,63 @@
+{
+ "aggiornato": "2026-12-01",
+ "dati": {
+  "beta": 1.079,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 144547000000.0,
+    "2023": 153999000000.0,
+    "2024": 163071000000.0,
+    "2025": 194777000000.0
+   },
+   "utile_netto": {
+    "2022": 1202000000.0,
+    "2023": 2702000000.0,
+    "2024": 3305000000.0,
+    "2025": -6674000000.0
+   },
+   "utile_operativo": {
+    "2022": 3636000000.0,
+    "2023": 3459000000.0,
+    "2024": 3188000000.0,
+    "2025": -312000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.164,
+  "debito_netto": -8044001280,
+  "debito_netto_su_ebitda": -1.71,
+  "debtToEquity": 69.673,
+  "dividendYield": 0.0,
+  "ebitda": 4691999744,
+  "enterpriseToEbitda": 5.329,
+  "fiftyTwoWeekHigh": 78.08,
+  "fiftyTwoWeekLow": 31.63,
+  "financialCurrency": "USD",
+  "forwardPE": 11.458,
+  "freeCashflow": 3082749952,
+  "grossMargins": 0.1134,
+  "industry": "Healthcare Plans",
+  "longBusinessSummary": "Centene Corporation operates as a managed care company that provides programs and services to under-insured families, and commercial organizations in the United States. It operates through four segments: Medicaid, Medicare, Commercial, and Other. The Medicaid segment offers the temporary assistance for needy families; medicaid expansion; aged, blind, or disabled; and children's health insurance programs, as well as long-term services and supports; foster care; and medicare-medicaid plans. This segment also provides healthcare products and services. The Medicare segment offers special needs and medicare supplement, and prescription drug plans. The Commercial segment provides health insurance marketplace product for individual and commercial group. The Other segment operates clinical healthcare and pharmacies, as well as offers vision and dental, behavioral health, and centralized services. It provides services through primary and specialty care physicians, hospitals, behavioral health…",
+  "longName": "Centene Corporation",
+  "marketCap": 31600191488,
+  "numberOfAnalystOpinions": 18,
+  "operatingCashflow": 4723999744,
+  "operatingMargins": 0.0192,
+  "payoutRatio": 0.0,
+  "priceToBook": 1.4227,
+  "profitMargins": 0.0081,
+  "quickRatio": 1.123,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0268,
+  "returnOnEquity": 0.0674,
+  "revenueGrowth": 0.002,
+  "sector": "Healthcare",
+  "targetMeanPrice": 76.1111,
+  "totalCash": 23586000896,
+  "totalDebt": 15541999616,
+  "trailingPE": 21.5642
+ },
+ "v": 3
+}

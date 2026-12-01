@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-01",
+ "dati": {
+  "beta": 2.456,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 12169000000.0,
+    "2023": 21593000000.0,
+    "2024": 25021000000.0,
+    "2025": 26621000000.0
+   },
+   "utile_netto": {
+    "2022": -6093000000.0,
+    "2023": -74000000.0,
+    "2024": 1916000000.0,
+    "2025": 2760000000.0
+   },
+   "utile_operativo": {
+    "2022": -4378000000.0,
+    "2023": 1956000000.0,
+    "2024": 3574000000.0,
+    "2025": 4482000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 0.274,
+  "debito_netto": 23942000384,
+  "debito_netto_su_ebitda": 3.28,
+  "debtToEquity": 177.11,
+  "dividendYield": 2.1,
+  "earningsGrowth": 0.05,
+  "ebitda": 7292000256,
+  "enterpriseToEbitda": 8.567,
+  "fiftyTwoWeekHigh": 34.03,
+  "fiftyTwoWeekLow": 21.45,
+  "financialCurrency": "USD",
+  "forwardPE": 11.5769,
+  "freeCashflow": 1807624960,
+  "grossMargins": 0.5538,
+  "industry": "Travel Services",
+  "longBusinessSummary": "Carnival Corporation Ltd., a cruise company, provides leisure travel services. The company operates through four segments: North America Cruise Operations, Europe Cruise Operations, Cruise Support, and Tour and Other. It operates port destinations and islands, as well as owns and operates hotels, lodges, glass-domed railcars, and motorcoaches. The company offers its services under the AIDA Cruises, Carnival Cruise Line, Costa Cruises, Cunard, Holland America Line, P&O Cruises (Australia), P&O Cruises (UK), Princess Cruises, and Seabourn brands. It sells its cruises through travel agents, tour operators, vacation planners, websites, and onboard future cruise consultants. Carnival Corporation Ltd. was founded in 1972 and is headquartered in Miami, Florida.",
+  "longName": "Carnival Corporation Ltd.",
+  "marketCap": 40176951296,
+  "numberOfAnalystOpinions": 27,
+  "operatingCashflow": 6821000192,
+  "operatingMargins": 0.1592,
+  "payoutRatio": 0.1982,
+  "priceToBook": 2.8473,
+  "profitMargins": 0.1137,
+  "quickRatio": 0.152,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0539,
+  "returnOnEquity": 0.24,
+  "revenueGrowth": 0.035,
+  "sector": "Consumer Cyclical",
+  "targetMeanPrice": 33.563,
+  "totalCash": 1220000000,
+  "totalDebt": 25162000384,
+  "trailingPE": 13.1053
+ },
+ "v": 3
+}

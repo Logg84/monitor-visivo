@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-01",
+ "dati": {
+  "beta": 0.282,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 11075000000.0,
+    "2023": 8279000000.0,
+    "2024": 9737000000.0,
+    "2025": 8920000000.0
+   },
+   "utile_netto": {
+    "2022": 3604000000.0,
+    "2023": 2855000000.0,
+    "2024": 804000000.0,
+    "2025": 1434000000.0
+   },
+   "utile_operativo": {
+    "2022": 5082000000.0,
+    "2023": 3358000000.0,
+    "2024": 3199000000.0,
+    "2025": 2750000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 0.845,
+  "debito_netto": 3350999872,
+  "debito_netto_su_ebitda": 0.53,
+  "debtToEquity": 42.234,
+  "dividendYield": 2.14,
+  "earningsGrowth": 2.509,
+  "ebitda": 6370999808,
+  "enterpriseToEbitda": 3.136,
+  "fiftyTwoWeekHigh": 52.96,
+  "fiftyTwoWeekLow": 23.25,
+  "financialCurrency": "USD",
+  "forwardPE": 8.1211,
+  "freeCashflow": 2110249984,
+  "grossMargins": 0.7898,
+  "industry": "Oil & Gas E&P",
+  "longBusinessSummary": "APA Corporation, an independent energy company, explores for, develops, and produces natural gas, crude oil, and natural gas liquids. The company has oil and gas operations in the United States, Egypt, and North Sea. It also has exploration and appraisal activities in Suriname, as well as holds interests in projects located in Uruguay and internationally. APA Corporation was incorporated in 1954 and is headquartered in Houston, Texas.",
+  "longName": "APA Corporation",
+  "marketCap": 15981984768,
+  "numberOfAnalystOpinions": 26,
+  "operatingCashflow": 4444000256,
+  "operatingMargins": 0.4331,
+  "payoutRatio": 0.1626,
+  "priceToBook": 2.2534,
+  "profitMargins": 0.2349,
+  "quickRatio": 0.615,
+  "quoteType": "EQUITY",
+  "recommendationKey": "hold",
+  "returnOnAssets": 0.1406,
+  "returnOnEquity": 0.3332,
+  "revenueGrowth": 0.315,
+  "sector": "Energy",
+  "targetMeanPrice": 50.2308,
+  "totalCash": 75000000,
+  "totalDebt": 3425999872,
+  "trailingPE": 7.7398
+ },
+ "v": 3
+}

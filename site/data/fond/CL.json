@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-01",
+ "dati": {
+  "beta": 0.308,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 17967000000.0,
+    "2023": 19457000000.0,
+    "2024": 20101000000.0,
+    "2025": 20382000000.0
+   },
+   "utile_netto": {
+    "2022": 1785000000.0,
+    "2023": 2300000000.0,
+    "2024": 2889000000.0,
+    "2025": 2132000000.0
+   },
+   "utile_operativo": {
+    "2022": 3617000000.0,
+    "2023": 4085000000.0,
+    "2024": 4330000000.0,
+    "2025": 4233000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 0.958,
+  "debito_netto": 6103999744,
+  "debito_netto_su_ebitda": 1.21,
+  "debtToEquity": 1205.625,
+  "dividendYield": 2.15,
+  "earningsGrowth": 0.033,
+  "ebitda": 5040999936,
+  "enterpriseToEbitda": 16.845,
+  "fiftyTwoWeekHigh": 101.81,
+  "fiftyTwoWeekLow": 75.96,
+  "financialCurrency": "USD",
+  "forwardPE": 23.6723,
+  "freeCashflow": 3373499904,
+  "grossMargins": 0.6064,
+  "industry": "Household & Personal Products",
+  "longBusinessSummary": "Colgate-Palmolive Company, together with its subsidiaries, manufactures and sells consumer products in the United States and internationally. It operates through two segments: Oral, Personal and Home Care; and Pet Nutrition. The Oral, Personal and Home Care segment offers toothpaste, toothbrushes, mouthwash, bar and liquid hand soaps, shower gels, shampoos, conditioners, deodorants and antiperspirants, skin health products, dishwashing detergents, fabric conditioners, household cleaners, and other related items. This segment markets and sells its products under the Colgate, Palmolive, Darlie, elmex, hello, meridol, Sorriso, Tom's of Maine, EltaMD, Filorga, Irish Spring, Lady Speed Stick, PCA SKIN, Protex, Sanex, Softsoap, Speed Stick, Ajax, Axion, Fabuloso, Murphy, Soupline, and Suavitel brands to a range of traditional and eCommerce retailers, wholesalers, and distributors, as well as dentists and skin health professionals. It also offers pharmaceutical products for dentists and…",
+  "longName": "Colgate-Palmolive Company",
+  "marketCap": 77202685952,
+  "numberOfAnalystOpinions": 20,
+  "operatingCashflow": 4366000128,
+  "operatingMargins": 0.2066,
+  "payoutRatio": 0.8171,
+  "priceToBook": 268.2873,
+  "profitMargins": 0.0964,
+  "quickRatio": 0.529,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.1605,
+  "returnOnEquity": 2.3174,
+  "revenueGrowth": 0.046,
+  "sector": "Consumer Defensive",
+  "targetMeanPrice": 101.9,
+  "totalCash": 1612000000,
+  "totalDebt": 7715999744,
+  "trailingPE": 37.7899
+ },
+ "v": 3
+}

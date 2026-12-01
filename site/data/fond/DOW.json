@@ -1,0 +1,63 @@
+{
+ "aggiornato": "2026-12-01",
+ "dati": {
+  "beta": 0.386,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 56902000000.0,
+    "2023": 44622000000.0,
+    "2024": 42964000000.0,
+    "2025": 39968000000.0
+   },
+   "utile_netto": {
+    "2022": 4582000000.0,
+    "2023": 589000000.0,
+    "2024": 1116000000.0,
+    "2025": -2623000000.0
+   },
+   "utile_operativo": {
+    "2022": 5702000000.0,
+    "2023": 2100000000.0,
+    "2024": 1905000000.0,
+    "2025": 158000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.756,
+  "debito_netto": 14479999488,
+  "debito_netto_su_ebitda": 3.21,
+  "debtToEquity": 107.566,
+  "dividendYield": 4.68,
+  "earningsGrowth": 6.75,
+  "ebitda": 4514999808,
+  "enterpriseToEbitda": 8.33,
+  "fiftyTwoWeekHigh": 42.74,
+  "fiftyTwoWeekLow": 22.52,
+  "financialCurrency": "USD",
+  "forwardPE": 16.2139,
+  "freeCashflow": 897625024,
+  "grossMargins": 0.1101,
+  "industry": "Chemicals",
+  "longBusinessSummary": "Dow Inc., through its subsidiaries, provides various materials science solutions for packaging, infrastructure, mobility, and consumer applications in the United States, Canada, Europe, the Middle East, Africa, India, the Asia Pacific, and Latin America. The company operates through Packaging & Specialty Plastics, Industrial Intermediates & Infrastructure, and Performance Materials & Coatings segments. The Packaging & Specialty Plastics segment provides ethylene, propylene, polyethylene, and aromatics products; and other ethylene derivatives, such as polyolefin elastomers, ethylene vinyl acetate, and ethylene propylene diene monomer rubber. The Industrial Intermediates & Infrastructure segment offers polyurethanes, including propylene oxide, propylene glycol, and polyether polyols; aromatic isocyanates and fully formulated polyurethane systems; and chlor-alkali and vinyl comprising chlorine and caustic soda, ethylene dichloride, and vinyl chloride monomer; and construction chemicals…",
+  "longName": "Dow Inc.",
+  "marketCap": 21434144768,
+  "numberOfAnalystOpinions": 18,
+  "operatingCashflow": 4576999936,
+  "operatingMargins": 0.0429,
+  "payoutRatio": 7.0,
+  "priceToBook": 1.327,
+  "profitMargins": -0.021,
+  "quickRatio": 0.903,
+  "quoteType": "EQUITY",
+  "recommendationKey": "hold",
+  "returnOnAssets": 0.0187,
+  "returnOnEquity": -0.0324,
+  "revenueGrowth": 0.13,
+  "sector": "Basic Materials",
+  "targetMeanPrice": 34.3889,
+  "totalCash": 4486000128,
+  "totalDebt": 18965999616
+ },
+ "v": 3
+}

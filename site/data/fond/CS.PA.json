@@ -1,0 +1,55 @@
+{
+ "aggiornato": "2026-12-01",
+ "dati": {
+  "beta": 0.58,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 81461000000.0,
+    "2023": 97671000000.0,
+    "2024": 103262000000.0,
+    "2025": 105925000000.0
+   },
+   "utile_netto": {
+    "2022": 5061000000.0,
+    "2023": 7189000000.0,
+    "2024": 7886000000.0,
+    "2025": 9797000000.0
+   }
+  },
+  "country": "France",
+  "currency": "EUR",
+  "currentRatio": 11.53,
+  "debito_netto": -38751997952,
+  "debtToEquity": 119.437,
+  "dividendYield": 5.06,
+  "earningsGrowth": 0.132,
+  "fiftyTwoWeekHigh": 47.28,
+  "fiftyTwoWeekLow": 36.55,
+  "financialCurrency": "EUR",
+  "forwardPE": 10.2674,
+  "freeCashflow": -26394499072,
+  "grossMargins": 0.1485,
+  "industry": "Insurance - Diversified",
+  "longBusinessSummary": "AXA SA, through its subsidiaries, provides insurance, asset management, and banking services worldwide. The company operates through France, Europe, AXA XL, Asia, Africa & EME-LATAM, and Transversal & Other segments. It offers life and savings insurance and property and casualty insurance products. The company also provides protection and retirement products for individual and professional customers; reinsurance coverages; property, primary and excess casualty, excess and surplus lines, environmental liability, professional liability, construction, marine, energy, aviation and satellite, fine art and specie, livestock and aquaculture, accident and health, and crisis management. In addition, it offers reinsurance solutions with casualty, property risk, property catastrophe, specialty, and other reinsurance; proportional and non-proportional, and facultative reinsurance; risk management solutions and consulting services; integrated ecosystem between healthcare solutions and the…",
+  "longName": "AXA SA",
+  "marketCap": 93193060352,
+  "numberOfAnalystOpinions": 16,
+  "operatingCashflow": 14919999488,
+  "operatingMargins": 0.1127,
+  "payoutRatio": 0.6253,
+  "priceToBook": 2.085,
+  "profitMargins": 0.1038,
+  "quickRatio": 8.966,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0105,
+  "returnOnEquity": 0.1488,
+  "revenueGrowth": 0.045,
+  "sector": "Financial Services",
+  "targetMeanPrice": 52.3663,
+  "totalCash": 99860996096,
+  "totalDebt": 61108998144,
+  "trailingPE": 12.4486
+ },
+ "v": 3
+}

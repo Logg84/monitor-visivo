@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-01",
+ "dati": {
+  "beta": 0.564,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 5665200000.0,
+    "2023": 5951400000.0,
+    "2024": 6213600000.0,
+    "2025": 6235700000.0
+   },
+   "utile_netto": {
+    "2022": 931500000.0,
+    "2023": 1050900000.0,
+    "2024": 1200200000.0,
+    "2025": 1196000000.0
+   },
+   "utile_operativo": {
+    "2022": 1314400000.0,
+    "2023": 1290300000.0,
+    "2024": 1375900000.0,
+    "2025": 1394600000.0
+   }
+  },
+  "country": "France",
+  "currency": "EUR",
+  "currentRatio": 1.772,
+  "debito_netto": -1048900096,
+  "debito_netto_su_ebitda": -0.57,
+  "debtToEquity": 28.579,
+  "dividendYield": 1.19,
+  "earningsGrowth": 0.099,
+  "ebitda": 1843699968,
+  "enterpriseToEbitda": 15.656,
+  "fiftyTwoWeekHigh": 26.39,
+  "fiftyTwoWeekLow": 15.825,
+  "financialCurrency": "EUR",
+  "forwardPE": 15.5651,
+  "freeCashflow": 1620274944,
+  "grossMargins": 0.8419,
+  "industry": "Software - Application",
+  "longBusinessSummary": "Dassault Systèmes SE provides software solutions and services worldwide. The company offers 3D modeling applications, such as SOLIDWORKS, CATIA, GEOVIA, and BIOVIA; social and collaborative applications, including 3DEXCITE, CENTRIC PLM, and ENOVIA; and simulation applications comprising SIMULIA, DELMIA, 3DVIA. It also provides information intelligence applications consisting of NETVIBES and MEDIDATA; and OUTSCALE, an infrastructure for business experiences, as well as 3DEXPERIENCE platform, a business and innovation platform that provides organizations with a holistic and real-time vision of their business activity and ecosystem. The company distributes its products through direct and indirect sales channels, as well as commercial partners. It primarily serves companies in the aerospace and defense; architecture, engineering and construction; business services; cities and public services; consumer packaged goods  retail; high-tech; home and lifestyle; industrial equipment;…",
+  "longName": "Dassault Systèmes SE",
+  "marketCap": 29688850432,
+  "numberOfAnalystOpinions": 19,
+  "operatingCashflow": 1863299968,
+  "operatingMargins": 0.2552,
+  "payoutRatio": 0.2727,
+  "priceToBook": 3.0932,
+  "profitMargins": 0.2127,
+  "quickRatio": 1.638,
+  "quoteType": "EQUITY",
+  "recommendationKey": "hold",
+  "returnOnAssets": 0.0661,
+  "returnOnEquity": 0.149,
+  "revenueGrowth": 0.063,
+  "sector": "Technology",
+  "targetMeanPrice": 25.5053,
+  "totalCash": 3814000128,
+  "totalDebt": 2765100032,
+  "trailingPE": 22.8182
+ },
+ "v": 3
+}

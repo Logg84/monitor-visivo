@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-01",
+ "dati": {
+  "beta": 0.807,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2023": 500200000.0,
+    "2024": 570900000.0,
+    "2025": 601100000.0,
+    "2026": 624300000.0
+   },
+   "utile_netto": {
+    "2023": 233900000.0,
+    "2024": 256900000.0,
+    "2025": 282600000.0,
+    "2026": 293900000.0
+   },
+   "utile_operativo": {
+    "2023": 275100000.0,
+    "2024": 345900000.0,
+    "2025": 373200000.0,
+    "2026": 388600000.0
+   }
+  },
+  "country": "United Kingdom",
+  "currency": "GBp",
+  "currentRatio": 1.513,
+  "debito_netto": 360700000,
+  "debito_netto_su_ebitda": 0.89,
+  "debtToEquity": 166.534,
+  "dividendYield": 2.19,
+  "earningsGrowth": 0.049,
+  "ebitda": 403700000,
+  "enterpriseToEbitda": 11.061,
+  "fiftyTwoWeekHigh": 635.0,
+  "fiftyTwoWeekLow": 418.6,
+  "financialCurrency": "GBP",
+  "forwardPE": 12.2787,
+  "freeCashflow": 263187504,
+  "grossMargins": 0.799,
+  "industry": "Internet Content & Information",
+  "longBusinessSummary": "Autotrader Group plc operates an automotive platform in the United Kingdom. The company operates through Autotrader and Autorama segments. It provides vehicle advertisement on its websites for private sellers, as well as insurance and loan finance products to consumers; and display advertising on its websites for manufacturers and their advertising agencies. The company also sells new vehicles and accessories; and facilitates the lease of new vehicles. It offers its products to retailers, home traders, and logistics customers. The company was formerly known as Auto Trader Group plc and changed its name to Autotrader Group plc in January 2026. The company was founded in 1977 and is headquartered in Manchester, the United Kingdom.",
+  "longName": "Autotrader Group plc",
+  "marketCap": 4017148416,
+  "numberOfAnalystOpinions": 19,
+  "operatingCashflow": 322800000,
+  "operatingMargins": 0.6239,
+  "payoutRatio": 0.3323,
+  "priceToBook": 18.1918,
+  "profitMargins": 0.4623,
+  "quickRatio": 1.381,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.3508,
+  "returnOnEquity": 0.7259,
+  "revenueGrowth": -0.014,
+  "sector": "Communication Services",
+  "targetMeanPrice": 606.526,
+  "totalCash": 15000000,
+  "totalDebt": 375700000,
+  "trailingPE": 15.1771
+ },
+ "v": 3
+}

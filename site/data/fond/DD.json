@@ -1,0 +1,63 @@
+{
+ "aggiornato": "2026-12-01",
+ "dati": {
+  "beta": 1.095,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 13017000000.0,
+    "2023": 6614000000.0,
+    "2024": 6719000000.0,
+    "2025": 6849000000.0
+   },
+   "utile_netto": {
+    "2022": 5868000000.0,
+    "2023": 423000000.0,
+    "2024": 703000000.0,
+    "2025": -779000000.0
+   },
+   "utile_operativo": {
+    "2022": 2022000000.0,
+    "2023": 822000000.0,
+    "2024": 747000000.0,
+    "2025": 860000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 2.356,
+  "debito_netto": 1528000000,
+  "debito_netto_su_ebitda": 0.93,
+  "debtToEquity": 23.229,
+  "dividendYield": 1.55,
+  "ebitda": 1639000064,
+  "enterpriseToEbitda": 13.503,
+  "fiftyTwoWeekHigh": 159.48,
+  "fiftyTwoWeekLow": 117.96,
+  "financialCurrency": "USD",
+  "forwardPE": 19.2631,
+  "freeCashflow": 4748624896,
+  "grossMargins": 0.3549,
+  "industry": "Specialty Chemicals",
+  "longBusinessSummary": "DuPont de Nemours, Inc. provides technology-based materials and solutions in the United States, Canada, the Asia Pacific, Latin America, Europe, the Middle East, and Africa. It operates through two segments, Healthcare & Water Technologies and Diversified Industrials. The company offers specialty components for medical devices, packaging and garments, and protective suits under the brand TYVEK; provides water filtration and separation solutions, including elements, modules, and systems serving primarily industrial wastewater and energy markets, municipal and desalination applications, and life sciences and specialty sectors. It also offers AMBERLITE ion exchange resins, FILMTEC reverse osmosis and nanofiltration elements, and INGE and ITEGRATEC ultrafiltration modules. In addition, the company offers engineered products and integrated solutions for the non-residential, residential, and repair-and-remodel construction markets, includes TYVEK house wrap, STYROFOAM insulation, and CORIAN…",
+  "longName": "DuPont de Nemours, Inc.",
+  "marketCap": 20867215360,
+  "numberOfAnalystOpinions": 17,
+  "operatingCashflow": 903000000,
+  "operatingMargins": 0.1439,
+  "payoutRatio": 0.8362,
+  "priceToBook": 1.5383,
+  "profitMargins": 0.0426,
+  "quickRatio": 1.584,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0216,
+  "returnOnEquity": 0.0218,
+  "revenueGrowth": 0.041,
+  "sector": "Basic Materials",
+  "targetMeanPrice": 172.4706,
+  "totalCash": 1652000000,
+  "totalDebt": 3180000000,
+  "trailingPE": 54.8606
+ },
+ "v": 3
+}

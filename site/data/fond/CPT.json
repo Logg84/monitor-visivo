@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-01",
+ "dati": {
+  "beta": 0.768,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 1422756000.0,
+    "2023": 1542027000.0,
+    "2024": 1543842000.0,
+    "2025": 1573544000.0
+   },
+   "utile_netto": {
+    "2022": 653613000.0,
+    "2023": 403309000.0,
+    "2024": 163293000.0,
+    "2025": 384462000.0
+   },
+   "utile_operativo": {
+    "2022": 261313000.0,
+    "2023": 323816000.0,
+    "2024": 297264000.0,
+    "2025": 288906000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 0.474,
+  "debito_netto": 4084572928,
+  "debito_netto_su_ebitda": 4.59,
+  "debtToEquity": 91.896,
+  "dividendYield": 4.33,
+  "earningsGrowth": 7.713,
+  "ebitda": 889776000,
+  "enterpriseToEbitda": 15.699,
+  "fiftyTwoWeekHigh": 119.81,
+  "fiftyTwoWeekLow": 94.9,
+  "financialCurrency": "USD",
+  "forwardPE": 213.1304,
+  "freeCashflow": 247081632,
+  "grossMargins": 0.6173,
+  "industry": "REIT - Residential",
+  "longBusinessSummary": "Camden Property Trust, an S&P 500 Company, is a real estate company primarily engaged in the ownership, management, development, redevelopment, acquisition, and construction of multifamily apartment communities. Camden owns and operates 173 properties containing 58,811 apartment homes across the United States. Upon completion of 3 properties currently under development, the Company's portfolio will increase to 59,973 apartment homes in 176 properties. Camden Property Trust was established on May 25, 1993, and incorporated in Texas. Camden Property Trust is based in Houston, United States.",
+  "longName": "Camden Property Trust",
+  "marketCap": 9810831360,
+  "numberOfAnalystOpinions": 22,
+  "operatingCashflow": 712828032,
+  "operatingMargins": 0.1734,
+  "payoutRatio": 0.3953,
+  "priceToBook": 2.2004,
+  "profitMargins": 0.7107,
+  "quickRatio": 0.136,
+  "quoteType": "EQUITY",
+  "recommendationKey": "hold",
+  "returnOnAssets": 0.0183,
+  "returnOnEquity": 0.2445,
+  "revenueGrowth": -0.023,
+  "sector": "Real Estate",
+  "targetMeanPrice": 109.1932,
+  "totalCash": 168704000,
+  "totalDebt": 4253276928,
+  "trailingPE": 9.1626
+ },
+ "v": 3
+}

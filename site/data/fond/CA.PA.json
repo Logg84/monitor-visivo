@@ -1,0 +1,63 @@
+{
+ "aggiornato": "2026-12-01",
+ "dati": {
+  "beta": 0.582,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 83088000000.0,
+    "2023": 84910000000.0,
+    "2024": 83453000000.0,
+    "2025": 84024000000.0
+   },
+   "utile_netto": {
+    "2022": 1348000000.0,
+    "2023": 1659000000.0,
+    "2024": 723000000.0,
+    "2025": 319000000.0
+   },
+   "utile_operativo": {
+    "2022": 2343000000.0,
+    "2023": 2235000000.0,
+    "2024": 2239000000.0,
+    "2025": 2120000000.0
+   }
+  },
+  "country": "France",
+  "currency": "EUR",
+  "currentRatio": 0.896,
+  "debito_netto": 16635999232,
+  "debito_netto_su_ebitda": 4.63,
+  "debtToEquity": 185.209,
+  "dividendYield": 7.01,
+  "ebitda": 3590000128,
+  "enterpriseToEbitda": 7.557,
+  "fiftyTwoWeekHigh": 17.535,
+  "fiftyTwoWeekLow": 12.885,
+  "financialCurrency": "EUR",
+  "forwardPE": 7.65,
+  "freeCashflow": 1673124992,
+  "grossMargins": 0.1781,
+  "industry": "Grocery Stores",
+  "longBusinessSummary": "Carrefour SA operates as a food retailer in France, Spain, Belgium, Poland, Romania, Brazil, Argentina, the Middle East, Africa, Asia, and internationally. The company operates hypermarkets, supermarkets, convenience stores, club stores, and cash and carry stores; soft discount stores; and e-commerce sites. It is also involved in the provision of financial services; banking and insurance services; property development; travel ticketing and leisure; agency; shopping mall rental; and franchise activities. Carrefour SA was founded in 1959 and is headquartered in Massy, France.",
+  "longName": "Carrefour SA",
+  "marketCap": 9746777088,
+  "numberOfAnalystOpinions": 15,
+  "operatingCashflow": 3958000128,
+  "operatingMargins": 0.0257,
+  "payoutRatio": 0.7462,
+  "priceToBook": 0.8811,
+  "profitMargins": 0.0089,
+  "quickRatio": 0.576,
+  "quoteType": "EQUITY",
+  "recommendationKey": "hold",
+  "returnOnAssets": 0.0248,
+  "returnOnEquity": 0.0843,
+  "revenueGrowth": 0.02,
+  "sector": "Consumer Defensive",
+  "targetMeanPrice": 15.4367,
+  "totalCash": 5239000064,
+  "totalDebt": 21874999296,
+  "trailingPE": 6.4093
+ },
+ "v": 3
+}

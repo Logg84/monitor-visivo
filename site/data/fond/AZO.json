@@ -1,0 +1,62 @@
+{
+ "aggiornato": "2026-12-01",
+ "dati": {
+  "beta": 0.373,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2023": 17457209000.0,
+    "2024": 18490268000.0,
+    "2025": 18938717000.0,
+    "2026": 20338555000.0
+   },
+   "utile_netto": {
+    "2023": 2528426000.0,
+    "2024": 2662427000.0,
+    "2025": 2498247000.0,
+    "2026": 2572777000.0
+   },
+   "utile_operativo": {
+    "2023": 3473986000.0,
+    "2024": 3788708000.0,
+    "2025": 3610156000.0,
+    "2026": 3723314000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 0.901,
+  "debito_netto": 12824784608,
+  "debito_netto_su_ebitda": 3.0,
+  "dividendYield": 0.0,
+  "earningsGrowth": 0.15,
+  "ebitda": 4279979008,
+  "enterpriseToEbitda": 15.279,
+  "fiftyTwoWeekHigh": 3946.61,
+  "fiftyTwoWeekLow": 2730.65,
+  "financialCurrency": "USD",
+  "forwardPE": 16.7934,
+  "freeCashflow": 1196151552,
+  "grossMargins": 0.5171,
+  "industry": "Auto Parts",
+  "longBusinessSummary": "AutoZone, Inc. operates as a retailer and distributor of automotive replacement parts and accessories in the Americas. The company offers a product line for cars, sport utility vehicles, vans, and light duty trucks, including new and remanufactured automotive hard parts, maintenance items, accessories, and non-automotive products. It also provides failure products, such as A/C compressors, batteries and accessories, bearings, belts and hoses, calipers, chassis, clutches, CV axles, engines, fuel pumps, fuses, ignition, lighting, mufflers, radiators, starters and alternators, thermostats, tire repair, and water pumps. In addition, the company offers maintenance products, including antifreeze and windshield washer fluid; brake drums, rotors, shoes, and pads; chemicals, including brake and power steering fluid, and oil and fuel additives; oil and transmission fluid; oil, cabin, air, fuel, and transmission filters; oxygen sensors; paint and accessories; refrigerant and accessories; shock…",
+  "longName": "AutoZone, Inc.",
+  "marketCap": 51839713280,
+  "numberOfAnalystOpinions": 24,
+  "operatingCashflow": 3249116928,
+  "operatingMargins": 0.1768,
+  "payoutRatio": 0.0,
+  "priceToBook": -20.8167,
+  "profitMargins": 0.1265,
+  "quickRatio": 0.108,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.1097,
+  "revenueGrowth": 0.056,
+  "sector": "Consumer Cyclical",
+  "targetMeanPrice": 3680.5833,
+  "totalCash": 340084000,
+  "totalDebt": 13164868608,
+  "trailingPE": 21.1462
+ },
+ "v": 3
+}

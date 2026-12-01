@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-01",
+ "dati": {
+  "beta": 1.227,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 30828000000.0,
+    "2023": 31949000000.0,
+    "2024": 35767000000.0,
+    "2025": 40550000000.0
+   },
+   "utile_netto": {
+    "2022": 1407000000.0,
+    "2023": 986000000.0,
+    "2024": 968000000.0,
+    "2025": 1157000000.0
+   },
+   "utile_operativo": {
+    "2022": 1327000000.0,
+    "2023": 1090000000.0,
+    "2024": 1271000000.0,
+    "2025": 1294000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.17,
+  "debito_netto": 8999999744,
+  "debito_netto_su_ebitda": 4.09,
+  "debtToEquity": 112.726,
+  "dividendYield": 0.0,
+  "earningsGrowth": 0.256,
+  "ebitda": 2200000000,
+  "enterpriseToEbitda": 22.521,
+  "fiftyTwoWeekHigh": 174.27,
+  "fiftyTwoWeekLow": 121.44,
+  "financialCurrency": "USD",
+  "forwardPE": 15.3602,
+  "freeCashflow": 1273624960,
+  "grossMargins": 0.185,
+  "industry": "Real Estate Services",
+  "longBusinessSummary": "CBRE Group, Inc. operates as a commercial real estate services and investment company in the United States, the United Kingdom, and internationally. The company operates through Advisory Services, Building Operations and Experience, Project Management, and Real Estate Investments segments. The Advisory Services segment offers strategic advice and execution to owners, investors, and occupiers of real estate in connection with leasing of offices, and industrial and retail space; clients fully integrated property sales services under the CBRE Capital Markets brand; clients commercial mortgage and structured financing services; originates and sells commercial mortgage loans; property management services, such as marketing, building engineering, lease administration, accounting, investment reporting services, financial services on a contractual basis for owners of and investors in office, industrial, and retail properties; and valuation services that include market value appraisals,…",
+  "longName": "CBRE Group, Inc.",
+  "marketCap": 39335907328,
+  "numberOfAnalystOpinions": 12,
+  "operatingCashflow": 1403000064,
+  "operatingMargins": 0.0256,
+  "payoutRatio": 0.0,
+  "priceToBook": 4.5386,
+  "profitMargins": 0.0307,
+  "quickRatio": 0.983,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.024,
+  "returnOnEquity": 0.1618,
+  "revenueGrowth": 0.127,
+  "sector": "Real Estate",
+  "targetMeanPrice": 170.25,
+  "totalCash": 1683000064,
+  "totalDebt": 10682999808,
+  "trailingPE": 29.227
+ },
+ "v": 3
+}

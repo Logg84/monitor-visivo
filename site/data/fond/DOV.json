@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-01",
+ "dati": {
+  "beta": 1.095,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 7844174000.0,
+    "2023": 7684476000.0,
+    "2024": 7745909000.0,
+    "2025": 8092571000.0
+   },
+   "utile_netto": {
+    "2022": 1065376000.0,
+    "2023": 1056828000.0,
+    "2024": 2697126000.0,
+    "2025": 1093956000.0
+   },
+   "utile_operativo": {
+    "2022": 1279641000.0,
+    "2023": 1219340000.0,
+    "2024": 1206355000.0,
+    "2025": 1373361000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.946,
+  "debito_netto": 1571415040,
+  "debito_netto_su_ebitda": 0.8,
+  "debtToEquity": 42.753,
+  "dividendYield": 1.02,
+  "earningsGrowth": 0.129,
+  "ebitda": 1959284992,
+  "enterpriseToEbitda": 14.725,
+  "fiftyTwoWeekHigh": 237.54,
+  "fiftyTwoWeekLow": 183.68,
+  "financialCurrency": "USD",
+  "forwardPE": 17.8977,
+  "freeCashflow": 863526400,
+  "grossMargins": 0.4023,
+  "industry": "Specialty Industrial Machinery",
+  "longBusinessSummary": "Dover Corporation provides equipment and components, consumable supplies, aftermarket parts, software and digital solutions, and support services worldwide. The company's Engineered Products segment provides various equipment, component, software, solution, and services that are used in vehicle aftermarket, aerospace and defense, industrial winch and hoist, and fluid dispensing end-market. This segment offers software solutions and services used in light and heavy-duty vehicle lifts, wheel service equipment, vehicle diagnostics, and vehicle collision repair solutions; winches, hoists, bearings, drives, and electric monitoring system; and radio frequency and microwave filters and switches, and signal intelligence solutions, as well as soldering and fluid dispensing solutions. Its Clean Energy & Fueling segment offers component, equipment, and software and service solution enabling safe storage and transport of fuel, cryogenic gases, and hazardous fluids, as well as operation of retail…",
+  "longName": "Dover Corporation",
+  "marketCap": 28116494336,
+  "numberOfAnalystOpinions": 19,
+  "operatingCashflow": 1406178048,
+  "operatingMargins": 0.1828,
+  "payoutRatio": 0.2433,
+  "priceToBook": 3.6821,
+  "profitMargins": 0.136,
+  "quickRatio": 1.281,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0723,
+  "returnOnEquity": 0.152,
+  "revenueGrowth": 0.075,
+  "sector": "Industrials",
+  "targetMeanPrice": 238.0,
+  "totalCash": 1693175040,
+  "totalDebt": 3264590080,
+  "trailingPE": 24.6663
+ },
+ "v": 3
+}

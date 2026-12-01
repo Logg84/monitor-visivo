@@ -1,0 +1,50 @@
+{
+ "aggiornato": "2026-12-01",
+ "dati": {
+  "beta": 1.077,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 57477000000.0,
+    "2023": 59735000000.0,
+    "2024": 65870000000.0,
+    "2025": 68804000000.0
+   },
+   "utile_netto": {
+    "2022": 9848000000.0,
+    "2023": 10975000000.0,
+    "2024": 11688000000.0,
+    "2025": 12225000000.0
+   }
+  },
+  "country": "France",
+  "currency": "EUR",
+  "debito_netto": -534314942464,
+  "dividendYield": 7.03,
+  "earningsGrowth": 0.082,
+  "fiftyTwoWeekHigh": 113.82,
+  "fiftyTwoWeekLow": 73.65,
+  "financialCurrency": "EUR",
+  "forwardPE": 7.16,
+  "grossMargins": 0.0,
+  "industry": "Banks - Regional",
+  "longBusinessSummary": "BNP Paribas SA provides various banking and financial products and services in Europe, the Middle East, Africa, the Americas, and the Asia Pacific. It operates through three divisions: Corporate & Institutional Banking; Commercial, Personal Banking & Services; and Investment & Protection Services. The Corporate & Institutional Banking division offers capital market, securities, financing, risk management, securities clearing, custody, consulting, transaction banking, cash management, investment banking, and financial advisory services for corporate and institutional clients. Its Commercial, Personal Banking & Services division provides financing and equipment leasing services, lending, investment, financial and non-financial services, mobility, and digital banking services, as well as current accounts, savings products, bancassurance, insurance products and services, and consumer loans. The Investment & Protection Services division provides protection, savings, investment, and real…",
+  "longName": "BNP Paribas SA",
+  "marketCap": 101664964608,
+  "numberOfAnalystOpinions": 19,
+  "operatingMargins": 0.3729,
+  "payoutRatio": 0.5073,
+  "priceToBook": 0.8377,
+  "profitMargins": 0.2656,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0049,
+  "returnOnEquity": 0.1091,
+  "revenueGrowth": 0.097,
+  "sector": "Financial Services",
+  "targetMeanPrice": 121.0768,
+  "totalCash": 1264931962880,
+  "totalDebt": 730617020416,
+  "trailingPE": 8.1155
+ },
+ "v": 3
+}

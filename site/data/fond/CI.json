@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-01",
+ "dati": {
+  "beta": 0.246,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 179363000000.0,
+    "2023": 194099000000.0,
+    "2024": 246148000000.0,
+    "2025": 273854000000.0
+   },
+   "utile_netto": {
+    "2022": 6704000000.0,
+    "2023": 5164000000.0,
+    "2024": 3434000000.0,
+    "2025": 5957000000.0
+   },
+   "utile_operativo": {
+    "2022": 7295000000.0,
+    "2023": 7370000000.0,
+    "2024": 8444000000.0,
+    "2025": 8154000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 0.843,
+  "debito_netto": 23847000576,
+  "debito_netto_su_ebitda": 1.87,
+  "debtToEquity": 71.227,
+  "dividendYield": 2.3,
+  "earningsGrowth": -0.216,
+  "ebitda": 12743999488,
+  "enterpriseToEbitda": 7.507,
+  "fiftyTwoWeekHigh": 318.05,
+  "fiftyTwoWeekLow": 257.85,
+  "financialCurrency": "USD",
+  "forwardPE": 8.0365,
+  "freeCashflow": 8189125120,
+  "grossMargins": 0.0909,
+  "industry": "Healthcare Plans",
+  "longBusinessSummary": "The Cigna Group, together with its subsidiaries, provides insurance and related products and services in the United States. It operates through two segments: Evernorth Health Services and Cigna Healthcare. The Evernorth Health Services segment includes Pharmacy Benefit Services and Specialty and Care Services, offering pharmacy benefit management, drug claim adjudication, retail pharmacy network administration, benefit design consultation, drug utilization review, drug formulary management, pharmacy benefits, home delivery pharmacy, specialty pharmacy, specialty pharmaceutical distribution, and clinical programs for whole-person health outcomes. The Cigna Healthcare segment comprises U.S. Healthcare and International Health, delivering comprehensive medical and coordinated solutions such as employer medical plans, individual and family plans, behavioral health, consumer health engagement, dental, pharmacy management, stop-loss insurance, global health care, and local health care…",
+  "longName": "The Cigna Group",
+  "marketCap": 70481666048,
+  "numberOfAnalystOpinions": 25,
+  "operatingCashflow": 9429999616,
+  "operatingMargins": 0.0379,
+  "payoutRatio": 0.2729,
+  "priceToBook": 1.6265,
+  "profitMargins": 0.0209,
+  "quickRatio": 0.694,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0429,
+  "returnOnEquity": 0.1565,
+  "revenueGrowth": 0.056,
+  "sector": "Healthcare",
+  "targetMeanPrice": 344.4016,
+  "totalCash": 7295000064,
+  "totalDebt": 31142000640,
+  "trailingPE": 11.7937
+ },
+ "v": 3
+}

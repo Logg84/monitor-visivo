@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-01",
+ "dati": {
+  "beta": 0.998,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 6470500000.0,
+    "2023": 6922800000.0,
+    "2024": 6964800000.0,
+    "2025": 9193900000.0
+   },
+   "utile_netto": {
+    "2022": 182800000.0,
+    "2023": 197600000.0,
+    "2024": 170800000.0,
+    "2025": 153700000.0
+   },
+   "utile_operativo": {
+    "2022": 256400000.0,
+    "2023": 260700000.0,
+    "2024": 236100000.0,
+    "2025": 264600000.0
+   }
+  },
+  "country": "United Kingdom",
+  "currency": "GBp",
+  "currentRatio": 1.104,
+  "debito_netto": -133000000,
+  "debito_netto_su_ebitda": -0.36,
+  "debtToEquity": 20.489,
+  "dividendYield": 1.79,
+  "earningsGrowth": 1.037,
+  "ebitda": 366300000,
+  "enterpriseToEbitda": 12.148,
+  "fiftyTwoWeekHigh": 6045.0,
+  "fiftyTwoWeekLow": 2794.0,
+  "financialCurrency": "GBP",
+  "forwardPE": 14.3497,
+  "freeCashflow": 287937504,
+  "grossMargins": 0.1077,
+  "industry": "Information Technology Services",
+  "longBusinessSummary": "Computacenter plc provides technology and services to corporate and public sector organizations in the United Kingdom, Germany, Western Europe, North America, and internationally. It offers procurement, specialist, software, logistical, technical, and circular technology sourcing services; IT strategy and advisory, integration, deployment, and support services; and managed services. The company also provides workplace solutions, including IT support, field and onsite support services, Productivity and Teamwork technology sourcing, modern endpoint, device lifecycle management, IT asset management, print solutions, and technology sourcing; cloud and applications solution, such as custom application, business automation, application platforms, data and AI platforms, and cloud services; infrastructure services, data center and edge platforms, relocation and migration, and operational resilience services; and software-defined (SD) wide area network service, proactive and reactive services,…",
+  "longName": "Computacenter plc",
+  "marketCap": 4611442688,
+  "numberOfAnalystOpinions": 11,
+  "operatingCashflow": 376800000,
+  "operatingMargins": 0.0275,
+  "payoutRatio": 0.3851,
+  "priceToBook": 4.6854,
+  "profitMargins": 0.0169,
+  "quickRatio": 0.751,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0496,
+  "returnOnEquity": 0.2256,
+  "revenueGrowth": 0.716,
+  "sector": "Technology",
+  "targetMeanPrice": 6250.818,
+  "totalCash": 333400000,
+  "totalDebt": 200400000,
+  "trailingPE": 22.7668
+ },
+ "v": 3
+}

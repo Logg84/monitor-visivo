@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-01",
+ "dati": {
+  "beta": 1.369,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2023": 35460400000.0,
+    "2024": 36801400000.0,
+    "2025": 34250400000.0,
+    "2026": 33043400000.0
+   },
+   "utile_netto": {
+    "2023": 4745700000.0,
+    "2024": 4756400000.0,
+    "2025": 3585200000.0,
+    "2026": 2889400000.0
+   },
+   "utile_operativo": {
+    "2023": 6101600000.0,
+    "2024": 5935900000.0,
+    "2025": 4424200000.0,
+    "2026": 3612100000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 6.244,
+  "debito_netto": 4118899840,
+  "debito_netto_su_ebitda": 1.03,
+  "debtToEquity": 26.057,
+  "dividendYield": 1.32,
+  "earningsGrowth": -0.125,
+  "ebitda": 4009299968,
+  "enterpriseToEbitda": 11.305,
+  "fiftyTwoWeekHigh": 170.79,
+  "fiftyTwoWeekLow": 130.4,
+  "financialCurrency": "USD",
+  "forwardPE": 13.7145,
+  "freeCashflow": 2339000064,
+  "grossMargins": 0.2119,
+  "industry": "Residential Construction",
+  "longBusinessSummary": "D.R. Horton, Inc. operates as a homebuilding company in East, North, Southeast, South Central, Southwest, and Northwest regions in the United States. It engages in the acquisition and development of land; and construction and sale of residential homes in 128 markets across 38 states under the names of D.R. Horton. The company also constructs and sells single-family detached homes; and attached homes, such as townhomes and duplexes. In addition, it provides mortgage financing and title agency services; and engages in the residential lot development business. Further, the company develops, constructs, owns, leases, and sells multi-family and single-family rental properties; conducts insurance-related operations; and owns water rights and other water-related assets, as well as non-residential real estate, including ranch land and improvements. It primarily serves homebuyers. D.R. Horton, Inc. was founded in 1978 and is headquartered in Arlington, Texas.",
+  "longName": "D.R. Horton, Inc.",
+  "marketCap": 39646961664,
+  "numberOfAnalystOpinions": 14,
+  "operatingCashflow": 3507200000,
+  "operatingMargins": 0.1178,
+  "payoutRatio": 0.178,
+  "priceToBook": 1.7402,
+  "profitMargins": 0.0874,
+  "quickRatio": 0.464,
+  "quoteType": "EQUITY",
+  "recommendationKey": "hold",
+  "returnOnAssets": 0.0692,
+  "returnOnEquity": 0.1212,
+  "revenueGrowth": -0.032,
+  "sector": "Consumer Cyclical",
+  "targetMeanPrice": 146.5,
+  "totalCash": 2060400000,
+  "totalDebt": 6179299840,
+  "trailingPE": 14.6548
+ },
+ "v": 3
+}

@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-01",
+ "dati": {
+  "beta": 1.273,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 9795000000.0,
+    "2023": 10112000000.0,
+    "2024": 10283000000.0,
+    "2025": 11100000000.0
+   },
+   "utile_netto": {
+    "2022": -1269000000.0,
+    "2023": 2767000000.0,
+    "2024": 1975000000.0,
+    "2025": 2031000000.0
+   },
+   "utile_operativo": {
+    "2022": 2350000000.0,
+    "2023": 1941000000.0,
+    "2024": 2318000000.0,
+    "2025": 2277000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 0.781,
+  "debito_netto": 5233999872,
+  "debito_netto_su_ebitda": 1.65,
+  "debtToEquity": 163.395,
+  "dividendYield": 1.13,
+  "earningsGrowth": -0.181,
+  "ebitda": 3180000000,
+  "enterpriseToEbitda": 16.747,
+  "fiftyTwoWeekHigh": 127.74,
+  "fiftyTwoWeekLow": 78.03,
+  "financialCurrency": "USD",
+  "forwardPE": 15.8412,
+  "freeCashflow": 1703500032,
+  "grossMargins": 0.7217,
+  "industry": "Internet Retail",
+  "longBusinessSummary": "eBay Inc., together with its subsidiaries, operates marketplace platforms that connect buyers and sellers in the United States, the United Kingdom, China, Germany, and internationally. Its marketplace platform includes its online marketplace at ebay.com, off-platform businesses, and the eBay suite of mobile apps. The company's platforms enable users to list, sell, buy, and pay various products. The company was founded in 1995 and is headquartered in San Jose, California.",
+  "longName": "eBay Inc.",
+  "marketCap": 47850999808,
+  "numberOfAnalystOpinions": 27,
+  "operatingCashflow": 3048999936,
+  "operatingMargins": 0.2155,
+  "payoutRatio": 0.2664,
+  "priceToBook": 10.8706,
+  "profitMargins": 0.1694,
+  "quickRatio": 0.678,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0933,
+  "returnOnEquity": 0.4604,
+  "revenueGrowth": 0.137,
+  "sector": "Consumer Cyclical",
+  "targetMeanPrice": 127.1111,
+  "totalCash": 1975000064,
+  "totalDebt": 7208999936,
+  "trailingPE": 23.7991
+ },
+ "v": 3
+}

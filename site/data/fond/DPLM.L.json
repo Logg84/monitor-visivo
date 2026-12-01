@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-01",
+ "dati": {
+  "beta": 0.923,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 1012800000.0,
+    "2023": 1200300000.0,
+    "2024": 1363400000.0,
+    "2025": 1524500000.0
+   },
+   "utile_netto": {
+    "2022": 94700000.0,
+    "2023": 117700000.0,
+    "2024": 129300000.0,
+    "2025": 184900000.0
+   },
+   "utile_operativo": {
+    "2022": 144300000.0,
+    "2023": 185800000.0,
+    "2024": 206800000.0,
+    "2025": 284900000.0
+   }
+  },
+  "country": "United Kingdom",
+  "currency": "GBp",
+  "currentRatio": 1.964,
+  "debito_netto": 452199968,
+  "debito_netto_su_ebitda": 0.91,
+  "debtToEquity": 45.216,
+  "dividendYield": 0.92,
+  "earningsGrowth": 0.77,
+  "ebitda": 497600000,
+  "enterpriseToEbitda": 19.52,
+  "fiftyTwoWeekHigh": 7980.0,
+  "fiftyTwoWeekLow": 4970.0,
+  "financialCurrency": "GBP",
+  "forwardPE": 23.7328,
+  "freeCashflow": 260087504,
+  "grossMargins": 0.4956,
+  "industry": "Industrial Distribution",
+  "longBusinessSummary": "Diploma PLC, together with its subsidiaries, supplies specialized technical products and services in the United Kingdom, Europe, North America, and internationally. It operates through three business sectors: Controls, Seals, and Life Sciences. The Controls sector offers wire and cabling, interconnect, specialty fasteners, specialty adhesive and industrial automation solutions for various applications. The Seals sector supplies sealing and fluid power products, gaskets, hoses and fittings, pumps and valves, and solutions for aftermarket repairs, original equipment manufacturing, and maintenance, repair and overhaul projects. The Life Sciences sector supplies and services equipment; provides consumables and instrumentation for surgery, diagnosis of disease, and critical care support; and supplies diagnostic and scientific technologies, surgical instruments, medical devices, endoscopes, patient monitoring equipment, specialist hospital supplies, and clinical nutrition. It serves public…",
+  "longName": "Diploma PLC",
+  "marketCap": 9239134208,
+  "numberOfAnalystOpinions": 16,
+  "operatingCashflow": 333700000,
+  "operatingMargins": 0.2248,
+  "payoutRatio": 0.4425,
+  "priceToBook": 7.8322,
+  "profitMargins": 0.1403,
+  "quickRatio": 0.952,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.1288,
+  "returnOnEquity": 0.2372,
+  "revenueGrowth": 0.243,
+  "sector": "Industrials",
+  "targetMeanPrice": 8360.625,
+  "totalCash": 85100000,
+  "totalDebt": 537299968,
+  "trailingPE": 36.0733
+ },
+ "v": 3
+}

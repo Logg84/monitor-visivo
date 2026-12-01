@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-01",
+ "dati": {
+  "beta": 0.223,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 15670000000.0,
+    "2023": 14663000000.0,
+    "2024": 15256000000.0,
+    "2025": 16918000000.0
+   },
+   "utile_netto": {
+    "2022": 1660000000.0,
+    "2023": 2519000000.0,
+    "2024": 1820000000.0,
+    "2025": 2023000000.0
+   },
+   "utile_operativo": {
+    "2022": 2624000000.0,
+    "2023": 2331000000.0,
+    "2024": 2732000000.0,
+    "2025": 3000000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.179,
+  "debito_netto": 27889000192,
+  "debito_netto_su_ebitda": 4.42,
+  "debtToEquity": 106.442,
+  "dividendYield": 2.98,
+  "earningsGrowth": 0.084,
+  "ebitda": 6307999744,
+  "enterpriseToEbitda": 11.428,
+  "fiftyTwoWeekHigh": 122.75,
+  "fiftyTwoWeekLow": 94.96,
+  "financialCurrency": "USD",
+  "forwardPE": 18.137,
+  "freeCashflow": -1344000000,
+  "grossMargins": 0.5372,
+  "industry": "Utilities - Regulated Electric",
+  "longBusinessSummary": "Consolidated Edison, Inc., through its subsidiaries, engages in the regulated electric, gas, and steam delivery businesses in the United States. The company offers electric services to approximately 3.7 million customers in New York City and Westchester County; gas to approximately 1.1 million customers in Manhattan, the Bronx, parts of Queens, and Westchester County; and steam to approximately 1,490 customers in parts of Manhattan. It also supplies electricity to approximately 0.3 million customers in southeastern New York and northern New Jersey; and gas to approximately 0.1 million customers in southeastern New York. In addition, the company operates 552 circuit miles of transmission lines; 16 transmission substations; 63 distribution substations; 89,675 in-service line transformers; 3,764 pole miles of overhead distribution lines; and 2,417 miles of underground distribution lines, as well as 4,374 miles of mains and 379, 939 service lines for natural gas distribution. Further, it…",
+  "longName": "Consolidated Edison, Inc.",
+  "marketCap": 43781152768,
+  "numberOfAnalystOpinions": 17,
+  "operatingCashflow": 4304999936,
+  "operatingMargins": 0.2199,
+  "payoutRatio": 0.5638,
+  "priceToBook": 1.6642,
+  "profitMargins": 0.127,
+  "quickRatio": 0.727,
+  "quoteType": "EQUITY",
+  "recommendationKey": "hold",
+  "returnOnAssets": 0.0333,
+  "returnOnEquity": 0.091,
+  "revenueGrowth": 0.085,
+  "sector": "Utilities",
+  "targetMeanPrice": 112.9118,
+  "totalCash": 100000000,
+  "totalDebt": 27989000192,
+  "trailingPE": 18.963
+ },
+ "v": 3
+}

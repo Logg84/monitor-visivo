@@ -1,0 +1,63 @@
+{
+ "aggiornato": "2026-12-01",
+ "dati": {
+  "beta": 0.856,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 371377000.0,
+    "2023": 343696000.0,
+    "2024": 480421000.0,
+    "2025": 583690000.0
+   },
+   "utile_netto": {
+    "2022": -434767.0,
+    "2023": 6487372.0,
+    "2024": 6087126.0,
+    "2025": 10475744.0
+   },
+   "utile_operativo": {
+    "2022": 4605407.0,
+    "2023": 2322936.0,
+    "2024": 5017934.0,
+    "2025": 8876301.0
+   }
+  },
+  "country": "Italy",
+  "currency": "EUR",
+  "currentRatio": 1.249,
+  "debito_netto": -535701367,
+  "debito_netto_su_ebitda": -22.9,
+  "debtToEquity": 1.372,
+  "dividendYield": 0.38,
+  "ebitda": 23395468,
+  "enterpriseToEbitda": 54.901,
+  "fiftyTwoWeekHigh": 44.85,
+  "fiftyTwoWeekLow": 23.55,
+  "financialCurrency": "EUR",
+  "forwardPE": 123.9918,
+  "freeCashflow": 86951360,
+  "grossMargins": 0.2545,
+  "industry": "Aerospace & Defense",
+  "longBusinessSummary": "Avio S.p.A. designs, develops, produces, and integrates space launchers in Italy and internationally. The company involved in the design, development, and production of solid and liquid propulsion systems for launchers; design, development, and production of solid propulsion systems for tactical missiles; development, integration, and supply of complete light space launchers; research and development of new environmentally friendly propulsion systems and attitude control engines for satellites; liquid propulsion systems for satellites; and ground infrastructure for launcher preparation and launch. Avio S.p.A. was founded in 1984 and is headquartered in Colleferro, Italy.",
+  "longName": "Avio S.p.A.",
+  "marketCap": 1918339584,
+  "numberOfAnalystOpinions": 7,
+  "operatingCashflow": 167527008,
+  "operatingMargins": 0.0161,
+  "payoutRatio": 0.3097,
+  "priceToBook": 2.58,
+  "profitMargins": 0.0345,
+  "quickRatio": 0.892,
+  "quoteType": "EQUITY",
+  "recommendationKey": "strong_buy",
+  "returnOnAssets": 0.0044,
+  "returnOnEquity": 0.0405,
+  "revenueGrowth": 0.065,
+  "sector": "Industrials",
+  "targetMeanPrice": 42.2857,
+  "totalCash": 545467264,
+  "totalDebt": 9765897,
+  "trailingPE": 81.6667
+ },
+ "v": 3
+}

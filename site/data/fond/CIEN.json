@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-01",
+ "dati": {
+  "beta": 1.351,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 3632661000.0,
+    "2023": 4386549000.0,
+    "2024": 4014955000.0,
+    "2025": 4769507000.0
+   },
+   "utile_netto": {
+    "2022": 152902000.0,
+    "2023": 254827000.0,
+    "2024": 83956000.0,
+    "2025": 123338000.0
+   },
+   "utile_operativo": {
+    "2022": 257230000.0,
+    "2023": 384853000.0,
+    "2024": 191209000.0,
+    "2025": 310792000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 3.797,
+  "debito_netto": 655876096,
+  "debito_netto_su_ebitda": 0.64,
+  "debtToEquity": 107.496,
+  "dividendYield": 0.0,
+  "earningsGrowth": 4.229,
+  "ebitda": 1025539008,
+  "enterpriseToEbitda": 38.861,
+  "fiftyTwoWeekHigh": 637.51,
+  "fiftyTwoWeekLow": 186.39,
+  "financialCurrency": "USD",
+  "forwardPE": 24.9612,
+  "freeCashflow": 633368384,
+  "grossMargins": 0.4407,
+  "industry": "Communication Equipment",
+  "longBusinessSummary": "Ciena Corporation, a network technology company, provides hardware, software, and services for various network operators in the Americas, Europe, the Middle East, Africa, the Asia Pacific, Japan, and India. It operates through Networking Platforms, Platform Software and Services, Blue Planet Automation Software and Services, and Global Services segments. The Networking Platforms segment consists optical networking, routing, and switching products and services. This segment products include the 6500 Packet-Optical Platform, Waveserver modular interconnect system, the 6500 Reconfigurable Line System, and coherent pluggable transceivers; and the 3000 family of service delivery platforms and the 5000 family of service aggregation, as well as the 8100 Coherent Routing platforms and virtualization software. The Platform Software and Services segment offers navigator network control suite; and software subscription services, consulting, network migration and integration, installation and…",
+  "longName": "Ciena Corporation",
+  "marketCap": 41990922240,
+  "numberOfAnalystOpinions": 20,
+  "operatingCashflow": 1054683008,
+  "operatingMargins": 0.1412,
+  "payoutRatio": 0.0,
+  "priceToBook": 13.7457,
+  "profitMargins": 0.1087,
+  "quickRatio": 2.904,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0773,
+  "returnOnEquity": 0.224,
+  "revenueGrowth": 0.37,
+  "sector": "Technology",
+  "targetMeanPrice": 489.7407,
+  "totalCash": 2630000896,
+  "totalDebt": 3285876992,
+  "trailingPE": 58.6356
+ },
+ "v": 3
+}

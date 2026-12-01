@@ -1,0 +1,60 @@
+{
+ "aggiornato": "2026-12-01",
+ "dati": {
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 15830000.0,
+    "2023": 229000000.0,
+    "2024": 1915000000.0,
+    "2025": 5131000000.0
+   },
+   "utile_netto": {
+    "2022": -31055000.0,
+    "2023": -594000000.0,
+    "2024": -863000000.0,
+    "2025": -1167000000.0
+   },
+   "utile_operativo": {
+    "2022": -22880000.0,
+    "2023": -14000000.0,
+    "2024": 324000000.0,
+    "2025": -46000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 0.443,
+  "debito_netto": 61992998656,
+  "debito_netto_su_ebitda": 11.91,
+  "debtToEquity": 1645.242,
+  "dividendYield": 0.0,
+  "ebitda": 5202999808,
+  "enterpriseToEbitda": 17.041,
+  "fiftyTwoWeekHigh": 138.25,
+  "fiftyTwoWeekLow": 37.4,
+  "financialCurrency": "USD",
+  "forwardPE": -28.6468,
+  "freeCashflow": -19649423360,
+  "grossMargins": 0.6675,
+  "industry": "Software - Infrastructure",
+  "longBusinessSummary": "CoreWeave, Inc. operates as a cloud infrastructure technology company in the United States, Denmark, Middle East and Asia Pacific. The company offers CoreWeave Cloud platform that comprises proprietary software and cloud services that deliver the automation and efficiency needed to manage complex artificial intelligence (AI) infrastructure at scale. It also offers data and storage solutions, such as Local Object Transport Accelerator; infrastructure control solutions, including CoreWeave Kubernetes service; mission control services, including node, rack, and fleet lifecycle management; model and agent development tools comprising Weights & Biases, an AI developer platform; and runtime acceleration. In addition, the company offers graphics processing unit compute, CPU compute, networking services, managed services, and virtual and bare metal servers. Its services also include visual effects rendering, machine learning, pixel streaming, and batch processing. It has a collaboration with…",
+  "longName": "CoreWeave, Inc.",
+  "marketCap": 28379092992,
+  "numberOfAnalystOpinions": 39,
+  "operatingCashflow": 7197000192,
+  "operatingMargins": -0.0047,
+  "priceToBook": 7.0241,
+  "profitMargins": -0.2556,
+  "quickRatio": 0.349,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": -0.0005,
+  "returnOnEquity": -0.6395,
+  "revenueGrowth": 1.682,
+  "sector": "Technology",
+  "targetMeanPrice": 112.6667,
+  "totalCash": 4228000000,
+  "totalDebt": 66220998656
+ },
+ "v": 3
+}

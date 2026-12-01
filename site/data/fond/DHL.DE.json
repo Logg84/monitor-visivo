@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-01",
+ "dati": {
+  "beta": 1.115,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 94436000000.0,
+    "2023": 81758000000.0,
+    "2024": 84188000000.0,
+    "2025": 82855000000.0
+   },
+   "utile_netto": {
+    "2022": 5359000000.0,
+    "2023": 3675000000.0,
+    "2024": 3332000000.0,
+    "2025": 3501000000.0
+   },
+   "utile_operativo": {
+    "2022": 7958000000.0,
+    "2023": 5615000000.0,
+    "2024": 5328000000.0,
+    "2025": 5313000000.0
+   }
+  },
+  "country": "Germany",
+  "currency": "EUR",
+  "currentRatio": 1.045,
+  "debito_netto": 22881999872,
+  "debito_netto_su_ebitda": 2.63,
+  "debtToEquity": 118.045,
+  "dividendYield": 3.3,
+  "earningsGrowth": 0.095,
+  "ebitda": 8705000448,
+  "enterpriseToEbitda": 10.229,
+  "fiftyTwoWeekHigh": 61.64,
+  "fiftyTwoWeekLow": 42.65,
+  "financialCurrency": "EUR",
+  "forwardPE": 15.0091,
+  "freeCashflow": 4691874816,
+  "grossMargins": 0.1797,
+  "industry": "Integrated Freight & Logistics",
+  "longBusinessSummary": "DHL AG provides logistics and mail communication services in Germany and Internationally. The company operates through five segments: Express, Global Forwarding, Supply Chain, eCommerce, and Post and Parcel Germany. Its Express segment offers time-definite courier and express delivery services for business and private customers, including Time Definite International cross-border transport with standardized transit times, medical express temperature-controlled shipment solutions, general cargo air freight, door-to-door courier services, and customs clearance, operating a global air freight network with dedicated aircraft and service points across Europe, the Middle East and Africa, the Americas, and Asia Pacific. The Global Forwarding segment provides international air, ocean, and overland freight forwarding services through its Global Forwarding and Freight business units. The Supply Chain segment delivers contract logistics services and supply chain solutions built on modular…",
+  "longName": "DHL AG",
+  "marketCap": 65934000128,
+  "numberOfAnalystOpinions": 19,
+  "operatingCashflow": 9927000064,
+  "operatingMargins": 0.0708,
+  "payoutRatio": 0.5689,
+  "priceToBook": 2.8182,
+  "profitMargins": 0.043,
+  "quickRatio": 0.852,
+  "quoteType": "EQUITY",
+  "recommendationKey": "hold",
+  "returnOnAssets": 0.0545,
+  "returnOnEquity": 0.1787,
+  "revenueGrowth": 0.126,
+  "sector": "Industrials",
+  "targetMeanPrice": 59.3889,
+  "totalCash": 5175000064,
+  "totalDebt": 28056999936,
+  "trailingPE": 17.8916
+ },
+ "v": 3
+}
