@@ -384,7 +384,9 @@ export default {
         if (io.admin) return json({ errore: "l'amministratore usa gli alert del repo privato" }, 400);
         if (!env.TELEGRAM_WEBHOOK_SECRET) return json({ errore: "Il collegamento automatico non è ancora attivo: inserisci il Chat ID a mano." }, 503);
         const r = await ut.generaCodice(env.DB, io.email);
-        return r.ok ? json({ codice: r.codice, scade_in_min: r.scade_in_min }) : json({ errore: r.errore }, r.stato || 400);
+        if (!r.ok) return json({ errore: r.errore }, r.stato || 400);
+        const bot = await ut.nomeBot(env);      // link diretto: Telegram invia da solo «/start CODICE» quando l'utente preme Avvia
+        return json({ codice: r.codice, scade_in_min: r.scade_in_min, bot, link: bot ? `https://t.me/${bot}?start=${r.codice}` : null });
       }
       if (!io.admin) return json({ errore: "riservato all'amministratore" }, 403);
       if (url.pathname === "/api/utenti/telegram-test") {

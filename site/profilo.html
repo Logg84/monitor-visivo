@@ -35,9 +35,12 @@
     <label>Canale<select id="canale"><option value="telegram">Telegram</option><option value="email">Email</option><option value="entrambi">Telegram ed email</option><option value="nessuno">Nessuno (solo il sito)</option></select></label>
     <label id="l-chat">Chat ID di Telegram<input id="chat" inputmode="numeric" placeholder="es. 123456789"></label>
     <div id="aiuto-chat" class="muted" style="font-size:12.5px">
-      <p style="margin:-6px 0 6px">Il modo più semplice: premi il pulsante, poi scrivi al bot degli alert di questo portale il messaggio <b>/start CODICE</b>. Il collegamento è automatico, senza cercare il Chat ID.</p>
-      <button type="button" id="gen">Genera codice di collegamento</button>
-      <div id="cod" hidden style="margin-top:8px">Scrivi al bot su Telegram: <b id="cod-txt" style="font-size:16px;letter-spacing:1px;user-select:all"></b><br><span id="cod-info"></span></div>
+      <p style="margin:-6px 0 6px"><b>Collegare Telegram in 2 passi:</b> 1) premi il pulsante qui sotto; 2) si apre Telegram: premi <b>Avvia</b> (o <b>Start</b>). Fatto, non devi scrivere nulla.</p>
+      <button type="button" id="gen">Collega Telegram</button>
+      <div id="cod" hidden style="margin-top:8px">
+        <a id="cod-link" class="primario" hidden target="_blank" rel="noopener" style="display:inline-block;padding:10px 16px;border-radius:8px;text-decoration:none;font-size:15px">Apri Telegram e premi Avvia</a>
+        <div id="cod-man" style="margin-top:8px">Se il pulsante non si apre, cerca il bot <b id="cod-bot"></b> su Telegram, premi Avvia e scrivi: <b id="cod-txt" style="font-size:16px;letter-spacing:1px;user-select:all"></b></div>
+        <span id="cod-info"></span></div>
       <details style="margin-top:8px"><summary>Preferisco inserire il Chat ID a mano</summary>
         <p style="margin:6px 0 0">Apri Telegram, scrivi a <b>@userinfobot</b> e copia il numero «Id»; poi scrivi un messaggio qualsiasi al bot degli alert, altrimenti non potrà scriverti.</p></details>
     </div>
@@ -71,9 +74,11 @@
   $("gen").addEventListener("click", async () => {
     const x = await fetch("/api/utenti/collegamento", { method: "POST", headers: { "content-type": "application/json" }, body: "{}" });
     const j = await x.json().catch(() => ({}));
-    if (!x.ok) { $("cod").hidden = false; $("cod-txt").textContent = ""; $("cod-info").textContent = j.errore || "errore " + x.status; return; }
+    if (!x.ok) { $("cod").hidden = false; $("cod-txt").textContent = ""; $("cod-link").hidden = true; $("cod-info").textContent = j.errore || "errore " + x.status; return; }
     $("cod").hidden = false; $("cod-txt").textContent = "/start " + j.codice;
-    $("cod-info").textContent = "Il codice vale " + j.scade_in_min + " minuti e si usa una volta sola. Aspetto il tuo messaggio…";
+    $("cod-link").hidden = !j.link; if (j.link) $("cod-link").href = j.link;
+    $("cod-bot").textContent = j.bot ? "@" + j.bot : "degli alert di questo portale";
+    $("cod-info").textContent = "Vale " + j.scade_in_min + " minuti e si usa una volta sola. Aspetto il tuo collegamento…";
     clearInterval(timer); const fine = Date.now() + j.scade_in_min * 60000;
     timer = setInterval(async () => {
       if (Date.now() > fine) { clearInterval(timer); $("cod-info").textContent = "Codice scaduto: generane un altro."; return; }

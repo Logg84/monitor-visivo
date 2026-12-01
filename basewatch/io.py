@@ -60,6 +60,39 @@ def scarica_giornalieri(tickers: list[str], anni: int = 20, blocco: int = 60) ->
     return out
 
 
+# Iscritti del portale (data/utenti_portale.json del repo privato): ricevono le stesse basi (uscite e retest) di Marco.
+# Chat ID e indirizzi restano solo in memoria nel runner: il repo è pubblico, quindi MAI stampati nei log né scritti su file.
+ISCRITTI: dict[str, list[str]] = {"chat": [], "email": []}
+
+
+def iscritti_dal_privato(repo: str, token: str, path: str = "data/utenti_portale.json") -> dict[str, list[str]]:
+    """{"chat": [...], "email": [...]} degli utenti attivi con canale Telegram/email valido. Mai eccezioni: in caso di errore
+    liste vuote (le basi continuano ad andare ai secret come prima)."""
+    import re
+    out: dict[str, list[str]] = {"chat": [], "email": []}
+    try:
+        r = requests.get(f"https://api.github.com/repos/{repo}/contents/{path}",
+                         headers={"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json"}, timeout=30)
+        r.raise_for_status()
+        doc = json.loads(base64.b64decode(r.json()["content"]))
+        for u in doc.get("utenti", []):
+            canale = str(u.get("canale") or "telegram").strip().lower()
+            chat, mail = str(u.get("telegram_chat_id") or "").strip(), str(u.get("email_alert") or "").strip()
+            if canale in ("telegram", "entrambi") and re.fullmatch(r"\d{5,16}", chat):
+                out["chat"].append(chat)
+            if canale in ("email", "entrambi") and re.fullmatch(r"[^@\s,;]+@[^@\s,;]+\.[^@\s,;]+", mail):
+                out["email"].append(mail)
+        out = {k: list(dict.fromkeys(v)) for k, v in out.items()}
+    except Exception as e:
+        print(f"⚠️ iscritti non letti ({type(e).__name__}): basi solo ai destinatari dei secret")
+        return {"chat": [], "email": []}
+    return out
+
+
+def registra_iscritti(iscritti: dict[str, list[str]]) -> None:
+    ISCRITTI["chat"], ISCRITTI["email"] = list(iscritti.get("chat", [])), list(iscritti.get("email", []))
+
+
 DIDASCALIA_MAX = 1024        # limite di Telegram per la didascalia di una foto
 
 
@@ -70,7 +103,9 @@ def invia_telegram(testo: str, foto: bytes | None = None) -> bool:
     if not token or not chat:
         return False
     base = f"https://api.telegram.org/bot{token}"
-    for chat_id in [c.strip() for c in chat.split(",") if c.strip()]:
+    principali = [c.strip() for c in chat.split(",") if c.strip()]
+    for chat_id in principali + [c for c in ISCRITTI["chat"] if c not in principali]:
+        es_iscritto = chat_id not in principali
         try:
             if foto:
                 lunga = len(testo) > DIDASCALIA_MAX
@@ -84,10 +119,14 @@ def invia_telegram(testo: str, foto: bytes | None = None) -> bool:
                               json={"chat_id": chat_id, "text": testo,
                                     "disable_web_page_preview": True}, timeout=15)
             if not r.ok:
-                print(f"⚠️ Telegram {r.status_code}: {r.text[:200]}")
+                print(f"⚠️ Telegram {'(iscritto) ' if es_iscritto else ''}{r.status_code}" + ("" if es_iscritto else f": {r.text[:200]}"))
+                if es_iscritto:
+                    continue          # un iscritto che ha bloccato il bot non deve far fallire l'alert degli altri
                 return False
         except Exception as e:
-            print(f"⚠️ Telegram: {type(e).__name__}: {e}")
+            print(f"⚠️ Telegram: {type(e).__name__}" + ("" if es_iscritto else f": {e}"))
+            if es_iscritto:
+                continue
             return False
     return True
 
@@ -157,17 +196,27 @@ def invia_email(oggetto: str, testo: str) -> bool:
     from email.message import EmailMessage
     user, pw = os.environ.get("SMTP_USER"), os.environ.get("SMTP_PASSWORD")
     dest = [x.strip() for x in os.environ.get("EMAIL_TO", "").split(",") if x.strip()]
-    if not (user and pw and dest):
+    extra = [e for e in ISCRITTI["email"] if e not in dest]       # iscritti: un messaggio a testa (indirizzi non visibili)
+    if not (user and pw and (dest or extra)):
         return False
-    msg = EmailMessage()
-    msg["Subject"], msg["From"], msg["To"] = oggetto, user, ", ".join(dest)
-    msg.set_content(testo)
     try:
         with smtplib.SMTP(os.environ.get("SMTP_HOST", "smtp.gmail.com"),
                           int(os.environ.get("SMTP_PORT", "587")), timeout=30) as srv:
             srv.starttls(context=ssl.create_default_context())
             srv.login(user, pw)
-            srv.send_message(msg)
+            if dest:
+                msg = EmailMessage()
+                msg["Subject"], msg["From"], msg["To"] = oggetto, user, ", ".join(dest)
+                msg.set_content(testo)
+                srv.send_message(msg)
+            for d in extra:
+                try:
+                    m2 = EmailMessage()
+                    m2["Subject"], m2["From"], m2["To"] = oggetto, user, d
+                    m2.set_content(testo)
+                    srv.send_message(m2)
+                except Exception as e:
+                    print(f"⚠️ Email a un iscritto: {type(e).__name__}")
         return True
     except Exception as e:
         print(f"⚠️ Email: {type(e).__name__}: {e}")
