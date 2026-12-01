@@ -82,4 +82,9 @@ w = await api("anna@x.it", "/api/utenti/collegamento", "GET"); assert.equal(w.st
 w = await worker.fetch(new Request("https://x.dev/api/utenti/collegamento", { method: "POST", body: "{}" }), wenv, ctx); assert.ok(w.status === 401 || w.status === 403); ok("endpoint senza login: respinto");
 w = await worker.fetch(new Request("https://x.dev/api/utenti/collegamento", { method: "POST", headers: { origin: "https://evil.example", "cf-access-jwt-assertion": await firma({ iss: `https://${DOM}`, aud: [AUD], exp: Math.floor(Date.now() / 1000) + 600, email: "anna@x.it" }) }, body: "{}" }), wenv, ctx); assert.equal(w.status, 403); ok("endpoint: origine diversa respinta (CSRF)");
 w = await worker.fetch(new Request("https://x.dev/api/utenti/collegamento", { method: "POST", headers: { "cf-access-jwt-assertion": await firma({ iss: `https://${DOM}`, aud: [AUD], exp: Math.floor(Date.now() / 1000) + 600, email: "anna@x.it" }) }, body: "{}" }), { ...wenv, TELEGRAM_WEBHOOK_SECRET: "" }, ctx); assert.equal(w.status, 503); ok("endpoint: senza secret del webhook il collegamento automatico non si offre");
+{ const f = async () => ({ ok: true, json: async () => ({ result: { username: "AlertPortale_bot" } }) });
+  assert.equal(await ut.nomeBot({ TELEGRAM_BOT_USERNAME: "@Altro_bot" }, f), "Altro_bot");
+  assert.equal(await ut.nomeBot({ TELEGRAM_BOT_TOKEN: "t" }, f), "AlertPortale_bot");
+  assert.equal(await ut.nomeBot({}, f), "AlertPortale_bot");    // in cache
+  ok("nome del bot da variabile o da getMe: serve al link t.me diretto"); }
 console.log(`TUTTI I CHECK PASSATI (verifica_collegamento: ${n})`);

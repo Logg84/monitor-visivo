@@ -50,6 +50,9 @@ def main() -> int:
         print("::error::Mancano OLD_REPO / OLD_REPO_TOKEN (secrets del repo)")
         return 1
     tickers = bio.candidati_dal_vecchio_portale(repo, token)
+    isc = bio.iscritti_dal_privato(repo, token)       # iscritti al portale: ricevono anche le basi (uscite e retest)
+    bio.registra_iscritti(isc)
+    print(f"Iscritti agli alert: {len(isc['chat'])} su Telegram, {len(isc['email'])} per email")
     silenziosi = set()
     print(f"Candidati dal vecchio portale: {len(tickers)}")
     # Titoli extra a mano (una riga per ticker, # per i commenti): servono per

@@ -289,6 +289,21 @@ export async function collegaChat(db, codice, chatId, ora = new Date()) {
   return { ok: true, email: r.email, nome: u.nome || r.email, precedente: prec };
 }
 
+let _botCache = null;
+/** Username del bot (senza @): da TELEGRAM_BOT_USERNAME oppure da Telegram getMe (messo in cache). null se non noto. */
+export async function nomeBot(env, fetchFn = fetch) {
+  const fisso = String(env.TELEGRAM_BOT_USERNAME || "").replace(/^@/, "").trim();
+  if (/^[A-Za-z0-9_]{5,32}$/.test(fisso)) return fisso;
+  if (_botCache) return _botCache;
+  if (!env.TELEGRAM_BOT_TOKEN) return null;
+  try {
+    const r = await fetchFn(`https://api.telegram.org/bot${String(env.TELEGRAM_BOT_TOKEN).trim()}/getMe`);
+    const u = r.ok ? ((await r.json()).result || {}).username : null;
+    if (u && /^[A-Za-z0-9_]{5,32}$/.test(u)) return (_botCache = u);
+  } catch (e) { /* senza nome resta il comando /start CODICE */ }
+  return null;
+}
+
 /** Invia un messaggio a una chat precisa (risposte del bot). Best-effort. */
 export async function inviaTelegramA(env, chatId, testo, fetchFn = fetch) {
   if (!env.TELEGRAM_BOT_TOKEN) return { ok: false };
