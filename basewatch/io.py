@@ -194,16 +194,22 @@ def invia_email(oggetto: str, testo: str) -> bool:
     import smtplib
     import ssl
     from email.message import EmailMessage
-    user, pw = os.environ.get("SMTP_USER"), os.environ.get("SMTP_PASSWORD")
-    dest = [x.strip() for x in os.environ.get("EMAIL_TO", "").split(",") if x.strip()]
+    # Spazi, a capo e spazi non separabili incollati insieme al secret fanno cadere la connessione: si tolgono.
+    user = "".join(os.environ.get("SMTP_USER", "").split())
+    pw = "".join(os.environ.get("SMTP_PASSWORD", "").split())       # le password per app Google non hanno spazi
+    dest = ["".join(x.split()) for x in os.environ.get("EMAIL_TO", "").split(",") if x.strip()]
     extra = [e for e in ISCRITTI["email"] if e not in dest]       # iscritti: un messaggio a testa (indirizzi non visibili)
     if not (user and pw and (dest or extra)):
         return False
+    fase = "connessione"
     try:
         with smtplib.SMTP(os.environ.get("SMTP_HOST", "smtp.gmail.com"),
                           int(os.environ.get("SMTP_PORT", "587")), timeout=30) as srv:
+            fase = "STARTTLS"
             srv.starttls(context=ssl.create_default_context())
+            fase = "login"
             srv.login(user, pw)
+            fase = "invio"
             if dest:
                 msg = EmailMessage()
                 msg["Subject"], msg["From"], msg["To"] = oggetto, user, ", ".join(dest)
@@ -219,7 +225,7 @@ def invia_email(oggetto: str, testo: str) -> bool:
                     print(f"⚠️ Email a un iscritto: {type(e).__name__}")
         return True
     except Exception as e:
-        print(f"⚠️ Email: {type(e).__name__}: {e}")
+        print(f"⚠️ Email (fase: {fase}): {type(e).__name__}: {e}")
         return False
 
 
