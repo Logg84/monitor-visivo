@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.269,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 43004000000.0,
+    "2023": 45754000000.0,
+    "2024": 47061000000.0,
+    "2025": 47941000000.0
+   },
+   "utile_netto": {
+    "2022": 9542000000.0,
+    "2023": 10714000000.0,
+    "2024": 10631000000.0,
+    "2025": 13107000000.0
+   },
+   "utile_operativo": {
+    "2022": 12042000000.0,
+    "2023": 13098000000.0,
+    "2024": 14022000000.0,
+    "2025": 14911000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.377,
+  "debito_netto": 25882997760,
+  "debito_netto_su_ebitda": 1.48,
+  "debtToEquity": 107.449,
+  "dividendYield": 2.26,
+  "earningsGrowth": 0.083,
+  "ebitda": 17443999744,
+  "enterpriseToEbitda": 24.784,
+  "fiftyTwoWeekHigh": 100.56,
+  "fiftyTwoWeekLow": 67.27,
+  "financialCurrency": "USD",
+  "forwardPE": 26.5958,
+  "freeCashflow": 4349000192,
+  "grossMargins": 0.6232,
+  "industry": "Beverages - Non-Alcoholic",
+  "longBusinessSummary": "The Coca-Cola Company, a beverage company, manufactures and sells various nonalcoholic beverages in the United States and internationally. The company provides Trademark Coca-Cola, sparkling soft drinks and flavors; water, sports, coffee, and tea; juice, value-added dairy, and plant-based beverages; and emerging beverages. It also offers beverage concentrates and syrups, as well as fountain syrups to fountain retailers comprising restaurants and convenience stores. The company sells its products under the Coca-Cola, Diet Coke/Coca-Cola Light, Coca-Cola Zero Sugar, caffeine free Diet Coke, Cherry Coke, Fanta, Sprite, Simply, Fanta Orange, Fanta Zero Orange, Fanta Zero Sugar, Fanta Apple, Sprite Zero Sugar, Simply Orange, Simply Apple, Simply Grapefruit, Fresca, Schweppes, Thums Up, Aquarius, Ayataka, BODYARMOR, Ciel, Costa, Crystal, Dasani, Fuze Tea, Georgia, glacéau smartwater, glacéau vitaminwater, Gold Peak, I LOHAS, Powerade, Topo Chico, Core Power, Del Valle, fairlife, innocent,…",
+  "longName": "The Coca-Cola Company",
+  "marketCap": 404292796416,
+  "numberOfAnalystOpinions": 25,
+  "operatingCashflow": 16227000320,
+  "operatingMargins": 0.3217,
+  "payoutRatio": 0.6195,
+  "priceToBook": 10.8185,
+  "profitMargins": 0.2865,
+  "quickRatio": 0.833,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0959,
+  "returnOnEquity": 0.4059,
+  "revenueGrowth": 0.074,
+  "sector": "Consumer Defensive",
+  "targetMeanPrice": 99.84,
+  "totalCash": 16595000320,
+  "totalDebt": 42477998080,
+  "trailingPE": 27.7227
+ },
+ "v": 3
+}

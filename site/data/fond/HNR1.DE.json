@@ -1,0 +1,58 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.09,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 22210200000.0,
+    "2023": 21982600000.0,
+    "2024": 23910800000.0,
+    "2025": 24017800000.0
+   },
+   "utile_netto": {
+    "2022": 780800000.0,
+    "2023": 1824800000.0,
+    "2024": 2328700000.0,
+    "2025": 2641500000.0
+   }
+  },
+  "country": "Germany",
+  "currency": "EUR",
+  "currentRatio": 0.205,
+  "debito_netto": -4281299968,
+  "debito_netto_su_ebitda": -1.26,
+  "debtToEquity": 28.146,
+  "dividendYield": 4.21,
+  "earningsGrowth": 0.067,
+  "ebitda": 3405199872,
+  "enterpriseToEbitda": 9.56,
+  "fiftyTwoWeekHigh": 309.2,
+  "fiftyTwoWeekLow": 223.4,
+  "financialCurrency": "EUR",
+  "forwardPE": 11.8118,
+  "freeCashflow": 4631374848,
+  "grossMargins": 0.1661,
+  "industry": "Insurance - Reinsurance",
+  "longBusinessSummary": "Hannover Rück SE, together with its subsidiaries, provides reinsurance products and services in Germany, the United Kingdom, France, Europe, the United States, Asia, Australia, Africa, and internationally. It operates through Property & Casualty Reinsurance; and Life & Health Reinsurance segments. The company provides property and casualty reinsurance solutions for agricultural, livestock, and bloodstock; aviation and space; natural catastrophe; credit, surety, and political risks; cyber; digital; marine and upstream energy; natural catastrophes; advanced and facultative business, insurance-linked securities and structured reinsurance; and parametric solutions. It also offers risk solutions in the areas of critical illness, disability, health, longevity, long term care, and mortality. In addition, the company offers group life, retirement, lifestyle, credit life, and Takaful reinsurance products. Further, the company provides various financial solutions, including new-business…",
+  "longName": "Hannover Rück SE",
+  "marketCap": 35262603264,
+  "numberOfAnalystOpinions": 15,
+  "operatingCashflow": 6775199744,
+  "operatingMargins": 0.1456,
+  "payoutRatio": 0.5428,
+  "priceToBook": 2.5801,
+  "profitMargins": 0.1219,
+  "quickRatio": 0.163,
+  "quoteType": "EQUITY",
+  "recommendationKey": "hold",
+  "returnOnAssets": 0.0285,
+  "returnOnEquity": 0.2136,
+  "revenueGrowth": 0.022,
+  "sector": "Financial Services",
+  "targetMeanPrice": 286.8,
+  "totalCash": 8427299840,
+  "totalDebt": 4145999872,
+  "trailingPE": 12.713
+ },
+ "v": 3
+}

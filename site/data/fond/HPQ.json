@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 1.211,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 62910000000.0,
+    "2023": 53718000000.0,
+    "2024": 53559000000.0,
+    "2025": 55295000000.0
+   },
+   "utile_netto": {
+    "2022": 3132000000.0,
+    "2023": 3263000000.0,
+    "2024": 2775000000.0,
+    "2025": 2529000000.0
+   },
+   "utile_operativo": {
+    "2022": 5117000000.0,
+    "2023": 4223000000.0,
+    "2024": 4202000000.0,
+    "2025": 3624000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 0.807,
+  "debito_netto": 4880000000,
+  "debito_netto_su_ebitda": 1.04,
+  "debtToEquity": 1759.962,
+  "dividendYield": 4.06,
+  "earningsGrowth": 0.011,
+  "ebitda": 4670000128,
+  "enterpriseToEbitda": 6.957,
+  "fiftyTwoWeekHigh": 36.23,
+  "fiftyTwoWeekLow": 17.56,
+  "financialCurrency": "USD",
+  "forwardPE": 9.0621,
+  "freeCashflow": 3399624960,
+  "grossMargins": 0.1916,
+  "industry": "Computer Hardware",
+  "longBusinessSummary": "HP Inc. provides personal computing, printing, 3D printing, hybrid work, gaming, and other related technologies in the United States and internationally. The company operates through three segments: Personal Systems, Printing, and Corporate Investments. The Personal Systems segment offers commercial and consumer desktops and notebooks, workstations, thin clients, retail point-of-sale systems, displays, software, hybrid systems, and endpoint security and services, as well as lifecycle services, including support and deployment, configurations, and extended warranty services. The Printing segment provides consumer and commercial printer hardware, supplies, and solutions, as well as office and home printing solutions; and focuses on graphics, 3D printing, and personalization solutions for the commercial and industrial markets. The Corporate Investments segment is involved in the business incubation and investment projects. It serves small- and medium-sized businesses, public sector, and…",
+  "longName": "HP Inc.",
+  "marketCap": 27540697088,
+  "numberOfAnalystOpinions": 17,
+  "operatingCashflow": 3976000000,
+  "operatingMargins": 0.0616,
+  "payoutRatio": 0.454,
+  "priceToBook": 52.3842,
+  "profitMargins": 0.0401,
+  "quickRatio": 0.323,
+  "quoteType": "EQUITY",
+  "recommendationKey": "hold",
+  "returnOnAssets": 0.0521,
+  "returnOnEquity": 26.7956,
+  "revenueGrowth": 0.093,
+  "sector": "Technology",
+  "targetMeanPrice": 27.5529,
+  "totalCash": 4394999808,
+  "totalDebt": 9274999808,
+  "trailingPE": 11.7012
+ },
+ "v": 3
+}

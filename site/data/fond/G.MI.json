@@ -1,0 +1,58 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.674,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 33057000000.0,
+    "2023": 66939000000.0,
+    "2024": 58527000000.0,
+    "2025": 74133000000.0
+   },
+   "utile_netto": {
+    "2022": 2235000000.0,
+    "2023": 3747000000.0,
+    "2024": 3724000000.0,
+    "2025": 4172000000.0
+   }
+  },
+  "country": "Italy",
+  "currency": "EUR",
+  "currentRatio": 2.459,
+  "debito_netto": 33798000640,
+  "debito_netto_su_ebitda": 4.18,
+  "debtToEquity": 118.93,
+  "dividendYield": 3.7,
+  "earningsGrowth": 0.171,
+  "ebitda": 8077000192,
+  "enterpriseToEbitda": 12.844,
+  "fiftyTwoWeekHigh": 46.24,
+  "fiftyTwoWeekLow": 32.06,
+  "financialCurrency": "EUR",
+  "forwardPE": 12.9097,
+  "freeCashflow": 4112624896,
+  "grossMargins": 0.2042,
+  "industry": "Insurance - Diversified",
+  "longBusinessSummary": "Assicurazioni Generali S.p.A. provides various insurance solutions under the Generali brand in the Americas, Italy, rest of Europe, Africa, the Middle East, Asia, and the Oceania. The company operates through Life, Property & Casualty, and Asset & Wealth Management segments. It offers savings, individual and family protection, and unit linked products, as well as motor third-party liability, home, property and casualty, accident, health, and commercial and industrial risks insurance products; and insurance plans for multinational companies. It also provides equity and fixed-income funds, and alternative products. The company was formerly known as Assicurazioni Generali Austro-Italiche and changed its name to Assicurazioni Generali S.p.A. in 1848. Assicurazioni Generali S.p.A. was founded in 1831 and is headquartered in Trieste, Italy.",
+  "longName": "Assicurazioni Generali S.p.A.",
+  "marketCap": 66720468992,
+  "numberOfAnalystOpinions": 16,
+  "operatingCashflow": 22057000960,
+  "operatingMargins": 0.1286,
+  "payoutRatio": 0.5561,
+  "priceToBook": 2.0946,
+  "profitMargins": 0.0768,
+  "quickRatio": 1.928,
+  "quoteType": "EQUITY",
+  "recommendationKey": "hold",
+  "returnOnAssets": 0.0085,
+  "returnOnEquity": 0.1514,
+  "revenueGrowth": 0.054,
+  "sector": "Financial Services",
+  "targetMeanPrice": 44.1444,
+  "totalCash": 7687000064,
+  "totalDebt": 41485000704,
+  "trailingPE": 15.0746
+ },
+ "v": 3
+}

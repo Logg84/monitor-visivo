@@ -1,0 +1,51 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 1.068,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 7026000000.0,
+    "2023": 6215000000.0,
+    "2024": 4396000000.0,
+    "2025": 7285000000.0
+   },
+   "utile_netto": {
+    "2022": 1917000000.0,
+    "2023": 967000000.0,
+    "2024": -161000000.0,
+    "2025": 1829000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "debito_netto": 15177999360,
+  "dividendYield": 4.11,
+  "earningsGrowth": 0.244,
+  "fiftyTwoWeekHigh": 24.07,
+  "fiftyTwoWeekLow": 18.26,
+  "financialCurrency": "USD",
+  "forwardPE": 9.1603,
+  "grossMargins": 0.0,
+  "industry": "Banks - Regional",
+  "longBusinessSummary": "KeyCorp operates as the holding company for KeyBank National Association that provides various retail and commercial banking products and services in the United States. It operates in two segments, Consumer Bank and Commercial Bank. The company offers various deposits and investment products; personal finance and financial wellness, lending, student loan refinancing, mortgage and home equity, credit card, treasury, and business advisory; commercial leasing, investment management, consumer finance; and wealth management and investment services for institutional, non-profit, and high-net-worth clients. It also provides lending, cash management, equipment financing, and commercial mortgage loans; and capital market products and services, such as syndicated finance, debt and equity underwriting, fixed income and equity sales and trading, derivatives, foreign exchange, mergers and acquisition, other advisory services, and public finance to large corporate and institutional clients. In…",
+  "longName": "KeyCorp",
+  "marketCap": 21045678080,
+  "numberOfAnalystOpinions": 20,
+  "operatingCashflow": 1636999936,
+  "operatingMargins": 0.3553,
+  "payoutRatio": 0.4505,
+  "priceToBook": 1.332,
+  "profitMargins": 0.2799,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0111,
+  "returnOnEquity": 0.1117,
+  "revenueGrowth": 0.115,
+  "sector": "Financial Services",
+  "targetMeanPrice": 25.145,
+  "totalCash": 2807000064,
+  "totalDebt": 17984999424,
+  "trailingPE": 11.1966
+ },
+ "v": 3
+}

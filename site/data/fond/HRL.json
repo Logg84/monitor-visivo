@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.262,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 12458806000.0,
+    "2023": 12110010000.0,
+    "2024": 11920797000.0,
+    "2025": 12106160000.0
+   },
+   "utile_netto": {
+    "2022": 999987000.0,
+    "2023": 793572000.0,
+    "2024": 805038000.0,
+    "2025": 478197000.0
+   },
+   "utile_operativo": {
+    "2022": 1285421000.0,
+    "2023": 1057674000.0,
+    "2024": 1016844000.0,
+    "2025": 895192000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.882,
+  "debito_netto": 1986676928,
+  "debito_netto_su_ebitda": 1.57,
+  "debtToEquity": 36.326,
+  "dividendYield": 5.32,
+  "earningsGrowth": -0.672,
+  "ebitda": 1264931968,
+  "enterpriseToEbitda": 11.242,
+  "fiftyTwoWeekHigh": 26.6,
+  "fiftyTwoWeekLow": 18.96,
+  "financialCurrency": "USD",
+  "forwardPE": 14.1804,
+  "freeCashflow": 621551616,
+  "grossMargins": 0.1574,
+  "industry": "Packaged Foods",
+  "longBusinessSummary": "Hormel Foods Corporation develops, processes, and distributes various meat, nut, and other food products to foodservice, convenience stores, and commercial customers in the United States and internationally. It operates through three segments: Retail, Foodservice, and International. The company provides perishable products, including fresh meats, frozen items, refrigerated meal solutions, bacon, sausages, hams, guacamole, and other items that require refrigeration, as well as shelf-stable products, such as canned luncheon meats, nut butters, snack nuts, chili, shelf-stable microwaveable meals, hash, stews, tortillas, salsas, tortilla chips, and other items that do not require refrigeration. It sells its products under the HORMEL, ALWAYS TENDER, APPLEGATE, AUSTIN BLUES, BACON 1, BLACK LABEL, BREAD READY, BURKE, CAFÉ H, CERATTI, CHI-CHI'S, COLUMBUS, COMPLEATS, CORN NUTS, CURE 81, DAN'S PRIZE, DI LUSSO, DINTY MOORE, DON MIGUEL, DOÑA MARIA, EMBASA, FAST N EASY, FIRE BRAISED, FONTANINI,…",
+  "longName": "Hormel Foods Corporation",
+  "marketCap": 12217787392,
+  "numberOfAnalystOpinions": 8,
+  "operatingCashflow": 1091657984,
+  "operatingMargins": 0.0818,
+  "payoutRatio": 1.8831,
+  "priceToBook": 1.5577,
+  "profitMargins": 0.0282,
+  "quickRatio": 0.886,
+  "quoteType": "EQUITY",
+  "recommendationKey": "hold",
+  "returnOnAssets": 0.0463,
+  "returnOnEquity": 0.0429,
+  "revenueGrowth": -0.024,
+  "sector": "Consumer Defensive",
+  "targetMeanPrice": 25.0625,
+  "totalCash": 868446016,
+  "totalDebt": 2855122944,
+  "trailingPE": 35.8065
+ },
+ "v": 3
+}

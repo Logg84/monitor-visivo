@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 1.418,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 156735000000.0,
+    "2023": 171842000000.0,
+    "2024": 187442000000.0,
+    "2025": 185019000000.0
+   },
+   "utile_netto": {
+    "2022": 9934000000.0,
+    "2023": 10127000000.0,
+    "2024": 6008000000.0,
+    "2025": 2697000000.0
+   },
+   "utile_operativo": {
+    "2022": 10314000000.0,
+    "2023": 9298000000.0,
+    "2024": 12784000000.0,
+    "2025": 2909000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.09,
+  "debito_netto": 102902996992,
+  "debito_netto_su_ebitda": 5.47,
+  "debtToEquity": 202.592,
+  "dividendYield": 0.84,
+  "earningsGrowth": 1.763,
+  "ebitda": 18816999424,
+  "enterpriseToEbitda": 9.398,
+  "fiftyTwoWeekHigh": 93.7,
+  "fiftyTwoWeekLow": 70.43,
+  "financialCurrency": "USD",
+  "forwardPE": 5.8161,
+  "freeCashflow": 28518250496,
+  "grossMargins": 0.1144,
+  "industry": "Auto Manufacturers",
+  "longBusinessSummary": "General Motors Company designs, builds, and sells trucks, crossovers, cars, and automobile parts worldwide. It operates through GM North America, GM International, and GM Financial segments. The company markets its vehicles primarily under the Buick, Cadillac, Chevrolet, GMC, Baojun, and Wuling brand names. In addition, it sells trucks, crossovers, cars, and automobile parts through retail dealers, distributors and dealers, as well as to fleet customers, including daily rental car companies, commercial fleet customers, leasing companies, and governments. Further, the company offers various range of after-sale services through dealer network, such as maintenance, light repairs, collision repairs, vehicle accessories, and extended service warranties. Additionally, it provides automotive financing; and software-enabled services and subscriptions. General Motors Company was founded in 1908 and is based in Detroit, Michigan.",
+  "longName": "General Motors Company",
+  "marketCap": 72224702464,
+  "numberOfAnalystOpinions": 24,
+  "operatingCashflow": 23414999040,
+  "operatingMargins": 0.0683,
+  "payoutRatio": 0.151,
+  "priceToBook": 1.1574,
+  "profitMargins": 0.0212,
+  "quickRatio": 0.86,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0277,
+  "returnOnEquity": 0.0628,
+  "revenueGrowth": 0.029,
+  "sector": "Consumer Cyclical",
+  "targetMeanPrice": 101.375,
+  "totalCash": 27804999680,
+  "totalDebt": 130707996672,
+  "trailingPE": 18.4924
+ },
+ "v": 3
+}

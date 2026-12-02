@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 1.169,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 2069000000.0,
+    "2023": 2114600000.0,
+    "2024": 2675900000.0,
+    "2025": 4233900000.0
+   },
+   "utile_netto": {
+    "2022": -57300000.0,
+    "2023": -208900000.0,
+    "2024": -300200000.0,
+    "2025": 679200000.0
+   },
+   "utile_operativo": {
+    "2022": 633100000.0,
+    "2023": 572400000.0,
+    "2024": 714500000.0,
+    "2025": 1869500000.0
+   }
+  },
+  "country": "United Kingdom",
+  "currency": "GBp",
+  "currentRatio": 1.558,
+  "debito_netto": -129800064,
+  "debito_netto_su_ebitda": -0.04,
+  "debtToEquity": 18.276,
+  "dividendYield": 4.18,
+  "earningsGrowth": 0.265,
+  "ebitda": 2928399872,
+  "enterpriseToEbitda": 2.895,
+  "fiftyTwoWeekHigh": 5410.0,
+  "fiftyTwoWeekLow": 3067.0,
+  "financialCurrency": "USD",
+  "forwardPE": 7.4232,
+  "freeCashflow": 1709162496,
+  "grossMargins": 0.6411,
+  "industry": "Gold",
+  "longBusinessSummary": "Endeavour Mining plc, together with its subsidiaries, operates as a gold mining company in West Africa. The company also explores gold, copper, and silver. The company's projects include Houndé, Mana, Ity, Lafigué, Sabodala-Massawa, Kalana, and Assafou mines. It primarily holds a portfolio of projects in Burkina Faso, Côte d'Ivoire, Senegal, and Mali. Endeavour Mining plc is headquartered in London, the United Kingdom.",
+  "longName": "Endeavour Mining plc",
+  "marketCap": 8476109824,
+  "numberOfAnalystOpinions": 11,
+  "operatingCashflow": 2070400000,
+  "operatingMargins": 0.4245,
+  "payoutRatio": 0.4958,
+  "priceToBook": 3.1706,
+  "profitMargins": 0.1787,
+  "quickRatio": 1.0,
+  "quoteType": "EQUITY",
+  "recommendationKey": "strong_buy",
+  "returnOnAssets": 0.2246,
+  "returnOnEquity": 0.3089,
+  "revenueGrowth": 0.218,
+  "sector": "Basic Materials",
+  "targetMeanPrice": 4925.328,
+  "totalCash": 849100032,
+  "totalDebt": 719299968,
+  "trailingPE": 12.1903
+ },
+ "v": 3
+}

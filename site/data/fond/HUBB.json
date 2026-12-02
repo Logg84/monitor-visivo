@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.836,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 4947900000.0,
+    "2023": 5372900000.0,
+    "2024": 5628500000.0,
+    "2025": 5844600000.0
+   },
+   "utile_netto": {
+    "2022": 545900000.0,
+    "2023": 751400000.0,
+    "2024": 779000000.0,
+    "2025": 887100000.0
+   },
+   "utile_operativo": {
+    "2022": 709100000.0,
+    "2023": 1027400000.0,
+    "2024": 1093100000.0,
+    "2025": 1208800000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.529,
+  "debito_netto": 4951599936,
+  "debito_netto_su_ebitda": 3.09,
+  "debtToEquity": 128.87,
+  "dividendYield": 1.35,
+  "earningsGrowth": 0.036,
+  "ebitda": 1603299968,
+  "enterpriseToEbitda": 17.908,
+  "fiftyTwoWeekHigh": 565.4999,
+  "fiftyTwoWeekLow": 401.54,
+  "financialCurrency": "USD",
+  "forwardPE": 19.5253,
+  "freeCashflow": 552825024,
+  "grossMargins": 0.3502,
+  "industry": "Electrical Equipment & Parts",
+  "longBusinessSummary": "Hubbell Incorporated, together with its subsidiaries, manufactures and sells electrical and utility solutions in the United States and internationally. It operates through two segments, Electrical Solutions and Utility Solutions. The Utility Solution segment offers critical components that allow the grid to transmit and distribute energy, as well as the communications and controls technologies, including utility transmission and distribution components, such as arresters, insulators, connectors, anchors, bushings, enclosures, cutouts, and switches; and solutions that serve the edge of the utility infrastructure comprising smart meters, communications systems, and protection and control devices. It sells its products under various brands and/or trademarks to the electrical distribution, substation and transmission markets, as well as markets for grid protection and controls, utility meters and advanced metering infrastructure and telcom and gas distribution markets. The Electrical…",
+  "longName": "Hubbell Incorporated",
+  "marketCap": 23747764224,
+  "numberOfAnalystOpinions": 13,
+  "operatingCashflow": 1106499968,
+  "operatingMargins": 0.201,
+  "payoutRatio": 0.3331,
+  "priceToBook": 5.7842,
+  "profitMargins": 0.1378,
+  "quickRatio": 0.785,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0853,
+  "returnOnEquity": 0.2343,
+  "revenueGrowth": 0.246,
+  "sector": "Industrials",
+  "targetMeanPrice": 529.3846,
+  "totalCash": 355000000,
+  "totalDebt": 5306599936,
+  "trailingPE": 25.6987
+ },
+ "v": 3
+}

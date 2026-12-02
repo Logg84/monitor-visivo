@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.269,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 29492000000.0,
+    "2023": 23182000000.0,
+    "2024": 23378000000.0,
+    "2025": 22582000000.0
+   },
+   "utile_netto": {
+    "2022": 7759000000.0,
+    "2023": 7594000000.0,
+    "2024": 6403000000.0,
+    "2025": 4980000000.0
+   },
+   "utile_operativo": {
+    "2022": 14256000000.0,
+    "2023": 8892000000.0,
+    "2024": 8253000000.0,
+    "2025": 7250000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.899,
+  "debito_netto": 2515000320,
+  "debito_netto_su_ebitda": 0.16,
+  "debtToEquity": 24.96,
+  "dividendYield": 2.88,
+  "earningsGrowth": 0.974,
+  "ebitda": 16060999680,
+  "enterpriseToEbitda": 5.084,
+  "fiftyTwoWeekHigh": 165.93,
+  "fiftyTwoWeekLow": 101.59,
+  "financialCurrency": "USD",
+  "forwardPE": 8.9737,
+  "freeCashflow": 5560249856,
+  "grossMargins": 0.6298,
+  "industry": "Oil & Gas E&P",
+  "longBusinessSummary": "EOG Resources, Inc., together with its subsidiaries, explores for, develops, produces, and markets crude oil, natural gas liquids, and natural gas in producing basins in the United States, the Republic of Trinidad and Tobago, and internationally. The company also offers crude oil and condensate, and gathering, processing and marketing. The company was formerly known as Enron Oil & Gas Company. EOG Resources, Inc. was incorporated in 1985 and is headquartered in Houston, Texas.",
+  "longName": "EOG Resources, Inc.",
+  "marketCap": 79146614784,
+  "numberOfAnalystOpinions": 29,
+  "operatingCashflow": 14060000256,
+  "operatingMargins": 0.3547,
+  "payoutRatio": 0.2634,
+  "priceToBook": 2.3977,
+  "profitMargins": 0.2806,
+  "quickRatio": 1.638,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.119,
+  "returnOnEquity": 0.2583,
+  "revenueGrowth": 0.427,
+  "sector": "Energy",
+  "targetMeanPrice": 167.6207,
+  "totalCash": 5746999808,
+  "totalDebt": 8262000128,
+  "trailingPE": 9.8547
+ },
+ "v": 3
+}

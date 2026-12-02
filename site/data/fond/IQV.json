@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 1.165,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 14410000000.0,
+    "2023": 14984000000.0,
+    "2024": 15405000000.0,
+    "2025": 16310000000.0
+   },
+   "utile_netto": {
+    "2022": 1091000000.0,
+    "2023": 1358000000.0,
+    "2024": 1373000000.0,
+    "2025": 1360000000.0
+   },
+   "utile_operativo": {
+    "2022": 1827000000.0,
+    "2023": 2061000000.0,
+    "2024": 2269000000.0,
+    "2025": 2287000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 0.829,
+  "debito_netto": 13892000256,
+  "debito_netto_su_ebitda": 4.46,
+  "debtToEquity": 240.23,
+  "dividendYield": 0.0,
+  "earningsGrowth": 0.088,
+  "ebitda": 3118000128,
+  "enterpriseToEbitda": 17.837,
+  "fiftyTwoWeekHigh": 284.5,
+  "fiftyTwoWeekLow": 154.5,
+  "financialCurrency": "USD",
+  "forwardPE": 17.7606,
+  "freeCashflow": 2115874944,
+  "grossMargins": 0.3307,
+  "industry": "Diagnostics & Research",
+  "longBusinessSummary": "IQVIA Holdings Inc. provides clinical research services, commercial insights, and healthcare intelligence to the life sciences and healthcare industries in the Americas, Europe, Africa, and the Asia-Pacific. It operates through three segments: Technology & Analytics Solutions, Research & Development Solutions, and Contract Sales & Medical Solutions. The Technology & Analytics Solutions segment offers a range of cloud-based applications and associated implementation services; real world solutions that enable life sciences and provider customers to generate and disseminate evidence, which informs health care decision making and improves patients' outcomes; and strategic and implementation consulting services, such as advanced analytics and commercial processes outsourcing services. This segment also provides country level performance metrics related to sales of pharmaceutical products, prescribing trends, medical treatment, and promotional activity across various channels, including…",
+  "longName": "IQVIA Holdings Inc.",
+  "marketCap": 41593872384,
+  "numberOfAnalystOpinions": 18,
+  "operatingCashflow": 2736000000,
+  "operatingMargins": 0.1389,
+  "payoutRatio": 0.0,
+  "priceToBook": 6.2453,
+  "profitMargins": 0.0805,
+  "quickRatio": 0.74,
+  "quoteType": "EQUITY",
+  "recommendationKey": "strong_buy",
+  "returnOnAssets": 0.0508,
+  "returnOnEquity": 0.2139,
+  "revenueGrowth": 0.08,
+  "sector": "Healthcare",
+  "targetMeanPrice": 312.2778,
+  "totalCash": 2422000128,
+  "totalDebt": 16314000384,
+  "trailingPE": 30.9681
+ },
+ "v": 3
+}

@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.356,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2023": 148258000000.0,
+    "2024": 150039000000.0,
+    "2025": 147123000000.0,
+    "2026": 147642000000.0
+   },
+   "utile_netto": {
+    "2023": 2244000000.0,
+    "2024": 2164000000.0,
+    "2025": 2665000000.0,
+    "2026": 1016000000.0
+   },
+   "utile_operativo": {
+    "2023": 4126000000.0,
+    "2024": 3096000000.0,
+    "2025": 3849000000.0,
+    "2026": 1890000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 0.702,
+  "debito_netto": 22481999104,
+  "debito_netto_su_ebitda": 2.8,
+  "debtToEquity": 413.24,
+  "dividendYield": 2.35,
+  "earningsGrowth": 0.153,
+  "ebitda": 8042999808,
+  "enterpriseToEbitda": 7.665,
+  "fiftyTwoWeekHigh": 76.58,
+  "fiftyTwoWeekLow": 54.15,
+  "financialCurrency": "USD",
+  "forwardPE": 12.0892,
+  "freeCashflow": 2535500032,
+  "grossMargins": 0.239,
+  "industry": "Grocery Stores",
+  "longBusinessSummary": "The Kroger Co. operates as a food and drug retailer in the United States. The company operates combination food and drug stores, multi-department stores, marketplace stores, and price impact warehouses. Its combination food and drug stores offer natural food and organic sections, pharmacies, general merchandise, pet centers, fresh seafood, and organic produce; and its multi-department stores provide apparel, home fashion and furnishings, outdoor living, electronics, automotive products, and toys. The company's marketplace stores offer full-service grocery, pharmacy, health and beauty care, and perishable goods, as well as general merchandise, including apparel, home goods, and toys; and its price impact warehouse stores provide grocery, and health and beauty care items, as well as meat, dairy, baked goods, and fresh produce items. It also manufactures and processes food products for sale in its supermarkets and online; and sells fuel through its fuel centers. The company sells its…",
+  "longName": "The Kroger Co.",
+  "marketCap": 39161933824,
+  "numberOfAnalystOpinions": 23,
+  "operatingCashflow": 6707999744,
+  "operatingMargins": 0.032,
+  "payoutRatio": 0.7778,
+  "priceToBook": 6.767,
+  "profitMargins": 0.0073,
+  "quickRatio": 0.21,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.058,
+  "returnOnEquity": 0.1444,
+  "revenueGrowth": 0.02,
+  "sector": "Consumer Defensive",
+  "targetMeanPrice": 70.9565,
+  "totalCash": 1676000000,
+  "totalDebt": 24157999104,
+  "trailingPE": 37.2528
+ },
+ "v": 3
+}

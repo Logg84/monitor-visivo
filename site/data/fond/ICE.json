@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.844,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 9636000000.0,
+    "2023": 9903000000.0,
+    "2024": 11761000000.0,
+    "2025": 12640000000.0
+   },
+   "utile_netto": {
+    "2022": 1446000000.0,
+    "2023": 2368000000.0,
+    "2024": 2754000000.0,
+    "2025": 3315000000.0
+   },
+   "utile_operativo": {
+    "2022": 3731000000.0,
+    "2023": 3963000000.0,
+    "2024": 4413000000.0,
+    "2025": 4999000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.03,
+  "debito_netto": 23053000192,
+  "debito_netto_su_ebitda": 3.29,
+  "debtToEquity": 80.025,
+  "dividendYield": 1.16,
+  "earningsGrowth": 0.176,
+  "ebitda": 7001999872,
+  "enterpriseToEbitda": 17.571,
+  "fiftyTwoWeekHigh": 181.38,
+  "fiftyTwoWeekLow": 121.79,
+  "financialCurrency": "USD",
+  "forwardPE": 19.9878,
+  "freeCashflow": 299375008,
+  "grossMargins": 1.0,
+  "industry": "Financial Data & Stock Exchanges",
+  "longBusinessSummary": "Intercontinental Exchange, Inc., together with its subsidiaries, provides technology and data to financial institutions, corporations, and government entities in the United States, the United Kingdom, the European Union, Canada, Asia Pacific, and the Middle East. It operates through three segments: Exchanges, Fixed Income and Data Services, and Mortgage Technology. The Exchanges segment operates regulated marketplace technology for the listing, trading, and clearing of an array of derivatives contracts and financial securities, such as commodities, interest rates, foreign exchange and equities, and corporate and exchange-traded funds, as well as data and connectivity services related to its exchanges and clearing houses. The Fixed Income and Data Services segment provides fixed income pricing, reference data, indices, analytics, and execution services, as well as global CDS clearing and multi-asset class data delivery technology. The Mortgage Technology segment offers a technology…",
+  "longName": "Intercontinental Exchange, Inc.",
+  "marketCap": 99901530112,
+  "numberOfAnalystOpinions": 15,
+  "operatingCashflow": 5760999936,
+  "operatingMargins": 0.5323,
+  "payoutRatio": 0.2779,
+  "priceToBook": 3.3362,
+  "profitMargins": 0.3814,
+  "quickRatio": 0.023,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0228,
+  "returnOnEquity": 0.144,
+  "revenueGrowth": 0.147,
+  "sector": "Financial Services",
+  "targetMeanPrice": 193.5333,
+  "totalCash": 936000000,
+  "totalDebt": 23989000192,
+  "trailingPE": 24.288
+ },
+ "v": 3
+}

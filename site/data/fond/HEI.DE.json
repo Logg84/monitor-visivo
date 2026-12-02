@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.884,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 21095100000.0,
+    "2023": 21177600000.0,
+    "2024": 21156400000.0,
+    "2025": 21460200000.0
+   },
+   "utile_netto": {
+    "2022": 1596600000.0,
+    "2023": 1928900000.0,
+    "2024": 1781800000.0,
+    "2025": 1940900000.0
+   },
+   "utile_operativo": {
+    "2022": 2080900000.0,
+    "2023": 2720400000.0,
+    "2024": 2842900000.0,
+    "2025": 3058700000.0
+   }
+  },
+  "country": "Germany",
+  "currency": "EUR",
+  "currentRatio": 1.374,
+  "debito_netto": 7790899968,
+  "debito_netto_su_ebitda": 1.91,
+  "debtToEquity": 50.409,
+  "dividendYield": 1.96,
+  "earningsGrowth": 0.088,
+  "ebitda": 4081900032,
+  "enterpriseToEbitda": 10.111,
+  "fiftyTwoWeekHigh": 241.8,
+  "fiftyTwoWeekLow": 137.2,
+  "financialCurrency": "EUR",
+  "forwardPE": 12.7504,
+  "freeCashflow": 1235725056,
+  "grossMargins": 0.6425,
+  "industry": "Building Materials",
+  "longBusinessSummary": "Heidelberg Materials AG, together with its subsidiaries, produces and distributes cement, aggregates, ready-mixed concrete, and asphalt worldwide. The company provides cement products; natural stone aggregates, including sand and gravel; crushed aggregates comprising stone chippings and crushed stones; and ready-mixed concrete for use in the construction of tunnels or bridges, office buildings, or schools, as well as to produce precast concrete parts, such as stairs, ceiling elements, or structural components. It also offers asphalt; and trades in cement, clinker, secondary cementitious materials, solid, alternative fuels, other building materials, and additives. The company was formerly known as HeidelbergCement AG and changed its name to Heidelberg Materials AG in May 2023. Heidelberg Materials AG was founded in 1873 and is headquartered in Heidelberg, Germany.",
+  "longName": "Heidelberg Materials AG",
+  "marketCap": 32633229312,
+  "numberOfAnalystOpinions": 18,
+  "operatingCashflow": 3175300096,
+  "operatingMargins": 0.1409,
+  "payoutRatio": 0.3144,
+  "priceToBook": 1.7513,
+  "profitMargins": 0.0917,
+  "quickRatio": 0.924,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0524,
+  "returnOnEquity": 0.117,
+  "revenueGrowth": 0.017,
+  "sector": "Basic Materials",
+  "targetMeanPrice": 207.3333,
+  "totalCash": 2192199936,
+  "totalDebt": 9983099904,
+  "trailingPE": 16.1976
+ },
+ "v": 3
+}

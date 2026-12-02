@@ -1,0 +1,63 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 1.909,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 158057000000.0,
+    "2023": 176191000000.0,
+    "2024": 184992000000.0,
+    "2025": 187267000000.0
+   },
+   "utile_netto": {
+    "2022": -1981000000.0,
+    "2023": 4347000000.0,
+    "2024": 5879000000.0,
+    "2025": -8182000000.0
+   },
+   "utile_operativo": {
+    "2022": 6276000000.0,
+    "2023": 5458000000.0,
+    "2024": 5219000000.0,
+    "2025": -9169000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.083,
+  "debito_netto": 140344999936,
+  "debito_netto_su_ebitda": 17.91,
+  "debtToEquity": 447.6,
+  "dividendYield": 4.87,
+  "earningsGrowth": -0.167,
+  "ebitda": 7837000192,
+  "enterpriseToEbitda": 24.19,
+  "fiftyTwoWeekHigh": 17.78,
+  "fiftyTwoWeekLow": 11.05,
+  "financialCurrency": "USD",
+  "forwardPE": 6.5967,
+  "freeCashflow": -6194625024,
+  "grossMargins": 0.0739,
+  "industry": "Auto Manufacturers",
+  "longBusinessSummary": "Ford Motor Company develops, delivers, and services Ford trucks, sport utility vehicles, commercial vans and cars, and Lincoln luxury vehicles in the United States, Canada, the United Kingdom, Mexico, and internationally. It operates through Ford Blue, Ford Model e, Ford Pro, and Ford Credit segments. The company sells Ford and Lincoln internal combustion engine and hybrid vehicles, electric vehicles, service parts, accessories, and digital services for retail customers; develops EV and digital vehicle technologies, and software; and provides telematics and EV charging solutions. It also sells Ford and Lincoln vehicles, service parts, and accessories through distributors and dealers, as well as through dealerships to commercial fleet customers, daily rental car companies, and governments. In addition, it engages in vehicle-related financing and leasing activities to and through automotive dealers. Further, the company provides retail installment sale contracts for new and used…",
+  "longName": "Ford Motor Company",
+  "marketCap": 49196437504,
+  "numberOfAnalystOpinions": 19,
+  "operatingCashflow": 14972000256,
+  "operatingMargins": 0.0093,
+  "payoutRatio": 0.641,
+  "priceToBook": 1.3325,
+  "profitMargins": -0.0417,
+  "quickRatio": 0.891,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0037,
+  "returnOnEquity": -0.1843,
+  "revenueGrowth": -0.02,
+  "sector": "Consumer Cyclical",
+  "targetMeanPrice": 14.9637,
+  "totalCash": 25088000000,
+  "totalDebt": 165432999936
+ },
+ "v": 3
+}

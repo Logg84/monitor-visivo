@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.836,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 102666000000.0,
+    "2023": 82499000000.0,
+    "2024": 70649000000.0,
+    "2025": 67452000000.0
+   },
+   "utile_netto": {
+    "2022": 1682000000.0,
+    "2023": 3438000000.0,
+    "2024": 7016000000.0,
+    "2025": 4225000000.0
+   },
+   "utile_operativo": {
+    "2022": -23308000000.0,
+    "2023": 6050000000.0,
+    "2024": 10851000000.0,
+    "2025": 3571000000.0
+   }
+  },
+  "country": "Italy",
+  "currency": "EUR",
+  "currentRatio": 0.777,
+  "debito_netto": 74539998464,
+  "debito_netto_su_ebitda": 3.53,
+  "debtToEquity": 153.812,
+  "dividendYield": 5.07,
+  "earningsGrowth": 0.114,
+  "ebitda": 21115000832,
+  "enterpriseToEbitda": 9.494,
+  "fiftyTwoWeekHigh": 10.31,
+  "fiftyTwoWeekLow": 8.584,
+  "financialCurrency": "EUR",
+  "forwardPE": 12.7556,
+  "freeCashflow": -4138625024,
+  "grossMargins": 0.3657,
+  "industry": "Utilities - Diversified",
+  "longBusinessSummary": "Enel SpA operates as an integrated operator in the electricity and gas industries worldwide. The company operates through the Thermal Generation and Trading, Enel Green Power, Enel Grids, and End-User Markets segments. It operates renewable, nuclear, wind, hydroelectric, thermal, solar, and geothermal power plants. The company also generates, distributes, transmits, and sells electricity. In addition, it provides solutions and technologies for the electrification of cities, such as smart cities and street lighting; for businesses, including energy efficiency and demand response; and for individuals, including energy efficiency solutions for houses and apartment buildings. Further, the company engages in the sale of energy commodities. The company was founded in 1962 and is headquartered in Rome, Italy.",
+  "longName": "Enel SpA",
+  "marketCap": 97222508544,
+  "numberOfAnalystOpinions": 23,
+  "operatingCashflow": 12387999744,
+  "operatingMargins": 0.1773,
+  "payoutRatio": 1.1136,
+  "priceToBook": 4.2945,
+  "profitMargins": 0.0546,
+  "quickRatio": 0.369,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0492,
+  "returnOnEquity": 0.1239,
+  "revenueGrowth": 0.276,
+  "sector": "Utilities",
+  "targetMeanPrice": 10.2196,
+  "totalCash": 2675000064,
+  "totalDebt": 77214998528,
+  "trailingPE": 22.2727
+ },
+ "v": 3
+}

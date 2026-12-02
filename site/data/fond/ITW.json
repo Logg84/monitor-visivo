@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.943,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 15932000000.0,
+    "2023": 16107000000.0,
+    "2024": 15898000000.0,
+    "2025": 16044000000.0
+   },
+   "utile_netto": {
+    "2022": 3034000000.0,
+    "2023": 2957000000.0,
+    "2024": 3488000000.0,
+    "2025": 3066000000.0
+   },
+   "utile_operativo": {
+    "2022": 3790000000.0,
+    "2023": 4040000000.0,
+    "2024": 4264000000.0,
+    "2025": 4216000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.294,
+  "debito_netto": 8563000256,
+  "debito_netto_su_ebitda": 1.76,
+  "debtToEquity": 298.281,
+  "dividendYield": 2.41,
+  "earningsGrowth": 0.068,
+  "ebitda": 4871000064,
+  "enterpriseToEbitda": 18.428,
+  "fiftyTwoWeekHigh": 303.16,
+  "fiftyTwoWeekLow": 242.05,
+  "financialCurrency": "USD",
+  "forwardPE": 23.1222,
+  "freeCashflow": 2306625024,
+  "grossMargins": 0.4432,
+  "industry": "Specialty Industrial Machinery",
+  "longBusinessSummary": "Illinois Tool Works Inc. provides industrial products and equipment in North America, Europe, the Middle East, Africa, the Asia Pacific, and South America. It operates through seven segments: Automotive OEM; Food Equipment; Test & Measurement and Electronics; Welding; Polymers & Fluids; Construction Products; and Specialty Products. The Automotive OEM segment offers plastic and metal components, fasteners, and assemblies for automobiles, light trucks, and other industrial uses. The Food Equipment segment provides warewashing, cooking, refrigeration, and food processing equipment; kitchen exhaust, ventilation, and pollution control systems; and food equipment maintenance and repair services. The Test & Measurement and Electronics segment produce and sells test and measurement; and electronic manufacturing and maintenance, repair, and operations solutions. The Welding segment produces arc welding equipment, and metal arc welding consumables and related accessories. The Polymers & Fluids…",
+  "longName": "Illinois Tool Works Inc.",
+  "marketCap": 81198776320,
+  "numberOfAnalystOpinions": 14,
+  "operatingCashflow": 3262000128,
+  "operatingMargins": 0.2686,
+  "payoutRatio": 0.5843,
+  "priceToBook": 25.8514,
+  "profitMargins": 0.1939,
+  "quickRatio": 0.848,
+  "quoteType": "EQUITY",
+  "recommendationKey": "hold",
+  "returnOnAssets": 0.1713,
+  "returnOnEquity": 1.0165,
+  "revenueGrowth": 0.044,
+  "sector": "Industrials",
+  "targetMeanPrice": 294.4779,
+  "totalCash": 809000000,
+  "totalDebt": 9372000256,
+  "trailingPE": 25.419
+ },
+ "v": 3
+}

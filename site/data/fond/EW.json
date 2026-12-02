@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.832,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 4464000000.0,
+    "2023": 5010000000.0,
+    "2024": 5439500000.0,
+    "2025": 6067600000.0
+   },
+   "utile_netto": {
+    "2022": 1521900000.0,
+    "2023": 1402400000.0,
+    "2024": 4174600000.0,
+    "2025": 1073500000.0
+   },
+   "utile_operativo": {
+    "2022": 1539100000.0,
+    "2023": 1486200000.0,
+    "2024": 1480100000.0,
+    "2025": 1636200000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 4.597,
+  "debito_netto": -3940200192,
+  "debito_netto_su_ebitda": -1.88,
+  "debtToEquity": 6.427,
+  "dividendYield": 0.0,
+  "earningsGrowth": 0.067,
+  "ebitda": 2094700032,
+  "enterpriseToEbitda": 26.745,
+  "fiftyTwoWeekHigh": 108.0,
+  "fiftyTwoWeekLow": 74.66,
+  "financialCurrency": "USD",
+  "forwardPE": 30.5894,
+  "freeCashflow": 1145337472,
+  "grossMargins": 0.7802,
+  "industry": "Medical Devices",
+  "longBusinessSummary": "Edwards Lifesciences Corporation provides products and technologies to treat advanced cardiovascular diseases in the United States, Europe, Japan, and internationally. It offers transcatheter heart valve replacement products for minimally invasive replacement of aortic heart valves under the Edwards SAPIEN family of valves system; and transcatheter heart valve repair and replacement products to treat mitral and tricuspid valve diseases under the PASCAL and EVOQUE brands. The company also provides surgical structural heart solutions, such as aortic surgical valve under the INSPIRIS brand name; INSPIRIS RESILIA aortic valve, which offers RESILIA tissue and VFit technology; KONECT RESILIA, a pre-assembled tissue valve conduit for complex combined procedures; and MITRIS RESILIA valve. It distributes its products through a direct sales force and independent distributors. Edwards Lifesciences Corporation was founded in 1958 and is headquartered in Irvine, California.",
+  "longName": "Edwards Lifesciences Corporation",
+  "marketCap": 59863248896,
+  "numberOfAnalystOpinions": 27,
+  "operatingCashflow": 1716899968,
+  "operatingMargins": 0.2882,
+  "payoutRatio": 0.0,
+  "priceToBook": 5.5175,
+  "profitMargins": 0.153,
+  "quickRatio": 3.541,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0877,
+  "returnOnEquity": 0.0933,
+  "revenueGrowth": 0.105,
+  "sector": "Healthcare",
+  "targetMeanPrice": 114.2004,
+  "totalCash": 4644700160,
+  "totalDebt": 704499968,
+  "trailingPE": 60.5291
+ },
+ "v": 3
+}

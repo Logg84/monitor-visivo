@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.312,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 2598482000.0,
+    "2023": 2319811000.0,
+    "2024": 1981800000.0,
+    "2025": 2946500000.0
+   },
+   "utile_netto": {
+    "2022": 1031532000.0,
+    "2023": 292554000.0,
+    "2024": 153100000.0,
+    "2025": -84100000.0
+   },
+   "utile_operativo": {
+    "2022": 1138845000.0,
+    "2023": 884391000.0,
+    "2024": 693700000.0,
+    "2025": 1061000000.0
+   }
+  },
+  "country": "United Kingdom",
+  "currency": "GBp",
+  "currentRatio": 0.576,
+  "debito_netto": 1153400000,
+  "debito_netto_su_ebitda": 0.54,
+  "debtToEquity": 83.248,
+  "dividendYield": 8.48,
+  "earningsGrowth": 0.407,
+  "ebitda": 2154299904,
+  "enterpriseToEbitda": 2.419,
+  "fiftyTwoWeekHigh": 316.4,
+  "fiftyTwoWeekLow": 149.8,
+  "financialCurrency": "USD",
+  "forwardPE": 12.9101,
+  "freeCashflow": 2165949952,
+  "grossMargins": 0.4243,
+  "industry": "Oil & Gas E&P",
+  "longBusinessSummary": "Ithaca Energy plc, together with its subsidiaries, engages in the development and production of oil and gas in the North Sea. It owns a portfolio of assets located in the Northern, Central, and Southern North Sea, as well as West of Shetland and the Moray Firth areas of the UK Continental Shelf. The company was formerly known as Delek North Sea Limited and changed its name to Ithaca Energy plc in October 2022. The company was incorporated in 2004 and is based in London, the United Kingdom. Ithaca Energy plc operates as a subsidiary of DKL Energy Limited.",
+  "longName": "Ithaca Energy plc",
+  "marketCap": 4106692864,
+  "numberOfAnalystOpinions": 9,
+  "operatingCashflow": 1961200000,
+  "operatingMargins": 0.3539,
+  "payoutRatio": 1.9167,
+  "priceToBook": 2.6178,
+  "profitMargins": 0.0888,
+  "quickRatio": 0.477,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0817,
+  "returnOnEquity": 0.1263,
+  "revenueGrowth": 0.265,
+  "sector": "Energy",
+  "targetMeanPrice": 305.3676,
+  "totalCash": 597800000,
+  "totalDebt": 1751200000,
+  "trailingPE": 20.7333
+ },
+ "v": 3
+}

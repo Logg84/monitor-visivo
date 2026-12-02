@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.296,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 39407000000.0,
+    "2023": 42272000000.0,
+    "2024": 47716000000.0,
+    "2025": 52550000000.0
+   },
+   "utile_netto": {
+    "2022": 3390000000.0,
+    "2023": 3315000000.0,
+    "2024": 3782000000.0,
+    "2025": 4210000000.0
+   },
+   "utile_operativo": {
+    "2022": 4211000000.0,
+    "2023": 4245000000.0,
+    "2024": 4796000000.0,
+    "2025": 5356000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.427,
+  "debito_netto": 4641999872,
+  "debito_netto_su_ebitda": 0.68,
+  "debtToEquity": 33.087,
+  "dividendYield": 1.73,
+  "earningsGrowth": 0.157,
+  "ebitda": 6819999744,
+  "enterpriseToEbitda": 15.25,
+  "fiftyTwoWeekHigh": 400.0,
+  "fiftyTwoWeekLow": 306.77,
+  "financialCurrency": "USD",
+  "forwardPE": 19.4128,
+  "freeCashflow": 4552500224,
+  "grossMargins": 0.1542,
+  "industry": "Aerospace & Defense",
+  "longBusinessSummary": "General Dynamics Corporation operates as an aerospace and defense company worldwide. It operates through four segments: Aerospace, Marine Systems, Combat Systems, and Technologies. The Aerospace segment produces and sells business jets; and offers aircraft maintenance and repair, management, aircraft-on-ground support, customer support and custom completion services, modifications, upgrades, and lifecycle sustainment support services. The Marine Systems segment designs and builds nuclear-powered submarines, surface combatants, and auxiliary ships for the United States Navy and Jones Act ships for commercial customers, as well as provides maintenance, modernization, and lifecycle support services for navy ships; offers and program management, planning, engineering, and design support services for submarine construction programs. The Combat Systems segment manufactures land combat solutions, such as wheeled and tracked combat vehicles, Stryker wheeled combat vehicles, piranha vehicles,…",
+  "longName": "General Dynamics Corporation",
+  "marketCap": 99509878784,
+  "numberOfAnalystOpinions": 22,
+  "operatingCashflow": 7294000128,
+  "operatingMargins": 0.1039,
+  "payoutRatio": 0.369,
+  "priceToBook": 3.6406,
+  "profitMargins": 0.0824,
+  "quickRatio": 0.84,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0623,
+  "returnOnEquity": 0.1801,
+  "revenueGrowth": 0.129,
+  "sector": "Industrials",
+  "targetMeanPrice": 417.9627,
+  "totalCash": 4387999744,
+  "totalDebt": 9029999616,
+  "trailingPE": 21.4848
+ },
+ "v": 3
+}

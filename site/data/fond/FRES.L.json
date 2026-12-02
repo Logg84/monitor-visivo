@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.79,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 2432990000.0,
+    "2023": 2705086000.0,
+    "2024": 3496385000.0,
+    "2025": 4561231000.0
+   },
+   "utile_netto": {
+    "2022": 271897000.0,
+    "2023": 233909000.0,
+    "2024": 140920000.0,
+    "2025": 1383988000.0
+   },
+   "utile_operativo": {
+    "2022": 294141000.0,
+    "2023": 165359000.0,
+    "2024": 915526000.0,
+    "2025": 2291228000.0
+   }
+  },
+  "country": "Mexico",
+  "currency": "GBp",
+  "currentRatio": 6.347,
+  "debito_netto": -1649632960,
+  "debito_netto_su_ebitda": -0.41,
+  "debtToEquity": 15.394,
+  "dividendYield": 4.88,
+  "earningsGrowth": 2.276,
+  "ebitda": 4027734016,
+  "enterpriseToEbitda": 3.902,
+  "fiftyTwoWeekHigh": 4472.0,
+  "fiftyTwoWeekLow": 2076.0,
+  "financialCurrency": "USD",
+  "forwardPE": 10.7953,
+  "freeCashflow": 1999836928,
+  "grossMargins": 0.6649,
+  "industry": "Other Precious Metals & Mining",
+  "longBusinessSummary": "Fresnillo plc mines, develops, and produces non-ferrous minerals in Mexico. It operates through seven segments: Fresnillo, Saucito, Ciénega, Herradura, Noche Buena, San Julián, and Juanicipio. The company primarily explores for silver, gold, lead, and zinc concentrates. Its projects include the Fresnillo silver mine located in the state of Zacatecas; Saucito mine situated in the state of Zacatecas; Ciénega mine located in the state of Durango; Herradura mine located in the state of Sonora; Noche Buena mine located in the state of Sonora; San Julián mine situated on the border of Chihuahua/Durango states; and Juanicipio mine located in the state of Zacatecas. The company also leases mining equipment; produces lead, silver and zinc concentrates and silver precipitates; produces gold/silver doré bars; mines projects; and provides exploration and administrative services. Fresnillo plc was founded in 1887 and is headquartered in Mexico City, Mexico. Fresnillo plc is a subsidiary of…",
+  "longName": "Fresnillo plc",
+  "marketCap": 17132775424,
+  "numberOfAnalystOpinions": 14,
+  "operatingCashflow": 2742927872,
+  "operatingMargins": 0.5938,
+  "payoutRatio": 0.4134,
+  "priceToBook": 4.4808,
+  "profitMargins": 0.3795,
+  "quickRatio": 5.525,
+  "quoteType": "EQUITY",
+  "recommendationKey": "hold",
+  "returnOnAssets": 0.3344,
+  "returnOnEquity": 0.5298,
+  "revenueGrowth": 0.747,
+  "sector": "Basic Materials",
+  "targetMeanPrice": 3245.8013,
+  "totalCash": 2503113984,
+  "totalDebt": 853481024,
+  "trailingPE": 10.0216
+ },
+ "v": 3
+}

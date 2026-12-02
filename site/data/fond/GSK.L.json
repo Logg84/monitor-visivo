@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.28,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 29324000000.0,
+    "2023": 30328000000.0,
+    "2024": 31376000000.0,
+    "2025": 32667000000.0
+   },
+   "utile_netto": {
+    "2022": 14956000000.0,
+    "2023": 4928000000.0,
+    "2024": 2575000000.0,
+    "2025": 5716000000.0
+   },
+   "utile_operativo": {
+    "2022": 6729000000.0,
+    "2023": 7345000000.0,
+    "2024": 5542000000.0,
+    "2025": 8338000000.0
+   }
+  },
+  "country": "United Kingdom",
+  "currency": "GBp",
+  "currentRatio": 0.864,
+  "debito_netto": 20839999488,
+  "debito_netto_su_ebitda": 1.81,
+  "debtToEquity": 129.626,
+  "dividendYield": 3.49,
+  "earningsGrowth": -0.228,
+  "ebitda": 11491999744,
+  "enterpriseToEbitda": 8.476,
+  "fiftyTwoWeekHigh": 2282.0,
+  "fiftyTwoWeekLow": 1690.0,
+  "financialCurrency": "GBP",
+  "forwardPE": 10.2375,
+  "freeCashflow": 5553500160,
+  "grossMargins": 0.7376,
+  "industry": "Drug Manufacturers - General",
+  "longBusinessSummary": "GSK plc, together with its subsidiaries, engages in the research, development, and manufacture of vaccines, specialty medicines, and general medicines to prevent and treat disease in the United Kingdom, the United States, and internationally. It operates through Commercial Operations and Total R&D segments. The company offers specialty medicines that include oncology, respiratory/immunology, inflammation, and inhaled medicines for HIV, respiratory eosinophildriven diseases, lupus and lupus nephritis, ovarian cancer, and endometrial cancer. It also provides vaccines for Shingles, Meningitis, RSV, Seasonal Influenza, Hepatitis, Diphtheria, Tetanus, Acellular Pertussis, Rotavirus, Pertussis, Polio, Haemophilus, Invasive Diseases, Pneumonia, Acute Otitis Media, Measles, Mumps, Rubella and Chickenpox, and Human Papilloma Virus. Additionally, the company offers general medicines for asthma, COPD, bacterial infection, benign prostatic hyperplasia, allergic rhinitis, and inflammatory skin…",
+  "longName": "GSK plc",
+  "marketCap": 77313638400,
+  "numberOfAnalystOpinions": 21,
+  "operatingCashflow": 8917999616,
+  "operatingMargins": 0.3054,
+  "payoutRatio": 0.6361,
+  "priceToBook": 4.1,
+  "profitMargins": 0.1297,
+  "quickRatio": 0.554,
+  "quoteType": "EQUITY",
+  "recommendationKey": "hold",
+  "returnOnAssets": 0.0963,
+  "returnOnEquity": 0.2827,
+  "revenueGrowth": 0.04,
+  "sector": "Healthcare",
+  "targetMeanPrice": 2125.952,
+  "totalCash": 2961999872,
+  "totalDebt": 23801999360,
+  "trailingPE": 18.2667
+ },
+ "v": 3
+}

@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 1.23,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2023": 15910000000.0,
+    "2024": 15608000000.0,
+    "2025": 14326000000.0,
+    "2026": 15049000000.0
+   },
+   "utile_netto": {
+    "2023": 1006000000.0,
+    "2024": 390000000.0,
+    "2025": -1133000000.0,
+    "2026": 182000000.0
+   },
+   "utile_operativo": {
+    "2023": 1771000000.0,
+    "2024": 1563000000.0,
+    "2025": 1141000000.0,
+    "2026": 1677000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.251,
+  "debito_netto": 6001999872,
+  "debito_netto_su_ebitda": 2.31,
+  "debtToEquity": 227.836,
+  "dividendYield": 1.2,
+  "earningsGrowth": 3.923,
+  "ebitda": 2600000000,
+  "enterpriseToEbitda": 18.538,
+  "fiftyTwoWeekHigh": 121.64,
+  "fiftyTwoWeekLow": 66.22,
+  "financialCurrency": "USD",
+  "forwardPE": 28.6782,
+  "freeCashflow": 2137250048,
+  "grossMargins": 0.7603,
+  "industry": "Household & Personal Products",
+  "longBusinessSummary": "The Estée Lauder Companies Inc. manufactures, markets, and sells skin care, makeup, fragrance, and hair care products worldwide. The company provides skin care products, including moisturizers, serums, cleansers, toners, eye care, body care, exfoliators, acne care and oil correctors, facial masks, and sun care products; and makeup products, such as foundations, powders, concealers and setting sprays, lipsticks, lip liners and lip glosses, mascaras, and eyeshadows and eyeliners, as well as compacts, brushes, and other makeup tools. It also offers fragrance products in various forms comprising parfum, eau de parfum, eau de toilette, eau de cologne, and body spray, as well as lotions, creams, powders, candles and soaps; and hair care products, including shampoos, conditioners, styling products, treatment, finishing sprays, and hair color products, as well as sells ancillary products and services. The company provides its products under the La Mer, Jo Malone London, TOM FORD, AERIN…",
+  "longName": "The Estée Lauder Companies Inc.",
+  "marketCap": 42197004288,
+  "numberOfAnalystOpinions": 28,
+  "operatingCashflow": 1947000064,
+  "operatingMargins": 0.1186,
+  "payoutRatio": 1.4,
+  "priceToBook": 10.4495,
+  "profitMargins": 0.0241,
+  "quickRatio": 0.817,
+  "quoteType": "EQUITY",
+  "recommendationKey": "none",
+  "returnOnAssets": 0.0577,
+  "returnOnEquity": 0.0928,
+  "revenueGrowth": 0.067,
+  "sector": "Consumer Defensive",
+  "targetMeanPrice": 116.4929,
+  "totalCash": 3198000128,
+  "totalDebt": 9200000000,
+  "trailingPE": 115.3069
+ },
+ "v": 3
+}

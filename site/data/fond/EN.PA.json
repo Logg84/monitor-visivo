@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.653,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 44398000000.0,
+    "2023": 56017000000.0,
+    "2024": 56752000000.0,
+    "2025": 56877000000.0
+   },
+   "utile_netto": {
+    "2022": 973000000.0,
+    "2023": 1040000000.0,
+    "2024": 1058000000.0,
+    "2025": 1138000000.0
+   },
+   "utile_operativo": {
+    "2022": 1796000000.0,
+    "2023": 2237000000.0,
+    "2024": 2646000000.0,
+    "2025": 2730000000.0
+   }
+  },
+  "country": "France",
+  "currency": "EUR",
+  "currentRatio": 0.917,
+  "debito_netto": 9010999808,
+  "debito_netto_su_ebitda": 1.93,
+  "debtToEquity": 103.943,
+  "dividendYield": 4.81,
+  "earningsGrowth": -0.962,
+  "ebitda": 4657999872,
+  "enterpriseToEbitda": 5.947,
+  "fiftyTwoWeekHigh": 53.48,
+  "fiftyTwoWeekLow": 39.73,
+  "financialCurrency": "EUR",
+  "forwardPE": 11.5073,
+  "freeCashflow": 3032875008,
+  "grossMargins": 0.5691,
+  "industry": "Engineering & Construction",
+  "longBusinessSummary": "Bouygues SA, together with its subsidiaries, operates in the construction, energies and services, telecom, and media sectors in France and internationally. It operates through Colas, Bouygues Construction, Bouygues Immobilier, Equans, Bouygues Telecom, TF1, and Other segments. The company engages in the construction and maintenance of roads; production, distribution, sale, and recycling of aggregates, emulsions, asphalt mixes, ready-mix concrete, and bitumen; design, construction, upgrade, and maintenance of rail networks; design, construction, refurbishment, and renovation of buildings, as well as property development and consulting; public works, which include civil engineering, bridges, nuclear power station, tunnels and underground structures, prestressing, and stay cable systems; and concession activities. It is also involved in property development of housing, offices, and hotels; urban operations; design, building, management, and decarbonization of electrical installations;…",
+  "longName": "Bouygues SA",
+  "marketCap": 17202972672,
+  "numberOfAnalystOpinions": 11,
+  "operatingCashflow": 5449999872,
+  "operatingMargins": 0.0406,
+  "payoutRatio": 1.05,
+  "priceToBook": 1.3701,
+  "profitMargins": 0.0136,
+  "quickRatio": 0.816,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0225,
+  "returnOnEquity": 0.0605,
+  "revenueGrowth": 0.024,
+  "sector": "Industrials",
+  "targetMeanPrice": 58.9909,
+  "totalCash": 5885000192,
+  "totalDebt": 14896000000,
+  "trailingPE": 22.32
+ },
+ "v": 3
+}

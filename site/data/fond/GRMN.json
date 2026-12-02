@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.897,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 4860286000.0,
+    "2023": 5228252000.0,
+    "2024": 6296903000.0,
+    "2025": 7245519000.0
+   },
+   "utile_netto": {
+    "2022": 973585000.0,
+    "2023": 1289636000.0,
+    "2024": 1411436000.0,
+    "2025": 1663887000.0
+   },
+   "utile_operativo": {
+    "2022": 1027845000.0,
+    "2023": 1092160000.0,
+    "2024": 1593994000.0,
+    "2025": 1876076000.0
+   }
+  },
+  "country": "Switzerland",
+  "currency": "USD",
+  "currentRatio": 3.046,
+  "debito_netto": -2114980864,
+  "debito_netto_su_ebitda": -0.88,
+  "debtToEquity": 2.351,
+  "dividendYield": 1.43,
+  "earningsGrowth": 0.346,
+  "ebitda": 2414437888,
+  "enterpriseToEbitda": 22.486,
+  "fiftyTwoWeekHigh": 314.28,
+  "fiftyTwoWeekLow": 196.14,
+  "financialCurrency": "USD",
+  "forwardPE": 25.533,
+  "freeCashflow": 832715392,
+  "grossMargins": 0.6044,
+  "industry": "Scientific & Technical Instruments",
+  "longBusinessSummary": "Garmin Ltd. designs, develops, manufactures, markets, and distributes a diverse range of GPS-enabled products and navigation, communications, sensor-based, and information products and services worldwide. It offers running; cycling products; smartwatch devices; scales and monitors; and sports timing and performance analysis; Garmin Connect and Garmin Connect Mobile, which are web and mobile platforms where users can track and analyze their fitness, activities and workouts, and wellness data; and Connect IQ, which enables third parties to create applications that run on Garmin devices. It also provides adventure watches; outdoor handhelds and satellite communicators; golf devices; consumer automotive; dog devices; InReach and Garmin Response; and dive devices. In addition, it designs, manufactures, and markets various aircraft avionics solutions, including integrated flight decks, electronic flight displays and instrumentation, navigation and communication products, automatic flight…",
+  "longName": "Garmin Ltd.",
+  "marketCap": 56405766144,
+  "numberOfAnalystOpinions": 8,
+  "operatingCashflow": 1887184000,
+  "operatingMargins": 0.2814,
+  "payoutRatio": 0.3746,
+  "priceToBook": 5.9085,
+  "profitMargins": 0.2558,
+  "quickRatio": 1.644,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.1232,
+  "returnOnEquity": 0.2238,
+  "revenueGrowth": 0.122,
+  "sector": "Technology",
+  "targetMeanPrice": 299.0,
+  "totalCash": 2339471872,
+  "totalDebt": 224491008,
+  "trailingPE": 27.5631
+ },
+ "v": 3
+}

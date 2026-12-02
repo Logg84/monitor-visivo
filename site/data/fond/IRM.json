@@ -1,0 +1,62 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 1.2,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 5103574000.0,
+    "2023": 5480289000.0,
+    "2024": 6149909000.0,
+    "2025": 6901737000.0
+   },
+   "utile_netto": {
+    "2022": 556981000.0,
+    "2023": 184234000.0,
+    "2024": 180156000.0,
+    "2025": 144591000.0
+   },
+   "utile_operativo": {
+    "2022": 1046282000.0,
+    "2023": 1110043000.0,
+    "2024": 1212916000.0,
+    "2025": 1403920000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 0.555,
+  "debito_netto": 20302809088,
+  "debito_netto_su_ebitda": 7.69,
+  "dividendYield": 3.72,
+  "earningsGrowth": 0.464,
+  "ebitda": 2639223040,
+  "enterpriseToEbitda": 19.885,
+  "fiftyTwoWeekHigh": 134.68,
+  "fiftyTwoWeekLow": 77.77,
+  "financialCurrency": "USD",
+  "forwardPE": 39.3003,
+  "freeCashflow": -451656640,
+  "grossMargins": 0.5387,
+  "industry": "REIT - Specialty",
+  "longBusinessSummary": "Iron Mountain Incorporated partners with more than 240,000 customers across 61 countries, including approximately 95% of the Fortune 1000. They serve as the trusted guardians of what matters most, helping to unlock what's possible. By connecting physical, digital, and intelligent workflows, lifecycle solutions help organizations realize enterprise value on a scale. From complex challenges across information management and digital transformation to data security, data centers, and asset lifecycle management, the firm empower organizations to navigate an ever-changing landscape to prepare for tomorrow's possibilities. Their longstanding commitment to safety, security, sustainability, and continuous innovation defines everything they do. Iron Mountain Incorporated was founded in 1951 and is incorporated in Delaware and is based in Portsmouth, New Hampshire.",
+  "longName": "Iron Mountain Incorporated",
+  "marketCap": 31790778368,
+  "numberOfAnalystOpinions": 11,
+  "operatingCashflow": 1703632000,
+  "operatingMargins": 0.2078,
+  "payoutRatio": 2.2588,
+  "priceToBook": -22.8958,
+  "profitMargins": 0.0588,
+  "quickRatio": 0.448,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0472,
+  "revenueGrowth": 0.135,
+  "sector": "Real Estate",
+  "targetMeanPrice": 138.7273,
+  "totalCash": 188160000,
+  "totalDebt": 20490969088,
+  "trailingPE": 69.7647
+ },
+ "v": 3
+}

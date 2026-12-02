@@ -1,0 +1,60 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 1.715,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 5565056000.0,
+    "2023": 14322870000.0,
+    "2024": 21640288000.0,
+    "2025": 19207544000.0
+   },
+   "utile_netto": {
+    "2022": -521664000.0,
+    "2023": 3732261000.0,
+    "2024": 3076245000.0,
+    "2025": 2370463000.0
+   },
+   "utile_operativo": {
+    "2022": -345578000.0,
+    "2023": 2138148000.0,
+    "2024": 926197000.0,
+    "2025": 490198000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 0.889,
+  "debito_netto": 7160815616,
+  "debtToEquity": 70.52,
+  "dividendYield": 0.81,
+  "earningsGrowth": 0.322,
+  "fiftyTwoWeekHigh": 144.84,
+  "fiftyTwoWeekLow": 82.67,
+  "financialCurrency": "USD",
+  "forwardPE": 13.3981,
+  "grossMargins": 0.5522,
+  "industry": "Asset Management",
+  "longBusinessSummary": "KKR & Co. Inc. is a private equity and real estate investment firm specializing in direct and fund of fund investments. It specializes in acquisitions, leveraged buyouts, management buyouts, credit special situations, growth equity, mature, mezzanine, distressed, turnaround, lower middle market, and middle market investments. The firm considers investments in all industries with a focus on software, cybersecurity, fintech, data and information, security, semiconductors, consumer electronics, internet of things (iot), internet, information services, information technology infrastructure, financial technology, network and cyber security architecture, engineering and operations, content, technology and hardware, energy and infrastructure, real estate, services industry with a focus on business services, intelligence, industry-leading franchises and companies in natural resource, containers and packaging, agriculture, airports, ports, forestry, electric utilities, textiles, apparel and…",
+  "longName": "KKR & Co. Inc.",
+  "marketCap": 88430862336,
+  "numberOfAnalystOpinions": 22,
+  "operatingCashflow": 2242878976,
+  "operatingMargins": 0.2497,
+  "payoutRatio": 0.2229,
+  "priceToBook": 3.1149,
+  "profitMargins": 0.1433,
+  "quickRatio": 0.851,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0121,
+  "returnOnEquity": 0.0632,
+  "revenueGrowth": -0.283,
+  "sector": "Financial Services",
+  "targetMeanPrice": 121.9927,
+  "totalCash": 49256214528,
+  "totalDebt": 56417030144,
+  "trailingPE": 28.2463
+ },
+ "v": 3
+}

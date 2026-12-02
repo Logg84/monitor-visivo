@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.212,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 132512000000.0,
+    "2023": 93717000000.0,
+    "2024": 88797000000.0,
+    "2025": 82151000000.0
+   },
+   "utile_netto": {
+    "2022": 13887000000.0,
+    "2023": 4771000000.0,
+    "2024": 2624000000.0,
+    "2025": 2608000000.0
+   },
+   "utile_operativo": {
+    "2022": 19810000000.0,
+    "2023": 9017000000.0,
+    "2024": 6653000000.0,
+    "2025": 4506000000.0
+   }
+  },
+  "country": "Italy",
+  "currency": "EUR",
+  "currentRatio": 1.214,
+  "debito_netto": 19760001024,
+  "debito_netto_su_ebitda": 1.35,
+  "debtToEquity": 69.219,
+  "dividendYield": 4.38,
+  "earningsGrowth": 3.438,
+  "ebitda": 14659999744,
+  "enterpriseToEbitda": 6.489,
+  "fiftyTwoWeekHigh": 27.76,
+  "fiftyTwoWeekLow": 15.554,
+  "financialCurrency": "EUR",
+  "forwardPE": 8.7127,
+  "freeCashflow": 5831249920,
+  "grossMargins": 0.2194,
+  "industry": "Oil & Gas Integrated",
+  "longBusinessSummary": "Eni S.p.A. operates as an integrated energy company in Italy, Other European Union, Rest of Europe, the United States, Asia, Africa, and internationally. The company engages in exploration, development, extracting, manufacturing, trading, and marketing crude oil and natural gas, oil-based fuels, chemical products, and gas-fired power, as well as energy products from renewable sources. The company operates through Exploration & Production; Global Gas & LNG Portfolio and Power; Refining and Chemicals; Enilive; Plenitude; and Corporate and Other Activities segments. The company engages in research, development, and production of oil, condensates, and natural gas. It is also involved in the supply and sale of wholesale natural gas through pipelines; electricity; and international transport, and purchase and marketing of liquefied natural gas. In addition, the company supplies bio-feedstock and crude oil; and stores, produces, distributes, and markets biofuels, oil products, biomethane,…",
+  "longName": "Eni S.p.A.",
+  "marketCap": 71738441728,
+  "numberOfAnalystOpinions": 22,
+  "operatingCashflow": 14405999616,
+  "operatingMargins": 0.0846,
+  "payoutRatio": 0.4629,
+  "priceToBook": 1.3376,
+  "profitMargins": 0.079,
+  "quickRatio": 0.853,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0356,
+  "returnOnEquity": 0.1314,
+  "revenueGrowth": 0.267,
+  "sector": "Energy",
+  "targetMeanPrice": 28.2318,
+  "totalCash": 20138000384,
+  "totalDebt": 39898001408,
+  "trailingPE": 17.0676
+ },
+ "v": 3
+}

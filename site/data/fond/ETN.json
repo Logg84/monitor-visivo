@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 1.139,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 20752000000.0,
+    "2023": 23196000000.0,
+    "2024": 24878000000.0,
+    "2025": 27448000000.0
+   },
+   "utile_netto": {
+    "2022": 2462000000.0,
+    "2023": 3218000000.0,
+    "2024": 3794000000.0,
+    "2025": 4087000000.0
+   },
+   "utile_operativo": {
+    "2022": 2995000000.0,
+    "2023": 3885000000.0,
+    "2024": 4632000000.0,
+    "2025": 5209000000.0
+   }
+  },
+  "country": "Ireland",
+  "currency": "USD",
+  "currentRatio": 1.234,
+  "debito_netto": 20103999360,
+  "debito_netto_su_ebitda": 2.85,
+  "debtToEquity": 99.52,
+  "dividendYield": 1.25,
+  "earningsGrowth": 0.07,
+  "ebitda": 7057999872,
+  "enterpriseToEbitda": 22.195,
+  "fiftyTwoWeekHigh": 478.0,
+  "fiftyTwoWeekLow": 301.43,
+  "financialCurrency": "USD",
+  "forwardPE": 21.3041,
+  "freeCashflow": 3034749952,
+  "grossMargins": 0.3515,
+  "industry": "Specialty Industrial Machinery",
+  "longBusinessSummary": "Eaton Corporation plc operates as a power management company in the United States, Canada, Latin America, Europe, and the Asia Pacific. It operates through Electrical Americas, Electrical Global, Aerospace, Vehicle, and eMobility segments. The company offers electrical and industrial components, power distribution and assemblies, residential products, single- and three-phase power quality and connectivity products, wiring devices, circuit protection products, utility power distribution products, and power reliability equipment; and hazardous duty electrical equipment, emergency lighting, fire detection, intrinsically safe explosion-proof instrumentation, and structural support systems. It also provides pumps, motors, hydraulic power units, hoses and fittings, and electro-hydraulic pumps; valves, cylinders, electronic controls, electromechanical actuators, sensors, aircraft flap and slat systems, and nose wheel steering systems; hose and thermoplastic tubing products, fittings,…",
+  "longName": "Eaton Corporation plc",
+  "marketCap": 136503353344,
+  "numberOfAnalystOpinions": 27,
+  "operatingCashflow": 4908000256,
+  "operatingMargins": 0.1772,
+  "payoutRatio": 0.4336,
+  "priceToBook": 6.5076,
+  "profitMargins": 0.1218,
+  "quickRatio": 0.702,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0722,
+  "returnOnEquity": 0.1955,
+  "revenueGrowth": 0.28,
+  "sector": "Industrials",
+  "targetMeanPrice": 465.6667,
+  "totalCash": 818000000,
+  "totalDebt": 20921999360,
+  "trailingPE": 33.0226
+ },
+ "v": 3
+}

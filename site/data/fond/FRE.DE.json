@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.771,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 21532000000.0,
+    "2023": 21067000000.0,
+    "2024": 21954000000.0,
+    "2025": 22873000000.0
+   },
+   "utile_netto": {
+    "2022": 1372000000.0,
+    "2023": -594000000.0,
+    "2024": 471000000.0,
+    "2025": 1264000000.0
+   },
+   "utile_operativo": {
+    "2022": 1812000000.0,
+    "2023": 1183000000.0,
+    "2024": 2073000000.0,
+    "2025": 2181400000.0
+   }
+  },
+  "country": "Germany",
+  "currency": "EUR",
+  "currentRatio": 1.52,
+  "debito_netto": 10124999936,
+  "debito_netto_su_ebitda": 3.27,
+  "debtToEquity": 57.044,
+  "dividendYield": 2.01,
+  "earningsGrowth": 0.065,
+  "ebitda": 3097400064,
+  "enterpriseToEbitda": 12.853,
+  "fiftyTwoWeekHigh": 54.64,
+  "fiftyTwoWeekLow": 35.11,
+  "financialCurrency": "EUR",
+  "forwardPE": 13.3277,
+  "freeCashflow": 352750016,
+  "grossMargins": 0.2597,
+  "industry": "Medical Care Facilities",
+  "longBusinessSummary": "Fresenius SE & Co. KGaA, a health care company, provides products and services for chronically ill patients in North America, Europe, the Asia-Pacific, Latin America, and Africa. It operates through Fresenius Kabi and Fresenius Helios segments. The Fresenius Kabi segment offers products for therapy and care of critically and chronically ill patients, including biopharmaceuticals, clinical nutrition, MedTech products, intravenously administered generic drugs, and IV fluids. It also provides biosimilar drugs; enteral and parenteral nutrition products; and medical technologies that include disposables, infusions pumps, apheresis machines, cell therapy devices, and other products. The Fresenius Helios segment operates hospitals, medical care centers, occupational health centers, prevention centers, and outpatient health centers, as well as provision of medical diagnostics. The company has a strategic collaboration with SAP SE and Avelios Medical GmbH for the development of a cloud-native,…",
+  "longName": "Fresenius SE & Co. KGaA",
+  "marketCap": 29350293504,
+  "numberOfAnalystOpinions": 14,
+  "operatingCashflow": 2710000128,
+  "operatingMargins": 0.0993,
+  "payoutRatio": 0.3723,
+  "priceToBook": 1.4311,
+  "profitMargins": 0.0656,
+  "quickRatio": 0.817,
+  "quoteType": "EQUITY",
+  "recommendationKey": "strong_buy",
+  "returnOnAssets": 0.0346,
+  "returnOnEquity": 0.0827,
+  "revenueGrowth": 0.059,
+  "sector": "Healthcare",
+  "targetMeanPrice": 60.2786,
+  "totalCash": 1715000064,
+  "totalDebt": 11840000000,
+  "trailingPE": 18.3486
+ },
+ "v": 3
+}

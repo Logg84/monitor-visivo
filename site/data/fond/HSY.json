@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.068,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 10419294000.0,
+    "2023": 11164992000.0,
+    "2024": 11202263000.0,
+    "2025": 11692576000.0
+   },
+   "utile_netto": {
+    "2022": 1644817000.0,
+    "2023": 1861787000.0,
+    "2024": 2221239000.0,
+    "2025": 883259000.0
+   },
+   "utile_operativo": {
+    "2022": 2262776000.0,
+    "2023": 2561308000.0,
+    "2024": 2927267000.0,
+    "2025": 1462122000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.238,
+  "debito_netto": 4753412992,
+  "debito_netto_su_ebitda": 1.52,
+  "debtToEquity": 111.37,
+  "dividendYield": 3.31,
+  "earningsGrowth": 1.118,
+  "ebitda": 3136112896,
+  "enterpriseToEbitda": 12.774,
+  "fiftyTwoWeekHigh": 239.48,
+  "fiftyTwoWeekLow": 156.16,
+  "financialCurrency": "USD",
+  "forwardPE": 18.5921,
+  "freeCashflow": 1671246720,
+  "grossMargins": 0.4195,
+  "industry": "Confectioners",
+  "longBusinessSummary": "The Hershey Company, together with its subsidiaries, engages in the manufacture and sale of confectionery products and pantry items in the United States and internationally. It operates through three segments: North America Confectionery, North America Salty Snacks, and International. The company offers chocolate and non-chocolate confectionery products; gum and mint refreshment products, including mints, chewing gums, and bubble gums; protein bars; pantry items, such as baking ingredients, toppings, beverages, and sundae syrups; and snack items comprising spreads, bars, snack bites, mixes, popcorn, and pretzels. It provides its products primarily under the Hershey's, Reese's, Kisses, Jolly Rancher, Almond Joy, Brookside, barkTHINS, Cadbury, Good & Plenty, Heath, Kit Kat, Payday, Rolo, Twizzlers, Sour Strips, Whoppers, York, Ice Breakers, Breath Savers, Bubble Yum, Lily's, SkinnyPop, Pirates Booty, Dot's Homestyle Pretzels, and ONE Bar brands, as well as under the Pelon Pelo Rico,…",
+  "longName": "The Hershey Company",
+  "marketCap": 35308232704,
+  "numberOfAnalystOpinions": 21,
+  "operatingCashflow": 2565356032,
+  "operatingMargins": 0.212,
+  "payoutRatio": 0.6477,
+  "priceToBook": 7.2413,
+  "profitMargins": 0.1463,
+  "quickRatio": 0.574,
+  "quoteType": "EQUITY",
+  "recommendationKey": "hold",
+  "returnOnAssets": 0.1182,
+  "returnOnEquity": 0.38,
+  "revenueGrowth": 0.03,
+  "sector": "Consumer Defensive",
+  "targetMeanPrice": 180.9048,
+  "totalCash": 676688000,
+  "totalDebt": 5430100992,
+  "trailingPE": 20.1468
+ },
+ "v": 3
+}

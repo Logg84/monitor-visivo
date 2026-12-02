@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.362,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 5856700000.0,
+    "2023": 5003300000.0,
+    "2024": 4135500000.0,
+    "2025": 4701300000.0
+   },
+   "utile_netto": {
+    "2022": 203500000.0,
+    "2023": -1489300000.0,
+    "2024": 385600000.0,
+    "2025": -322400000.0
+   },
+   "utile_operativo": {
+    "2022": 429800000.0,
+    "2023": 191400000.0,
+    "2024": 727400000.0,
+    "2025": 1058000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.4,
+  "debito_netto": 2423000064,
+  "debito_netto_su_ebitda": 1.56,
+  "debtToEquity": 410.35,
+  "dividendYield": 2.53,
+  "earningsGrowth": 0.689,
+  "ebitda": 1548400000,
+  "enterpriseToEbitda": 11.58,
+  "fiftyTwoWeekHigh": 124.62,
+  "fiftyTwoWeekLow": 75.19,
+  "financialCurrency": "USD",
+  "forwardPE": 15.838,
+  "freeCashflow": 804499968,
+  "grossMargins": 0.6534,
+  "industry": "Leisure",
+  "longBusinessSummary": "Hasbro, Inc. operates as a toy and game company in the United States, Europe, Canada, Mexico, Latin America, Australia, China, and Hong Kong. The company offers trading cards and collectibles, action figures, arts and crafts and creative play products, dolls, play sets, preschool toys, plush products, vehicles and toy-related specialty products, sports action products and accessories, and other consumer products; and licensed products, such as apparel, publishing products, home goods and electronics, and toy products. It also engages in the sourcing, marketing, and sale of toy and game products; and promotes its brands through the out-licensing of trademarks, characters, and other brand and intellectual property rights to third parties through the sale of branded consumer products, such as toys and apparel. In addition, the company is involved in the promotion of its brands through the development of trading cards, role-playing, and digital game experiences based on Hasbro and Wizards…",
+  "longName": "Hasbro, Inc.",
+  "marketCap": 15482788864,
+  "numberOfAnalystOpinions": 13,
+  "operatingCashflow": 1310499968,
+  "operatingMargins": 0.2752,
+  "payoutRatio": 0.4173,
+  "priceToBook": 16.9785,
+  "profitMargins": 0.1844,
+  "quickRatio": 1.145,
+  "quoteType": "EQUITY",
+  "recommendationKey": "strong_buy",
+  "returnOnAssets": 0.1494,
+  "returnOnEquity": 1.3978,
+  "revenueGrowth": 0.15,
+  "sector": "Consumer Cyclical",
+  "targetMeanPrice": 126.7692,
+  "totalCash": 1426899968,
+  "totalDebt": 3849900032,
+  "trailingPE": 16.4978
+ },
+ "v": 3
+}

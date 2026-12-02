@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-26",
+ "aggiornato": "2026-12-02",
  "dati": {
   "beta": 1.652,
   "bilancio_annuale": {
@@ -22,40 +22,43 @@
     "2026": 966000000.0
    }
   },
+  "country": "United Kingdom",
   "currency": "GBp",
   "currentRatio": 1.512,
   "debito_netto": 2936000064,
   "debito_netto_su_ebitda": 2.32,
   "debtToEquity": 104.269,
-  "dividendYield": 1.47,
+  "dividendYield": 1.5,
   "earningsGrowth": 3.277,
   "ebitda": 1267000064,
-  "enterpriseToEbitda": 6.041,
+  "enterpriseToEbitda": 5.904,
   "fiftyTwoWeekHigh": 100.1,
   "fiftyTwoWeekLow": 63.98,
   "financialCurrency": "GBP",
-  "forwardPE": 7.8862,
+  "forwardPE": 7.7127,
   "freeCashflow": 1151250048,
   "grossMargins": 0.4691,
   "industry": "Apparel Retail",
+  "longBusinessSummary": "JD Sports Fashion Plc engages in the retail of branded sports fashion and outdoor clothing, footwear, accessories, and equipment for women and men in the United Kingdom, Europe, North America, and the Asia Pacific. It operates through JD, Complementary Athleisure, and Sporting Goods and Outdoors segments. The company also engages in the business of fitness and leisure clubs; and sells gift cards. It offers products under the JD, Finish Line, JD Gyms, Size?, Footpatrol, Livestock, Hibbett, DTLR, Shoe Palace, Sizeer, Courir, Sprinter, Sport Zone, Go Outdoors, Blacks, Tiso, Ultimate Outdoors, Fishing Republic, Millets, and Naylors brand names. The company sells its products through retail stores and websites. JD Sports Fashion Plc was founded in 1981 and is headquartered in Bury, the United Kingdom. The company operates as a subsidiary of Pentland Group Limited.",
   "longName": "JD Sports Fashion Plc",
-  "marketCap": 4102139392,
+  "marketCap": 3959334400,
   "numberOfAnalystOpinions": 18,
   "operatingCashflow": 1391000064,
   "operatingMargins": 0.0704,
   "payoutRatio": 0.1075,
-  "priceToBook": 1.4042,
+  "priceToBook": 1.3553,
   "profitMargins": 0.0445,
   "quickRatio": 0.503,
+  "quoteType": "EQUITY",
   "recommendationKey": "buy",
   "returnOnAssets": 0.0553,
   "returnOnEquity": 0.1743,
   "revenueGrowth": -0.007,
   "sector": "Consumer Cyclical",
-  "targetMeanPrice": 104.928,
+  "targetMeanPrice": 104.594,
   "totalCash": 703000000,
   "totalDebt": 3639000064,
-  "trailingPE": 7.9909
+  "trailingPE": 7.7127
  },
- "v": 2
+ "v": 3
 }

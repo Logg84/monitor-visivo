@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.931,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 1727684000.0,
+    "2023": 1783400000.0,
+    "2024": 2037014000.0,
+    "2025": 2140116000.0
+   },
+   "utile_netto": {
+    "2022": 125976000.0,
+    "2023": 654273000.0,
+    "2024": 410785000.0,
+    "2025": 584741000.0
+   },
+   "utile_operativo": {
+    "2022": 572243000.0,
+    "2023": 582610000.0,
+    "2024": 657536000.0,
+    "2025": 717677000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.053,
+  "debito_netto": 8033416768,
+  "debito_netto_su_ebitda": 5.95,
+  "debtToEquity": 83.244,
+  "dividendYield": 4.45,
+  "earningsGrowth": 1.137,
+  "ebitda": 1349201024,
+  "enterpriseToEbitda": 18.475,
+  "fiftyTwoWeekHigh": 26.65,
+  "fiftyTwoWeekLow": 19.76,
+  "financialCurrency": "USD",
+  "forwardPE": 28.3718,
+  "freeCashflow": 878249600,
+  "grossMargins": 0.6918,
+  "industry": "REIT - Retail",
+  "longBusinessSummary": "Kimco Realty is a real estate investment trust (REIT) and leading owner and operator of high-quality, open-air, grocery-anchored shopping centers and mixed-use properties in the United States. The company's portfolio is strategically concentrated in the first-ring suburbs of the top major metropolitan markets, including high-barrier-to-entry coastal markets and Sun Belt cities. Its tenant mix is focused on essential, necessity-based goods and services that drive multiple shopping trips per week. The company has specialized in shopping center ownership, management, acquisitions, and value-enhancing redevelopment activities for more than 65 years. With a proven commitment to corporate responsibility, Kimco Realty is a recognized industry leader in this area. As of September 30, 2026, the company owned interests in 561 U.S. shopping centers and mixed-use assets comprising 99 million square feet of gross leasable space. Kimco Realty Corporation was incorporated in 1958 in Maryland and is…",
+  "longName": "Kimco Realty Corporation",
+  "marketCap": 16731824128,
+  "numberOfAnalystOpinions": 22,
+  "operatingCashflow": 1236210048,
+  "operatingMargins": 0.3509,
+  "payoutRatio": 0.9907,
+  "priceToBook": 1.6473,
+  "profitMargins": 0.3406,
+  "quickRatio": 1.048,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0243,
+  "returnOnEquity": 0.072,
+  "revenueGrowth": 0.019,
+  "sector": "Real Estate",
+  "targetMeanPrice": 26.7159,
+  "totalCash": 556609984,
+  "totalDebt": 8590026752,
+  "trailingPE": 23.981
+ },
+ "v": 3
+}

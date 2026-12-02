@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 1.289,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2023": 22331000000.0,
+    "2024": 22952000000.0,
+    "2025": 23596000000.0,
+    "2026": 25666000000.0
+   },
+   "utile_netto": {
+    "2023": 1849000000.0,
+    "2024": 1705000000.0,
+    "2025": 3291000000.0,
+    "2026": 2853000000.0
+   },
+   "utile_operativo": {
+    "2023": 2417000000.0,
+    "2024": 2416000000.0,
+    "2025": 2828000000.0,
+    "2026": 4005000000.0
+   }
+  },
+  "country": "Ireland",
+  "currency": "USD",
+  "currentRatio": 0.904,
+  "debito_netto": 10036000128,
+  "debito_netto_su_ebitda": 2.23,
+  "debtToEquity": 78.074,
+  "dividendYield": 1.12,
+  "earningsGrowth": -0.401,
+  "ebitda": 4510000128,
+  "enterpriseToEbitda": 21.292,
+  "fiftyTwoWeekHigh": 160.41,
+  "fiftyTwoWeekLow": 108.41,
+  "financialCurrency": "USD",
+  "forwardPE": 19.274,
+  "freeCashflow": 2748624896,
+  "grossMargins": 0.3707,
+  "industry": "Building Products & Equipment",
+  "longBusinessSummary": "Johnson Controls International plc, together with its subsidiaries, engages in engineering, manufacturing, commissioning, and retrofitting building products and systems in the Americas, Europe, the Middle East, Africa, and the Asia-Pacific. The company designs, manufactures, sells, installs, and services heating, ventilating, air conditioning, controls, building management, refrigeration, integrated electronic security, integrated fire detection and suppression systems, and digital solutions. It also provides energy solutions and technical services, including inspection, scheduled maintenance, and repair and replacement of mechanical and control systems, as well as data-driven building solutions. It serves airport, commercial real estate, data centers, federal government, healthcare, higher education, hospitality, industrial and manufacturing, K-12 education, local government, marine and navy, pharmaceutical, public and affordable housing, sports and entertainment, and state…",
+  "longName": "Johnson Controls International plc",
+  "marketCap": 85954609152,
+  "numberOfAnalystOpinions": 21,
+  "operatingCashflow": 3774000128,
+  "operatingMargins": 0.1502,
+  "payoutRatio": 0.339,
+  "priceToBook": 6.3266,
+  "profitMargins": 0.1112,
+  "quickRatio": 0.651,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0617,
+  "returnOnEquity": 0.2173,
+  "revenueGrowth": 0.104,
+  "sector": "Industrials",
+  "targetMeanPrice": 174.9048,
+  "totalCash": 618000000,
+  "totalDebt": 10654000128,
+  "trailingPE": 29.5888
+ },
+ "v": 3
+}

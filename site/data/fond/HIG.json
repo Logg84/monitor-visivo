@@ -1,0 +1,58 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.465,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 21854000000.0,
+    "2023": 24330000000.0,
+    "2024": 26384000000.0,
+    "2025": 28071000000.0
+   },
+   "utile_netto": {
+    "2022": 1819000000.0,
+    "2023": 2504000000.0,
+    "2024": 3111000000.0,
+    "2025": 3836000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.667,
+  "debito_netto": -143000064,
+  "debito_netto_su_ebitda": -0.02,
+  "debtToEquity": 23.16,
+  "dividendYield": 1.98,
+  "earningsGrowth": 0.28,
+  "ebitda": 5957000192,
+  "enterpriseToEbitda": 6.102,
+  "fiftyTwoWeekHigh": 146.07,
+  "fiftyTwoWeekLow": 120.42,
+  "financialCurrency": "USD",
+  "forwardPE": 9.9315,
+  "freeCashflow": 7383000064,
+  "grossMargins": 0.3857,
+  "industry": "Insurance - Diversified",
+  "longBusinessSummary": "The Hartford Insurance Group, Inc., together with its subsidiaries, provides insurance and financial services to individual and business customers in the United States, the United Kingdom, and internationally. It operates through Business Insurance, Personal Insurance, Property & Casualty Other Operations, Employee Benefits and Hartford Funds. The company offers insurance coverage, including workers' compensation, property, automobile, general and professional liability, package business, umbrella, fidelity and surety, marine, livestock, accident, health, and reinsurance through regional offices, branches, sales and policyholder service centers, independent retail agents and brokers, wholesale agents, and reinsurance brokers. The company also provides automobiles, homeowners, and personal umbrella coverages. The Property & Casualty Other Operations segment offers coverage for asbestos and environmental exposures. In addition, it provides group life, disability, and other group…",
+  "longName": "The Hartford Insurance Group, Inc.",
+  "marketCap": 36156964864,
+  "numberOfAnalystOpinions": 21,
+  "operatingCashflow": 6992999936,
+  "operatingMargins": 0.1901,
+  "payoutRatio": 0.1548,
+  "priceToBook": 1.9571,
+  "profitMargins": 0.1557,
+  "quickRatio": 1.022,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0408,
+  "returnOnEquity": 0.2325,
+  "revenueGrowth": 0.039,
+  "sector": "Financial Services",
+  "targetMeanPrice": 145.381,
+  "totalCash": 4513999872,
+  "totalDebt": 4370999808,
+  "trailingPE": 9.0502
+ },
+ "v": 3
+}

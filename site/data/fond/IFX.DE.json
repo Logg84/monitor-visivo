@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 1.947,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 14218000000.0,
+    "2023": 16309000000.0,
+    "2024": 14955000000.0,
+    "2025": 14662000000.0
+   },
+   "utile_netto": {
+    "2022": 2179000000.0,
+    "2023": 3137000000.0,
+    "2024": 1301000000.0,
+    "2025": 1015000000.0
+   },
+   "utile_operativo": {
+    "2022": 2845000000.0,
+    "2023": 3948000000.0,
+    "2024": 2566000000.0,
+    "2025": 1944000000.0
+   }
+  },
+  "country": "Germany",
+  "currency": "EUR",
+  "currentRatio": 1.619,
+  "debito_netto": 5188000256,
+  "debito_netto_su_ebitda": 1.31,
+  "debtToEquity": 39.435,
+  "dividendYield": 0.79,
+  "earningsGrowth": 1.296,
+  "ebitda": 3972000000,
+  "enterpriseToEbitda": 16.164,
+  "fiftyTwoWeekHigh": 88.83,
+  "fiftyTwoWeekLow": 34.8,
+  "financialCurrency": "EUR",
+  "forwardPE": 11.5164,
+  "freeCashflow": 1020124992,
+  "grossMargins": 0.4042,
+  "industry": "Semiconductors",
+  "longBusinessSummary": "Infineon Technologies AG develops, manufactures, and markets semiconductors and semiconductor-based solutions in Germany, Europe, the Middle East, Africa, Mainland China, Hong Kong, Taiwan, the Asia-Pacific, Japan, and the United States. The Automotive segment offers automotive and industrial microcontrollers; analog and memory ICs; ethernet; power diodes and modules; power switches; sensors; transceivers; and voltage regulators for assistance and safety systems, comfort electronics, infotainment, powertrain, and security applications. Its Green Industrial Power segment provides discrete and bare die IGBTs; IGBT modules; and SiC discretes and modules for air conditioning technology, energy generation and storage, energy transmission, home appliances, industrial drives, industrial power supplies and vehicles, and traction applications. The Power & Sensor Systems segment manufactures and supplies 3D Time-of-Flight (ToF) sensors, gas sensor chips, MEMS microphone chips, pressure sensor…",
+  "longName": "Infineon Technologies AG",
+  "marketCap": 58288869376,
+  "numberOfAnalystOpinions": 25,
+  "operatingCashflow": 4160000000,
+  "operatingMargins": 0.1427,
+  "payoutRatio": 0.3804,
+  "priceToBook": 3.2432,
+  "profitMargins": 0.0925,
+  "quickRatio": 0.784,
+  "quoteType": "EQUITY",
+  "recommendationKey": "strong_buy",
+  "returnOnAssets": 0.0456,
+  "returnOnEquity": 0.0848,
+  "revenueGrowth": 0.193,
+  "sector": "Technology",
+  "targetMeanPrice": 79.48,
+  "totalCash": 2136999936,
+  "totalDebt": 7325000192,
+  "trailingPE": 38.6336
+ },
+ "v": 3
+}

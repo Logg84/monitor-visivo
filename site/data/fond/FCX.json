@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 1.373,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 22780000000.0,
+    "2023": 22855000000.0,
+    "2024": 25455000000.0,
+    "2025": 25915000000.0
+   },
+   "utile_netto": {
+    "2022": 3468000000.0,
+    "2023": 1848000000.0,
+    "2024": 1889000000.0,
+    "2025": 2204000000.0
+   },
+   "utile_operativo": {
+    "2022": 7034000000.0,
+    "2023": 6225000000.0,
+    "2024": 6864000000.0,
+    "2025": 6502000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 2.017,
+  "debito_netto": 6020999680,
+  "debito_netto_su_ebitda": 0.6,
+  "debtToEquity": 30.81,
+  "dividendYield": 1.14,
+  "earningsGrowth": 0.761,
+  "ebitda": 9959000064,
+  "enterpriseToEbitda": 9.426,
+  "fiftyTwoWeekHigh": 80.24,
+  "fiftyTwoWeekLow": 42.31,
+  "financialCurrency": "USD",
+  "forwardPE": 12.5138,
+  "freeCashflow": 1867000064,
+  "grossMargins": 0.3885,
+  "industry": "Copper",
+  "longBusinessSummary": "Freeport-McMoRan Inc. engages in the mining of mineral properties in North America, South America, and Indonesia. The company primarily explores for copper, gold, molybdenum, silver, and other metals. Its assets include the Grasberg minerals district in Indonesia; Morenci, Bagdad, Safford, Sierrita, and Miami in Arizona; Chino and Tyrone in New Mexico; and Henderson and Climax in Colorado, North America, as well as Cerro Verde in Peru and El Abra in Chile. The company was formerly known as Freeport-McMoRan Copper & Gold Inc. and changed its name to Freeport-McMoRan Inc. in July 2014. The company was incorporated in 1987 and is headquartered in Phoenix, Arizona.",
+  "longName": "Freeport-McMoRan Inc.",
+  "marketCap": 75219345408,
+  "numberOfAnalystOpinions": 22,
+  "operatingCashflow": 6216999936,
+  "operatingMargins": 0.286,
+  "payoutRatio": 0.2521,
+  "priceToBook": 3.5853,
+  "profitMargins": 0.1303,
+  "quickRatio": 0.786,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0799,
+  "returnOnEquity": 0.1572,
+  "revenueGrowth": 0.082,
+  "sector": "Basic Materials",
+  "targetMeanPrice": 78.2227,
+  "totalCash": 4335000064,
+  "totalDebt": 10355999744,
+  "trailingPE": 21.3089
+ },
+ "v": 3
+}

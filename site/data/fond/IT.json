@@ -1,0 +1,63 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.912,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 5475846000.0,
+    "2023": 5906956000.0,
+    "2024": 6267411000.0,
+    "2025": 6497226000.0
+   },
+   "utile_netto": {
+    "2022": 807799000.0,
+    "2023": 882466000.0,
+    "2024": 1253715000.0,
+    "2025": 729231000.0
+   },
+   "utile_operativo": {
+    "2022": 1109185000.0,
+    "2023": 1111071000.0,
+    "2024": 1157260000.0,
+    "2025": 1175711000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 0.912,
+  "debito_netto": 1680323968,
+  "debito_netto_su_ebitda": 1.18,
+  "dividendYield": 0.0,
+  "earningsGrowth": 6.128,
+  "ebitda": 1420947968,
+  "enterpriseToEbitda": 9.138,
+  "fiftyTwoWeekHigh": 256.9,
+  "fiftyTwoWeekLow": 124.25,
+  "financialCurrency": "USD",
+  "forwardPE": 10.7808,
+  "freeCashflow": 1067743104,
+  "grossMargins": 0.7018,
+  "industry": "Information Technology Services",
+  "longBusinessSummary": "Gartner, Inc. provides business and technology insights to support decision-making and performance on an organization's mission-critical priorities in the United States, Canada, Europe, the Middle East, Africa, and internationally. It operates through three segments: Insights, Conferences, and Consulting. The Insights segment delivers insights through subscription services, such as access to published content, data and benchmarks, and direct access to a network of business and technology experts. The Conferences segment enables executives and teams to learn, share, and network through its Symposium/Xpo series and peer-driven sessions, as well as through its conferences focused on specific business roles and topics. The Consulting segment provides technology-driven strategic initiatives, including custom analysis and on-the-ground support to senior executives. This segment also offers actionable solutions for IT-related priorities, including IT cost optimization, digital…",
+  "longName": "Gartner, Inc.",
+  "marketCap": 11304809472,
+  "numberOfAnalystOpinions": 13,
+  "operatingCashflow": 1378304000,
+  "operatingMargins": 0.2026,
+  "payoutRatio": 0.0,
+  "priceToBook": -328.8257,
+  "profitMargins": 0.1481,
+  "quickRatio": 0.774,
+  "quoteType": "EQUITY",
+  "recommendationKey": "hold",
+  "returnOnAssets": 0.1133,
+  "returnOnEquity": 3.6576,
+  "revenueGrowth": -0.013,
+  "sector": "Technology",
+  "targetMeanPrice": 201.4615,
+  "totalCash": 1633137024,
+  "totalDebt": 3313460992,
+  "trailingPE": 13.1772
+ },
+ "v": 3
+}

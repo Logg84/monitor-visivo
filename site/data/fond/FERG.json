@@ -1,0 +1,61 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 1.107,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 28566000000.0,
+    "2023": 29734000000.0,
+    "2024": 29635000000.0,
+    "2025": 30762000000.0
+   },
+   "utile_netto": {
+    "2022": 2122000000.0,
+    "2023": 1889000000.0,
+    "2024": 1735000000.0,
+    "2025": 1856000000.0
+   },
+   "utile_operativo": {
+    "2022": 2820000000.0,
+    "2023": 2784000000.0,
+    "2024": 2680000000.0,
+    "2025": 2686000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.742,
+  "debito_netto": 7707000064,
+  "debito_netto_su_ebitda": 2.42,
+  "debtToEquity": 122.886,
+  "dividendYield": 1.38,
+  "earningsGrowth": -0.049,
+  "ebitda": 3178599936,
+  "enterpriseToEbitda": 18.187,
+  "fiftyTwoWeekHigh": 271.64,
+  "fiftyTwoWeekLow": 212.13,
+  "financialCurrency": "USD",
+  "forwardPE": 20.3778,
+  "grossMargins": 0.3052,
+  "industry": "Industrial Distribution",
+  "longBusinessSummary": "Ferguson Enterprises Inc. distributes essential water and air solutions to specialized professional in the United States and Canada. The company provides various products and services, including plumbing; pipe, valves, and fittings; heating, ventilation, and air conditioning; appliances; lighting; and water and wastewater solutions to residential and non-residential customers. It also supplies specialized water and wastewater treatment products to residential, commercial, and infrastructure contractors, as well as supplies pipe, valves, and fittings solutions to industrial customers. In addition, it offers customized solutions, such as virtual design, fabrication, valve actuation, pre-assembly, kitting, installation, and project management services, as well as after-sales support that comprises warranty, credit, project-based billing, returns and maintenance, and repair and operations support. The company sells its products through a network of distribution centers, branches, counter…",
+  "longName": "Ferguson Enterprises Inc.",
+  "marketCap": 50100768768,
+  "numberOfAnalystOpinions": 22,
+  "operatingCashflow": 1649600000,
+  "operatingMargins": 0.0861,
+  "payoutRatio": 0.3357,
+  "priceToBook": 7.5161,
+  "profitMargins": 0.0604,
+  "quickRatio": 0.749,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "revenueGrowth": 0.095,
+  "sector": "Industrials",
+  "targetMeanPrice": 292.0,
+  "totalCash": 476000000,
+  "totalDebt": 8183000064,
+  "trailingPE": 24.2247
+ },
+ "v": 3
+}

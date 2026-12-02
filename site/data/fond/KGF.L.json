@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 1.094,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2023": 13059000000.0,
+    "2024": 12980000000.0,
+    "2025": 12784000000.0,
+    "2026": 12945000000.0
+   },
+   "utile_netto": {
+    "2023": 471000000.0,
+    "2024": 345000000.0,
+    "2025": 185000000.0,
+    "2026": 245000000.0
+   },
+   "utile_operativo": {
+    "2023": 718000000.0,
+    "2024": 581000000.0,
+    "2025": 422000000.0,
+    "2026": 497000000.0
+   }
+  },
+  "country": "United Kingdom",
+  "currency": "GBp",
+  "currentRatio": 1.229,
+  "debito_netto": 1930000128,
+  "debito_netto_su_ebitda": 1.85,
+  "debtToEquity": 38.318,
+  "dividendYield": 3.37,
+  "earningsGrowth": 0.288,
+  "ebitda": 1044000000,
+  "enterpriseToEbitda": 7.762,
+  "fiftyTwoWeekHigh": 393.9,
+  "fiftyTwoWeekLow": 266.4,
+  "financialCurrency": "GBP",
+  "forwardPE": 12.4206,
+  "freeCashflow": 611124992,
+  "grossMargins": 0.3843,
+  "industry": "Home Improvement Retail",
+  "longBusinessSummary": "Kingfisher plc, together with its subsidiaries, supplies home improvement products and services in the United Kingdom, Ireland, France, Poland, and internationally. The company operates retail stores under the B&Q, Castorama, Brico Dépôt, Screwfix, TradePoint, and Koçtas brand names. It sells its products to consumers and trade professionals through stores and e-commerce channels. Kingfisher plc was incorporated in 1982 and is based in London, the United Kingdom.",
+  "longName": "Kingfisher plc",
+  "marketCap": 5849111552,
+  "numberOfAnalystOpinions": 18,
+  "operatingCashflow": 1231000064,
+  "operatingMargins": 0.0537,
+  "payoutRatio": 0.7045,
+  "priceToBook": 0.9975,
+  "profitMargins": 0.0229,
+  "quickRatio": 0.273,
+  "quoteType": "EQUITY",
+  "recommendationKey": "none",
+  "returnOnAssets": 0.0377,
+  "returnOnEquity": 0.0477,
+  "revenueGrowth": 0.008,
+  "sector": "Consumer Cyclical",
+  "targetMeanPrice": 354.222,
+  "totalCash": 412000000,
+  "totalDebt": 2342000128,
+  "trailingPE": 20.2
+ },
+ "v": 3
+}

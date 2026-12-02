@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 1.209,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2023": 15165000000.0,
+    "2024": 17492000000.0,
+    "2025": 18016000000.0,
+    "2026": 18982000000.0
+   },
+   "utile_netto": {
+    "2023": 13219000000.0,
+    "2024": 1974000000.0,
+    "2025": 2270000000.0,
+    "2026": 2691000000.0
+   },
+   "utile_operativo": {
+    "2023": 2759000000.0,
+    "2024": 2666000000.0,
+    "2025": 3532000000.0,
+    "2026": 4016000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 0.941,
+  "debito_netto": 11063000192,
+  "debito_netto_su_ebitda": 1.82,
+  "debtToEquity": 62.001,
+  "dividendYield": 1.4,
+  "earningsGrowth": 0.238,
+  "ebitda": 6086000128,
+  "enterpriseToEbitda": 17.162,
+  "fiftyTwoWeekHigh": 172.0,
+  "fiftyTwoWeekLow": 122.64,
+  "financialCurrency": "USD",
+  "forwardPE": 21.1678,
+  "freeCashflow": 3711624960,
+  "grossMargins": 0.5272,
+  "industry": "Specialty Industrial Machinery",
+  "longBusinessSummary": "Emerson Electric Co., a technology and software company, provides various solutions in the Americas, Asia, the Middle East, Africa, and Europe. It operates through Final Control, Measurement & Analytical, Discrete Automation, Safety & Productivity, Control Systems & Software, and Test & Measurement segments. The Final Control segment provides control valves, isolation valves, shutoff valves, pressure relief valves, pressure safety valves, actuators, and regulators for process and hybrid industries under Anderson Greenwood, Bettis, Crosby, Fisher, Keystone, KTM, and Vanessa brands. The Measurement & Analytical segment supplies intelligent instrumentation measuring the physical properties of liquids or gases, such as pressure, temperature, level, flow, acoustics, corrosion, pH, conductivity, water quality, toxic gases, and flame under the Flexim, Micro Motion, and Rosemount brands. The Discrete Automation segment includes solenoid valves, pneumatic valves, valve position indicators,…",
+  "longName": "Emerson Electric Co.",
+  "marketCap": 93371719680,
+  "numberOfAnalystOpinions": 28,
+  "operatingCashflow": 3977999872,
+  "operatingMargins": 0.2482,
+  "payoutRatio": 0.4635,
+  "priceToBook": 4.5734,
+  "profitMargins": 0.1418,
+  "quickRatio": 0.658,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0703,
+  "returnOnEquity": 0.1312,
+  "revenueGrowth": 0.071,
+  "sector": "Industrials",
+  "targetMeanPrice": 183.1068,
+  "totalCash": 1806000000,
+  "totalDebt": 12869000192,
+  "trailingPE": 35.5324
+ },
+ "v": 3
+}

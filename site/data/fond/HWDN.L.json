@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 1.28,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 2319000000.0,
+    "2023": 2310900000.0,
+    "2024": 2322100000.0,
+    "2025": 2418000000.0
+   },
+   "utile_netto": {
+    "2022": 374200000.0,
+    "2023": 254600000.0,
+    "2024": 249300000.0,
+    "2025": 267700000.0
+   },
+   "utile_operativo": {
+    "2022": 415200000.0,
+    "2023": 340200000.0,
+    "2024": 339200000.0,
+    "2025": 355300000.0
+   }
+  },
+  "country": "United Kingdom",
+  "currency": "GBp",
+  "currentRatio": 1.933,
+  "debito_netto": 380099968,
+  "debito_netto_su_ebitda": 0.93,
+  "debtToEquity": 62.355,
+  "dividendYield": 2.72,
+  "earningsGrowth": -0.016,
+  "ebitda": 410800000,
+  "enterpriseToEbitda": 11.514,
+  "fiftyTwoWeekHigh": 981.0,
+  "fiftyTwoWeekLow": 713.0,
+  "financialCurrency": "GBP",
+  "forwardPE": 13.774,
+  "freeCashflow": 228224992,
+  "grossMargins": 0.6272,
+  "industry": "Furnishings, Fixtures & Appliances",
+  "longBusinessSummary": "Howden Joinery Group Plc supplies various kitchen, joinery, and hardware products in the United Kingdom, France, Belgium, and the Republic of Ireland. The company's product portfolio includes cabinet, worktops, sinks and taps, flooring, appliances, and handles; internal and external doors, such as fire doors, flooring, stair parts, and general joinery items; and cooking, cleaning, and cooling appliances. The company was formerly known as Galiform Plc and changed its name to Howden Joinery Group Plc in September 2010. Howden Joinery Group Plc was incorporated in 1987 and is based in London, the United Kingdom.",
+  "longName": "Howden Joinery Group Plc",
+  "marketCap": 4176267776,
+  "numberOfAnalystOpinions": 16,
+  "operatingCashflow": 475600000,
+  "operatingMargins": 0.1425,
+  "payoutRatio": 0.4488,
+  "priceToBook": 3.6716,
+  "profitMargins": 0.1086,
+  "quickRatio": 1.148,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0941,
+  "returnOnEquity": 0.2394,
+  "revenueGrowth": 0.033,
+  "sector": "Consumer Cyclical",
+  "targetMeanPrice": 1012.0,
+  "totalCash": 332800000,
+  "totalDebt": 712899968,
+  "trailingPE": 15.7653
+ },
+ "v": 3
+}

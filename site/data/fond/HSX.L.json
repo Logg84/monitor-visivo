@@ -1,0 +1,58 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.369,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 2849700000.0,
+    "2023": 3580200000.0,
+    "2024": 3675600000.0,
+    "2025": 3950900000.0
+   },
+   "utile_netto": {
+    "2022": 253900000.0,
+    "2023": 712000000.0,
+    "2024": 627200000.0,
+    "2025": 604100000.0
+   }
+  },
+  "country": "Bermuda",
+  "currency": "GBp",
+  "currentRatio": 82.667,
+  "debito_netto": -246500032,
+  "debito_netto_su_ebitda": -0.32,
+  "debtToEquity": 21.378,
+  "dividendYield": 1.99,
+  "earningsGrowth": 0.22,
+  "ebitda": 767000000,
+  "enterpriseToEbitda": 7.922,
+  "fiftyTwoWeekHigh": 2008.0,
+  "fiftyTwoWeekLow": 1288.0,
+  "financialCurrency": "USD",
+  "forwardPE": 12.8505,
+  "freeCashflow": 448912512,
+  "grossMargins": 0.2418,
+  "industry": "Insurance - Property & Casualty",
+  "longBusinessSummary": "Hiscox Ltd, through its subsidiaries, provides insurance and reinsurance services in the United Kingdom, Europe, the United States, and internationally. It operates through Hiscox Retail, Hiscox London Market, and Hiscox Re segments. The company offers commercial insurance, such as emerging professions, media and tech, and small business insurance; and personal lines, including high-value homes and fine art, as well as artwork, antiques, classic cars, jewelry, collectables, and other assets through brokers, partners, and direct-to-consumers. It also provides property insurance; marine, specialty, cyber, and energy insurance; casualty insurance; terrorism, kidnap, and ransom insurance; and other specialty insurance products. In addition, the company offers property and casualty reinsurance services, as well as investment services. Hiscox Ltd was founded in 1901 and is headquartered in Pembroke, Bermuda.",
+  "longName": "Hiscox Ltd",
+  "marketCap": 6197483520,
+  "numberOfAnalystOpinions": 13,
+  "operatingCashflow": 735800000,
+  "operatingMargins": 0.1841,
+  "payoutRatio": 0.2657,
+  "priceToBook": 2.1449,
+  "profitMargins": 0.1557,
+  "quickRatio": 34.757,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0384,
+  "returnOnEquity": 0.1651,
+  "revenueGrowth": 0.05,
+  "sector": "Financial Services",
+  "targetMeanPrice": 2109.6772,
+  "totalCash": 1091900032,
+  "totalDebt": 845400000,
+  "trailingPE": 13.9225
+ },
+ "v": 3
+}

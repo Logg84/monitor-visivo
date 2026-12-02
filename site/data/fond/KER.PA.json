@@ -1,0 +1,63 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 1.074,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 20351000000.0,
+    "2023": 19566000000.0,
+    "2024": 16874000000.0,
+    "2025": 14675000000.0
+   },
+   "utile_netto": {
+    "2022": 3614000000.0,
+    "2023": 2983000000.0,
+    "2024": 1133000000.0,
+    "2025": 72000000.0
+   },
+   "utile_operativo": {
+    "2022": 5589000000.0,
+    "2023": 4746000000.0,
+    "2024": 2440000000.0,
+    "2025": 1631000000.0
+   }
+  },
+  "country": "France",
+  "currency": "EUR",
+  "currentRatio": 2.047,
+  "debito_netto": 9426999296,
+  "debito_netto_su_ebitda": 3.75,
+  "debtToEquity": 116.567,
+  "dividendYield": 1.73,
+  "earningsGrowth": -0.601,
+  "ebitda": 2516999936,
+  "enterpriseToEbitda": 12.524,
+  "fiftyTwoWeekHigh": 320.5,
+  "fiftyTwoWeekLow": 171.7,
+  "financialCurrency": "EUR",
+  "forwardPE": 19.6405,
+  "freeCashflow": 2548875008,
+  "grossMargins": 0.7209,
+  "industry": "Luxury Goods",
+  "longBusinessSummary": "Kering SA manages the development of a collection of renowned houses in fashion, leather goods, and jewelry in the Asia Pacific, Western Europe, North America, Japan, and internationally. The company provides ready-to-wear products, accessories, and beauty products for men and women. It also offers leather goods and shoes; watches and jewelry; eyewear products; and fragrances and cosmetics. The company provides its products under the Gucci, Saint Laurent, Bottega Veneta, Balenciaga, Alexander McQueen, Brioni, Boucheron, Pomellato, DoDo, Qeelin, and Ginori 1735, as well as Kering Eyewear and Kering Beauté brands. Kering SA was formerly known as PPR SA. and changed its name to Kering SA in May 2013. The company was founded in 1963 and is based in Paris, France.",
+  "longName": "Kering SA",
+  "marketCap": 21178912768,
+  "numberOfAnalystOpinions": 26,
+  "operatingCashflow": 7720000000,
+  "operatingMargins": 0.1129,
+  "payoutRatio": 1.2766,
+  "priceToBook": 1.4621,
+  "profitMargins": -0.0147,
+  "quickRatio": 1.382,
+  "quoteType": "EQUITY",
+  "recommendationKey": "hold",
+  "returnOnAssets": 0.0248,
+  "returnOnEquity": -0.016,
+  "revenueGrowth": -0.029,
+  "sector": "Consumer Cyclical",
+  "targetMeanPrice": 234.4539,
+  "totalCash": 8480000000,
+  "totalDebt": 17906999296
+ },
+ "v": 3
+}

@@ -1,0 +1,63 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.372,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 27281000000.0,
+    "2023": 27116000000.0,
+    "2024": 28754000000.0,
+    "2025": 29442000000.0
+   },
+   "utile_netto": {
+    "2022": 4592000000.0,
+    "2023": 5665000000.0,
+    "2024": 480000000.0,
+    "2025": 8510000000.0
+   },
+   "utile_operativo": {
+    "2022": 10974000000.0,
+    "2023": 8838000000.0,
+    "2024": 10596000000.0,
+    "2025": 11701000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.379,
+  "debito_netto": 18278999040,
+  "debito_netto_su_ebitda": 1.25,
+  "debtToEquity": 202.462,
+  "dividendYield": 1.88,
+  "earningsGrowth": -0.202,
+  "ebitda": 14659999744,
+  "enterpriseToEbitda": 15.993,
+  "fiftyTwoWeekHigh": 179.68,
+  "fiftyTwoWeekLow": 116.88,
+  "financialCurrency": "USD",
+  "forwardPE": 17.2246,
+  "freeCashflow": 10676875264,
+  "grossMargins": 0.7995,
+  "industry": "Drug Manufacturers - General",
+  "longBusinessSummary": "Gilead Sciences, Inc., a biopharmaceutical company, discovers, develops, and commercializes medicines in the areas of unmet medical need in the United States, Europe, and internationally. The company provides Biktarvy, Descovy, Genvoya, Odefsey, Sunlenca, Symtuza, and YeztugoFor the treatment of HIV-1 infection in patients. It also provides Epclusa, Livdelzi, and Vemlidy to treat chronic hepatitis C virus, primary biliary cholangitis, and chronic hepatitis B virus; Tecartus, a T-cell therapy for the treatment of adult patients; Trodelvy, an injection for intravenous use; and Yescarta, a suspension for intravenous infusion, is a CAR T-cell therapy for the treatment of adult patients. Further, it provides AmBisome, for the treatment of serious invasive fungal infections; and Veklury for the treatment of COVID-19. Additionally, the company engages in the development of various immunotherapies for patients with cancer and other incurable diseases. The company has collaboration agreements…",
+  "longName": "Gilead Sciences, Inc.",
+  "marketCap": 216265424896,
+  "numberOfAnalystOpinions": 26,
+  "operatingCashflow": 14478999552,
+  "operatingMargins": 0.3823,
+  "payoutRatio": 0.4346,
+  "priceToBook": 16.5931,
+  "profitMargins": -0.1246,
+  "quickRatio": 1.08,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.1347,
+  "returnOnEquity": -0.2245,
+  "revenueGrowth": 0.068,
+  "sector": "Healthcare",
+  "targetMeanPrice": 175.9231,
+  "totalCash": 7952000000,
+  "totalDebt": 26230999040
+ },
+ "v": 3
+}

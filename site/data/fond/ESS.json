@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.706,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 1606814000.0,
+    "2023": 1669395000.0,
+    "2024": 1774450000.0,
+    "2025": 1887345000.0
+   },
+   "utile_netto": {
+    "2022": 408315000.0,
+    "2023": 405825000.0,
+    "2024": 741522000.0,
+    "2025": 669666000.0
+   },
+   "utile_operativo": {
+    "2022": 513181000.0,
+    "2023": 525435000.0,
+    "2024": 528513000.0,
+    "2025": 601913000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 0.409,
+  "debito_netto": 6539067880,
+  "debito_netto_su_ebitda": 5.1,
+  "debtToEquity": 121.003,
+  "dividendYield": 3.79,
+  "earningsGrowth": -0.405,
+  "ebitda": 1281131008,
+  "enterpriseToEbitda": 18.994,
+  "fiftyTwoWeekHigh": 303.35,
+  "fiftyTwoWeekLow": 238.46,
+  "financialCurrency": "USD",
+  "forwardPE": 43.3645,
+  "freeCashflow": 1098009600,
+  "grossMargins": 0.6842,
+  "industry": "REIT - Residential",
+  "longBusinessSummary": "Essex Property Trust, Inc., an S&P 500 company, is a fully integrated real estate investment trust. The firm acquires, develops, redevelops, and manages multifamily residential properties in selected West Coast markets. Essex currently has ownership interests in 258 apartment communities comprising over 62,000 apartment homes with an additional property in active development. Essex Property Trust, Inc. was incorporated in 1971 in Maryland and is based in San Mateo, United States.",
+  "longName": "Essex Property Trust, Inc.",
+  "marketCap": 18883768320,
+  "numberOfAnalystOpinions": 25,
+  "operatingCashflow": 1108807040,
+  "operatingMargins": 0.3363,
+  "payoutRatio": 1.9184,
+  "priceToBook": 3.3231,
+  "profitMargins": 0.1753,
+  "quickRatio": 0.18,
+  "quoteType": "EQUITY",
+  "recommendationKey": "hold",
+  "returnOnAssets": 0.0321,
+  "returnOnEquity": 0.0651,
+  "revenueGrowth": 0.022,
+  "sector": "Real Estate",
+  "targetMeanPrice": 295.3,
+  "totalCash": 98559000,
+  "totalDebt": 6637626880,
+  "trailingPE": 50.4926
+ },
+ "v": 3
+}

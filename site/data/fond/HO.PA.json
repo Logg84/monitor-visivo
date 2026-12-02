@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.099,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 17568800000.0,
+    "2023": 18428400000.0,
+    "2024": 20576600000.0,
+    "2025": 22136400000.0
+   },
+   "utile_netto": {
+    "2022": 1120600000.0,
+    "2023": 1023400000.0,
+    "2024": 1419500000.0,
+    "2025": 1674500000.0
+   },
+   "utile_operativo": {
+    "2022": 1442900000.0,
+    "2023": 1653700000.0,
+    "2024": 1817000000.0,
+    "2025": 2218700000.0
+   }
+  },
+  "country": "France",
+  "currency": "EUR",
+  "currentRatio": 0.829,
+  "debito_netto": 519200256,
+  "debito_netto_su_ebitda": 0.17,
+  "debtToEquity": 69.537,
+  "dividendYield": 1.64,
+  "earningsGrowth": -0.27,
+  "ebitda": 3067800064,
+  "enterpriseToEbitda": 16.226,
+  "fiftyTwoWeekHigh": 274.2,
+  "fiftyTwoWeekLow": 211.9,
+  "financialCurrency": "EUR",
+  "forwardPE": 19.5097,
+  "freeCashflow": 4252849920,
+  "grossMargins": 0.2686,
+  "industry": "Aerospace & Defense",
+  "longBusinessSummary": "Thales S.A. provides various solutions in the defence and security, aerospace and space, and digital identity and security markets worldwide. The company offers advance air defence systems, combat systems, defence onboard electronics c4isr solutions, command and control solutions, mission and surveillance systems, airborne optronics, and airspace protection solutions; collaborative combat, intelligence, connectivity and cloud, country and force protection, military vehicle, collaborative artillery, and augmented soldier solutions; robotics and drones; above-water combat, unmanned maritime, and underwater warfare systems; naval support and services; and joint systems. It also provides mission-critical and radio communications; cyber defence and electronic warfare solutions; protection systems; unmanned aerial vehicle systems; digital transformation services; and Geonav IoT for real-time indoor/outdoor precise navigations. In addition, it offers digital identity and security solutions…",
+  "longName": "Thales S.A.",
+  "marketCap": 49701081088,
+  "numberOfAnalystOpinions": 19,
+  "operatingCashflow": 4685300224,
+  "operatingMargins": 0.104,
+  "payoutRatio": 0.5372,
+  "priceToBook": 6.2048,
+  "profitMargins": 0.0655,
+  "quickRatio": 0.572,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0376,
+  "returnOnEquity": 0.1935,
+  "revenueGrowth": 0.067,
+  "sector": "Industrials",
+  "targetMeanPrice": 283.3684,
+  "totalCash": 5056099840,
+  "totalDebt": 5575300096,
+  "trailingPE": 33.078
+ },
+ "v": 3
+}

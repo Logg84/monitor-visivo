@@ -1,0 +1,50 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.993,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 36096000000.0,
+    "2023": 44359000000.0,
+    "2024": 52509000000.0,
+    "2025": 52597000000.0
+   },
+   "utile_netto": {
+    "2022": 1825000000.0,
+    "2023": 2493000000.0,
+    "2024": 4200000000.0,
+    "2025": 6002000000.0
+   }
+  },
+  "country": "France",
+  "currency": "EUR",
+  "debito_netto": -502747987968,
+  "dividendYield": 2.71,
+  "earningsGrowth": 0.311,
+  "fiftyTwoWeekHigh": 84.82,
+  "fiftyTwoWeekLow": 58.59,
+  "financialCurrency": "EUR",
+  "forwardPE": 7.2485,
+  "grossMargins": 0.0,
+  "industry": "Banks - Regional",
+  "longBusinessSummary": "Société Générale Société anonyme provides banking and financial services to individuals, corporates, and institutional clients in Europe and internationally. It operates through French Retail, Private Banking and Insurance; International Retail, Mobility and Leasing Services; and Global Banking and Investor Solutions. The company offers retail banking services, such as consumer credit, vehicle leasing and fleet management, online banking, wealth management, and equipment and vendor finance services; and insurance products, including home, vehicle, family, health, and mortgage insurance. It also provides corporate and investment banking, securities, clearing services, execution, prime brokerage, and custody services; and consumer finance, advisory and financing, and asset management and private banking services. Société Générale Société anonyme was incorporated in 1864 and is headquartered in Paris, France.",
+  "longName": "Société Générale Société anonyme",
+  "marketCap": 48411062272,
+  "numberOfAnalystOpinions": 20,
+  "operatingMargins": 0.3593,
+  "payoutRatio": 0.2156,
+  "priceToBook": 0.6599,
+  "profitMargins": 0.256,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0047,
+  "returnOnEquity": 0.0963,
+  "revenueGrowth": 0.076,
+  "sector": "Financial Services",
+  "targetMeanPrice": 88.15,
+  "totalCash": 806908002304,
+  "totalDebt": 304160014336,
+  "trailingPE": 8.1288
+ },
+ "v": 3
+}

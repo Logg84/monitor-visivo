@@ -1,0 +1,62 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.561,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 447539000.0,
+    "2023": 509114000.0,
+    "2024": 566340000.0,
+    "2025": 649561000.0
+   },
+   "utile_netto": {
+    "2022": 123531000.0,
+    "2023": 178778000.0,
+    "2024": 162104000.0,
+    "2025": 240043000.0
+   },
+   "utile_operativo": {
+    "2022": 197524000.0,
+    "2023": 242400000.0,
+    "2024": 254170000.0,
+    "2025": 291710000.0
+   }
+  },
+  "country": "Germany",
+  "currency": "EUR",
+  "currentRatio": 0.291,
+  "debito_netto": 609400000,
+  "debito_netto_su_ebitda": 1.63,
+  "debtToEquity": 53.786,
+  "dividendYield": 1.81,
+  "earningsGrowth": -0.27,
+  "ebitda": 373104512,
+  "enterpriseToEbitda": 16.897,
+  "fiftyTwoWeekHigh": 93.6,
+  "fiftyTwoWeekLow": 62.7,
+  "financialCurrency": "EUR",
+  "forwardPE": 17.3594,
+  "grossMargins": 0.7554,
+  "industry": "Internet Content & Information",
+  "longBusinessSummary": "Scout24 SE operates ImmoScout24, a digital marketplace for the residential and commercial real estate sectors in Germany and internationally. The company operates through Professional and Private segments. It offers Pay-per-ad, for listing real estate without membership; Realtor Lead Engine (RLE) for selling real estate; Mortgage Lead Engine; CRM software solutions for real estate agents; and ESG energy performance certificates. In addition, the company provides software solutions for real estate valuations, such as viewings and expert opinions; an automated valuation model, a product for the automated valuation of real estate through application programming interfaces; provision of transaction-related documents for real estate professionals; and training courses, digital training, and education software. Further, it offers SearchPlus and SearchPlus for buying, which offers market analysis and a digital document folder; LivingPlus for digital services and legal protection; and…",
+  "longName": "Scout24 SE",
+  "marketCap": 5769693184,
+  "numberOfAnalystOpinions": 18,
+  "operatingMargins": 0.4867,
+  "payoutRatio": 0.4195,
+  "priceToBook": 4.6821,
+  "profitMargins": 0.3427,
+  "quickRatio": 0.107,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.1039,
+  "returnOnEquity": 0.1905,
+  "revenueGrowth": 0.197,
+  "sector": "Communication Services",
+  "targetMeanPrice": 107.9056,
+  "totalCash": 47600000,
+  "totalDebt": 657000000,
+  "trailingPE": 18.3703
+ },
+ "v": 3
+}

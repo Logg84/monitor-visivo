@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 1.225,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 14189000000.0,
+    "2023": 12588000000.0,
+    "2024": 13118000000.0,
+    "2025": 15629000000.0
+   },
+   "utile_netto": {
+    "2022": 1316000000.0,
+    "2023": 581000000.0,
+    "2024": 506000000.0,
+    "2025": 1596000000.0
+   },
+   "utile_operativo": {
+    "2022": 1438000000.0,
+    "2023": 890000000.0,
+    "2024": 1135000000.0,
+    "2025": 2279000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.722,
+  "debito_netto": 6634000384,
+  "debito_netto_su_ebitda": 1.49,
+  "debtToEquity": 64.187,
+  "dividendYield": 0.95,
+  "earningsGrowth": 0.56,
+  "ebitda": 4463000064,
+  "enterpriseToEbitda": 24.433,
+  "fiftyTwoWeekHigh": 271.78,
+  "fiftyTwoWeekLow": 81.67,
+  "financialCurrency": "USD",
+  "forwardPE": 25.9676,
+  "freeCashflow": 870124992,
+  "grossMargins": 0.3648,
+  "industry": "Electronic Components",
+  "longBusinessSummary": "Corning Incorporated operates in optical communications, display, specialty materials, automotive, and life sciences businesses in the United States, Canada, Mexico, Japan, Taiwan, China, South Korea, Germany, and internationally. The company provides optical fibers and cables; and hardware and equipment products, such as cable assemblies, fiber optic hardware and connectors, optical components and couplers, closures, network interface devices, and other accessories for the telecommunications industry, businesses, governments, and individuals. It also offers glass substrates for flat panel displays, including liquid crystal displays and organic light-emitting diodes that are used in televisions, notebook computers, desktop monitors, tablets, and handheld devices. In addition, it manufactures products that offer material formulations for glass, glass ceramics, crystals, precision metrology instruments, and software, as well as glass wafers and substrates, tinted sunglasses, and…",
+  "longName": "Corning Incorporated",
+  "marketCap": 101791768576,
+  "numberOfAnalystOpinions": 18,
+  "operatingCashflow": 4192000000,
+  "operatingMargins": 0.1677,
+  "payoutRatio": 0.4534,
+  "priceToBook": 7.8315,
+  "profitMargins": 0.1213,
+  "quickRatio": 0.92,
+  "quoteType": "EQUITY",
+  "recommendationKey": "strong_buy",
+  "returnOnAssets": 0.058,
+  "returnOnEquity": 0.1787,
+  "revenueGrowth": 0.184,
+  "sector": "Technology",
+  "targetMeanPrice": 171.8889,
+  "totalCash": 2536999936,
+  "totalDebt": 9171000320,
+  "trailingPE": 45.6255
+ },
+ "v": 3
+}

@@ -1,0 +1,50 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.825,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 21565000000.0,
+    "2023": 25416000000.0,
+    "2024": 27686000000.0,
+    "2025": 28529000000.0
+   },
+   "utile_netto": {
+    "2022": 4379000000.0,
+    "2023": 7724000000.0,
+    "2024": 8666000000.0,
+    "2025": 9321000000.0
+   }
+  },
+  "country": "Italy",
+  "currency": "EUR",
+  "debito_netto": -24135000064,
+  "dividendYield": 7.72,
+  "earningsGrowth": 0.128,
+  "fiftyTwoWeekHigh": 6.937,
+  "fiftyTwoWeekLow": 4.8135,
+  "financialCurrency": "EUR",
+  "forwardPE": 8.8689,
+  "grossMargins": 0.0,
+  "industry": "Banks - Regional",
+  "longBusinessSummary": "Intesa Sanpaolo S.p.A. engages in the provision of various financial products and services in Italy, Central/Eastern Europe, the Middle East, and North Africa. It operates through six segments: Banca dei Territori, IMI Corporate & Investment Banking, International Banks, Asset Management, Private Banking, and Insurance. The company offers lending and deposit products; private and commercial banking, corporate and transaction banking, structured finance, investment banking, public finance, and capital market services; life and non-life insurance and pension products; asset and wealth management services; private investments; and bancassurance products. It also provides industrial loans, leases, and factoring services, as well as digital banking services. The company serves individuals, small and medium-sized businesses, non-profit customers, corporates and financial institutions, public administration, private clients and high net worth individuals, and other customers. Intesa Sanpaolo…",
+  "longName": "Intesa Sanpaolo S.p.A.",
+  "marketCap": 100225671168,
+  "numberOfAnalystOpinions": 13,
+  "operatingMargins": 0.6018,
+  "payoutRatio": 0.6596,
+  "priceToBook": 1.4748,
+  "profitMargins": 0.3752,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0103,
+  "returnOnEquity": 0.1469,
+  "revenueGrowth": 0.055,
+  "sector": "Financial Services",
+  "targetMeanPrice": 7.4977,
+  "totalCash": 129829003264,
+  "totalDebt": 105694003200,
+  "trailingPE": 9.9879
+ },
+ "v": 3
+}

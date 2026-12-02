@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.669,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 9783074000.0,
+    "2023": 10851420000.0,
+    "2024": 11500941000.0,
+    "2025": 12029783000.0
+   },
+   "utile_netto": {
+    "2022": 644039000.0,
+    "2023": 665777000.0,
+    "2024": 806093000.0,
+    "2025": 289336000.0
+   },
+   "utile_operativo": {
+    "2022": 539884000.0,
+    "2023": 676484000.0,
+    "2024": 692436000.0,
+    "2025": 863634000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.278,
+  "debito_netto": 2801852032,
+  "debito_netto_su_ebitda": 1.9,
+  "debtToEquity": 122.021,
+  "dividendYield": 0.96,
+  "earningsGrowth": 0.518,
+  "ebitda": 1477520000,
+  "enterpriseToEbitda": 13.688,
+  "fiftyTwoWeekHigh": 162.0,
+  "fiftyTwoWeekLow": 105.68,
+  "financialCurrency": "USD",
+  "forwardPE": 15.9327,
+  "freeCashflow": 749177984,
+  "grossMargins": 0.2084,
+  "industry": "Engineering & Construction",
+  "longBusinessSummary": "Jacobs Solutions Inc. engages in the infrastructure and advanced facilities, and consulting businesses in the United States, Europe, Canada, India, Asia, Australia, New Zealand, the Middle East, and Africa. The company provides consulting, planning, architecture, design, engineering, and infrastructure delivery services including project, program, and construction management and long-term operation of facilities. It offers consulting services for consumer and manufacturing, defense and security, energy and utilities, financial services, government, health and life sciences, and transport sectors. Jacobs Solutions Inc. was founded in 1947 and is headquartered in Dallas, Texas.",
+  "longName": "Jacobs Solutions Inc.",
+  "marketCap": 17440184320,
+  "numberOfAnalystOpinions": 15,
+  "operatingCashflow": 622638016,
+  "operatingMargins": 0.0796,
+  "payoutRatio": 0.4154,
+  "priceToBook": 5.2273,
+  "profitMargins": 0.0242,
+  "quickRatio": 1.237,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0674,
+  "returnOnEquity": 0.0875,
+  "revenueGrowth": 0.494,
+  "sector": "Industrials",
+  "targetMeanPrice": 172.5333,
+  "totalCash": 1257681024,
+  "totalDebt": 4059533056,
+  "trailingPE": 44.1618
+ },
+ "v": 3
+}

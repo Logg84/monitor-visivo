@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 1.466,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 28496000000.0,
+    "2023": 29135000000.0,
+    "2024": 30127000000.0,
+    "2025": 34296000000.0
+   },
+   "utile_netto": {
+    "2022": 868000000.0,
+    "2023": 2025000000.0,
+    "2024": 2579000000.0,
+    "2025": 57000000.0
+   },
+   "utile_operativo": {
+    "2022": 2227000000.0,
+    "2023": 2442000000.0,
+    "2024": 2494000000.0,
+    "2025": 1644000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.05,
+  "debito_netto": 12892000256,
+  "debito_netto_su_ebitda": 1.53,
+  "debtToEquity": 67.503,
+  "dividendYield": 1.46,
+  "earningsGrowth": 10.472,
+  "ebitda": 8400000000,
+  "enterpriseToEbitda": 8.854,
+  "fiftyTwoWeekHigh": 73.56,
+  "fiftyTwoWeekLow": 19.84,
+  "financialCurrency": "USD",
+  "forwardPE": 7.8154,
+  "freeCashflow": 4289999872,
+  "grossMargins": 0.3796,
+  "industry": "Communication Equipment",
+  "longBusinessSummary": "Hewlett Packard Enterprise Company, together with its subsidiaries, develops intelligent solutions in the United States, the Americas, Europe, the Middle East, Africa, the Asia Pacific, Japan, and internationally. It operates in five segments: Server, Hybrid Cloud, Networking, Financial Services, and Corporate Investments and Other. The company offers general-purpose servers, workload-optimized servers, and integrated systems, including HPE ProLiant Rack and Tower servers; HPE Synergy; HPE Scale Up servers; HPE Edgeline servers; HPE Cray EX; HPE Cray XD; and HPE NonStop. It also provides cloud-native and hybrid solutions, such as HPE Alletra Storage; HPE InfoSight; HPE CloudPhysics; and HPE GreenLake. In addition, the company develops and sells networking and security products and services comprising hardware products, which include Wi-Fi and private cellular access points, MX and PTX routers, and gateways, as well as QFX, EX, and CX switches; software products, such as Mist and Aruba…",
+  "longName": "Hewlett Packard Enterprise Company",
+  "marketCap": 61417717760,
+  "numberOfAnalystOpinions": 21,
+  "operatingCashflow": 6566000128,
+  "operatingMargins": 0.1058,
+  "payoutRatio": 0.2874,
+  "priceToBook": 2.2289,
+  "profitMargins": 0.0948,
+  "quickRatio": 0.463,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0376,
+  "returnOnEquity": 0.1693,
+  "revenueGrowth": 0.503,
+  "sector": "Technology",
+  "targetMeanPrice": 64.7733,
+  "totalCash": 5752999936,
+  "totalDebt": 18645000192,
+  "trailingPE": 15.202
+ },
+ "v": 3
+}

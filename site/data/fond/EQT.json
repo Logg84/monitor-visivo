@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.669,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 12140621000.0,
+    "2023": 5069982000.0,
+    "2024": 5222192000.0,
+    "2025": 8353217000.0
+   },
+   "utile_netto": {
+    "2022": 1770965000.0,
+    "2023": 1735232000.0,
+    "2024": 230577000.0,
+    "2025": 2039247000.0
+   },
+   "utile_operativo": {
+    "2022": 7757469000.0,
+    "2023": 658599000.0,
+    "2024": 276922000.0,
+    "2025": 3014406000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 0.707,
+  "debito_netto": 5473836936,
+  "debito_netto_su_ebitda": 0.82,
+  "debtToEquity": 19.134,
+  "dividendYield": 1.3,
+  "earningsGrowth": -0.17,
+  "ebitda": 6649274880,
+  "enterpriseToEbitda": 6.295,
+  "fiftyTwoWeekHigh": 68.24,
+  "fiftyTwoWeekLow": 47.94,
+  "financialCurrency": "USD",
+  "forwardPE": 15.8273,
+  "freeCashflow": 2391977472,
+  "grossMargins": 0.804,
+  "industry": "Oil & Gas E&P",
+  "longBusinessSummary": "EQT Corporation engages in the exploration, production, gathering, and transmission of hydrocarbons and natural gas. The company sells natural gas, natural gas liquids, and oil to marketers, utilities, and industrial customers located in the Appalachian Basin. It also provides marketing services and contractual pipeline capacity management services, as well as engages in risk management and hedging activities. In addition, it owns and operates propane storage and distribution terminals. The company was formerly known as Equitable Resources Inc. and changed its name to EQT Corporation in February 2009. EQT Corporation was founded in 1888 and is headquartered in Canonsburg, Pennsylvania.",
+  "longName": "EQT Corporation",
+  "marketCap": 32828833792,
+  "numberOfAnalystOpinions": 23,
+  "operatingCashflow": 6311718912,
+  "operatingMargins": 0.4369,
+  "payoutRatio": 0.1564,
+  "priceToBook": 1.2891,
+  "profitMargins": 0.2901,
+  "quickRatio": 0.513,
+  "quoteType": "EQUITY",
+  "recommendationKey": "strong_buy",
+  "returnOnAssets": 0.0605,
+  "returnOnEquity": 0.1049,
+  "revenueGrowth": -0.081,
+  "sector": "Energy",
+  "targetMeanPrice": 66.5217,
+  "totalCash": 78715000,
+  "totalDebt": 5552551936,
+  "trailingPE": 12.3192
+ },
+ "v": 3
+}

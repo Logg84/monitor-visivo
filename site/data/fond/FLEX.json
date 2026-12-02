@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 1.787,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2023": 28502000000.0,
+    "2024": 26415000000.0,
+    "2025": 25813000000.0,
+    "2026": 27914000000.0
+   },
+   "utile_netto": {
+    "2023": 793000000.0,
+    "2024": 1006000000.0,
+    "2025": 838000000.0,
+    "2026": 880000000.0
+   },
+   "utile_operativo": {
+    "2023": 1021000000.0,
+    "2024": 873000000.0,
+    "2025": 1185000000.0,
+    "2026": 1447000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.341,
+  "debito_netto": 2900000000,
+  "debito_netto_su_ebitda": 1.32,
+  "debtToEquity": 103.031,
+  "dividendYield": 0.0,
+  "earningsGrowth": 0.346,
+  "ebitda": 2198000128,
+  "enterpriseToEbitda": 14.916,
+  "fiftyTwoWeekHigh": 166.86,
+  "fiftyTwoWeekLow": 55.16,
+  "financialCurrency": "USD",
+  "forwardPE": 10.3133,
+  "freeCashflow": 620374976,
+  "grossMargins": 0.0967,
+  "industry": "Electronic Components",
+  "longBusinessSummary": "Flex Ltd. provides technology innovation, supply chain, and manufacturing solutions to data center, communications, enterprise, consumer, automotive, healthcare, industrial, and power industries in the Americas, Asia, and Europe. The company operates through three segments: Integrated Technology Solutions (ITS), Regulated Manufacturing Solutions (RMS), and Cloud and Power Infrastructure (CPI). The ITS segment offers flexible supply and manufacturing solutions for communications, including high speed networking, enterprise, and satellite communications systems, as well as lifestyle solutions comprising products across commercial, home, and personal product categories. Its RMS segment includes industrial products, such as mission critical automation, energy, and industrial infrastructure; automotive products, including compute and power electronics platforms and integrated systems; and healthcare products comprising regulated manufacturing for medical devices, drug delivery, and…",
+  "longName": "Flex Ltd.",
+  "marketCap": 29885683712,
+  "numberOfAnalystOpinions": 11,
+  "operatingCashflow": 1610000000,
+  "operatingMargins": 0.0532,
+  "payoutRatio": 0.0,
+  "priceToBook": 5.1463,
+  "profitMargins": 0.0335,
+  "quickRatio": 0.685,
+  "quoteType": "EQUITY",
+  "recommendationKey": "strong_buy",
+  "returnOnAssets": 0.0439,
+  "returnOnEquity": 0.1913,
+  "revenueGrowth": 0.248,
+  "sector": "Technology",
+  "targetMeanPrice": 144.8182,
+  "totalCash": 3083000064,
+  "totalDebt": 5983000064,
+  "trailingPE": 29.0971
+ },
+ "v": 3
+}

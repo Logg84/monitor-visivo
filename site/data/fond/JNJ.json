@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.2,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 79990000000.0,
+    "2023": 85159000000.0,
+    "2024": 88821000000.0,
+    "2025": 94193000000.0
+   },
+   "utile_netto": {
+    "2022": 17941000000.0,
+    "2023": 35153000000.0,
+    "2024": 14066000000.0,
+    "2025": 26804000000.0
+   },
+   "utile_operativo": {
+    "2022": 21013000000.0,
+    "2023": 22009000000.0,
+    "2024": 21249000000.0,
+    "2025": 25596000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.016,
+  "debito_netto": 27423000576,
+  "debito_netto_su_ebitda": 0.79,
+  "debtToEquity": 54.767,
+  "dividendYield": 2.02,
+  "earningsGrowth": -0.959,
+  "ebitda": 34502000640,
+  "enterpriseToEbitda": 19.341,
+  "fiftyTwoWeekHigh": 290.25,
+  "fiftyTwoWeekLow": 199.91,
+  "financialCurrency": "USD",
+  "forwardPE": 22.8928,
+  "freeCashflow": 18501875712,
+  "grossMargins": 0.6777,
+  "industry": "Drug Manufacturers - General",
+  "longBusinessSummary": "Johnson & Johnson, together with its subsidiaries, engages in the research and development, manufacture, and sale of a range of products in the healthcare field worldwide. It operates in two segments, Innovative Medicine and MedTech. The Innovative Medicine segment offers products for various therapeutic areas, such as oncology, immunology, neuroscience, pulmonary hypertension, infectious diseases, and cardiovascular and metabolism distributed through retailers, wholesalers, distributors, hospitals, and healthcare professionals for prescription use. The MedTech segment provides a portfolio of products used in the surgery, orthopedic, cardiovascular, and vision fields distributed through wholesalers, hospitals and retailers, and used in the professional fields by physicians, nurses, hospitals, eye care professionals and clinics. This segment also offers products and enabling technologies that support joint reconstruction, trauma, spine, sports related injuries, and others, as well as…",
+  "longName": "Johnson & Johnson",
+  "marketCap": 639887147008,
+  "numberOfAnalystOpinions": 22,
+  "operatingCashflow": 26158999552,
+  "operatingMargins": 0.2659,
+  "payoutRatio": 0.8012,
+  "priceToBook": 7.8479,
+  "profitMargins": 0.162,
+  "quickRatio": 0.653,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0846,
+  "returnOnEquity": 0.2002,
+  "revenueGrowth": 0.059,
+  "sector": "Healthcare",
+  "targetMeanPrice": 279.8473,
+  "totalCash": 17227999232,
+  "totalDebt": 44650999808,
+  "trailingPE": 41.1471
+ },
+ "v": 3
+}

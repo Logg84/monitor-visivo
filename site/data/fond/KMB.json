@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.276,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 20175000000.0,
+    "2023": 17146000000.0,
+    "2024": 16805000000.0,
+    "2025": 16447000000.0
+   },
+   "utile_netto": {
+    "2022": 1934000000.0,
+    "2023": 1764000000.0,
+    "2024": 2545000000.0,
+    "2025": 2021000000.0
+   },
+   "utile_operativo": {
+    "2022": 2681000000.0,
+    "2023": 2586000000.0,
+    "2024": 2797000000.0,
+    "2025": 2351000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 0.892,
+  "debito_netto": 4638999936,
+  "debito_netto_su_ebitda": 1.31,
+  "debtToEquity": 211.874,
+  "dividendYield": 4.77,
+  "earningsGrowth": 3.007,
+  "ebitda": 3532999936,
+  "enterpriseToEbitda": 11.468,
+  "fiftyTwoWeekHigh": 116.82,
+  "fiftyTwoWeekLow": 92.42,
+  "financialCurrency": "USD",
+  "forwardPE": 15.1019,
+  "freeCashflow": 1602125056,
+  "grossMargins": 0.373,
+  "industry": "Household & Personal Products",
+  "longBusinessSummary": "Kimberly-Clark Corporation, together with its subsidiaries, manufactures and markets personal care products in the United States. It operates in two segments, North America and International Personal Care. The North America segment offers disposable diapers, training and youth pants, swimpants, baby wipes, feminine and incontinence care products, reusable underwear, facial and bathroom tissue, paper towels, napkins, wipers, tissue, towels, soaps and sanitizers, and other related products under the Huggies, Pull-Ups, Goodnites, Kotex, Poise, Depend, Kleenex, Scott, Cottonelle, Viva, Wypall, and other brand names. Its International Personal Care segment provides baby and child care, adult care and feminine care, including disposable diapers, training and youth pants, swimpants, baby wipes, feminine and incontinence care products, reusable underwear, and other related products under the Huggies, Kotex, Goodfeel, Intimus, Depend, and other brand names. The company sells its household use…",
+  "longName": "Kimberly-Clark Corporation",
+  "marketCap": 65933279232,
+  "numberOfAnalystOpinions": 17,
+  "operatingCashflow": 3380000000,
+  "operatingMargins": 0.1734,
+  "payoutRatio": 0.9733,
+  "priceToBook": 12.1883,
+  "profitMargins": 0.1993,
+  "quickRatio": 0.577,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.1037,
+  "returnOnEquity": 0.7838,
+  "revenueGrowth": -0.004,
+  "sector": "Consumer Defensive",
+  "targetMeanPrice": 118.1176,
+  "totalCash": 1874000000,
+  "totalDebt": 6512999936,
+  "trailingPE": 20.5824
+ },
+ "v": 3
+}

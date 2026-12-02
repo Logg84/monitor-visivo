@@ -1,0 +1,49 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.726,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 1085736000.0,
+    "2023": 1404472000.0,
+    "2024": 1523567000.0,
+    "2025": 1552845000.0
+   },
+   "utile_netto": {
+    "2022": 428505000.0,
+    "2023": 609101000.0,
+    "2024": 652285000.0,
+    "2025": 647041000.0
+   }
+  },
+  "country": "Italy",
+  "currency": "EUR",
+  "debito_netto": -100069888,
+  "dividendYield": 3.64,
+  "fiftyTwoWeekHigh": 25.05,
+  "fiftyTwoWeekLow": 17.555,
+  "financialCurrency": "EUR",
+  "forwardPE": 16.6262,
+  "grossMargins": 0.0,
+  "industry": "Banks - Regional",
+  "longBusinessSummary": "FinecoBank Banca Fineco S.p.A. provides banking, credit, trading and investment services in Italy. It offers banking services, including current account services, payment services, mortgages, overdrafts, and personal loans, as well as debit, credit, and prepaid cards; and brokerage services comprising order execution services on behalf of customers with direct access to global equity markets, as well as trading of CFDs, futures, options, bonds, ETFs, and certificates. The company also provides asset management services, such as placement and distribution services of various products, including UCITS and SICAV units, and insurance and pension products, as well as investment advisory services. In addition, it operates financial shops. The company serves through a network of personal financial advisors, and online and mobile channels. FinecoBank Banca Fineco S.p.A. was founded in 1999 and is headquartered in Reggio Emilia, Italy.",
+  "longName": "FinecoBank Banca Fineco S.p.A.",
+  "marketCap": 13123522560,
+  "numberOfAnalystOpinions": 16,
+  "operatingMargins": 0.7235,
+  "payoutRatio": 0.7182,
+  "priceToBook": 5.095,
+  "profitMargins": 0.4869,
+  "quoteType": "EQUITY",
+  "recommendationKey": "strong_buy",
+  "returnOnAssets": 0.0186,
+  "returnOnEquity": 0.2797,
+  "revenueGrowth": 0.145,
+  "sector": "Financial Services",
+  "targetMeanPrice": 27.3156,
+  "totalCash": 2532943872,
+  "totalDebt": 2432873984,
+  "trailingPE": 19.5
+ },
+ "v": 3
+}

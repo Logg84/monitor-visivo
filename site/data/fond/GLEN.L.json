@@ -1,0 +1,63 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.572,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 255984000000.0,
+    "2023": 217829000000.0,
+    "2024": 230944000000.0,
+    "2025": 247535000000.0
+   },
+   "utile_netto": {
+    "2022": 17320000000.0,
+    "2023": 4280000000.0,
+    "2024": -1634000000.0,
+    "2025": 363000000.0
+   },
+   "utile_operativo": {
+    "2022": 24831000000.0,
+    "2023": 8699000000.0,
+    "2024": 4441000000.0,
+    "2025": 3335000000.0
+   }
+  },
+  "country": "Switzerland",
+  "currency": "GBp",
+  "currentRatio": 1.06,
+  "debito_netto": 41995999232,
+  "debito_netto_su_ebitda": 3.32,
+  "debtToEquity": 124.234,
+  "dividendYield": 2.69,
+  "ebitda": 12650000384,
+  "enterpriseToEbitda": 7.443,
+  "fiftyTwoWeekHigh": 707.2,
+  "fiftyTwoWeekLow": 360.25,
+  "financialCurrency": "USD",
+  "forwardPE": 10.1781,
+  "freeCashflow": 3196499968,
+  "grossMargins": 0.034,
+  "industry": "Other Industrial Metals & Mining",
+  "longBusinessSummary": "Glencore plc engages in the production, refinement, processing, storage, transport, and marketing of metals and minerals, and energy products in the Americas, Europe, Asia, Africa, and Oceania. The company operates in two segments, Marketing Activities and Industrial Activities. It engages in the production and marketing of copper, cobalt, lead, nickel, zinc, chrome ore, ferrochrome, vanadium, aluminum, alumina, and iron ore; and coal, crude oil, refined products, and natural gas, as well as oil exploration and production and refining and distribution. The company is also involved in marketing and distributing physical commodities sourced from third party producers to industrial consumers, including the battery, electronic, construction, automotive, steel, energy, and oil industries. In addition, the company provides financing, logistics, and other services to producers and consumers of commodities. Glencore plc was founded in 1974 and is headquartered in Baar, Switzerland.",
+  "longName": "Glencore plc",
+  "marketCap": 57096773632,
+  "numberOfAnalystOpinions": 20,
+  "operatingCashflow": 5413000192,
+  "operatingMargins": 0.0239,
+  "payoutRatio": 0.2991,
+  "priceToBook": 1.8403,
+  "profitMargins": 0.0178,
+  "quickRatio": 0.325,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0317,
+  "returnOnEquity": 0.1604,
+  "revenueGrowth": 0.486,
+  "sector": "Basic Materials",
+  "targetMeanPrice": 682.6187,
+  "totalCash": 3736999936,
+  "totalDebt": 45732999168,
+  "trailingPE": 13.9557
+ },
+ "v": 3
+}

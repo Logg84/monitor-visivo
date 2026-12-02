@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.126,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 32551000000.0,
+    "2023": 32475000000.0,
+    "2024": 32411000000.0,
+    "2025": 32171000000.0
+   },
+   "utile_netto": {
+    "2022": 1570000000.0,
+    "2023": 2328000000.0,
+    "2024": 2613000000.0,
+    "2025": 2071000000.0
+   },
+   "utile_operativo": {
+    "2022": 3354000000.0,
+    "2023": 3402000000.0,
+    "2024": 3553000000.0,
+    "2025": 3489000000.0
+   }
+  },
+  "country": "United Kingdom",
+  "currency": "GBp",
+  "currentRatio": 0.738,
+  "debito_netto": 9241000448,
+  "debito_netto_su_ebitda": 2.16,
+  "debtToEquity": 242.478,
+  "dividendYield": 4.68,
+  "earningsGrowth": 0.195,
+  "ebitda": 4272000000,
+  "enterpriseToEbitda": 8.732,
+  "fiftyTwoWeekHigh": 3632.04,
+  "fiftyTwoWeekLow": 2408.0,
+  "financialCurrency": "GBP",
+  "forwardPE": 9.0324,
+  "freeCashflow": 2654000128,
+  "grossMargins": 0.3681,
+  "industry": "Tobacco",
+  "longBusinessSummary": "Imperial Brands PLC, together with its subsidiaries, manufactures, imports, markets, and sells tobacco and tobacco-related products in Europe, the Americas, Africa, the Asia, Australasia, and internationally. It offers a range of cigarettes, tobacco accessories, vapour, heated tobacco, and oral nicotine. The company sells its products under various brands, including JPS, Davidoff, Gauloises, West, Winston, Kool, Lambert & Butler, P&S, Fortuna, Nobel, News, Backwoods, Champion, Golden Virginia, FINE, Rizla, Blu, Pulze, Skruf, and Zone. In addition, it engages in the distribution of tobacco and NGP products for tobacco and NGP product manufacturers; and various non-tobacco and NGP products and services. Further, the company is involved in the management of a golf course; distribution of pharmaceuticals, POS software, and published materials and other products; printing and publishing activities; and provision of long haul transportation, industrial parcel and express delivery,…",
+  "longName": "Imperial Brands PLC",
+  "marketCap": 26666901504,
+  "numberOfAnalystOpinions": 7,
+  "operatingCashflow": 3560000000,
+  "operatingMargins": 0.1903,
+  "payoutRatio": 0.7541,
+  "priceToBook": 6.879,
+  "profitMargins": 0.0965,
+  "quickRatio": 0.404,
+  "quoteType": "EQUITY",
+  "recommendationKey": "hold",
+  "returnOnAssets": 0.0811,
+  "returnOnEquity": 0.4086,
+  "revenueGrowth": 0.025,
+  "sector": "Consumer Defensive",
+  "targetMeanPrice": 3192.857,
+  "totalCash": 1896000000,
+  "totalDebt": 11137000448,
+  "trailingPE": 14.8182
+ },
+ "v": 3
+}

@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.761,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 7551000000.0,
+    "2023": 8515000000.0,
+    "2024": 9148000000.0,
+    "2025": 9627000000.0
+   },
+   "utile_netto": {
+    "2022": 188000000.0,
+    "2023": 341000000.0,
+    "2024": 3239000000.0,
+    "2025": 888000000.0
+   },
+   "utile_operativo": {
+    "2022": 429000000.0,
+    "2023": 590000000.0,
+    "2024": 901000000.0,
+    "2025": 967000000.0
+   }
+  },
+  "country": "Netherlands",
+  "currency": "USD",
+  "currentRatio": 1.198,
+  "debito_netto": 6793000448,
+  "debito_netto_su_ebitda": 4.39,
+  "debtToEquity": 144.091,
+  "dividendYield": 3.56,
+  "earningsGrowth": -0.52,
+  "ebitda": 1548000000,
+  "enterpriseToEbitda": 34.165,
+  "fiftyTwoWeekHigh": 74.79,
+  "fiftyTwoWeekLow": 48.0,
+  "financialCurrency": "EUR",
+  "forwardPE": 43.8107,
+  "freeCashflow": 889625024,
+  "grossMargins": 0.8714,
+  "industry": "Engineering & Construction",
+  "longBusinessSummary": "Ferrovial N.V., together with its subsidiaries, engages in the development, construction, and operation of highways and airports in the United States, Poland, Spain, the United Kingdom, Canada, and internationally. It operates through four segments: Construction, Highways, Airports, and Energy. The company is involved in the development, financing, and operation of toll road infrastructure and construction activities, including the design and construction of public and private works; construction of public infrastructures; and development, financing, investing, and operation of airports. It engages in the development and construction of energy transmission and renewable generation energy infrastructure, as well as rendering of services regarding energy efficiency; and operation of waste management plants. The company was founded in 1952 and is based in Amsterdam, the Netherlands.",
+  "longName": "Ferrovial N.V.",
+  "marketCap": 44226777088,
+  "numberOfAnalystOpinions": 3,
+  "operatingCashflow": 2488000000,
+  "operatingMargins": 0.1145,
+  "payoutRatio": 0.7124,
+  "priceToBook": 6.9093,
+  "profitMargins": 0.0615,
+  "quickRatio": 1.087,
+  "quoteType": "EQUITY",
+  "recommendationKey": "hold",
+  "returnOnAssets": 0.0262,
+  "returnOnEquity": 0.1162,
+  "revenueGrowth": 0.052,
+  "sector": "Industrials",
+  "targetMeanPrice": 67.753,
+  "totalCash": 3864000000,
+  "totalDebt": 10657000448,
+  "trailingPE": 33.8462
+ },
+ "v": 3
+}
