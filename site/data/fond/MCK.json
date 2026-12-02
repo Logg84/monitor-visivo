@@ -1,0 +1,62 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.279,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2023": 276711000000.0,
+    "2024": 308951000000.0,
+    "2025": 359051000000.0,
+    "2026": 403430000000.0
+   },
+   "utile_netto": {
+    "2023": 3560000000.0,
+    "2024": 3002000000.0,
+    "2025": 3295000000.0,
+    "2026": 4762000000.0
+   },
+   "utile_operativo": {
+    "2023": 4582000000.0,
+    "2024": 4171000000.0,
+    "2025": 4816000000.0,
+    "2026": 6454000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 0.896,
+  "debito_netto": 4673999872,
+  "debito_netto_su_ebitda": 0.64,
+  "dividendYield": 0.36,
+  "earningsGrowth": 0.17,
+  "ebitda": 7302000128,
+  "enterpriseToEbitda": 17.561,
+  "fiftyTwoWeekHigh": 1121.5,
+  "fiftyTwoWeekLow": 723.68,
+  "financialCurrency": "USD",
+  "forwardPE": 20.1165,
+  "freeCashflow": 7402625024,
+  "grossMargins": 0.0365,
+  "industry": "Medical Distribution",
+  "longBusinessSummary": "McKesson Corporation provides healthcare services in the United States and internationally. It operates through four segments: North American Pharmaceutical, Oncology & Multispecialty, Prescription Technology Solutions, and Medical-Surgical Solutions. The company distributes branded, generic, specialty, biosimilar and over-the-counter pharmaceutical drugs, and other healthcare-related products; delivers products to retail pharmacies, hospitals, long-term care centers, clinics, and institutions; and provides logistics and distribution services for manufacturers. It also provides consulting, outsourcing, technological, and other services, as well as sells financial, operational, and clinical solutions to pharmacies; gene therapy with InspiroGene, practice consulting, and vaccine distribution services; and technology solutions, as well as research, insights, technologies, and services to improve cancer and specialty care. In addition, the company helps in solving medication access,…",
+  "longName": "McKesson Corporation",
+  "marketCap": 121836797952,
+  "numberOfAnalystOpinions": 14,
+  "operatingCashflow": 7503000064,
+  "operatingMargins": 0.0159,
+  "payoutRatio": 0.0877,
+  "priceToBook": -30.6913,
+  "profitMargins": 0.0112,
+  "quickRatio": 0.502,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0472,
+  "revenueGrowth": 0.076,
+  "sector": "Healthcare",
+  "targetMeanPrice": 1174.2858,
+  "totalCash": 6528000000,
+  "totalDebt": 11201999872,
+  "trailingPE": 27.2185
+ },
+ "v": 3
+}

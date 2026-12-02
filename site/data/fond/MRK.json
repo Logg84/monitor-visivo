@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.12,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 59283000000.0,
+    "2023": 60115000000.0,
+    "2024": 64168000000.0,
+    "2025": 65011000000.0
+   },
+   "utile_netto": {
+    "2022": 14519000000.0,
+    "2023": 365000000.0,
+    "2024": 17117000000.0,
+    "2025": 18254000000.0
+   },
+   "utile_operativo": {
+    "2022": 18282000000.0,
+    "2023": 2954000000.0,
+    "2024": 20221000000.0,
+    "2025": 22107000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.352,
+  "debito_netto": 44252999680,
+  "debito_netto_su_ebitda": 1.5,
+  "debtToEquity": 119.928,
+  "dividendYield": 2.49,
+  "earningsGrowth": -0.12,
+  "ebitda": 29492000768,
+  "enterpriseToEbitda": 13.297,
+  "fiftyTwoWeekHigh": 156.92,
+  "fiftyTwoWeekLow": 96.06,
+  "financialCurrency": "USD",
+  "forwardPE": 15.9197,
+  "freeCashflow": 14024250368,
+  "grossMargins": 0.752,
+  "industry": "Drug Manufacturers - General",
+  "longBusinessSummary": "Merck & Co., Inc. operates as a healthcare company worldwide. It offers human health pharmaceutical for various areas under the Keytruda, Keytruda Qlex, Welireg, Gardasil, ProQuad, M-M-R II, Varivax, Vaxneuvance, Capvaxive, RotaTeq, Pneumovax 23, Bridion, Prevymis, Dificid, Zerbaxa, Winrevair, Adempas/ Verquvo, Ohtuvayre, Lagevrio, Isentress/Isentress HD, Delstrigo, Pifeltro, Belsomra, Januvia, and Janumet brands. The company also provides veterinary pharmaceuticals, vaccines and health management solutions and services, such as livestock products under the Nuflor, Bovilis/Vista, Bovilis Cryptium, Banamine, Estrumate, Matrix, Resflor, Zuprevo, Revalor, Safe-Guard, M+Pac, Porcilis, Circumvent, Nobilis/Innovax, Paracox and Coccivac, Exzolt, Slice, Imvixa, Clynav, Aquavac/Norvax, Aquaflor, Flexolt brands; Allflex Livestock Intelligence solutions; and companion animal products under the Bravecto One-Month, Bravecto Injectable/Quantum, Bravecto TriUNO, Bravecto Plus, Sentinel Spectrum,…",
+  "longName": "Merck & Co., Inc.",
+  "marketCap": 351839879168,
+  "numberOfAnalystOpinions": 26,
+  "operatingCashflow": 18702999552,
+  "operatingMargins": 0.3516,
+  "payoutRatio": 3.4343,
+  "priceToBook": 7.8422,
+  "profitMargins": 0.0364,
+  "quickRatio": 0.809,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.1129,
+  "returnOnEquity": 0.0506,
+  "revenueGrowth": 0.047,
+  "sector": "Healthcare",
+  "targetMeanPrice": 161.5635,
+  "totalCash": 9649999872,
+  "totalDebt": 53902999552,
+  "trailingPE": 144.1616
+ },
+ "v": 3
+}

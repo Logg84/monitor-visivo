@@ -1,0 +1,62 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 1.01,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2023": 8012000000.0,
+    "2024": 8252000000.0,
+    "2025": 8452000000.0,
+    "2026": 9028000000.0
+   },
+   "utile_netto": {
+    "2023": 149000000.0,
+    "2024": 266000000.0,
+    "2025": 1180000000.0,
+    "2026": 573000000.0
+   },
+   "utile_operativo": {
+    "2023": 674000000.0,
+    "2024": 801000000.0,
+    "2025": 956000000.0,
+    "2026": 1142000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.622,
+  "debito_netto": 1152000128,
+  "debito_netto_su_ebitda": 0.82,
+  "debtToEquity": 31.832,
+  "dividendYield": 0.7,
+  "earningsGrowth": 0.463,
+  "ebitda": 1400000000,
+  "enterpriseToEbitda": 12.29,
+  "fiftyTwoWeekHigh": 35.76,
+  "fiftyTwoWeekLow": 25.49,
+  "financialCurrency": "USD",
+  "forwardPE": 19.0613,
+  "freeCashflow": 754249984,
+  "grossMargins": 0.5729,
+  "industry": "Entertainment",
+  "longBusinessSummary": "News Corporation, a media and information services company, creates and distributes authoritative and engaging content, and other products and services for consumers and businesses in the United States, Canada, Europe, Australasia, and internationally. It operates through five segments: Dow Jones, Digital Real Estate Services, Book Publishing, News Media, and Other. The company distributes news, data, and business information under The Wall Street Journal, Barron's, MarketWatch, Investor's Business Daily, Dow Jones Risk & Compliance, Dow Jones Energy, Factiva, and Dow Jones Newswires brands through various media channels, including websites, mobile apps, newspapers, newswires, newsletters, magazines, proprietary databases, live journalism, video, and podcasts. It also provides property and property-related services on its websites and mobile apps, such as realestate.com.au, realcommercial.com.au, Flatmates.com.au, and property portals, as well as residential, commercial, and share…",
+  "longName": "News Corporation",
+  "marketCap": 15436741632,
+  "operatingCashflow": 1164000000,
+  "operatingMargins": 0.132,
+  "payoutRatio": 0.1786,
+  "priceToBook": 1.829,
+  "profitMargins": 0.0677,
+  "quickRatio": 1.382,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0491,
+  "returnOnEquity": 0.0872,
+  "revenueGrowth": 0.064,
+  "sector": "Communication Services",
+  "totalCash": 1782000000,
+  "totalDebt": 2934000128,
+  "trailingPE": 25.7054
+ },
+ "v": 3
+}

@@ -1,0 +1,63 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 1.645,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2023": 1767000000.0,
+    "2024": 1359200000.0,
+    "2025": 1645000000.0,
+    "2026": 3014000000.0
+   },
+   "utile_netto": {
+    "2023": -131600000.0,
+    "2024": -546500000.0,
+    "2025": 25900000.0,
+    "2026": -6935100000.0
+   },
+   "utile_operativo": {
+    "2023": -87600000.0,
+    "2024": -361400000.0,
+    "2025": -192200000.0,
+    "2026": 536200000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.611,
+  "debito_netto": -549399936,
+  "debito_netto_su_ebitda": -0.48,
+  "debtToEquity": 31.278,
+  "dividendYield": 0.0,
+  "earningsGrowth": 69.8,
+  "ebitda": 1150300032,
+  "enterpriseToEbitda": 45.282,
+  "fiftyTwoWeekHigh": 1143.0,
+  "fiftyTwoWeekLow": 288.5,
+  "financialCurrency": "USD",
+  "forwardPE": 14.6338,
+  "freeCashflow": 142850000,
+  "grossMargins": 0.4797,
+  "industry": "Communication Equipment",
+  "longBusinessSummary": "Lumentum Holdings Inc. manufactures and sells optical and photonic products in the Americas, the Asia-Pacific, Europe, the Middle East, and Africa. It offers component products, including semiconductor laser chips, laser sub-assemblies, line subsystems, and wavelength management systems. The company also offers system products, such as optical modules, optical circuit switches, and industrial lasers, including short-pulse solid-state lasers and kilowatt-class fiber lasers. Its products and solutions are used in cloud, artificial intelligence and machine learning (AI/ML), telecommunications, consumer, and industrial end-market applications. The company was incorporated in 2015 and is headquartered in San Jose, California.",
+  "longName": "Lumentum Holdings Inc.",
+  "marketCap": 53261062144,
+  "numberOfAnalystOpinions": 26,
+  "operatingCashflow": 961200000,
+  "operatingMargins": 0.2335,
+  "payoutRatio": 0.0,
+  "priceToBook": 11.637,
+  "profitMargins": -1.7578,
+  "quickRatio": 1.135,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0919,
+  "returnOnEquity": -2.4579,
+  "revenueGrowth": 1.365,
+  "sector": "Technology",
+  "targetMeanPrice": 1022.3789,
+  "totalCash": 1979600000,
+  "totalDebt": 1430200064
+ },
+ "v": 3
+}

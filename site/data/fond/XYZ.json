@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-23",
+ "aggiornato": "2026-12-02",
  "dati": {
   "beta": 2.559,
   "bilancio_annuale": {
@@ -22,6 +22,7 @@
     "2025": 3045652000.0
    }
   },
+  "country": "United States",
   "currency": "USD",
   "currentRatio": 2.229,
   "debito_netto": -709115904,
@@ -30,32 +31,34 @@
   "dividendYield": 0.0,
   "earningsGrowth": 0.238,
   "ebitda": 1575452032,
-  "enterpriseToEbitda": 26.256,
+  "enterpriseToEbitda": 30.035,
   "fiftyTwoWeekHigh": 89.395,
   "fiftyTwoWeekLow": 48.21,
   "financialCurrency": "USD",
-  "forwardPE": 13.6057,
+  "forwardPE": 14.8233,
   "freeCashflow": 837104256,
   "grossMargins": 0.477,
   "industry": "Software - Infrastructure",
+  "longBusinessSummary": "Block, Inc., together with its subsidiaries, builds ecosystems focused on commerce and financial products and services in the United States and internationally. It operates through two segments: Square and Cash App. The Square segment offers managed payment services; software solutions; hardware products, such as registers, terminals, stands, and readers for contactless and chips; banking services consisting of lending, instant transfer, and checking and savings accounts; and full-service setup and support services. This segment also provides loyalty, marketing, team management, and payroll services; and gift cards. It also offers Square Handheld, a portable point-of sale device for transaction purposes. The Cash App segment offers financial tools, including peer-to-peer payments, bitcoin, and stock investment brokerage; Cash App Card, a debit card; Cash App Pay, mobile-friendly way for cash app customers to pay at merchants across online and in-person channels; direct deposit, stock…",
   "longName": "Block, Inc.",
-  "marketCap": 44275187712,
-  "numberOfAnalystOpinions": 43,
+  "marketCap": 48246898688,
+  "numberOfAnalystOpinions": 45,
   "operatingCashflow": 3622580992,
   "operatingMargins": 0.0487,
   "payoutRatio": 0.0,
-  "priceToBook": 1.9328,
+  "priceToBook": 2.1061,
   "profitMargins": 0.018,
   "quickRatio": 1.139,
+  "quoteType": "EQUITY",
   "recommendationKey": "buy",
   "returnOnAssets": 0.0194,
   "returnOnEquity": 0.0202,
   "revenueGrowth": 0.099,
   "sector": "Technology",
-  "targetMeanPrice": 101.5179,
+  "targetMeanPrice": 101.1616,
   "totalCash": 8244548096,
   "totalDebt": 7535432192,
-  "trailingPE": 96.3684
+  "trailingPE": 102.3205
  },
- "v": 2
+ "v": 3
 }

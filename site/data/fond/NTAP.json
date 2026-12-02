@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 1.514,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2023": 6362000000.0,
+    "2024": 6268000000.0,
+    "2025": 6572000000.0,
+    "2026": 6925000000.0
+   },
+   "utile_netto": {
+    "2023": 1274000000.0,
+    "2024": 986000000.0,
+    "2025": 1186000000.0,
+    "2026": 1276000000.0
+   },
+   "utile_operativo": {
+    "2023": 1159000000.0,
+    "2024": 1268000000.0,
+    "2025": 1425000000.0,
+    "2026": 1695000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.242,
+  "debito_netto": -1041999872,
+  "debito_netto_su_ebitda": -0.5,
+  "debtToEquity": 169.498,
+  "dividendYield": 1.16,
+  "earningsGrowth": 0.635,
+  "ebitda": 2095000064,
+  "enterpriseToEbitda": 16.354,
+  "fiftyTwoWeekHigh": 240.87,
+  "fiftyTwoWeekLow": 93.69,
+  "financialCurrency": "USD",
+  "forwardPE": 13.6804,
+  "freeCashflow": 1171374976,
+  "grossMargins": 0.7063,
+  "industry": "Software - Infrastructure",
+  "longBusinessSummary": "NetApp, Inc. develops enterprise software, systems, and services to transform data infrastructures in the United States, Canada, Latin America, Europe, the Middle East, Africa, and the Asia Pacific. It operates through two segments, Hybrid Cloud and Public Cloud. The company offers data management software, such as NetApp ONTAP, ONTAP One, NetApp Snapshot, NetApp SnapCenter Backup Management, NetApp SnapMirror Data Replication, and NetApp SnapLock Data Compliance; and storage infrastructure solutions, including NetApp AFF and ASA A-Series and C-Series, NetApp AFX, NetApp Fabric Attached Storage (FAS), NetApp E/EF series, and NetApp StorageGRID. It also provides cloud storage services comprising Azure NetApp Files, Amazon FSx for NetApp ONTAP, and Google Cloud NetApp Volumes, as well as NetApp Cloud Volumes ONTAP. In addition, the company offers operational services, such as NetApp Data Infrastructure Insights and Instaclustr; and professional and support services include…",
+  "longName": "NetApp, Inc.",
+  "marketCap": 32910006272,
+  "numberOfAnalystOpinions": 14,
+  "operatingCashflow": 1896999936,
+  "operatingMargins": 0.2603,
+  "payoutRatio": 0.2934,
+  "priceToBook": 24.3073,
+  "profitMargins": 0.1918,
+  "quickRatio": 0.994,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.1166,
+  "returnOnEquity": 1.1482,
+  "revenueGrowth": 0.299,
+  "sector": "Technology",
+  "targetMeanPrice": 206.2143,
+  "totalCash": 3576000000,
+  "totalDebt": 2534000128,
+  "trailingPE": 22.251
+ },
+ "v": 3
+}

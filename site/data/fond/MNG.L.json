@@ -1,0 +1,56 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.969,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": -10749000000.0,
+    "2023": 13903000000.0,
+    "2024": 14606000000.0,
+    "2025": 21713000000.0
+   },
+   "utile_netto": {
+    "2022": -2068000000.0,
+    "2023": 297000000.0,
+    "2024": -360000000.0,
+    "2025": 302000000.0
+   }
+  },
+  "country": "United Kingdom",
+  "currency": "GBp",
+  "currentRatio": 1.455,
+  "debito_netto": 1044000256,
+  "debito_netto_su_ebitda": 0.43,
+  "debtToEquity": 242.439,
+  "dividendYield": 6.4,
+  "ebitda": 2439000064,
+  "enterpriseToEbitda": 3.634,
+  "fiftyTwoWeekHigh": 367.1,
+  "fiftyTwoWeekLow": 261.2,
+  "financialCurrency": "GBP",
+  "forwardPE": 10.4313,
+  "freeCashflow": 765124992,
+  "grossMargins": 0.5795,
+  "industry": "Asset Management",
+  "longBusinessSummary": "M&G plc, through its subsidiaries, provides investment and savings products to institutional clients and individual policyholders in the United Kingdom and internationally. The company operates through Asset Management and Life segments. The Asset Management segment offers managed investment products, such as equities, fixed income, and multi-asset, as well as real estate investment products and services to wholesale clients and institutional investors. The Life segment provides corporate pension solutions, individual life and pensions, and international solutions and advice; and Prudential guaranteed income plan. This segment also offers level annuities, which provide a fixed annuity payment; fixed increase annuities, which incorporate a periodic automatic fixed increase in annuity payments; inflation-linked annuities, which incorporate a periodic increase based on a defined inflation index; and with-profits annuities, written in the with-profits fund, combining income features of…",
+  "longName": "M&G plc",
+  "marketCap": 7733803008,
+  "numberOfAnalystOpinions": 12,
+  "operatingCashflow": 869000000,
+  "operatingMargins": 0.325,
+  "payoutRatio": 1.6423,
+  "priceToBook": 2.9679,
+  "profitMargins": -0.0156,
+  "quickRatio": 0.256,
+  "quoteType": "EQUITY",
+  "recommendationKey": "hold",
+  "returnOnAssets": 0.0076,
+  "returnOnEquity": -0.0334,
+  "revenueGrowth": -0.066,
+  "sector": "Financial Services",
+  "targetMeanPrice": 326.438,
+  "totalCash": 5416999936,
+  "totalDebt": 6461000192
+ },
+ "v": 3
+}

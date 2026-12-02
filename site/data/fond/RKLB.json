@@ -1,0 +1,62 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 3.176,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 210996000.0,
+    "2023": 244592000.0,
+    "2024": 436214000.0,
+    "2025": 601799000.0
+   },
+   "utile_netto": {
+    "2022": -135944000.0,
+    "2023": -182571000.0,
+    "2024": -190175000.0,
+    "2025": -198209000.0
+   },
+   "utile_operativo": {
+    "2022": -135204000.0,
+    "2023": -177918000.0,
+    "2024": -189801000.0,
+    "2025": -228838000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 8.554,
+  "debito_netto": -4487670944,
+  "debito_netto_su_ebitda": 26.1,
+  "debtToEquity": 2.073,
+  "dividendYield": 0.0,
+  "ebitda": -171928992,
+  "enterpriseToEbitda": -187.808,
+  "fiftyTwoWeekHigh": 151.0,
+  "fiftyTwoWeekLow": 41.5,
+  "financialCurrency": "USD",
+  "forwardPE": 818.1056,
+  "freeCashflow": -221815376,
+  "grossMargins": 0.3621,
+  "industry": "Aerospace & Defense",
+  "longBusinessSummary": "Rocket Lab Corporation, a space company, provides launch services and space systems solutions in the United States, Canada, Japan, and internationally. The company operates through launch services and space systems segments. The company provides launch services, spacecraft design services, spacecraft components, spacecraft manufacturing, optical systems, and other spacecraft and on-orbit management solutions and constellation management services, as well as designs and manufactures small and medium-class rockets and develops flight and ground software. It also designs, manufactures, and sells Electron, an orbital small launch vehicle for small spacecraft launch services, as well as develops Neutron launch vehicles for large constellation deployments, interplanetary missions, and potentially for human spaceflight. In addition, the company designs and manufactures a range of components and subsystems for its launch vehicles and spacecraft. It serves commercial, aerospace prime…",
+  "longName": "Rocket Lab Corporation",
+  "marketCap": 39409250304,
+  "numberOfAnalystOpinions": 22,
+  "operatingCashflow": -191784992,
+  "operatingMargins": -0.2763,
+  "payoutRatio": 0.0,
+  "priceToBook": 6.4508,
+  "profitMargins": -0.2573,
+  "quickRatio": 7.954,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": -0.0347,
+  "returnOnEquity": -0.0641,
+  "revenueGrowth": 0.727,
+  "sector": "Industrials",
+  "targetMeanPrice": 90.3182,
+  "totalCash": 4607954944,
+  "totalDebt": 120284000
+ },
+ "v": 3
+}

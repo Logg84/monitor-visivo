@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.356,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 31496000000.0,
+    "2023": 36016000000.0,
+    "2024": 36441000000.0,
+    "2025": 38537000000.0
+   },
+   "utile_netto": {
+    "2022": 2717000000.0,
+    "2023": 4959000000.0,
+    "2024": 4611000000.0,
+    "2025": 2451000000.0
+   },
+   "utile_operativo": {
+    "2022": 3796000000.0,
+    "2023": 5611000000.0,
+    "2024": 6665000000.0,
+    "2025": 3620000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 0.616,
+  "debito_netto": 20705999104,
+  "debito_netto_su_ebitda": 2.87,
+  "debtToEquity": 83.777,
+  "dividendYield": 3.13,
+  "earningsGrowth": 0.789,
+  "ebitda": 7203999744,
+  "enterpriseToEbitda": 14.568,
+  "fiftyTwoWeekHigh": 68.92,
+  "fiftyTwoWeekLow": 51.2,
+  "financialCurrency": "USD",
+  "forwardPE": 19.9098,
+  "freeCashflow": 2783624960,
+  "grossMargins": 0.3426,
+  "industry": "Confectioners",
+  "longBusinessSummary": "Mondelez International, Inc., through its subsidiaries, manufactures, markets, and sells snack food and beverage products in Latin America, North America, Asia, the Middle East, Africa, and Europe. The company provides biscuits and baked snacks, including cookies, crackers, salted snacks, snack bars, and cakes and pastries; chocolates; and gums and candies, as well as various cheese, grocery, and powdered beverage products. Its brand portfolio includes Oreo, Ritz, LU, CLIF Bar, Tate's Bake Shop biscuits and baked snacks, Cadbury Dairy Milk, Milka, and Toblerone chocolate. It serves supermarket chains, wholesalers, supercenters, club stores, mass merchandisers, distributors, convenience stores, gasoline stations, drug stores, value stores, and other retail food outlets through direct store delivery, company-owned and satellite warehouses, distribution centers, third-party distributors, and other facilities, as well as through independent sales offices and agents. The company also sells…",
+  "longName": "Mondelez International, Inc.",
+  "marketCap": 84760535040,
+  "numberOfAnalystOpinions": 22,
+  "operatingCashflow": 5002999808,
+  "operatingMargins": 0.1457,
+  "payoutRatio": 0.6372,
+  "priceToBook": 3.1965,
+  "profitMargins": 0.1022,
+  "quickRatio": 0.335,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0508,
+  "returnOnEquity": 0.1548,
+  "revenueGrowth": 0.023,
+  "sector": "Consumer Defensive",
+  "targetMeanPrice": 70.6364,
+  "totalCash": 1628000000,
+  "totalDebt": 22333999104,
+  "trailingPE": 21.123
+ },
+ "v": 3
+}

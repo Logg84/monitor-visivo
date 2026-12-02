@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.709,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 55554000000.0,
+    "2023": 54041000000.0,
+    "2024": 53658000000.0,
+    "2025": 57638000000.0
+   },
+   "utile_netto": {
+    "2022": 12392000000.0,
+    "2023": 10058000000.0,
+    "2024": 11552000000.0,
+    "2025": 9966000000.0
+   },
+   "utile_operativo": {
+    "2022": 19414000000.0,
+    "2023": 15712000000.0,
+    "2024": 14784000000.0,
+    "2025": 15448000000.0
+   }
+  },
+  "country": "United Kingdom",
+  "currency": "GBp",
+  "currentRatio": 1.424,
+  "debito_netto": 13344999424,
+  "debito_netto_su_ebitda": 0.58,
+  "debtToEquity": 31.872,
+  "dividendYield": 5.91,
+  "earningsGrowth": 0.469,
+  "ebitda": 22911000576,
+  "enterpriseToEbitda": 5.086,
+  "fiftyTwoWeekHigh": 9117.0,
+  "fiftyTwoWeekLow": 5442.0,
+  "financialCurrency": "USD",
+  "forwardPE": 10.2402,
+  "freeCashflow": 3595500032,
+  "grossMargins": 0.2975,
+  "industry": "Other Industrial Metals & Mining",
+  "longBusinessSummary": "Rio Tinto Group engages in exploring, mining, and processing mineral resources worldwide. The company operates through Iron Ore; Aluminium and lithium; and Copper segments. The Iron Ore segment engages in the iron ore mining, and salt and gypsum production in Western Australia. The Aluminum and lithium segment is involved in bauxite mining; alumina refining; and aluminium smelting, and recycling, as well as mining and processing of lithium. The Copper segment engages in mining and refining of copper, gold, silver, molybdenum, and other by-products and exploration activities. It also owns and operates open pit and underground mines; and refineries, smelters, processing plants and power, and shipping facilities. The company was founded in 1873 and is headquartered in London, the United Kingdom.",
+  "longName": "Rio Tinto Group",
+  "marketCap": 98142846976,
+  "numberOfAnalystOpinions": 20,
+  "operatingCashflow": 19081000960,
+  "operatingMargins": 0.2669,
+  "payoutRatio": 0.5453,
+  "priceToBook": 2.0073,
+  "profitMargins": 0.1958,
+  "quickRatio": 0.926,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0811,
+  "returnOnEquity": 0.1931,
+  "revenueGrowth": 0.155,
+  "sector": "Basic Materials",
+  "targetMeanPrice": 7648.494,
+  "totalCash": 9507000320,
+  "totalDebt": 22851999744,
+  "trailingPE": 10.833
+ },
+ "v": 3
+}

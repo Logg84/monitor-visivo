@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.772,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 8478000000.0,
+    "2023": 7802400000.0,
+    "2024": 8383300000.0,
+    "2025": 8989300000.0
+   },
+   "utile_netto": {
+    "2022": 1029800000.0,
+    "2023": 765200000.0,
+    "2024": 805100000.0,
+    "2025": 774100000.0
+   },
+   "utile_operativo": {
+    "2022": 1482000000.0,
+    "2023": 1118000000.0,
+    "2024": 1172800000.0,
+    "2025": 1255400000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 2.869,
+  "debito_netto": 3722000256,
+  "debito_netto_su_ebitda": 1.79,
+  "debtToEquity": 91.707,
+  "dividendYield": 2.42,
+  "earningsGrowth": 0.167,
+  "ebitda": 2079100032,
+  "enterpriseToEbitda": 12.33,
+  "fiftyTwoWeekHigh": 262.59,
+  "fiftyTwoWeekLow": 192.66,
+  "financialCurrency": "USD",
+  "forwardPE": 16.9497,
+  "freeCashflow": 611750016,
+  "grossMargins": 0.216,
+  "industry": "Packaging & Containers",
+  "longBusinessSummary": "Packaging Corporation of America manufactures and sells containerboard and uncoated freesheet (UFS) paper products in North America. The company operates through Packaging and Paper segments. The Packaging segment offers various linerboard and corrugated packaging products, such as conventional shipping containers used to protect and transport manufactured goods; multi-color boxes and displays that help to merchandise the packaged product in retail locations; and honeycomb protective packaging products, as well as packaging for meat, fresh fruit and vegetables, processed food, beverages, and other industrial and consumer products. This segment sells its corrugated products through a direct sales and marketing organization. The Paper segment manufactures and sells commodity and specialty papers, as well as communication papers, including cut-size office papers, and printing and converting papers; and white papers. This segment sells papers through its sales and marketing organization.…",
+  "longName": "Packaging Corporation of America",
+  "marketCap": 21658021888,
+  "numberOfAnalystOpinions": 9,
+  "operatingCashflow": 1623500032,
+  "operatingMargins": 0.1406,
+  "payoutRatio": 0.6782,
+  "priceToBook": 4.48,
+  "profitMargins": 0.074,
+  "quickRatio": 1.742,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0777,
+  "returnOnEquity": 0.1521,
+  "revenueGrowth": 0.125,
+  "sector": "Consumer Cyclical",
+  "targetMeanPrice": 277.2222,
+  "totalCash": 684899968,
+  "totalDebt": 4406900224,
+  "trailingPE": 30.5389
+ },
+ "v": 3
+}

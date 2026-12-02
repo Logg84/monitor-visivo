@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 1.007,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 8339400000.0,
+    "2023": 8416900000.0,
+    "2024": 8648900000.0,
+    "2025": 9480600000.0
+   },
+   "utile_netto": {
+    "2022": 999500000.0,
+    "2023": 1148500000.0,
+    "2024": 1166400000.0,
+    "2025": 1244600000.0
+   },
+   "utile_operativo": {
+    "2022": 1446500000.0,
+    "2023": 1591600000.0,
+    "2024": 1642700000.0,
+    "2025": 1808500000.0
+   }
+  },
+  "country": "France",
+  "currency": "EUR",
+  "currentRatio": 1.634,
+  "debito_netto": 5370700032,
+  "debito_netto_su_ebitda": 2.24,
+  "debtToEquity": 96.988,
+  "dividendYield": 1.86,
+  "earningsGrowth": 0.377,
+  "ebitda": 2392999936,
+  "enterpriseToEbitda": 16.348,
+  "fiftyTwoWeekHigh": 166.95,
+  "fiftyTwoWeekLow": 121.25,
+  "financialCurrency": "EUR",
+  "forwardPE": 18.3063,
+  "freeCashflow": 1155500032,
+  "grossMargins": 0.4966,
+  "industry": "Electrical Equipment & Parts",
+  "longBusinessSummary": "Legrand SA, together with its subsidiaries, manufactures, distributes, and sells electrical and digital building infrastructures in Europe, North and Central America, and internationally. The company offers energy distribution, protection, and management solutions, such as electric vehicle charging, residential and small commercial panels, switchboards and power cabinets, and UPS devices; and wiring devices, connected home and building control solutions, and guestroom solutions, as well as flush-mounted, junction, DCL, and floor boxes. It also provides security, communication, and network solutions, including access security, digital home networks, emergency lighting, fire alarms, IT networks, intercom and door entry, and nurse call systems; conduits and cable management solutions comprising trunking, mini-trunking, skirting trunking, ducts, tubes, floor boxes, columns and feeders, and workstation solutions; industrial products, which comprises industrial enclosures and connections,…",
+  "longName": "Legrand SA",
+  "marketCap": 34190514176,
+  "numberOfAnalystOpinions": 18,
+  "operatingCashflow": 1728300032,
+  "operatingMargins": 0.1907,
+  "payoutRatio": 0.4448,
+  "priceToBook": 4.3491,
+  "profitMargins": 0.131,
+  "quickRatio": 1.059,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0699,
+  "returnOnEquity": 0.1898,
+  "revenueGrowth": 0.333,
+  "sector": "Industrials",
+  "targetMeanPrice": 171.7222,
+  "totalCash": 2297499904,
+  "totalDebt": 7668199936,
+  "trailingPE": 24.3832
+ },
+ "v": 3
+}

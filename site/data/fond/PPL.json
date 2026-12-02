@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.56,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 7902000000.0,
+    "2023": 8312000000.0,
+    "2024": 8462000000.0,
+    "2025": 9042000000.0
+   },
+   "utile_netto": {
+    "2022": 756000000.0,
+    "2023": 740000000.0,
+    "2024": 888000000.0,
+    "2025": 1181000000.0
+   },
+   "utile_operativo": {
+    "2022": 1374000000.0,
+    "2023": 1630000000.0,
+    "2024": 1740000000.0,
+    "2025": 2129000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 0.749,
+  "debito_netto": 20548000704,
+  "debito_netto_su_ebitda": 5.31,
+  "debtToEquity": 137.688,
+  "dividendYield": 3.24,
+  "earningsGrowth": 0.131,
+  "ebitda": 3872000000,
+  "enterpriseToEbitda": 12.15,
+  "fiftyTwoWeekHigh": 40.11,
+  "fiftyTwoWeekLow": 31.56,
+  "financialCurrency": "USD",
+  "forwardPE": 16.8249,
+  "freeCashflow": -1881374976,
+  "grossMargins": 0.4422,
+  "industry": "Utilities - Regulated Electric",
+  "longBusinessSummary": "PPL Corporation provides electricity and natural gas to approximately 3.6 million customers in the United States. It operates in three segments: Kentucky Regulated, Pennsylvania Regulated, and Rhode Island Regulated. The company engages in the transmission and distribution of electricity in eastern and central Pennsylvania; generation, transmission, distribution, and sale of electricity in Kentucky, Virginia, and Rhode Island; distribution and sale of natural gas in Kentucky and Rhode Island; sale of wholesale electricity in Kentucky; and generation of electricity from power plants in Kentucky. It generates electricity from coal, gas, hydro, and solar sources. The company was formerly known as PP&L Resources, Inc. and changed its name to PPL Corporation in 2000. PPL Corporation was founded in 1920 and is headquartered in Allentown, Pennsylvania.",
+  "longName": "PPL Corporation",
+  "marketCap": 26820407296,
+  "numberOfAnalystOpinions": 18,
+  "operatingCashflow": 2604000000,
+  "operatingMargins": 0.2423,
+  "payoutRatio": 0.648,
+  "priceToBook": 1.763,
+  "profitMargins": 0.1362,
+  "quickRatio": 0.469,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.032,
+  "returnOnEquity": 0.0888,
+  "revenueGrowth": 0.115,
+  "sector": "Utilities",
+  "targetMeanPrice": 40.3889,
+  "totalCash": 393000000,
+  "totalDebt": 20941000704,
+  "trailingPE": 20.477
+ },
+ "v": 3
+}

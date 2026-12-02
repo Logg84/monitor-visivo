@@ -1,0 +1,59 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.568,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2023": 31227000000.0,
+    "2024": 32364000000.0,
+    "2025": 33537000000.0,
+    "2026": 36364000000.0
+   },
+   "utile_netto": {
+    "2023": 3758000000.0,
+    "2024": 3676000000.0,
+    "2025": 4662000000.0,
+    "2026": 4801000000.0
+   },
+   "utile_operativo": {
+    "2023": 5830000000.0,
+    "2024": 5520000000.0,
+    "2025": 6540000000.0,
+    "2026": 6828000000.0
+   }
+  },
+  "country": "Ireland",
+  "currency": "USD",
+  "debito_netto": 19333999616,
+  "debito_netto_su_ebitda": 1.82,
+  "debtToEquity": 55.365,
+  "dividendYield": 3.09,
+  "earningsGrowth": 1.056,
+  "ebitda": 10631999488,
+  "enterpriseToEbitda": 13.079,
+  "fiftyTwoWeekHigh": 106.2,
+  "fiftyTwoWeekLow": 73.31,
+  "financialCurrency": "USD",
+  "forwardPE": 14.9946,
+  "grossMargins": 0.6506,
+  "industry": "Medical Devices",
+  "longBusinessSummary": "Medtronic plc develops, manufactures, and sells device-based medical therapies to healthcare systems, physicians, clinicians, and patients in the United States, Ireland, and internationally. It operates through three segments: The Cardiovascular Portfolio, Neuroscience Portfolio, and Medical Surgical Portfolio. The Cardiovascular Portfolio segment offers implantable cardiac pacemakers, cardioverter defibrillators, and cardiac resynchronization therapy devices; cardiac ablation products; insertable cardiac monitor systems; TYRX products; and remote monitoring and patient-centered software. It also provides aortic valves, surgical valve replacement and repair products, endovascular stent grafts and accessories, and transcatheter pulmonary valves, left atrial appendage exclusion systems, extracorporeal membrane oxygenation (ECMO) systems and percutaneous coronary intervention products, percutaneous angioplasty balloons, and endovenous products. The Neuroscience Portfolio segment offers…",
+  "longName": "Medtronic plc",
+  "marketCap": 120955281408,
+  "numberOfAnalystOpinions": 26,
+  "operatingCashflow": 8832000000,
+  "operatingMargins": 0.2005,
+  "payoutRatio": 0.7002,
+  "priceToBook": 2.4097,
+  "profitMargins": 0.1755,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "revenueGrowth": 0.045,
+  "sector": "Healthcare",
+  "targetMeanPrice": 108.0,
+  "totalCash": 8819000320,
+  "totalDebt": 28152999936,
+  "trailingPE": 18.3256
+ },
+ "v": 3
+}

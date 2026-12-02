@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.702,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 29519000000.0,
+    "2023": 31207000000.0,
+    "2024": 34176000000.0,
+    "2025": 36800000000.0
+   },
+   "utile_netto": {
+    "2022": 2284000000.0,
+    "2023": 6139000000.0,
+    "2024": 3124000000.0,
+    "2025": 7161000000.0
+   },
+   "utile_operativo": {
+    "2022": 6051000000.0,
+    "2023": 6014000000.0,
+    "2024": 7808000000.0,
+    "2025": 9620000000.0
+   }
+  },
+  "country": "Germany",
+  "currency": "EUR",
+  "currentRatio": 1.157,
+  "debito_netto": -408999936,
+  "debito_netto_su_ebitda": -0.03,
+  "debtToEquity": 22.789,
+  "dividendYield": 1.3,
+  "earningsGrowth": 0.134,
+  "ebitda": 12254000128,
+  "enterpriseToEbitda": 17.731,
+  "fiftyTwoWeekHigh": 219.65,
+  "fiftyTwoWeekLow": 127.5,
+  "financialCurrency": "EUR",
+  "forwardPE": 22.2813,
+  "freeCashflow": 10038750208,
+  "grossMargins": 0.7358,
+  "industry": "Software - Application",
+  "longBusinessSummary": "SAP SE, together with its subsidiaries, provides enterprise application and business solutions worldwide. It offers SAP Business AI; SAP S/4HANA that provides software capabilities for finance, risk and project management, procurement, manufacturing, supply chain and asset management, and research and development; SAP SuccessFactors solutions for human resources, including HR, time, payroll, talent and employee experience management, and analytics and planning; and spend management solutions that covers direct and indirect spend, travel and expense, and external workforce management. The company also provides SAP customer experience solutions; SAP Business Technology platform that enables customers and partners to build, integrate, and automate applications; and SAP Business Network, a business-to-business collaboration platform that helps digitalize key business processes across the supply chain and enables communication between trading partners. In addition, it offers SAP Signavio…",
+  "longName": "SAP SE",
+  "marketCap": 218236944384,
+  "numberOfAnalystOpinions": 27,
+  "operatingCashflow": 9882999808,
+  "operatingMargins": 0.2912,
+  "payoutRatio": 0.3618,
+  "priceToBook": 4.7323,
+  "profitMargins": 0.2041,
+  "quickRatio": 0.983,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0991,
+  "returnOnEquity": 0.1818,
+  "revenueGrowth": 0.132,
+  "sector": "Technology",
+  "targetMeanPrice": 244.3941,
+  "totalCash": 10997000192,
+  "totalDebt": 10588000256,
+  "trailingPE": 27.7651
+ },
+ "v": 3
+}

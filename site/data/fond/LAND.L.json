@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 1.221,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2023": 791000000.0,
+    "2024": 824000000.0,
+    "2025": 832000000.0,
+    "2026": 870000000.0
+   },
+   "utile_netto": {
+    "2023": -619000000.0,
+    "2024": -319000000.0,
+    "2025": 396000000.0,
+    "2026": 343000000.0
+   },
+   "utile_operativo": {
+    "2023": 433000000.0,
+    "2024": 426000000.0,
+    "2025": 438000000.0,
+    "2026": 421000000.0
+   }
+  },
+  "country": "United Kingdom",
+  "currency": "GBp",
+  "currentRatio": 0.598,
+  "debito_netto": 4596999808,
+  "debito_netto_su_ebitda": 10.13,
+  "debtToEquity": 70.079,
+  "dividendYield": 8.82,
+  "earningsGrowth": 1.523,
+  "ebitda": 454000000,
+  "enterpriseToEbitda": 21.154,
+  "fiftyTwoWeekHigh": 726.0,
+  "fiftyTwoWeekLow": 525.0,
+  "financialCurrency": "GBP",
+  "forwardPE": 12.2308,
+  "freeCashflow": 414249984,
+  "grossMargins": 0.5985,
+  "industry": "REIT - Diversified",
+  "longBusinessSummary": "Land Securities Group Plc identify and shape places that create opportunities, enhance quality of life, and bring joy to the people connected to them. This is how the firm created the leading portfolio of urban places in UK and one of the largest real estate companies in Europe. The firm's 11 billion pounds portfolio is built around premium workplaces, is the country pre-eminent retail platform, and a residential pipeline that will redefine urban life. The firm honed this ability over 80 years. Spotting the opportunities, building the partnerships, and continually adapting to shape the places that meet the needs of a changing world. Land Securities Group Plc was incorporated in 1995 in United Kingdom.",
+  "longName": "Land Securities Group Plc",
+  "marketCap": 5604807680,
+  "numberOfAnalystOpinions": 17,
+  "operatingCashflow": 300000000,
+  "operatingMargins": 0.5011,
+  "payoutRatio": 0.6271,
+  "priceToBook": 0.7571,
+  "profitMargins": 0.542,
+  "quickRatio": 0.398,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0243,
+  "returnOnEquity": 0.0752,
+  "revenueGrowth": 0.028,
+  "sector": "Real Estate",
+  "targetMeanPrice": 744.824,
+  "totalCash": 38000000,
+  "totalDebt": 4634999808,
+  "trailingPE": 10.4077
+ },
+ "v": 3
+}

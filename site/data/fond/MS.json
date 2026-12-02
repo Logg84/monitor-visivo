@@ -1,0 +1,54 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 1.22,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 50210000000.0,
+    "2023": 50667000000.0,
+    "2024": 57621000000.0,
+    "2025": 65966000000.0
+   },
+   "utile_netto": {
+    "2022": 11029000000.0,
+    "2023": 9087000000.0,
+    "2024": 13390000000.0,
+    "2025": 16861000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 2.124,
+  "debito_netto": -187925987328,
+  "debtToEquity": 489.762,
+  "dividendYield": 2.63,
+  "earningsGrowth": 0.082,
+  "fiftyTwoWeekHigh": 232.25,
+  "fiftyTwoWeekLow": 152.8,
+  "financialCurrency": "USD",
+  "forwardPE": 12.8163,
+  "grossMargins": 0.8731,
+  "industry": "Capital Markets",
+  "longBusinessSummary": "Morgan Stanley, a financial holding company, provides various financial products and services to corporations, governments, financial institutions, and individuals in the Americas, Asia, Europe, the Middle East, and Africa. It operates through Institutional Securities, Wealth Management, and Investment Management segments. The company offers capital raising and financial advisory services, including services related to the underwriting of debt, equity securities, and other products, as well as advice on mergers and acquisitions, restructurings, and project finance. It also provides equity and fixed income products comprising sales, financing, prime brokerage, and market-making services; Asia wealth management; business-related investments services; originating corporate and commercial real estate loans, secured lending facilities, and extending securities-based and other financing; and research activities. In addition, the company offers financial advisor-led brokerage, investment…",
+  "longName": "Morgan Stanley",
+  "marketCap": 273204428800,
+  "numberOfAnalystOpinions": 22,
+  "operatingCashflow": -58278998016,
+  "operatingMargins": 0.402,
+  "payoutRatio": 0.3291,
+  "priceToBook": 2.5483,
+  "profitMargins": 0.2563,
+  "quickRatio": 1.726,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0135,
+  "returnOnEquity": 0.1804,
+  "revenueGrowth": 0.108,
+  "sector": "Financial Services",
+  "targetMeanPrice": 211.5,
+  "totalCash": 767412011008,
+  "totalDebt": 579486023680,
+  "trailingPE": 13.8612
+ },
+ "v": 3
+}

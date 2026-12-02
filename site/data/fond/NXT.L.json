@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 1.087,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2023": 5034000000.0,
+    "2024": 5491000000.0,
+    "2025": 6118100000.0,
+    "2026": 6901300000.0
+   },
+   "utile_netto": {
+    "2023": 711700000.0,
+    "2024": 802300000.0,
+    "2025": 736100000.0,
+    "2026": 888500000.0
+   },
+   "utile_operativo": {
+    "2023": 927200000.0,
+    "2024": 968700000.0,
+    "2025": 1092800000.0,
+    "2026": 1277200000.0
+   }
+  },
+  "country": "United Kingdom",
+  "currency": "GBp",
+  "currentRatio": 1.548,
+  "debito_netto": 1893799936,
+  "debito_netto_su_ebitda": 1.28,
+  "debtToEquity": 120.189,
+  "dividendYield": 1.69,
+  "earningsGrowth": 0.128,
+  "ebitda": 1483000064,
+  "enterpriseToEbitda": 13.723,
+  "fiftyTwoWeekHigh": 16200.0,
+  "fiftyTwoWeekLow": 11695.0,
+  "financialCurrency": "GBP",
+  "forwardPE": 18.0297,
+  "freeCashflow": 734462528,
+  "grossMargins": 0.4413,
+  "industry": "Apparel Retail",
+  "longBusinessSummary": "NEXT plc engages in the retail of clothing, homeware, and beauty products in the United Kingdom, rest of Europe, the Middle East, Asia, and internationally. It operates through Retail Stores, Online (UK), Online (International), NEXT Finance, Total Platform, and Other Business Activities segments. The company offers NEXT branded products; and women's, men's, children's fashion clothing, and accessories; and third-party branded products. It also provides consumer credit; services to third-party brands, including websites, marketing, warehousing, distribution networks, and contact centers; and property management, which holds and leases properties. The company operates through retail stores, online retail platforms, and franchise stores. The company was formerly known as J Hepworth & Son and changed its name to NEXT plc in 1986. NEXT plc was founded in 1864 and is headquartered in Enderby, the United Kingdom.",
+  "longName": "NEXT plc",
+  "marketCap": 18167298048,
+  "numberOfAnalystOpinions": 20,
+  "operatingCashflow": 1314499968,
+  "operatingMargins": 0.1859,
+  "payoutRatio": 0.3409,
+  "priceToBook": 12.1823,
+  "profitMargins": 0.1289,
+  "quickRatio": 0.889,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.161,
+  "returnOnEquity": 0.5454,
+  "revenueGrowth": 0.096,
+  "sector": "Consumer Cyclical",
+  "targetMeanPrice": 16485.25,
+  "totalCash": 62400000,
+  "totalDebt": 1956199936,
+  "trailingPE": 20.2481
+ },
+ "v": 3
+}

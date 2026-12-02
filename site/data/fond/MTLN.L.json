@@ -1,0 +1,63 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 6306472000.0,
+    "2023": 5491685000.0,
+    "2024": 5682956000.0,
+    "2025": 7106996000.0
+   },
+   "utile_netto": {
+    "2022": 465898000.0,
+    "2023": 623110000.0,
+    "2024": 614587000.0,
+    "2025": 314468000.0
+   },
+   "utile_operativo": {
+    "2022": 743884000.0,
+    "2023": 905268000.0,
+    "2024": 884139000.0,
+    "2025": 362416000.0
+   }
+  },
+  "country": "Greece",
+  "currency": "EUR",
+  "currentRatio": 1.809,
+  "debito_netto": 2844345088,
+  "debito_netto_su_ebitda": 4.92,
+  "debtToEquity": 166.043,
+  "dividendYield": 2.37,
+  "earningsGrowth": 0.221,
+  "ebitda": 577603968,
+  "enterpriseToEbitda": 15.766,
+  "fiftyTwoWeekHigh": 55.0,
+  "fiftyTwoWeekLow": 30.5,
+  "financialCurrency": "EUR",
+  "forwardPE": 8.1169,
+  "freeCashflow": 731955136,
+  "grossMargins": 0.0837,
+  "industry": "Utilities - Diversified",
+  "longBusinessSummary": "Metlen Energy & Metals PLC operates as an industrial and energy company focusing on the metals and energy sectors worldwide. The company engages in the development, construction, and operation of thermal power plants; and design and construction of electricity infrastructure projects. It also develops RES and energy storage projects; manages power generation and energy plants; and retails electricity and natural gas supply. In addition, the company engages in the procurement and management of natural gas and other energy products for large B2B corporate clients; and develops large-scale energy projects for electricity production and energy transition. Further, it extracts, processes, and refines alumina, aluminium, bauxite, and various metals and minerals. Additionally, the company undertakes various infrastructure construction projects, such as roadworks, buildings, and railway and port projects, as well as solid and liquid waste management projects; and designs, constructs,…",
+  "longName": "Metlen Energy & Metals PLC",
+  "marketCap": 6107322880,
+  "numberOfAnalystOpinions": 4,
+  "operatingCashflow": 1169358976,
+  "operatingMargins": 0.052,
+  "payoutRatio": 0.3898,
+  "priceToBook": 1.9414,
+  "profitMargins": 0.0499,
+  "quickRatio": 1.507,
+  "quoteType": "EQUITY",
+  "recommendationKey": "none",
+  "returnOnAssets": 0.0206,
+  "returnOnEquity": 0.1169,
+  "revenueGrowth": 0.105,
+  "sector": "Utilities",
+  "targetMeanPrice": 57.75,
+  "totalCash": 2591942912,
+  "totalDebt": 5436288000,
+  "trailingPE": 17.2691
+ },
+ "v": 3
+}

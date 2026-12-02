@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 1.045,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2023": 211915000000.0,
+    "2024": 245122000000.0,
+    "2025": 281724000000.0,
+    "2026": 331839000000.0
+   },
+   "utile_netto": {
+    "2023": 72361000000.0,
+    "2024": 88136000000.0,
+    "2025": 101832000000.0,
+    "2026": 133749000000.0
+   },
+   "utile_operativo": {
+    "2023": 88523000000.0,
+    "2024": 109433000000.0,
+    "2025": 128528000000.0,
+    "2026": 155237000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.225,
+  "debito_netto": 69421998080,
+  "debito_netto_su_ebitda": 0.34,
+  "debtToEquity": 28.465,
+  "dividendYield": 0.82,
+  "earningsGrowth": 0.323,
+  "ebitda": 205690994688,
+  "enterpriseToEbitda": 17.503,
+  "fiftyTwoWeekHigh": 559.15,
+  "fiftyTwoWeekLow": 349.2,
+  "financialCurrency": "USD",
+  "forwardPE": 19.6691,
+  "freeCashflow": 2994125056,
+  "grossMargins": 0.6766,
+  "industry": "Software - Infrastructure",
+  "longBusinessSummary": "Microsoft Corporation, a technology company, develops and supports a portfolio of technology solutions for individuals and businesses worldwide. Its products include operating systems, server applications, business solution applications, software development tools, desktop and server management tools, and video games; and devices, such as PCs, tablets, gaming and entertainment consoles, other intelligent devices, and related accessories. The company's Productivity and Business Processes segment offers Microsoft 365 Commercial, Enterprise Mobility + Security, Power BI, Exchange, SharePoint, Microsoft Teams, Microsoft 365 Security and Compliance, Microsoft 365 Copilot, and Windows Commercial on-premises and Office licensed on-premises. This segment also provides Microsoft 365 Consumer products and cloud services; LinkedIn, including talent solutions, marketing solutions, subscriptions, and sales solutions; Dynamics 365, a set of cloud-based applications; and on-premises ERP and CRM…",
+  "longName": "Microsoft Corporation",
+  "marketCap": 3538878726144,
+  "numberOfAnalystOpinions": 54,
+  "operatingCashflow": 195877994496,
+  "operatingMargins": 0.471,
+  "payoutRatio": 0.19,
+  "priceToBook": 7.5222,
+  "profitMargins": 0.4117,
+  "quickRatio": 1.068,
+  "quoteType": "EQUITY",
+  "recommendationKey": "strong_buy",
+  "returnOnAssets": 0.1441,
+  "returnOnEquity": 0.3422,
+  "revenueGrowth": 0.188,
+  "sector": "Technology",
+  "targetMeanPrice": 636.1765,
+  "totalCash": 64509001728,
+  "totalDebt": 133930999808,
+  "trailingPE": 24.8716
+ },
+ "v": 3
+}

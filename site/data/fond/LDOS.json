@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.544,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 14396000000.0,
+    "2023": 15438000000.0,
+    "2024": 16662000000.0,
+    "2025": 17174000000.0
+   },
+   "utile_netto": {
+    "2022": 685000000.0,
+    "2023": 199000000.0,
+    "2024": 1254000000.0,
+    "2025": 1448000000.0
+   },
+   "utile_operativo": {
+    "2022": 1133000000.0,
+    "2023": 1302000000.0,
+    "2024": 1815000000.0,
+    "2025": 2100000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.599,
+  "debito_netto": 5933999744,
+  "debito_netto_su_ebitda": 2.46,
+  "debtToEquity": 125.627,
+  "dividendYield": 1.39,
+  "earningsGrowth": 0.163,
+  "ebitda": 2411000064,
+  "enterpriseToEbitda": 9.048,
+  "fiftyTwoWeekHigh": 205.0,
+  "fiftyTwoWeekLow": 98.86,
+  "financialCurrency": "USD",
+  "forwardPE": 11.1655,
+  "freeCashflow": 1037500032,
+  "grossMargins": 0.1763,
+  "industry": "Information Technology Services",
+  "longBusinessSummary": "Leidos Holdings, Inc., together with its subsidiaries, provides services and solutions for government and commercial customers in the United States and internationally. The National Security & Digital segment provides national security software; services by using artificial intelligence and machine learning to coordinate sea, ground, air, and space to help warfighters; offensive, defensive, and physical cyber operation solutions; intelligence analysis, operational support, logistics operations, security, linguistics, force production, biometrics, chemical, biological, radiological, nuclear, and explosives, energetics, training, and other services; and Digital Modernization and transformation services. The Health & Civil segment offers air traffic control systems; health mission software; managed health services; infrastructure management and operation; logistical operations and information technology support; and life science research and development support services. The Commercial &…",
+  "longName": "Leidos Holdings, Inc.",
+  "marketCap": 16100859904,
+  "numberOfAnalystOpinions": 15,
+  "operatingCashflow": 2112000000,
+  "operatingMargins": 0.1184,
+  "payoutRatio": 0.1537,
+  "priceToBook": 3.1131,
+  "profitMargins": 0.0797,
+  "quickRatio": 1.125,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0908,
+  "returnOnEquity": 0.2827,
+  "revenueGrowth": 0.036,
+  "sector": "Technology",
+  "targetMeanPrice": 153.7333,
+  "totalCash": 630000000,
+  "totalDebt": 6563999744,
+  "trailingPE": 11.7945
+ },
+ "v": 3
+}

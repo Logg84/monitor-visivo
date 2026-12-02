@@ -1,0 +1,63 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 1.081,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 5301044000.0,
+    "2023": 5813560000.0,
+    "2024": 6108000000.0,
+    "2025": 6274000000.0
+   },
+   "utile_netto": {
+    "2022": 138995000.0,
+    "2023": -1005989000.0,
+    "2024": 167000000.0,
+    "2025": -3377000000.0
+   },
+   "utile_operativo": {
+    "2022": 422147000.0,
+    "2023": -576112000.0,
+    "2024": 619000000.0,
+    "2025": 822000000.0
+   }
+  },
+  "country": "Italy",
+  "currency": "EUR",
+  "currentRatio": 1.004,
+  "debito_netto": 4018000128,
+  "debito_netto_su_ebitda": 3.3,
+  "debtToEquity": 86.669,
+  "dividendYield": 6.62,
+  "earningsGrowth": 0.303,
+  "ebitda": 1219000064,
+  "enterpriseToEbitda": 7.682,
+  "fiftyTwoWeekHigh": 4.73,
+  "fiftyTwoWeekLow": 2.643,
+  "financialCurrency": "EUR",
+  "forwardPE": 6.9029,
+  "freeCashflow": 786499968,
+  "grossMargins": 0.4481,
+  "industry": "Software - Infrastructure",
+  "longBusinessSummary": "Nexi S.p.A. provides electronic money and payment services to banks, small and medium-sized enterprises, large international corporations, institutions, and public administrations in Italy, Nordics and Baltics, Germany, Austria, Switzerland, Poland, Southeast Europe, and internationally. The company offers payment processing and acceptance services; configuration, activation, and maintenance of Point of Sales terminals; fraud prevention services; and dispute management services, as well as customer support and value-added services. It also provides various issuing services, such as issue, supply, and management of private and corporate payment cards; payment tracking and the production of monthly statements, data analysis and price-setting support services, customer service, and dispute management, as well as communication and customer development services; installation and management of Automated Teller Machines; clearing services; and digital banking services for the management of…",
+  "longName": "Nexi S.p.A.",
+  "marketCap": 5380959232,
+  "numberOfAnalystOpinions": 16,
+  "operatingCashflow": 1194000000,
+  "operatingMargins": 0.1294,
+  "payoutRatio": 1.087,
+  "priceToBook": 0.7912,
+  "profitMargins": -0.5299,
+  "quickRatio": 0.43,
+  "quoteType": "EQUITY",
+  "recommendationKey": "none",
+  "returnOnAssets": 0.0231,
+  "returnOnEquity": -0.3861,
+  "revenueGrowth": 0.016,
+  "sector": "Technology",
+  "targetMeanPrice": 4.3694,
+  "totalCash": 1884999936,
+  "totalDebt": 5903000064
+ },
+ "v": 3
+}

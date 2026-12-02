@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.6,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 20956000000.0,
+    "2023": 28114000000.0,
+    "2024": 24753000000.0,
+    "2025": 27412000000.0
+   },
+   "utile_netto": {
+    "2022": 4147000000.0,
+    "2023": 7310000000.0,
+    "2024": 6946000000.0,
+    "2025": 6835000000.0
+   },
+   "utile_operativo": {
+    "2022": 3559000000.0,
+    "2023": 9832000000.0,
+    "2024": 7127000000.0,
+    "2025": 8020000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 0.529,
+  "debito_netto": 108353001472,
+  "debito_netto_su_ebitda": 8.09,
+  "debtToEquity": 153.254,
+  "dividendYield": 2.91,
+  "earningsGrowth": 0.932,
+  "ebitda": 13400999936,
+  "enterpriseToEbitda": 22.461,
+  "fiftyTwoWeekHigh": 98.75,
+  "fiftyTwoWeekLow": 74.41,
+  "financialCurrency": "USD",
+  "forwardPE": 20.0178,
+  "freeCashflow": -21211250688,
+  "grossMargins": 0.6017,
+  "industry": "Utilities - Regulated Electric",
+  "longBusinessSummary": "NextEra Energy, Inc., through its subsidiaries, generates, stores, transmits, distributes, and sells electric power to retail and wholesale customers in North America. It operates through Florida Power & Light Company (FPL) and NEER segments. The company generates electricity from wind, solar, nuclear, natural gas, and other clean energy assets. It also invests in generation, storage, transmission, and distribution facilities; owns, develops, constructs, manages, and operates generation facilities, including renewables, nuclear and natural gas, and battery storage facilities in the wholesale energy market in the United States and Canada, as well as electric and gas transmission assets, and natural gas pipelines; provides full energy and capacity requirement services; markets and trades in energy-related commodities; and participates in the production of natural gas, natural gas liquids, and oil. As of December 31, 2025, the company had approximately 35,963 megawatts of net generating…",
+  "longName": "NextEra Energy, Inc.",
+  "marketCap": 183451369472,
+  "numberOfAnalystOpinions": 19,
+  "operatingCashflow": 14821000192,
+  "operatingMargins": 0.3003,
+  "payoutRatio": 0.4389,
+  "priceToBook": 2.9831,
+  "profitMargins": 0.4037,
+  "quickRatio": 0.348,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0241,
+  "returnOnEquity": 0.1406,
+  "revenueGrowth": 0.016,
+  "sector": "Utilities",
+  "targetMeanPrice": 94.3105,
+  "totalCash": 5578999808,
+  "totalDebt": 113932001280,
+  "trailingPE": 15.7604
+ },
+ "v": 3
+}

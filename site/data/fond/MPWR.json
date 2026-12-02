@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 1.725,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 1794148000.0,
+    "2023": 1821072000.0,
+    "2024": 2207100000.0,
+    "2025": 2790459000.0
+   },
+   "utile_netto": {
+    "2022": 437672000.0,
+    "2023": 427374000.0,
+    "2024": 1592058000.0,
+    "2025": 621483000.0
+   },
+   "utile_operativo": {
+    "2022": 526785000.0,
+    "2023": 481736000.0,
+    "2024": 539358000.0,
+    "2025": 728636000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 3.702,
+  "debito_netto": -1069863048,
+  "debito_netto_su_ebitda": -0.92,
+  "debtToEquity": 0.572,
+  "dividendYield": 0.56,
+  "earningsGrowth": 0.473,
+  "ebitda": 1167911936,
+  "enterpriseToEbitda": 58.619,
+  "fiftyTwoWeekHigh": 1714.09,
+  "fiftyTwoWeekLow": 906.33,
+  "financialCurrency": "USD",
+  "forwardPE": 29.403,
+  "freeCashflow": 506380128,
+  "grossMargins": 0.5526,
+  "industry": "Semiconductors",
+  "longBusinessSummary": "Monolithic Power Systems, Inc. provides semiconductor-based power electronics solutions in China, Taiwan, South Korea, Southeast Asia, Europe, the United States, Japan, and internationally. The company offers direct current (DC) to DC solutions to convert and control voltages within a range of electronic systems, such as cloud-based and on-premises CPU servers and workstations, AI systems, memory, storage solutions, notebooks, infotainment, power sources, home appliances, network infrastructure, and satellite communications. It also provides alternating current (AC) to DC; driver metal-oxide-semiconductor field-effect transistors; power management integrated circuits (ICs); and current limit switch and lighting control products. The company serves storage and computing, enterprise data, automotive, communications, consumer, and industrial end markets through third-party distributors and value-added resellers. Monolithic Power Systems, Inc. was incorporated in 1997 and is based in West…",
+  "longName": "Monolithic Power Systems, Inc.",
+  "marketCap": 66890186752,
+  "numberOfAnalystOpinions": 14,
+  "operatingCashflow": 872984000,
+  "operatingMargins": 0.295,
+  "payoutRatio": 0.4165,
+  "priceToBook": 17.9238,
+  "profitMargins": 0.2389,
+  "quickRatio": 2.424,
+  "quoteType": "EQUITY",
+  "recommendationKey": "none",
+  "returnOnAssets": 0.1552,
+  "returnOnEquity": 0.2447,
+  "revenueGrowth": 0.631,
+  "sector": "Technology",
+  "targetMeanPrice": 1831.3572,
+  "totalCash": 1091234048,
+  "totalDebt": 21371000,
+  "trailingPE": 75.1974
+ },
+ "v": 3
+}

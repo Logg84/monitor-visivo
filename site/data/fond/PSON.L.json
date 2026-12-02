@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": -0.049,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 3841000000.0,
+    "2023": 3674000000.0,
+    "2024": 3552000000.0,
+    "2025": 3577000000.0
+   },
+   "utile_netto": {
+    "2022": 242000000.0,
+    "2023": 378000000.0,
+    "2024": 434000000.0,
+    "2025": 335000000.0
+   },
+   "utile_operativo": {
+    "2022": 396000000.0,
+    "2023": 513000000.0,
+    "2024": 544000000.0,
+    "2025": 596000000.0
+   }
+  },
+  "country": "United Kingdom",
+  "currency": "GBp",
+  "currentRatio": 2.001,
+  "debito_netto": 1421999936,
+  "debito_netto_su_ebitda": 2.35,
+  "debtToEquity": 52.426,
+  "dividendYield": 1.99,
+  "earningsGrowth": -0.029,
+  "ebitda": 604000000,
+  "enterpriseToEbitda": 15.37,
+  "fiftyTwoWeekHigh": 1390.0,
+  "fiftyTwoWeekLow": 874.8,
+  "financialCurrency": "GBP",
+  "forwardPE": 16.2257,
+  "freeCashflow": 838499968,
+  "grossMargins": 0.5204,
+  "industry": "Publishing",
+  "longBusinessSummary": "Pearson plc provides educational courseware, assessments, and services in the United Kingdom, the United States, Canada, the Asia Pacific, other European countries, and internationally. It operates through five segments: Assessment & Qualifications, Virtual Learning, English Language Learning, Enterprise Learning & Skills, and Higher Education. The Assessment & Qualifications segment offers pearson professional assessments, US student assessment, clinical assessment, UK GCSE, and A levels and international academic qualifications and associated courseware, including the English-speaking Canadian and Australian K-12 businesses, and PDR. The Virtual Learning segment provides virtual schools and online program management. The English Language Learning segment offers Pearson test of English, institutional courseware, and English online solutions. The Enterprise Learning & Skills segment provides vocational qualifications, GED, TalentLens, Faethm, Credly, Pearson College, and Enterprise…",
+  "longName": "Pearson plc",
+  "marketCap": 7652091904,
+  "numberOfAnalystOpinions": 10,
+  "operatingCashflow": 806000000,
+  "operatingMargins": 0.1412,
+  "payoutRatio": 0.504,
+  "priceToBook": 2.347,
+  "profitMargins": 0.0878,
+  "quickRatio": 1.2,
+  "quoteType": "EQUITY",
+  "recommendationKey": "hold",
+  "returnOnAssets": 0.0509,
+  "returnOnEquity": 0.0916,
+  "revenueGrowth": 0.033,
+  "sector": "Communication Services",
+  "targetMeanPrice": 1288.5,
+  "totalCash": 339000000,
+  "totalDebt": 1760999936,
+  "trailingPE": 25.46
+ },
+ "v": 3
+}

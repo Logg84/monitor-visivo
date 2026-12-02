@@ -1,0 +1,50 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.928,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 16050000000.0,
+    "2023": 19199000000.0,
+    "2024": 18603000000.0,
+    "2025": 20028000000.0
+   },
+   "utile_netto": {
+    "2022": 3827000000.0,
+    "2023": 5460000000.0,
+    "2024": 4421000000.0,
+    "2025": 4659000000.0
+   }
+  },
+  "country": "United Kingdom",
+  "currency": "GBp",
+  "debito_netto": -166428999680,
+  "dividendYield": 4.17,
+  "earningsGrowth": 1.647,
+  "fiftyTwoWeekHigh": 123.1,
+  "fiftyTwoWeekLow": 84.64,
+  "financialCurrency": "GBP",
+  "forwardPE": 8.478,
+  "grossMargins": 0.0,
+  "industry": "Banks - Regional",
+  "longBusinessSummary": "Lloyds Banking Group plc, together with its subsidiaries, provides a range of banking and financial products and services for retail and commercial customers in the United Kingdom. It operates in three segments: Retail; Commercial Banking; and Insurance, Pensions and Investments. The Retail segment offers a range of financial service products, including current accounts, savings, mortgages, credit cards, unsecured loans, motor finance, and leasing solutions to personal customers. Its Commercial Banking segment provides lending, transactional banking, working capital management, debt financing, and risk management services to small and medium businesses, corporates, and institutions. The Insurance, Pensions and Investments segment offers insurance, investment, and pension management products and services. It also provides life assurance; and digital banking services. The company offers its products and services under the Lloyds Bank, Halifax, Bank of Scotland, Scottish Widows, MBNA,…",
+  "longName": "Lloyds Banking Group plc",
+  "marketCap": 54146568192,
+  "numberOfAnalystOpinions": 20,
+  "operatingMargins": 0.4294,
+  "payoutRatio": 0.4134,
+  "priceToBook": 1.1913,
+  "profitMargins": 0.3061,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0065,
+  "returnOnEquity": 0.1369,
+  "revenueGrowth": 0.098,
+  "sector": "Financial Services",
+  "targetMeanPrice": 114.9,
+  "totalCash": 334627995648,
+  "totalDebt": 168198995968,
+  "trailingPE": 9.542
+ },
+ "v": 3
+}

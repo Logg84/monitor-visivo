@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.321,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 86392000000.0,
+    "2023": 91471000000.0,
+    "2024": 91854000000.0,
+    "2025": 93925000000.0
+   },
+   "utile_netto": {
+    "2022": 8910000000.0,
+    "2023": 9074000000.0,
+    "2024": 9578000000.0,
+    "2025": 8240000000.0
+   },
+   "utile_operativo": {
+    "2022": 11357000000.0,
+    "2023": 12913000000.0,
+    "2024": 12920000000.0,
+    "2025": 13491000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 0.943,
+  "debito_netto": 40718001152,
+  "debito_netto_su_ebitda": 2.12,
+  "debtToEquity": 230.716,
+  "dividendYield": 4.19,
+  "earningsGrowth": 0.174,
+  "ebitda": 19171000320,
+  "enterpriseToEbitda": 12.177,
+  "fiftyTwoWeekHigh": 171.48,
+  "fiftyTwoWeekLow": 123.47,
+  "financialCurrency": "USD",
+  "forwardPE": 16.4501,
+  "freeCashflow": 9044249600,
+  "grossMargins": 0.5433,
+  "industry": "Beverages - Non-Alcoholic",
+  "longBusinessSummary": "PepsiCo, Inc. engages in the manufacture, marketing, distribution, and sale of various beverages and convenient foods worldwide. The company operates through six segments: PepsiCo Foods North America; PepsiCo Beverages North America; International Beverages Franchise; Europe, Middle East and Africa; Latin America Foods; and Asia Pacific Foods. It offers cereals, chips, dips, granola bars, oatmeal, pasta, rice, and syrups and mixes; refrigerated dips and spreads; beverage concentrates, fountain syrups, and finished goods; and ready-to-drink tea and coffee products. The company also provides SodaStream sparkling water makers and related products, as well as various dairy products under the Agusha, Chudo, and Domik v Derevne brands. It serves wholesale and other distributors, foodservice customers, grocery stores, drug stores, convenience stores, discount/dollar stores, mass merchandisers, membership stores, hard discounters, e-commerce retailers and authorized independent bottlers, and…",
+  "longName": "PepsiCo, Inc.",
+  "marketCap": 192650706944,
+  "numberOfAnalystOpinions": 22,
+  "operatingCashflow": 14568999936,
+  "operatingMargins": 0.1605,
+  "payoutRatio": 0.7302,
+  "priceToBook": 8.6502,
+  "profitMargins": 0.1109,
+  "quickRatio": 0.718,
+  "quoteType": "EQUITY",
+  "recommendationKey": "hold",
+  "returnOnAssets": 0.0902,
+  "returnOnEquity": 0.5219,
+  "revenueGrowth": 0.056,
+  "sector": "Consumer Defensive",
+  "targetMeanPrice": 141.2727,
+  "totalCash": 11162999808,
+  "totalDebt": 51881000960,
+  "trailingPE": 17.8949
+ },
+ "v": 3
+}

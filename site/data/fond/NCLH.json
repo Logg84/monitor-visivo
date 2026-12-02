@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 1.964,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 4843760000.0,
+    "2023": 8549924000.0,
+    "2024": 9479651000.0,
+    "2025": 9827592000.0
+   },
+   "utile_netto": {
+    "2022": -2269909000.0,
+    "2023": 166178000.0,
+    "2024": 910257000.0,
+    "2025": 423246000.0
+   },
+   "utile_operativo": {
+    "2022": -1551757000.0,
+    "2023": 930911000.0,
+    "2024": 1465906000.0,
+    "2025": 1560868000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 0.225,
+  "debito_netto": 15770317728,
+  "debito_netto_su_ebitda": 6.29,
+  "debtToEquity": 508.958,
+  "dividendYield": 0.0,
+  "earningsGrowth": 0.243,
+  "ebitda": 2508570880,
+  "enterpriseToEbitda": 9.774,
+  "fiftyTwoWeekHigh": 25.13,
+  "fiftyTwoWeekLow": 13.63,
+  "financialCurrency": "USD",
+  "forwardPE": 13.5387,
+  "freeCashflow": -1046450624,
+  "grossMargins": 0.414,
+  "industry": "Travel Services",
+  "longBusinessSummary": "Norwegian Cruise Line Holdings Ltd., together with its subsidiaries, operates as a cruise company in North America, Europe, the Asia-Pacific, and internationally. It offers itineraries to destinations, such as Europe, Asia, Australia, New Zealand, South America, Africa, Canada, Bermuda, the Caribbean, and Alaska; and inter-island itinerary in Hawaii. The company also provides features, amenities, and activities, including various accommodations, dining venues, bars and lounges, spas, casino and retail shopping areas, and entertainment choices; shore excursions at each port of call, and air transportation and hotel packages for stays before or after a voyage. It offers its products and services under the Norwegian Cruise Line, Oceania Cruises, and Regent Seven Seas Cruises brands. The company was founded in 1966 and is based in Miami, Florida.",
+  "longName": "Norwegian Cruise Line Holdings Ltd.",
+  "marketCap": 8795124736,
+  "numberOfAnalystOpinions": 24,
+  "operatingCashflow": 2165469952,
+  "operatingMargins": 0.1406,
+  "payoutRatio": 0.0,
+  "priceToBook": 2.7932,
+  "profitMargins": 0.082,
+  "quickRatio": 0.087,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0386,
+  "returnOnEquity": 0.3118,
+  "revenueGrowth": 0.003,
+  "sector": "Consumer Cyclical",
+  "targetMeanPrice": 19.625,
+  "totalCash": 256508000,
+  "totalDebt": 16026825728,
+  "trailingPE": 10.5801
+ },
+ "v": 3
+}

@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 1.284,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 17073903000.0,
+    "2023": 20882206000.0,
+    "2024": 23672795000.0,
+    "2025": 28479697000.0
+   },
+   "utile_netto": {
+    "2022": 491189000.0,
+    "2023": 744689000.0,
+    "2024": 904824000.0,
+    "2025": 1028378000.0
+   },
+   "utile_operativo": {
+    "2022": 838471000.0,
+    "2023": 1092935000.0,
+    "2024": 1303048000.0,
+    "2025": 1587077000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.164,
+  "debito_netto": 5196624128,
+  "debito_netto_su_ebitda": 1.39,
+  "debtToEquity": 70.722,
+  "dividendYield": 0.08,
+  "earningsGrowth": 1.031,
+  "ebitda": 3737136128,
+  "enterpriseToEbitda": 27.719,
+  "fiftyTwoWeekHigh": 788.75,
+  "fiftyTwoWeekLow": 408.36,
+  "financialCurrency": "USD",
+  "forwardPE": 31.1828,
+  "freeCashflow": 3141412864,
+  "grossMargins": 0.1576,
+  "industry": "Engineering & Construction",
+  "longBusinessSummary": "Quanta Services, Inc. offers infrastructure solutions for the electric and gas utility, power generation, load center, manufacturing, communications, pipeline, and energy industries. The company's Electric Infrastructure Solutions segment engages in the design, procurement, construction, upgrade, repair, and maintenance of electric power transmission and distribution infrastructure and substation facilities; installation, maintenance, and upgrade of electric power infrastructure projects; installation of smart grid technologies on electric power networks; and design, installation, maintenance, and repair of commercial and industrial wirings. This segment offers aviation; emergency aerial firefighting services; emergency restoration; and other engineering and technical services; design and construction solutions to wireline and wireless communications, cable multi-system operators, technology companies, and other customers; engineering, procurement, new construction, and repair and…",
+  "longName": "Quanta Services, Inc.",
+  "marketCap": 102422790144,
+  "numberOfAnalystOpinions": 30,
+  "operatingCashflow": 4068494080,
+  "operatingMargins": 0.0707,
+  "payoutRatio": 0.0398,
+  "priceToBook": 9.7186,
+  "profitMargins": 0.0451,
+  "quickRatio": 1.05,
+  "quoteType": "EQUITY",
+  "recommendationKey": "strong_buy",
+  "returnOnAssets": 0.0593,
+  "returnOnEquity": 0.1802,
+  "revenueGrowth": 0.574,
+  "sector": "Industrials",
+  "targetMeanPrice": 769.7837,
+  "totalCash": 2315270912,
+  "totalDebt": 7511895040,
+  "trailingPE": 61.5158
+ },
+ "v": 3
+}

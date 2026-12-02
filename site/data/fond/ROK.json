@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 1.515,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2023": 9058000000.0,
+    "2024": 8264000000.0,
+    "2025": 8342000000.0,
+    "2026": 8989000000.0
+   },
+   "utile_netto": {
+    "2023": 1387000000.0,
+    "2024": 953000000.0,
+    "2025": 869000000.0,
+    "2026": 1409000000.0
+   },
+   "utile_operativo": {
+    "2023": 1693000000.0,
+    "2024": 1192000000.0,
+    "2025": 1423000000.0,
+    "2026": 1769000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.03,
+  "debito_netto": 3206000064,
+  "debito_netto_su_ebitda": 1.61,
+  "debtToEquity": 102.392,
+  "dividendYield": 1.42,
+  "earningsGrowth": 1.52,
+  "ebitda": 1996000000,
+  "enterpriseToEbitda": 24.029,
+  "fiftyTwoWeekHigh": 497.36,
+  "fiftyTwoWeekLow": 347.53,
+  "financialCurrency": "USD",
+  "forwardPE": 23.9314,
+  "freeCashflow": 1346375040,
+  "grossMargins": 0.489,
+  "industry": "Specialty Industrial Machinery",
+  "longBusinessSummary": "Rockwell Automation, Inc., together with its subsidiaries, provides industrial automation and digital transformation solutions in North America, Europe, the Middle East, Africa, the Asia Pacific, and Latin America. It operates in three segments: Intelligent Devices, Software & Control, and Lifecycle Services. The company offers drives, motion, material handling, safety, sensing, industrial components, hardware, software, and configured-to-order products; and control and visualization software and hardware, digital twin, simulation and information software, network and security infrastructure, and custom-engineered systems and software. It also provides digital consulting services; professional services, including engineered-to-order solutions; recurring services, such as cybersecurity, safety, asset management, and remote monitoring; customer technical support and repair services; optimization consulting services; and training services, as well as spare parts. The company sells its…",
+  "longName": "Rockwell Automation, Inc.",
+  "marketCap": 43967127552,
+  "numberOfAnalystOpinions": 25,
+  "operatingCashflow": 1958000000,
+  "operatingMargins": 0.1883,
+  "payoutRatio": 0.4402,
+  "priceToBook": 12.3942,
+  "profitMargins": 0.1568,
+  "quickRatio": 0.617,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0941,
+  "returnOnEquity": 0.3873,
+  "revenueGrowth": 0.007,
+  "sector": "Industrials",
+  "targetMeanPrice": 446.2,
+  "totalCash": 433000000,
+  "totalDebt": 3639000064,
+  "trailingPE": 31.0046
+ },
+ "v": 3
+}

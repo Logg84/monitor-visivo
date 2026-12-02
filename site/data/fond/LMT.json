@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.081,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 65984000000.0,
+    "2023": 67571000000.0,
+    "2024": 71043000000.0,
+    "2025": 75048000000.0
+   },
+   "utile_netto": {
+    "2022": 5732000000.0,
+    "2023": 6920000000.0,
+    "2024": 5336000000.0,
+    "2025": 5017000000.0
+   },
+   "utile_operativo": {
+    "2022": 8348000000.0,
+    "2023": 8507000000.0,
+    "2024": 7013000000.0,
+    "2025": 7731000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.263,
+  "debito_netto": 14537999872,
+  "debito_netto_su_ebitda": 1.47,
+  "debtToEquity": 203.697,
+  "dividendYield": 2.4,
+  "earningsGrowth": 0.147,
+  "ebitda": 9857999872,
+  "enterpriseToEbitda": 15.517,
+  "fiftyTwoWeekHigh": 692.0,
+  "fiftyTwoWeekLow": 439.05,
+  "financialCurrency": "USD",
+  "forwardPE": 18.1992,
+  "freeCashflow": 5645499904,
+  "grossMargins": 0.1173,
+  "industry": "Aerospace & Defense",
+  "longBusinessSummary": "Lockheed Martin Corporation, an aerospace and defense company, engages in the research, design, development, manufacture, integration, and sustainment of technology systems, products, and services in the United States, Europe, Asia, the Middle East, and internationally. The company operates through four segments: Aeronautics; Missiles and Fire Control (MFC); Rotary and Mission Systems (RMS); and Space. The Aeronautics segment offers combat and air mobility aircraft, unmanned air vehicles, and related technologies. The MFC segment provides air and missile defense systems; tactical missiles and precision strike weapon systems; logistics; fire control systems; mission operations support, readiness, engineering support, and integration services; and ground vehicles. The RMS segment offers military and commercial helicopters, surface ships, sea- and land-based missile defense systems, radar and laser systems, sea- and air-based mission and combat systems, command and control mission…",
+  "longName": "Lockheed Martin Corporation",
+  "marketCap": 140138971136,
+  "numberOfAnalystOpinions": 22,
+  "operatingCashflow": 10112000000,
+  "operatingMargins": 0.1083,
+  "payoutRatio": 0.4901,
+  "priceToBook": 13.8657,
+  "profitMargins": 0.0823,
+  "quickRatio": 1.058,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0858,
+  "returnOnEquity": 0.8019,
+  "revenueGrowth": 0.113,
+  "sector": "Industrials",
+  "targetMeanPrice": 660.8637,
+  "totalCash": 5960000000,
+  "totalDebt": 20497999872,
+  "trailingPE": 21.9562
+ },
+ "v": 3
+}

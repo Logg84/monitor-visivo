@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": -0.032,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 1394862000.0,
+    "2023": 1632488000.0,
+    "2024": 2004725000.0,
+    "2025": 2247116000.0
+   },
+   "utile_netto": {
+    "2022": 72119000.0,
+    "2023": 67943000.0,
+    "2024": 98597000.0,
+    "2025": 174295000.0
+   },
+   "utile_operativo": {
+    "2022": 246087000.0,
+    "2023": 325398000.0,
+    "2024": 370883000.0,
+    "2025": 451310000.0
+   }
+  },
+  "country": "Italy",
+  "currency": "EUR",
+  "currentRatio": 0.76,
+  "debito_netto": 2260721888,
+  "debito_netto_su_ebitda": 3.32,
+  "debtToEquity": 1070.702,
+  "dividendYield": 1.61,
+  "earningsGrowth": 0.383,
+  "ebitda": 680249024,
+  "enterpriseToEbitda": 12.562,
+  "fiftyTwoWeekHigh": 28.89,
+  "fiftyTwoWeekLow": 19.82,
+  "financialCurrency": "EUR",
+  "forwardPE": 12.1612,
+  "freeCashflow": 180196752,
+  "grossMargins": 0.3774,
+  "industry": "Gambling",
+  "longBusinessSummary": "Lottomatica Group S.p.A., together with its subsidiaries, operates in the gaming market in Italy. The company operates through Online, Sports Franchise, and Gaming Franchise segments. The Online segment provides a range of online games, such as sports betting, virtual betting, horse betting, online casino games, bingo, poker, betting exchange, and skill games through the GoldBet.it, Better.it, Lottomatica.it, Betflag.it, Totosì.it, and Planetwin365.it websites. The Sports Franchise segment offers various retail offerings, such as sports betting, virtual betting, and horserace betting under the GoldBet, Intralot, Better, and Planetwin365 brands. The Gaming Franchise segment engages in the management of gaming halls and concession activities for video lottery terminals and amusement with prize machines. Lottomatica Group S.p.A. was incorporated in 2019 and is based in Rome, Italy.",
+  "longName": "Lottomatica Group S.p.A.",
+  "marketCap": 6179914240,
+  "numberOfAnalystOpinions": 17,
+  "operatingCashflow": 649736000,
+  "operatingMargins": 0.2224,
+  "payoutRatio": 0.4632,
+  "priceToBook": 34.6026,
+  "profitMargins": 0.0997,
+  "quickRatio": 0.579,
+  "quoteType": "EQUITY",
+  "recommendationKey": "strong_buy",
+  "returnOnAssets": 0.0898,
+  "returnOnEquity": 0.6401,
+  "revenueGrowth": 0.026,
+  "sector": "Consumer Cyclical",
+  "targetMeanPrice": 33.9206,
+  "totalCash": 279647008,
+  "totalDebt": 2540368896,
+  "trailingPE": 28.4105
+ },
+ "v": 3
+}

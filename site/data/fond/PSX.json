@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.672,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 169990000000.0,
+    "2023": 147399000000.0,
+    "2024": 143153000000.0,
+    "2025": 132376000000.0
+   },
+   "utile_netto": {
+    "2022": 11024000000.0,
+    "2023": 7015000000.0,
+    "2024": 2117000000.0,
+    "2025": 4403000000.0
+   },
+   "utile_operativo": {
+    "2022": 9620000000.0,
+    "2023": 7950000000.0,
+    "2024": 1746000000.0,
+    "2025": 3381000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.344,
+  "debito_netto": 12682000896,
+  "debito_netto_su_ebitda": 0.82,
+  "debtToEquity": 52.193,
+  "dividendYield": 2.12,
+  "earningsGrowth": 42.99,
+  "ebitda": 15379999744,
+  "enterpriseToEbitda": 7.262,
+  "fiftyTwoWeekHigh": 299.39,
+  "fiftyTwoWeekLow": 127.16,
+  "financialCurrency": "USD",
+  "forwardPE": 8.1231,
+  "freeCashflow": 9516749824,
+  "grossMargins": 0.1508,
+  "industry": "Oil & Gas Refining & Marketing",
+  "longBusinessSummary": "Phillips 66 operates as an integrated downstream energy provider in the United States, the United Kingdom, Germany, and internationally. It operates through five segments: Midstream, Chemicals, Refining, Marketing and Specialties (M&S), and Renewable Fuels. The Midstream segment provides crude oil and refined petroleum product transportation, terminaling, and storage services, as well as natural gas and natural gas liquids (NGL) gathering, processing, transportation, fractionation, storage and marketing services. It also exports liquefied petroleum gas. The Chemicals segment produces and markets ethylene and other olefin products; aromatics and styrenics products, such as benzene, cyclohexane, styrene, and polystyrene; various specialty chemical products, including organosulfur chemicals, solvents, catalysts, and chemicals used in drilling and mining; and petrochemicals and plastics. The Refining segment refines crude oil and other feedstocks into petroleum products, such as gasolines…",
+  "longName": "Phillips 66",
+  "marketCap": 98606391296,
+  "numberOfAnalystOpinions": 19,
+  "operatingCashflow": 15027999744,
+  "operatingMargins": 0.082,
+  "payoutRatio": 0.1607,
+  "priceToBook": 2.8722,
+  "profitMargins": 0.0748,
+  "quickRatio": 0.918,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.1064,
+  "returnOnEquity": 0.3984,
+  "revenueGrowth": 0.464,
+  "sector": "Energy",
+  "targetMeanPrice": 287.5263,
+  "totalCash": 5848000000,
+  "totalDebt": 18530000896,
+  "trailingPE": 7.9494
+ },
+ "v": 3
+}

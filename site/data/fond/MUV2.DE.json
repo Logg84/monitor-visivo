@@ -1,0 +1,53 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.266,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 57546000000.0,
+    "2023": 59515000000.0,
+    "2024": 64424000000.0,
+    "2025": 62310000000.0
+   },
+   "utile_netto": {
+    "2022": 5313000000.0,
+    "2023": 4606000000.0,
+    "2024": 5704000000.0,
+    "2025": 6118000000.0
+   }
+  },
+  "country": "Germany",
+  "currency": "EUR",
+  "currentRatio": 0.266,
+  "debito_netto": 1344999936,
+  "debtToEquity": 22.366,
+  "dividendYield": 4.11,
+  "earningsGrowth": -0.099,
+  "fiftyTwoWeekHigh": 602.8,
+  "fiftyTwoWeekLow": 437.4,
+  "financialCurrency": "EUR",
+  "forwardPE": 11.3357,
+  "grossMargins": 0.3396,
+  "industry": "Insurance - Reinsurance",
+  "longBusinessSummary": "Münchener Rückversicherungs-Gesellschaft Aktiengesellschaft in München engages in the insurance and reinsurance businesses worldwide. The company operates through six segments: Life and Health Reinsurance, Property-Casualty Reinsurance, Global Specialty Insurance, ERGO Life and Health Germany, ERGO Property-Casualty Germany, and ERGO International. The company offers life and health reinsurance solutions, such as digital underwriting and advanced analytics solutions, health insurance management system, financial market risks, financing, portfolio risk management, digitalized investment-linked solution, data analytics, underwriting and claims, medical research, capital management, and health market, as well as MIRA digital suite that includes MIRA PoS, MIRApply insured and physician, claims risk assessment, and CLARA plus. It also provides property and casualty reinsurance solutions, including agricultural reinsurance; business advisory, personal lines, portfolio management, insurance…",
+  "longName": "Münchener Rückversicherungs-Gesellschaft Aktiengesellschaft in München",
+  "marketCap": 73576300544,
+  "numberOfAnalystOpinions": 16,
+  "operatingMargins": 0.1452,
+  "payoutRatio": 0.4504,
+  "priceToBook": 2.2048,
+  "profitMargins": 0.1044,
+  "quickRatio": 0.215,
+  "quoteType": "EQUITY",
+  "recommendationKey": "hold",
+  "returnOnAssets": 0.0204,
+  "returnOnEquity": 0.2011,
+  "revenueGrowth": 0.117,
+  "sector": "Financial Services",
+  "targetMeanPrice": 562.875,
+  "totalCash": 6118000128,
+  "totalDebt": 7463000064,
+  "trailingPE": 10.876
+ },
+ "v": 3
+}

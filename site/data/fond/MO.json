@@ -1,0 +1,62 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.463,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 20688000000.0,
+    "2023": 20502000000.0,
+    "2024": 20444000000.0,
+    "2025": 20139000000.0
+   },
+   "utile_netto": {
+    "2022": 5764000000.0,
+    "2023": 8130000000.0,
+    "2024": 11264000000.0,
+    "2025": 6947000000.0
+   },
+   "utile_operativo": {
+    "2022": 11919000000.0,
+    "2023": 11547000000.0,
+    "2024": 11630000000.0,
+    "2025": 12035000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 0.579,
+  "debito_netto": 21363999744,
+  "debito_netto_su_ebitda": 1.66,
+  "dividendYield": 5.87,
+  "earningsGrowth": 0.067,
+  "ebitda": 12862999552,
+  "enterpriseToEbitda": 11.447,
+  "fiftyTwoWeekHigh": 79.97,
+  "fiftyTwoWeekLow": 54.7,
+  "financialCurrency": "USD",
+  "forwardPE": 13.0048,
+  "freeCashflow": 7057249792,
+  "grossMargins": 0.7243,
+  "industry": "Tobacco",
+  "longBusinessSummary": "Altria Group, Inc., through its subsidiaries, manufactures and sells smokeable and oral tobacco products in the United States. It offers cigarettes primarily under the Marlboro brand; large cigars and pipe tobacco under the Black & Mild brand; moist smokeless tobacco and oral tobacco products under the Copenhagen, Skoal, Red Seal, and Husky brands; oral nicotine pouches under the on! brand; and e-vapor products under the NJOY ACE brand. The company sells its products to distributors, as well as large retail organizations, such as chain stores. Altria Group, Inc. was founded in 1822 and is headquartered in Richmond, Virginia.",
+  "longName": "Altria Group, Inc.",
+  "marketCap": 128650207232,
+  "numberOfAnalystOpinions": 7,
+  "operatingCashflow": 9422000128,
+  "operatingMargins": 0.6124,
+  "payoutRatio": 0.8845,
+  "priceToBook": -57.8459,
+  "profitMargins": 0.3933,
+  "quickRatio": 0.367,
+  "quoteType": "EQUITY",
+  "recommendationKey": "hold",
+  "returnOnAssets": 0.2273,
+  "revenueGrowth": 0.036,
+  "sector": "Consumer Defensive",
+  "targetMeanPrice": 73.5714,
+  "totalCash": 2696999936,
+  "totalDebt": 24060999680,
+  "trailingPE": 16.1125
+ },
+ "v": 3
+}

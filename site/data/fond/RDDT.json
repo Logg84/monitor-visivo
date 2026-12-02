@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 2.275,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 666701000.0,
+    "2023": 804029000.0,
+    "2024": 1300205000.0,
+    "2025": 2202506000.0
+   },
+   "utile_netto": {
+    "2022": -158550000.0,
+    "2023": -90824000.0,
+    "2024": -484276000.0,
+    "2025": 529721000.0
+   },
+   "utile_operativo": {
+    "2022": -172162000.0,
+    "2023": -140161000.0,
+    "2024": -560568000.0,
+    "2025": 441984000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 10.796,
+  "debito_netto": -3002023064,
+  "debito_netto_su_ebitda": -3.25,
+  "debtToEquity": 0.877,
+  "dividendYield": 0.0,
+  "earningsGrowth": 0.749,
+  "ebitda": 924921024,
+  "enterpriseToEbitda": 17.381,
+  "fiftyTwoWeekHigh": 263.5,
+  "fiftyTwoWeekLow": 84.595,
+  "financialCurrency": "USD",
+  "forwardPE": 10.6787,
+  "freeCashflow": 811615232,
+  "grossMargins": 0.9155,
+  "industry": "Internet Content & Information",
+  "longBusinessSummary": "Reddit, Inc. operates a digital community in the United States and internationally. The company's platform enables user to engage in conversations, explore passions, research new hobbies, exchange goods and services, create new communities and experiences, share laughs, and find belonging. It also organizes communities based on specific interests that enable users to engage in conversations by sharing experiences, submitting links, uploading images and videos, and replying to one another. Reddit, Inc. was founded in 2005 and is headquartered in San Francisco, California.",
+  "longName": "Reddit, Inc.",
+  "marketCap": 18764849152,
+  "numberOfAnalystOpinions": 29,
+  "operatingCashflow": 1204733056,
+  "operatingMargins": 0.294,
+  "payoutRatio": 0.0,
+  "priceToBook": 5.2397,
+  "profitMargins": 0.3211,
+  "quickRatio": 10.536,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.166,
+  "returnOnEquity": 0.3203,
+  "revenueGrowth": 0.53,
+  "sector": "Communication Services",
+  "targetMeanPrice": 146.7379,
+  "totalCash": 3033432064,
+  "totalDebt": 31409000,
+  "trailingPE": 19.8327
+ },
+ "v": 3
+}

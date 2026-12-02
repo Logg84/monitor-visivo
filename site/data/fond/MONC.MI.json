@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 1.099,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 2602890000.0,
+    "2023": 2984217000.0,
+    "2024": 3108924000.0,
+    "2025": 3132128000.0
+   },
+   "utile_netto": {
+    "2022": 606697000.0,
+    "2023": 611931000.0,
+    "2024": 639596000.0,
+    "2025": 626670000.0
+   },
+   "utile_operativo": {
+    "2022": 774547000.0,
+    "2023": 893839000.0,
+    "2024": 908824000.0,
+    "2025": 913356000.0
+   }
+  },
+  "country": "Italy",
+  "currency": "EUR",
+  "currentRatio": 2.304,
+  "debito_netto": 93395968,
+  "debito_netto_su_ebitda": 0.1,
+  "debtToEquity": 33.88,
+  "dividendYield": 3.53,
+  "earningsGrowth": 0.071,
+  "ebitda": 910204992,
+  "enterpriseToEbitda": 11.954,
+  "fiftyTwoWeekHigh": 59.34,
+  "fiftyTwoWeekLow": 39.02,
+  "financialCurrency": "EUR",
+  "forwardPE": 15.9643,
+  "freeCashflow": 687923968,
+  "grossMargins": 0.782,
+  "industry": "Apparel Manufacturing",
+  "longBusinessSummary": "Moncler S.p.A., together with its subsidiaries, engages in the production and distribution of garments, children's clothing, footwear, eyewear and other related accessories under the Moncler and Stone Island brands. It also provides leather goods; bags, backpacks, and accessories; and glasses. The company operates through directly operated stores, e-concessions, multi-brand sales outlets, shop-in-shops in luxury department stores, airport locations, and online luxury multi-brand retailers. It also sells its products through moncler.com, an online store. It operates in Italy, rest of Europe, Asia, the Middle East, Africa, and the United States. Moncler S.p.A. was founded in 1952 and is headquartered in Milan, Italy.",
+  "longName": "Moncler S.p.A.",
+  "marketCap": 10852390912,
+  "numberOfAnalystOpinions": 25,
+  "operatingCashflow": 1026494016,
+  "operatingMargins": 0.2899,
+  "payoutRatio": 0.5957,
+  "priceToBook": 2.9743,
+  "profitMargins": 0.1996,
+  "quickRatio": 1.559,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.1067,
+  "returnOnEquity": 0.1812,
+  "revenueGrowth": 0.052,
+  "sector": "Consumer Cyclical",
+  "targetMeanPrice": 55.948,
+  "totalCash": 1142878976,
+  "totalDebt": 1236274944,
+  "trailingPE": 16.9787
+ },
+ "v": 3
+}

@@ -1,0 +1,63 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.637,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 14196000000.0,
+    "2023": 14802000000.0,
+    "2024": 16030000000.0,
+    "2025": 17399000000.0
+   },
+   "utile_netto": {
+    "2022": 1222000000.0,
+    "2023": 1312000000.0,
+    "2024": 1660000000.0,
+    "2025": 1653000000.0
+   },
+   "utile_operativo": {
+    "2022": 2061000000.0,
+    "2023": 2095000000.0,
+    "2024": 2421000000.0,
+    "2025": 2587000000.0
+   }
+  },
+  "country": "France",
+  "currency": "EUR",
+  "currentRatio": 0.94,
+  "debito_netto": 3321999872,
+  "debito_netto_su_ebitda": 1.14,
+  "debtToEquity": 51.925,
+  "dividendYield": 3.7,
+  "earningsGrowth": -0.031,
+  "ebitda": 2926000128,
+  "enterpriseToEbitda": 9.82,
+  "fiftyTwoWeekHigh": 106.45,
+  "fiftyTwoWeekLow": 68.14,
+  "financialCurrency": "EUR",
+  "forwardPE": 12.0846,
+  "freeCashflow": 2018625024,
+  "grossMargins": 0.4667,
+  "industry": "Advertising Agencies",
+  "longBusinessSummary": "Publicis Groupe S.A., together with its subsidiaries, provides marketing, communications, and digital business transformation services in North America, Europe, the Asia Pacific, Latin America, Africa, and the Middle East, and internationally. The company offers power of one, publicis communications; publicis sapient; publicis media; publicis health; and other services. Publicis Groupe S.A. was founded in 1926 and is headquartered in Paris, France.",
+  "longName": "Publicis Groupe S.A.",
+  "numberOfAnalystOpinions": 16,
+  "operatingCashflow": 2696999936,
+  "operatingMargins": 0.1486,
+  "payoutRatio": 0.5841,
+  "priceToBook": 2.4761,
+  "profitMargins": 0.0919,
+  "quickRatio": 0.903,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.043,
+  "returnOnEquity": 0.1618,
+  "revenueGrowth": 0.03,
+  "sector": "Communication Services",
+  "targetMeanPrice": 116.3125,
+  "totalCash": 2128000000,
+  "totalDebt": 5449999872,
+  "trailingPE": 16.2208
+ },
+ "v": 3
+}

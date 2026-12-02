@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 1.299,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 5468000000.0,
+    "2023": 5916000000.0,
+    "2024": 7088000000.0,
+    "2025": 7718000000.0
+   },
+   "utile_netto": {
+    "2022": 1374000000.0,
+    "2023": 1607000000.0,
+    "2024": 2058000000.0,
+    "2025": 2459000000.0
+   },
+   "utile_operativo": {
+    "2022": 1997000000.0,
+    "2023": 2224000000.0,
+    "2024": 2977000000.0,
+    "2025": 3462000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.287,
+  "debito_netto": 5996999936,
+  "debito_netto_su_ebitda": 1.48,
+  "debtToEquity": 223.271,
+  "dividendYield": 0.86,
+  "earningsGrowth": 0.178,
+  "ebitda": 4048999936,
+  "enterpriseToEbitda": 21.943,
+  "fiftyTwoWeekHigh": 546.88,
+  "fiftyTwoWeekLow": 402.28,
+  "financialCurrency": "USD",
+  "forwardPE": 26.2351,
+  "freeCashflow": 2534625024,
+  "grossMargins": 0.7463,
+  "industry": "Financial Data & Stock Exchanges",
+  "longBusinessSummary": "Moody's Corporation, together with its subsidiaries, operates as an integrated risk assessment firm in the United States, the rest of the Americas, Europe, the Middle East, Africa, and the Asia Pacific. It operates through two segments, Moody's Analytics (MA) and Moody's Investors Service (MIS). The MA segment develops a range of products and services that support the risk management activities of institutional participants in financial markets. This segment also offers credit research, credit models and analytics, economic data and models, and structured finance solutions; data sets on companies and securities; and cloud-based SaaS subscription solutions supporting banking, insurance, and know-your-customer workflows. The MIS segment publishes credit ratings and provides assessment services on various debt obligations, programs and facilities, and entities that issue such obligations, including corporate, financial institution, and governmental obligations, as well as structured…",
+  "longName": "Moody's Corporation",
+  "marketCap": 84129161216,
+  "numberOfAnalystOpinions": 22,
+  "operatingCashflow": 3328999936,
+  "operatingMargins": 0.4604,
+  "payoutRatio": 0.2459,
+  "priceToBook": 25.7437,
+  "profitMargins": 0.3526,
+  "quickRatio": 1.071,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.1556,
+  "returnOnEquity": 0.7674,
+  "revenueGrowth": 0.008,
+  "sector": "Financial Services",
+  "targetMeanPrice": 555.7727,
+  "totalCash": 1620999936,
+  "totalDebt": 7617999872,
+  "trailingPE": 29.7694
+ },
+ "v": 3
+}

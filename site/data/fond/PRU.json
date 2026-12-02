@@ -1,0 +1,58 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.828,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 56986000000.0,
+    "2023": 54265000000.0,
+    "2024": 70675000000.0,
+    "2025": 60967000000.0
+   },
+   "utile_netto": {
+    "2022": -1647000000.0,
+    "2023": 2488000000.0,
+    "2024": 2727000000.0,
+    "2025": 3576000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 0.804,
+  "debito_netto": 16045998080,
+  "debito_netto_su_ebitda": 3.04,
+  "debtToEquity": 175.896,
+  "dividendYield": 4.63,
+  "earningsGrowth": -0.012,
+  "ebitda": 5280999936,
+  "enterpriseToEbitda": 11.445,
+  "fiftyTwoWeekHigh": 128.78,
+  "fiftyTwoWeekLow": 91.89,
+  "financialCurrency": "USD",
+  "forwardPE": 8.8305,
+  "freeCashflow": 7136249856,
+  "grossMargins": 0.2984,
+  "industry": "Insurance - Life",
+  "longBusinessSummary": "Prudential Financial, Inc., together with its subsidiaries, provides financial products and services in the United States, Japan and internationally. It operates through PGIM, Retirement Strategies, Group Insurance, Individual Life, and International Businesses segments. The PGIM segment offers investment management services and solutions related to public fixed income, public equity, real estate debt and equity, private credit and other alternatives, and multi-asset class strategies to institutional and retail clients, as well as its insurance and retirement businesses. The Retirement Strategies segment provides a range of retirement investment, and income products and services to retirement plan sponsors in the public, private, and not-for-profit sectors; group annuities and other products; international reinsurance; investment only products; and FlexGuard suite, Fixed annuities, and variable annuities, as well as develops and distributes individual variable and fixed annuity…",
+  "longName": "Prudential Financial, Inc.",
+  "marketCap": 41496141824,
+  "numberOfAnalystOpinions": 16,
+  "operatingCashflow": 10606000128,
+  "operatingMargins": 0.0847,
+  "payoutRatio": 0.5055,
+  "priceToBook": 1.4084,
+  "profitMargins": 0.0627,
+  "quickRatio": 0.717,
+  "quoteType": "EQUITY",
+  "recommendationKey": "hold",
+  "returnOnAssets": 0.0042,
+  "returnOnEquity": 0.1185,
+  "revenueGrowth": -0.192,
+  "sector": "Financial Services",
+  "targetMeanPrice": 115.875,
+  "totalCash": 41057001472,
+  "totalDebt": 57102999552,
+  "trailingPE": 11.0182
+ },
+ "v": 3
+}

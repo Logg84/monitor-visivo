@@ -1,0 +1,63 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 1.157,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 16681254000.0,
+    "2023": 22726317000.0,
+    "2024": 23155625000.0,
+    "2025": 25201406000.0
+   },
+   "utile_netto": {
+    "2022": 266440000.0,
+    "2023": 556893000.0,
+    "2024": 896287000.0,
+    "2025": 495972000.0
+   },
+   "utile_operativo": {
+    "2022": 689949000.0,
+    "2023": 1071006000.0,
+    "2024": 813495000.0,
+    "2025": 1232689000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 0.951,
+  "debito_netto": 3647707648,
+  "debito_netto_su_ebitda": 1.7,
+  "debtToEquity": 510.002,
+  "dividendYield": 0.0,
+  "earningsGrowth": 1.312,
+  "ebitda": 2140209024,
+  "enterpriseToEbitda": 23.19,
+  "fiftyTwoWeekHigh": 192.93,
+  "fiftyTwoWeekLow": 128.65,
+  "financialCurrency": "USD",
+  "forwardPE": 100.6865,
+  "freeCashflow": 1278413312,
+  "grossMargins": 0.2535,
+  "industry": "Entertainment",
+  "longBusinessSummary": "Live Nation Entertainment, Inc. operates as a live entertainment company worldwide. The company operates through Concerts, Ticketing, and Sponsorship & Advertising segments. Its Concerts segment promotes live music events in its owned or operated venues, and in rented third-party venues. This segment operates and manages music venues; produces music festivals; creates associated content; and offers management and other services to artists. The Ticketing segment manages the ticketing operations, including the provision of ticketing software and services to consumers with marketplace for tickets and event information through mobile apps, other websites, and retail outlets, as well as its websites, such as livenation.com and ticketmaster.com; and provides ticket resale services. This segment offers ticketing services for arenas, stadiums, amphitheaters, music clubs, concert promoters, professional sports franchises and leagues, college sports teams, performing arts venues, museums, and…",
+  "longName": "Live Nation Entertainment, Inc.",
+  "marketCap": 44902547456,
+  "numberOfAnalystOpinions": 24,
+  "operatingCashflow": 2046690048,
+  "operatingMargins": 0.0515,
+  "payoutRatio": 0.0,
+  "priceToBook": 96.4119,
+  "profitMargins": 0.0054,
+  "quickRatio": 0.771,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0353,
+  "returnOnEquity": 0.2101,
+  "revenueGrowth": 0.189,
+  "sector": "Communication Services",
+  "targetMeanPrice": 203.9583,
+  "totalCash": 8257467904,
+  "totalDebt": 11905175552
+ },
+ "v": 3
+}

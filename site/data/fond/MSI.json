@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.869,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 9112000000.0,
+    "2023": 9978000000.0,
+    "2024": 10817000000.0,
+    "2025": 11682000000.0
+   },
+   "utile_netto": {
+    "2022": 1363000000.0,
+    "2023": 1709000000.0,
+    "2024": 1577000000.0,
+    "2025": 2154000000.0
+   },
+   "utile_operativo": {
+    "2022": 1743000000.0,
+    "2023": 2359000000.0,
+    "2024": 2689000000.0,
+    "2025": 2959000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.097,
+  "debito_netto": 9890999936,
+  "debito_netto_su_ebitda": 2.7,
+  "debtToEquity": 345.593,
+  "dividendYield": 0.98,
+  "earningsGrowth": -0.081,
+  "ebitda": 3663000064,
+  "enterpriseToEbitda": 27.357,
+  "fiftyTwoWeekHigh": 560.9,
+  "fiftyTwoWeekLow": 359.36,
+  "financialCurrency": "USD",
+  "forwardPE": 28.652,
+  "freeCashflow": 1906000000,
+  "grossMargins": 0.5175,
+  "industry": "Communication Equipment",
+  "longBusinessSummary": "Motorola Solutions, Inc. provides public safety, government, defense, and enterprise security solutions in the United States, the United Kingdom, Canada, and internationally. It operates in two segments, Products and Systems Integration, and Software and Services. The Products and Systems Integration segment offers a portfolio of infrastructure, devices, accessories, and the implementation and integration of systems, devices, software, and applications for government, including defense, public safety, and enterprise customers who operate private communications systems and video security solutions, as well as manage a mobile workforce. This segment also provides mission critical networks, and video security and access control technologies, including two-way portable and vehicle-mounted radios, video cameras, and accessories; communications network core and central processing software, base stations, consoles, and repeaters; and video analytics, network video management hardware and…",
+  "longName": "Motorola Solutions, Inc.",
+  "marketCap": 92606840832,
+  "numberOfAnalystOpinions": 11,
+  "operatingCashflow": 2838000128,
+  "operatingMargins": 0.2443,
+  "payoutRatio": 0.3894,
+  "priceToBook": 30.2049,
+  "profitMargins": 0.1654,
+  "quickRatio": 0.778,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0964,
+  "returnOnEquity": 0.7698,
+  "revenueGrowth": 0.122,
+  "sector": "Technology",
+  "targetMeanPrice": 548.0909,
+  "totalCash": 774000000,
+  "totalDebt": 10664999936,
+  "trailingPE": 45.0982
+ },
+ "v": 3
+}

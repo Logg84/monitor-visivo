@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 1.606,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 31615550000.0,
+    "2023": 33723297000.0,
+    "2024": 39000966000.0,
+    "2025": 45183036000.0
+   },
+   "utile_netto": {
+    "2022": 4491924000.0,
+    "2023": 5407990000.0,
+    "2024": 8711631000.0,
+    "2025": 10981201000.0
+   },
+   "utile_operativo": {
+    "2022": 5632831000.0,
+    "2023": 6954003000.0,
+    "2024": 10417614000.0,
+    "2025": 13326603000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.075,
+  "debito_netto": 9306835456,
+  "debito_netto_su_ebitda": 0.58,
+  "debtToEquity": 59.857,
+  "dividendYield": 0.0,
+  "earningsGrowth": 0.475,
+  "ebitda": 15957057536,
+  "enterpriseToEbitda": 16.286,
+  "fiftyTwoWeekHigh": 108.95,
+  "fiftyTwoWeekLow": 56.56,
+  "financialCurrency": "USD",
+  "forwardPE": 15.9731,
+  "freeCashflow": 25475807232,
+  "grossMargins": 0.5069,
+  "industry": "Entertainment",
+  "longBusinessSummary": "Netflix, Inc. provides entertainment services worldwide. The company offers television (TV) series, documentaries, feature films, games, and live programming across various genres and languages. It also provides members the ability to receive streaming content through a host of internet-connected devices, including TVs, digital video players, TV set-top boxes, and mobile devices. The company comprises a 55-acre film and television production lot in Studio City, Los Angeles. Netflix, Inc. was incorporated in 1997 and is headquartered in Los Gatos, California.",
+  "longName": "Netflix, Inc.",
+  "marketCap": 247200825344,
+  "numberOfAnalystOpinions": 43,
+  "operatingCashflow": 12307938304,
+  "operatingMargins": 0.313,
+  "payoutRatio": 0.0,
+  "priceToBook": 8.4408,
+  "profitMargins": 0.2969,
+  "quickRatio": 0.836,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.1712,
+  "returnOnEquity": 0.5346,
+  "revenueGrowth": 0.118,
+  "sector": "Communication Services",
+  "targetMeanPrice": 84.5488,
+  "totalCash": 8222952960,
+  "totalDebt": 17529788416,
+  "trailingPE": 17.551
+ },
+ "v": 3
+}

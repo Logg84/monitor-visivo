@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.957,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 28819700000.0,
+    "2023": 35127400000.0,
+    "2024": 33663800000.0,
+    "2025": 28444800000.0
+   },
+   "utile_netto": {
+    "2022": 3011600000.0,
+    "2023": 4600800000.0,
+    "2024": 4162000000.0,
+    "2025": 2375800000.0
+   },
+   "utile_operativo": {
+    "2022": 3678600000.0,
+    "2023": 5946400000.0,
+    "2024": 4892400000.0,
+    "2025": 2961700000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 5.469,
+  "debito_netto": 5863000064,
+  "debito_netto_su_ebitda": 1.62,
+  "debtToEquity": 72.152,
+  "dividendYield": 1.27,
+  "earningsGrowth": 0.436,
+  "ebitda": 3625799936,
+  "enterpriseToEbitda": 17.686,
+  "fiftyTwoWeekHigh": 139.24,
+  "fiftyTwoWeekLow": 100.07,
+  "financialCurrency": "USD",
+  "forwardPE": 15.9321,
+  "freeCashflow": 1735624960,
+  "grossMargins": 0.1421,
+  "industry": "Farm & Heavy Construction Machinery",
+  "longBusinessSummary": "PACCAR Inc designs, manufactures, and distributes light, medium, and heavy-duty commercial trucks in the United States, Canada, Australia, Mexico, Europe, Central and South America, and internationally. It operates through three segments: Truck, Parts, and Financial Services. The Truck segment designs, manufactures, and distributes trucks for the over-the-road and off-highway hauling of commercial and consumer goods; and diesel engine products. It sells its trucks through a network of independent dealers under the Kenworth, Peterbilt, and DAF nameplates. The Parts segment distributes aftermarket parts for trucks and related commercial vehicles. The Financial Services segment conducts full-service leasing operations under the PacLease trade name, as well as provides finance and leasing products and services to customers and dealers. This segment offers equipment financing and administrative support services for its franchisees; retail loan and leasing services for small, medium, and…",
+  "longName": "PACCAR Inc",
+  "marketCap": 57483853824,
+  "numberOfAnalystOpinions": 16,
+  "operatingCashflow": 3664600064,
+  "operatingMargins": 0.1113,
+  "payoutRatio": 0.2595,
+  "priceToBook": 2.7463,
+  "profitMargins": 0.095,
+  "quickRatio": 4.858,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0453,
+  "returnOnEquity": 0.1371,
+  "revenueGrowth": 0.19,
+  "sector": "Industrials",
+  "targetMeanPrice": 123.7887,
+  "totalCash": 9238200320,
+  "totalDebt": 15101200384,
+  "trailingPE": 20.256
+ },
+ "v": 3
+}

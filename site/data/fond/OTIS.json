@@ -1,0 +1,62 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.866,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 13685000000.0,
+    "2023": 14209000000.0,
+    "2024": 14261000000.0,
+    "2025": 14431000000.0
+   },
+   "utile_netto": {
+    "2022": 1253000000.0,
+    "2023": 1406000000.0,
+    "2024": 1645000000.0,
+    "2025": 1384000000.0
+   },
+   "utile_operativo": {
+    "2022": 2071000000.0,
+    "2023": 2247000000.0,
+    "2024": 2051000000.0,
+    "2025": 2219000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 0.859,
+  "debito_netto": 7827999616,
+  "debito_netto_su_ebitda": 3.12,
+  "dividendYield": 2.25,
+  "earningsGrowth": 0.137,
+  "ebitda": 2511000064,
+  "enterpriseToEbitda": 15.108,
+  "fiftyTwoWeekHigh": 94.565,
+  "fiftyTwoWeekLow": 63.575,
+  "financialCurrency": "USD",
+  "forwardPE": 17.6033,
+  "freeCashflow": 1385124992,
+  "grossMargins": 0.2995,
+  "industry": "Specialty Industrial Machinery",
+  "longBusinessSummary": "Otis Worldwide Corporation engages in manufacturing, installation, and servicing of elevators and escalators in the United States, China, and internationally. The company operates in two segments, New Equipment and Service. The New Equipment segment designs, manufactures, sells, and installs a range of passenger and freight elevators, as well as escalators and moving walkways for residential and commercial buildings, and infrastructure projects. This segment serves real-estate and building developers, and general contractors. It sells its products directly to customers, as well as through agents and distributors. The Service segment performs maintenance and repair services, as well as modernization services to upgrade elevators and escalators. Otis Worldwide Corporation was founded in 1853 and is headquartered in Farmington, Connecticut.",
+  "longName": "Otis Worldwide Corporation",
+  "marketCap": 30030444544,
+  "numberOfAnalystOpinions": 13,
+  "operatingCashflow": 1834000000,
+  "operatingMargins": 0.1547,
+  "payoutRatio": 0.4279,
+  "priceToBook": -5.5304,
+  "profitMargins": 0.1028,
+  "quickRatio": 0.724,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.1326,
+  "revenueGrowth": 0.061,
+  "sector": "Industrials",
+  "targetMeanPrice": 87.7692,
+  "totalCash": 866000000,
+  "totalDebt": 8693999616,
+  "trailingPE": 19.6219
+ },
+ "v": 3
+}

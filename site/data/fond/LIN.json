@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.68,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 33364000000.0,
+    "2023": 32854000000.0,
+    "2024": 33005000000.0,
+    "2025": 33986000000.0
+   },
+   "utile_netto": {
+    "2022": 4147000000.0,
+    "2023": 6199000000.0,
+    "2024": 6565000000.0,
+    "2025": 6898000000.0
+   },
+   "utile_operativo": {
+    "2022": 6460000000.0,
+    "2023": 8105000000.0,
+    "2024": 8595000000.0,
+    "2025": 9254000000.0
+   }
+  },
+  "country": "United Kingdom",
+  "currency": "USD",
+  "currentRatio": 0.858,
+  "debito_netto": 22755000064,
+  "debito_netto_su_ebitda": 1.65,
+  "debtToEquity": 65.135,
+  "dividendYield": 1.22,
+  "earningsGrowth": -0.105,
+  "ebitda": 13818000384,
+  "enterpriseToEbitda": 19.161,
+  "fiftyTwoWeekHigh": 548.2,
+  "fiftyTwoWeekLow": 387.78,
+  "financialCurrency": "USD",
+  "forwardPE": 26.7343,
+  "freeCashflow": 4192624896,
+  "grossMargins": 0.4786,
+  "industry": "Specialty Chemicals",
+  "longBusinessSummary": "Linde plc operates as an industrial gas company worldwide. The company offers atmospheric gases, including oxygen, nitrogen, argon, and rare gases; and process gases, such as hydrogen, helium, carbon dioxide, carbon monoxide, electronic gases, specialty gases, and acetylene. It also engages in the design and construction of turnkey process plants for third-party customers, as well as for its gas businesses, including air separation, hydrogen, synthesis, olefin, and natural gas plants. The company serves the healthcare, chemicals and energy, manufacturing, metals and mining, food and beverage, and electronics industries. It operates in the United States, Brazil, Mexico, Canada, Germany, the United Kingdom, Eastern Europe, China, Australia, South Korea, and India. Linde plc was founded in 1879 and is based in Woking, the United Kingdom.",
+  "longName": "Linde plc",
+  "marketCap": 240174252032,
+  "numberOfAnalystOpinions": 27,
+  "operatingCashflow": 10709999616,
+  "operatingMargins": 0.2757,
+  "payoutRatio": 0.4183,
+  "priceToBook": 6.0924,
+  "profitMargins": 0.1934,
+  "quickRatio": 0.639,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0717,
+  "returnOnEquity": 0.1772,
+  "revenueGrowth": 0.092,
+  "sector": "Basic Materials",
+  "targetMeanPrice": 557.2,
+  "totalCash": 3947000064,
+  "totalDebt": 26702000128,
+  "trailingPE": 35.1822
+ },
+ "v": 3
+}

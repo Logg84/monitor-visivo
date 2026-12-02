@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.736,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 150017000000.0,
+    "2023": 152390000000.0,
+    "2024": 145594000000.0,
+    "2025": 132214000000.0
+   },
+   "utile_netto": {
+    "2022": 14501000000.0,
+    "2023": 14261000000.0,
+    "2024": 10207000000.0,
+    "2025": 5141000000.0
+   },
+   "utile_operativo": {
+    "2022": 17884000000.0,
+    "2023": 17522000000.0,
+    "2024": 12301000000.0,
+    "2025": 4870000000.0
+   }
+  },
+  "country": "Germany",
+  "currency": "EUR",
+  "currentRatio": 1.314,
+  "debito_netto": 77375995904,
+  "debito_netto_su_ebitda": 5.92,
+  "debtToEquity": 102.738,
+  "dividendYield": 9.1,
+  "earningsGrowth": 0.344,
+  "ebitda": 13075999744,
+  "enterpriseToEbitda": 8.7,
+  "fiftyTwoWeekHigh": 62.34,
+  "fiftyTwoWeekLow": 37.09,
+  "financialCurrency": "EUR",
+  "forwardPE": 6.5486,
+  "freeCashflow": -879000000,
+  "grossMargins": 0.1674,
+  "industry": "Auto Manufacturers",
+  "longBusinessSummary": "Mercedes-Benz Group AG operates as an automotive company in Europe, Germany, North America, the United States, Asia, China, and internationally. It operates through Mercedes-Benz Cars, Mercedes-Benz Vans, and Mercedes-Benz Financial Services segments. The company develops, manufactures, and sells cars and vans under the Mercedes-Benz, Mercedes-AMG, Mercedes-Maybach, G-Class brands, as well as related spare parts and accessories. It also provides financing, leasing, vehicle subscription and rental, fleet management, insurance, and digital services related to charging electric vehicles. The company was formerly known as Daimler AG and changed its name to Mercedes-Benz Group AG in February 2022. Mercedes-Benz Group AG was founded in 1886 and is headquartered in Stuttgart, Germany.",
+  "longName": "Mercedes-Benz Group AG",
+  "marketCap": 36255928320,
+  "numberOfAnalystOpinions": 20,
+  "operatingCashflow": 10387000320,
+  "operatingMargins": 0.0684,
+  "payoutRatio": 0.614,
+  "priceToBook": 0.3789,
+  "profitMargins": 0.042,
+  "quickRatio": 0.842,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0214,
+  "returnOnEquity": 0.0587,
+  "revenueGrowth": -0.045,
+  "sector": "Consumer Cyclical",
+  "targetMeanPrice": 48.9445,
+  "totalCash": 19484000256,
+  "totalDebt": 96859996160,
+  "trailingPE": 6.6081
+ },
+ "v": 3
+}

@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 1.294,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 5973692000.0,
+    "2023": 8023469000.0,
+    "2024": 8201610000.0,
+    "2025": 8790127000.0
+   },
+   "utile_netto": {
+    "2022": 3364856000.0,
+    "2023": 3059214000.0,
+    "2024": 3731635000.0,
+    "2025": 3328231000.0
+   },
+   "utile_operativo": {
+    "2022": 2280402000.0,
+    "2023": 3084483000.0,
+    "2024": 3098041000.0,
+    "2025": 3414302000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 0.727,
+  "debito_netto": 35200599296,
+  "debito_netto_su_ebitda": 5.1,
+  "debtToEquity": 62.131,
+  "dividendYield": 3.34,
+  "earningsGrowth": 0.052,
+  "ebitda": 6906196992,
+  "enterpriseToEbitda": 23.379,
+  "fiftyTwoWeekHigh": 153.35,
+  "fiftyTwoWeekLow": 122.18,
+  "financialCurrency": "USD",
+  "forwardPE": 35.5281,
+  "freeCashflow": 5681334784,
+  "grossMargins": 0.7571,
+  "industry": "REIT - Industrial",
+  "longBusinessSummary": "Prologis, Inc. don't just lead the industry, they define it. The firm creates the intelligent infrastructure that powers global commerce, seamlessly connecting the digital and physical worlds. From agile supply chains to clean energy solutions, their ecosystems help your business move faster, operate smarter and grow sustainably. With unmatched scale, innovation and expertise, Prologis is a category of onenot just shaping the future of logistics but building what comes next. Prologis, Inc. was established in 1983 and is incorporated in Maryland.",
+  "longName": "Prologis, Inc.",
+  "marketCap": 124440961024,
+  "numberOfAnalystOpinions": 14,
+  "operatingCashflow": 5551144960,
+  "operatingMargins": 0.415,
+  "payoutRatio": 0.9295,
+  "priceToBook": 2.1782,
+  "profitMargins": 0.4307,
+  "quickRatio": 0.572,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0254,
+  "returnOnEquity": 0.0771,
+  "revenueGrowth": 0.102,
+  "sector": "Real Estate",
+  "targetMeanPrice": 152.0714,
+  "totalCash": 2290182912,
+  "totalDebt": 37490782208,
+  "trailingPE": 27.8845
+ },
+ "v": 3
+}

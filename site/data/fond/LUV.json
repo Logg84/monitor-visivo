@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 1.219,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 23814000000.0,
+    "2023": 26091000000.0,
+    "2024": 27483000000.0,
+    "2025": 28063000000.0
+   },
+   "utile_netto": {
+    "2022": 539000000.0,
+    "2023": 465000000.0,
+    "2024": 465000000.0,
+    "2025": 441000000.0
+   },
+   "utile_operativo": {
+    "2022": 1017000000.0,
+    "2023": 224000000.0,
+    "2024": 321000000.0,
+    "2025": 428000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 0.474,
+  "debito_netto": 3247000064,
+  "debito_netto_su_ebitda": 1.21,
+  "debtToEquity": 93.751,
+  "dividendYield": 1.56,
+  "earningsGrowth": 4.5,
+  "ebitda": 2684999936,
+  "enterpriseToEbitda": 9.647,
+  "fiftyTwoWeekHigh": 55.11,
+  "fiftyTwoWeekLow": 35.12,
+  "financialCurrency": "USD",
+  "forwardPE": 10.836,
+  "freeCashflow": -612875008,
+  "grossMargins": 0.2214,
+  "industry": "Airlines",
+  "longBusinessSummary": "Southwest Airlines Co. operates as a passenger airline company that provides scheduled air transportation services in the United States and internationally. It also provides Rapid Rewards loyalty program; SWABIZ, an online booking tool; and inflight entertainment platform that includes movies-on-demand live and on-demand television, flight tracker, and additional curated content, as well as a variety of premium snacks and coffee. In addition, the company offers ancillary services, such as in-flight purchases, baggage fees, EarlyBird Check-In, and upgraded boarding, as well as transportation of pets and unaccompanied minors. As of December 31, 2025, the company operated a total fleet of 803 Boeing 737 aircraft; and served 117 destinations in 42 states, the District of Columbia, and the Commonwealth of Puerto Rico, as well as ten near-international countries, including Mexico, Jamaica, the Bahamas, Aruba, the Dominican Republic, Costa Rica, Belize, Cuba, the Cayman Islands, and Turks…",
+  "longName": "Southwest Airlines Co.",
+  "marketCap": 22649004032,
+  "numberOfAnalystOpinions": 24,
+  "operatingCashflow": 2755000064,
+  "operatingMargins": 0.0455,
+  "payoutRatio": 0.3512,
+  "priceToBook": 3.0904,
+  "profitMargins": 0.0334,
+  "quickRatio": 0.359,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0305,
+  "returnOnEquity": 0.1394,
+  "revenueGrowth": 0.212,
+  "sector": "Industrials",
+  "targetMeanPrice": 50.3875,
+  "totalCash": 3624000000,
+  "totalDebt": 6871000064,
+  "trailingPE": 22.5659
+ },
+ "v": 3
+}

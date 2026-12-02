@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.509,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 177453000000.0,
+    "2023": 148379000000.0,
+    "2024": 138864000000.0,
+    "2025": 132699000000.0
+   },
+   "utile_netto": {
+    "2022": 14516000000.0,
+    "2023": 9681000000.0,
+    "2024": 3445000000.0,
+    "2025": 4047000000.0
+   },
+   "utile_operativo": {
+    "2022": 18970000000.0,
+    "2023": 12586000000.0,
+    "2024": 5248000000.0,
+    "2025": 5768000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.446,
+  "debito_netto": 20844999680,
+  "debito_netto_su_ebitda": 0.88,
+  "debtToEquity": 115.416,
+  "dividendYield": 1.16,
+  "earningsGrowth": 4.896,
+  "ebitda": 23747999744,
+  "enterpriseToEbitda": 5.513,
+  "fiftyTwoWeekHigh": 493.98,
+  "fiftyTwoWeekLow": 161.93,
+  "financialCurrency": "USD",
+  "forwardPE": 6.6115,
+  "freeCashflow": 16243250176,
+  "grossMargins": 0.162,
+  "industry": "Oil & Gas Refining & Marketing",
+  "longBusinessSummary": "Marathon Petroleum Corporation, together with its subsidiaries, operates as an integrated downstream energy company in the United States. The company operates through three segments: Refining & Marketing; Midstream; and Renewable Diesel. The Refining & Marketing segment refines crude oil and other feedstocks at its refineries in the Gulf Coast, Mid-Continent, and West Coast regions of the United States; and purchases refined products and ethanol for resale and distributes refined products through transportation, storage, distribution, and marketing services. Its refined products include transportation fuels, such as reformulated gasolines and blend-grade gasolines; heavy fuel oil; and asphalt. This segment also manufactures propane and petrochemicals. The company sells refined products to wholesale marketing customers in the United States and internationally, buyers on the spot market, and independent entrepreneurs who operate primarily Marathon branded outlets, as well as through…",
+  "longName": "Marathon Petroleum Corporation",
+  "marketCap": 103124180992,
+  "numberOfAnalystOpinions": 17,
+  "operatingCashflow": 25248999424,
+  "operatingMargins": 0.1165,
+  "payoutRatio": 0.0793,
+  "priceToBook": 4.4877,
+  "profitMargins": 0.0834,
+  "quickRatio": 1.068,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.1375,
+  "returnOnEquity": 0.6046,
+  "revenueGrowth": 0.609,
+  "sector": "Energy",
+  "targetMeanPrice": 441.5882,
+  "totalCash": 13608999936,
+  "totalDebt": 34453999616,
+  "trailingPE": 7.3413
+ },
+ "v": 3
+}

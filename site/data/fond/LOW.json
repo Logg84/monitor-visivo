@@ -1,0 +1,62 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.811,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2023": 97059000000.0,
+    "2024": 86377000000.0,
+    "2025": 83674000000.0,
+    "2026": 86286000000.0
+   },
+   "utile_netto": {
+    "2023": 6437000000.0,
+    "2024": 7726000000.0,
+    "2025": 6957000000.0,
+    "2026": 6654000000.0
+   },
+   "utile_operativo": {
+    "2023": 10159000000.0,
+    "2024": 11557000000.0,
+    "2025": 10466000000.0,
+    "2026": 10153000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.117,
+  "debito_netto": 38287997952,
+  "debito_netto_su_ebitda": 3.01,
+  "dividendYield": 2.11,
+  "earningsGrowth": 0.034,
+  "ebitda": 12707000320,
+  "enterpriseToEbitda": 13.464,
+  "fiftyTwoWeekHigh": 293.06,
+  "fiftyTwoWeekLow": 178.45,
+  "financialCurrency": "USD",
+  "forwardPE": 18.5725,
+  "freeCashflow": 6567499776,
+  "grossMargins": 0.3244,
+  "industry": "Home Improvement Retail",
+  "longBusinessSummary": "Lowe's Companies, Inc., together with its subsidiaries, operates as a home improvement retailer in the United States and Canada. It provides a line of products for construction, maintenance, repair, remodeling, and decorating. The company also offers home improvement products, such as appliances, seasonal and outdoor living, lumber, lawn and garden, kitchens and bath, hardware, building materials, millwork, paint, rough plumbing, tools, electrical, flooring, and décor. In addition, it provides installation services through independent contractors in various product categories; and extended protection plans and repair services. Further, the company provides design, distribution, and installation services for interior surface finishes to home builders and property managers. It sells its national brand-name merchandise and private brand products to professional customers, individual homeowners, and renters. The company serves its products through Lowes.com website, mobile applications,…",
+  "longName": "Lowe's Companies, Inc.",
+  "marketCap": 132671004672,
+  "numberOfAnalystOpinions": 33,
+  "operatingCashflow": 10257000448,
+  "operatingMargins": 0.1094,
+  "payoutRatio": 0.4111,
+  "priceToBook": -20.703,
+  "profitMargins": 0.0725,
+  "quickRatio": 0.23,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.1148,
+  "revenueGrowth": 0.093,
+  "sector": "Consumer Cyclical",
+  "targetMeanPrice": 249.9091,
+  "totalCash": 3735000064,
+  "totalDebt": 42022998016,
+  "trailingPE": 19.8381
+ },
+ "v": 3
+}

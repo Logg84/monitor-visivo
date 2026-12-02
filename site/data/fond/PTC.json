@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.91,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2023": 2097053000.0,
+    "2024": 2298472000.0,
+    "2025": 2739226000.0,
+    "2026": 2733431000.0
+   },
+   "utile_netto": {
+    "2023": 245540000.0,
+    "2024": 376333000.0,
+    "2025": 733997000.0,
+    "2026": 1033284000.0
+   },
+   "utile_operativo": {
+    "2023": 458014000.0,
+    "2024": 587260000.0,
+    "2025": 998028000.0,
+    "2026": 902223000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.169,
+  "debito_netto": 1563978976,
+  "debito_netto_su_ebitda": 1.5,
+  "debtToEquity": 52.659,
+  "dividendYield": 0.0,
+  "earningsGrowth": -0.5,
+  "ebitda": 1043283968,
+  "enterpriseToEbitda": 22.018,
+  "fiftyTwoWeekHigh": 197.08,
+  "fiftyTwoWeekLow": 108.5,
+  "financialCurrency": "USD",
+  "forwardPE": 19.6409,
+  "freeCashflow": 861373760,
+  "grossMargins": 0.8329,
+  "industry": "Software - Application",
+  "longBusinessSummary": "PTC Inc. operates as software company in the Americas, Europe, and the Asia Pacific. The company provides Windchill, a suite that manages all aspects of the product development lifecycle(PLM) that provides real-time information sharing, dynamic data visualization, collaborate across geographically distributed teams, and enabling manufacturers to elevate product development, manufacturing, field service, and end-of-life processes; ServiceMax, a service lifecycle management solutions enable companies to asset uptime with optimized in-person and remote service and technician productivity with mobile tools, and deliver metrics; and Arena, a SaaS PLM solution enables product teams to collaborate virtually to share product and quality information with internal teams and supply chain partners and deliver products to customers. It offers Codebeamer, an application lifecycle management for products and software development; Servigistics, a service parts management solution; and FlexPLM, a…",
+  "longName": "PTC Inc.",
+  "marketCap": 21464977408,
+  "numberOfAnalystOpinions": 14,
+  "operatingCashflow": 898609024,
+  "operatingMargins": 0.3456,
+  "payoutRatio": 0.0,
+  "priceToBook": 6.2681,
+  "profitMargins": 0.378,
+  "quickRatio": 0.986,
+  "quoteType": "EQUITY",
+  "recommendationKey": "hold",
+  "returnOnAssets": 0.0886,
+  "returnOnEquity": 0.2855,
+  "revenueGrowth": -0.247,
+  "sector": "Technology",
+  "targetMeanPrice": 201.7143,
+  "totalCash": 232852000,
+  "totalDebt": 1796830976,
+  "trailingPE": 22.0717
+ },
+ "v": 3
+}

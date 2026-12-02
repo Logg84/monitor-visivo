@@ -1,0 +1,61 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.933,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 5440000000.0,
+    "2023": 5425000000.0,
+    "2024": -19862000000.0,
+    "2025": 2743000000.0
+   },
+   "utile_netto": {
+    "2022": 5492000000.0,
+    "2023": 5074000000.0,
+    "2024": -20017000000.0,
+    "2025": 2651000000.0
+   },
+   "utile_operativo": {
+    "2022": 5398000000.0,
+    "2023": 5390000000.0,
+    "2024": -19892000000.0,
+    "2025": 2690000000.0
+   }
+  },
+  "country": "Germany",
+  "currency": "EUR",
+  "currentRatio": 3.919,
+  "debito_netto": 5103000064,
+  "debito_netto_su_ebitda": -84.0,
+  "debtToEquity": 19.233,
+  "dividendYield": 6.24,
+  "ebitda": -60750000,
+  "enterpriseToEbitda": -203.274,
+  "fiftyTwoWeekHigh": 41.52,
+  "fiftyTwoWeekLow": 21.71,
+  "financialCurrency": "EUR",
+  "forwardPE": 1.9265,
+  "freeCashflow": -454375008,
+  "grossMargins": 0.0,
+  "industry": "Auto Manufacturers",
+  "longBusinessSummary": "Porsche Automobil Holding SE, through its subsidiaries, operates as an automobile manufacturer worldwide. It operates in two segments, Core Investments and Portfolio Investments. The company is involved in investments in the areas of mobility and industrial technology. It offers its products under the Volkswagen, Audi, SEAT, KODA, Cupra Bentley, Lamborghini, Ducati, and Porsche brand names. The company was formerly known as Dr. Ing. h.c. F. Porsche Aktiengesellschaft and changed its name to Porsche Automobil Holding SE in November 2007. Porsche Automobil Holding SE was incorporated in 2007 and is headquartered in Stuttgart, Germany.",
+  "longName": "Porsche Automobil Holding SE",
+  "marketCap": 7245874688,
+  "numberOfAnalystOpinions": 8,
+  "operatingCashflow": 430000000,
+  "operatingMargins": 0.0,
+  "payoutRatio": 4.871,
+  "priceToBook": 0.1916,
+  "profitMargins": 0.0,
+  "quickRatio": 3.879,
+  "quoteType": "EQUITY",
+  "recommendationKey": "hold",
+  "returnOnAssets": -0.0009,
+  "returnOnEquity": -0.0387,
+  "sector": "Consumer Cyclical",
+  "targetMeanPrice": 34.5312,
+  "totalCash": 1671000064,
+  "totalDebt": 6774000128
+ },
+ "v": 3
+}

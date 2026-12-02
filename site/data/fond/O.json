@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.649,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 3343681000.0,
+    "2023": 4078993000.0,
+    "2024": 5271142000.0,
+    "2025": 5749377000.0
+   },
+   "utile_netto": {
+    "2022": 869408000.0,
+    "2023": 872309000.0,
+    "2024": 860772000.0,
+    "2025": 1058590000.0
+   },
+   "utile_operativo": {
+    "2022": 1308503000.0,
+    "2023": 1722316000.0,
+    "2024": 2320928000.0,
+    "2025": 2593823000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 2.169,
+  "debito_netto": 31706823104,
+  "debito_netto_su_ebitda": 5.77,
+  "debtToEquity": 75.244,
+  "dividendYield": 5.59,
+  "earningsGrowth": 0.238,
+  "ebitda": 5497138176,
+  "enterpriseToEbitda": 16.516,
+  "fiftyTwoWeekHigh": 67.94,
+  "fiftyTwoWeekLow": 53.15,
+  "financialCurrency": "USD",
+  "forwardPE": 38.2094,
+  "freeCashflow": 1630956288,
+  "grossMargins": 0.926,
+  "industry": "REIT - Retail",
+  "longBusinessSummary": "Realty Income Corporation, an S&P 500 company, is real estate partner to the world's leading companies. Founded in 1969, they serve their clients as a full-service real estate capital provider. As of June 30, 2026, they have a portfolio of over 15,500 properties in all 50 U.S. states, the U.K., and eight other countries in Europe. They are known as (The Monthly Dividend Company) and have a mission to invest in people and places to deliver dependable monthly dividends that increase over time. Since their founding, they have declared 676 consecutive monthly dividends and are a member of the S&P 500 Dividend Aristocrats index for having increased dividend for over 31 consecutive years. Realty Income Corporation was founded in 1969 and was incorporated in Maryland.",
+  "longName": "Realty Income Corporation",
+  "marketCap": 56591302656,
+  "numberOfAnalystOpinions": 21,
+  "operatingCashflow": 4148994048,
+  "operatingMargins": 0.4678,
+  "payoutRatio": 2.2226,
+  "priceToBook": 1.4289,
+  "profitMargins": 0.2181,
+  "quickRatio": 0.521,
+  "quoteType": "EQUITY",
+  "recommendationKey": "hold",
+  "returnOnAssets": 0.0244,
+  "returnOnEquity": 0.0348,
+  "revenueGrowth": 0.102,
+  "sector": "Real Estate",
+  "targetMeanPrice": 63.8214,
+  "totalCash": 403134016,
+  "totalDebt": 32109957120,
+  "trailingPE": 40.6438
+ },
+ "v": 3
+}

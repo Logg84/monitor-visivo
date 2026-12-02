@@ -1,0 +1,51 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.906,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 21114000000.0,
+    "2023": 21509000000.0,
+    "2024": 20809000000.0,
+    "2025": 23077000000.0
+   },
+   "utile_netto": {
+    "2022": 6041000000.0,
+    "2023": 5578000000.0,
+    "2024": 5889000000.0,
+    "2025": 6936000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "debito_netto": 68918996992,
+  "dividendYield": 3.67,
+  "earningsGrowth": 0.143,
+  "fiftyTwoWeekHigh": 258.96,
+  "fiftyTwoWeekLow": 192.0,
+  "financialCurrency": "USD",
+  "forwardPE": 10.2864,
+  "grossMargins": 0.0,
+  "industry": "Banks - Regional",
+  "longBusinessSummary": "The PNC Financial Services Group, Inc. operates as a diversified financial services company in the United States. It operates through three segments: Retail Banking, Corporate & Institutional Banking, and Asset Management Group segments. The Retail Banking segment offers checking, savings, and money market accounts, and time deposit; residential mortgages, home equity loans and lines of credit, auto loans, credit cards, education loans, and personal and small business loans and lines of credit; and brokerage, insurance, and investment and cash management services. This segment serves consumer and small business customers through a network of branches, digital channels, ATMs, and through phone-based customer contact centers. The Corporate & Institutional Banking segment provides secured and unsecured loans, letters of credit, and equipment leases; cash and investment management, receivables and disbursement management, funds transfer, international payment, and access to online/mobile…",
+  "longName": "The PNC Financial Services Group, Inc.",
+  "marketCap": 87116578816,
+  "numberOfAnalystOpinions": 21,
+  "operatingCashflow": 7896999936,
+  "operatingMargins": 0.3898,
+  "payoutRatio": 0.3781,
+  "priceToBook": 1.5445,
+  "profitMargins": 0.3167,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0133,
+  "returnOnEquity": 0.131,
+  "revenueGrowth": 0.109,
+  "sector": "Financial Services",
+  "targetMeanPrice": 263.5714,
+  "totalCash": 13077999616,
+  "totalDebt": 81996996608,
+  "trailingPE": 11.6912
+ },
+ "v": 3
+}

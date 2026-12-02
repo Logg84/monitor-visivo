@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.449,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 6410000000.0,
+    "2023": 7176000000.0,
+    "2024": 7715000000.0,
+    "2025": 9935000000.0
+   },
+   "utile_netto": {
+    "2022": 474000000.0,
+    "2023": 535000000.0,
+    "2024": 717000000.0,
+    "2025": 696000000.0
+   },
+   "utile_operativo": {
+    "2022": 754000000.0,
+    "2023": 854000000.0,
+    "2024": 1329000000.0,
+    "2025": 1702000000.0
+   }
+  },
+  "country": "Germany",
+  "currency": "EUR",
+  "currentRatio": 1.0,
+  "debito_netto": 2900999936,
+  "debito_netto_su_ebitda": 1.16,
+  "debtToEquity": 57.465,
+  "dividendYield": 1.49,
+  "earningsGrowth": 0.927,
+  "ebitda": 2500000000,
+  "enterpriseToEbitda": 15.849,
+  "fiftyTwoWeekHigh": 1966.0,
+  "fiftyTwoWeekLow": 692.3,
+  "financialCurrency": "EUR",
+  "forwardPE": 16.5014,
+  "freeCashflow": 806515008,
+  "grossMargins": 0.5198,
+  "industry": "Aerospace & Defense",
+  "longBusinessSummary": "Rheinmetall AG provides mobility and security technologies in Germany, Rest of Europe, North, Middle, and South America, Asia and the Near East, and internationally. The company operates through the Vehicle Systems, Weapon and Ammunition, and Electronic Solutions segments. Its Vehicle Systems segment offers combat, logistics, support, and special vehicles, including armored tracked vehicles, CBRN protection systems, artillery, turret systems, and wheeled logistics and tactical vehicles. The Weapon and Ammunition segment provides firepower and protection solutions, such as weapons and ammunition, protection systems, propellants, and international projects and services. Its Electronic Solutions segment offers a chain of systems network, such as sensors, networking platforms, automated connected effectors for soldiers, cyberspace protection solutions, and training and simulation solutions. The company's products include air defense, soldier, and fire control systems; radar technology;…",
+  "longName": "Rheinmetall AG",
+  "marketCap": 35892408320,
+  "numberOfAnalystOpinions": 22,
+  "operatingCashflow": 1412999936,
+  "operatingMargins": 0.1694,
+  "payoutRatio": 0.3976,
+  "priceToBook": 6.7194,
+  "profitMargins": 0.0702,
+  "quickRatio": 0.37,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0693,
+  "returnOnEquity": 0.2671,
+  "revenueGrowth": 0.364,
+  "sector": "Industrials",
+  "targetMeanPrice": 1176.7273,
+  "totalCash": 636000000,
+  "totalDebt": 3536999936,
+  "trailingPE": 27.3506
+ },
+ "v": 3
+}

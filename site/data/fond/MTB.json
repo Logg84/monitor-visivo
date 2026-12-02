@@ -1,0 +1,51 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.642,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 8013000000.0,
+    "2023": 9398000000.0,
+    "2024": 9231000000.0,
+    "2025": 9632000000.0
+   },
+   "utile_netto": {
+    "2022": 1992000000.0,
+    "2023": 2741000000.0,
+    "2024": 2588000000.0,
+    "2025": 2851000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "debito_netto": 4373999616,
+  "dividendYield": 3.43,
+  "earningsGrowth": 0.046,
+  "fiftyTwoWeekHigh": 255.95,
+  "fiftyTwoWeekLow": 189.47,
+  "financialCurrency": "USD",
+  "forwardPE": 10.0365,
+  "grossMargins": 0.0,
+  "industry": "Banks - Regional",
+  "longBusinessSummary": "M&T Bank Corporation operates as a bank holding company for Manufacturers and Traders Trust Company and Wilmington Trust, National Association that provides retail and commercial banking products and services in the United States. The company operates through three segments: Commercial Bank, Retail Bank, and Institutional Services and Wealth Management. It offers a range of credit products and banking services, such as commercial lending and leasing, letters of credits, deposit products, cash management services, commercial real estate loans, and credit facilities secured by various commercial real estate properties to middle-market and large commercial customers. The company also provides customers deposit products, including demand, savings and time accounts, and other services; automobile and recreational finance loans, home equity loans and lines of credit, credit cards, and other loan products, as well as residential mortgage and real estate loans; business loans, cash…",
+  "longName": "M&T Bank Corporation",
+  "marketCap": 30370807808,
+  "numberOfAnalystOpinions": 21,
+  "operatingCashflow": 4056999936,
+  "operatingMargins": 0.4216,
+  "payoutRatio": 0.3135,
+  "priceToBook": 1.2103,
+  "profitMargins": 0.3187,
+  "quoteType": "EQUITY",
+  "recommendationKey": "hold",
+  "returnOnAssets": 0.014,
+  "returnOnEquity": 0.106,
+  "revenueGrowth": 0.005,
+  "sector": "Financial Services",
+  "targetMeanPrice": 246.1667,
+  "totalCash": 16586000384,
+  "totalDebt": 20960000000,
+  "trailingPE": 11.2928
+ },
+ "v": 3
+}

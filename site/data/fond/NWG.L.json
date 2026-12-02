@@ -1,0 +1,50 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.843,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 13352000000.0,
+    "2023": 14781000000.0,
+    "2024": 14653000000.0,
+    "2025": 16609000000.0
+   },
+   "utile_netto": {
+    "2022": 3589000000.0,
+    "2023": 4636000000.0,
+    "2024": 4802000000.0,
+    "2025": 5831000000.0
+   }
+  },
+  "country": "United Kingdom",
+  "currency": "GBp",
+  "debito_netto": -91725004800,
+  "dividendYield": 5.86,
+  "earningsGrowth": -0.026,
+  "fiftyTwoWeekHigh": 788.2,
+  "fiftyTwoWeekLow": 504.41,
+  "financialCurrency": "GBP",
+  "forwardPE": 7.4834,
+  "grossMargins": 0.0,
+  "industry": "Banks - Regional",
+  "longBusinessSummary": "NatWest Group plc, together with its subsidiaries, provides banking and financial products and services in the United Kingdom and internationally. It operates through the Retail Banking, Private Banking, and Commercial & Institutional segments. The Retail Banking segment offers a range of banking products and related financial services, such as current accounts, mortgages, personal unsecured lending, and personal deposits, as well as mobile and online banking services. Its Private Banking segment provides banking, lending, and wealth management products for high-net-worth individuals and their business interests. The Commercial & Institutional segment consists of customer businesses under business banking, commercial mid-market, and corporates and institutions; and offers banking operations services in the Channel Islands, Isle of Man, Gibraltar, and Luxembourg, as well as products and solutions for businesses comprising start-ups, corporates, and large institutions. The company was…",
+  "longName": "NatWest Group plc",
+  "marketCap": 47077257216,
+  "numberOfAnalystOpinions": 19,
+  "operatingMargins": 0.5065,
+  "payoutRatio": 0.4723,
+  "priceToBook": 1.2268,
+  "profitMargins": 0.3693,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0085,
+  "returnOnEquity": 0.1458,
+  "revenueGrowth": 0.044,
+  "sector": "Financial Services",
+  "targetMeanPrice": 774.737,
+  "totalCash": 232877998080,
+  "totalDebt": 141152993280,
+  "trailingPE": 8.0622
+ },
+ "v": 3
+}

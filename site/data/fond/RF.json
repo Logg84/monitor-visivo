@@ -1,0 +1,51 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 1.021,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 7165000000.0,
+    "2023": 7576000000.0,
+    "2024": 7083000000.0,
+    "2025": 7526000000.0
+   },
+   "utile_netto": {
+    "2022": 2245000000.0,
+    "2023": 2074000000.0,
+    "2024": 1893000000.0,
+    "2025": 2156000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "debito_netto": 8285000192,
+  "dividendYield": 4.43,
+  "earningsGrowth": 0.164,
+  "fiftyTwoWeekHigh": 32.47,
+  "fiftyTwoWeekLow": 24.72,
+  "financialCurrency": "USD",
+  "forwardPE": 9.508,
+  "grossMargins": 0.0,
+  "industry": "Banks - Regional",
+  "longBusinessSummary": "Regions Financial Corporation, a financial holding company, provides various banking and related products and services to individual and corporate customers. It operates through three segments: Corporate Bank, Consumer Bank, and Wealth Management. The Corporate Bank segment offers commercial banking services, such as commercial and industrial, commercial real estate, and investor real estate lending; equipment lease financing; deposit products; capital markets activities, such as securities underwriting and placement; and loan syndication and placement, foreign exchange, derivatives, merger and acquisition, and other advisory services to corporate, middle market, and commercial real estate developers and investors. The Consumer Bank segment provides consumer banking products and services related to residential first mortgages, home equity lines and loans, consumer credit cards, and other consumer loans, as well as the corresponding deposit relationships. The Wealth Management segment…",
+  "longName": "Regions Financial Corporation",
+  "marketCap": 22995275776,
+  "numberOfAnalystOpinions": 21,
+  "operatingCashflow": 902000000,
+  "operatingMargins": 0.3999,
+  "payoutRatio": 0.4294,
+  "priceToBook": 1.397,
+  "profitMargins": 0.3129,
+  "quoteType": "EQUITY",
+  "recommendationKey": "hold",
+  "returnOnAssets": 0.0142,
+  "returnOnEquity": 0.1238,
+  "revenueGrowth": 0.052,
+  "sector": "Financial Services",
+  "targetMeanPrice": 31.2881,
+  "totalCash": 3366000128,
+  "totalDebt": 11651000320,
+  "trailingPE": 10.8795
+ },
+ "v": 3
+}

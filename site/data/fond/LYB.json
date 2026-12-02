@@ -1,0 +1,63 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 0.319,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 50451000000.0,
+    "2023": 33336000000.0,
+    "2024": 33394000000.0,
+    "2025": 30153000000.0
+   },
+   "utile_netto": {
+    "2022": 3882000000.0,
+    "2023": 2114000000.0,
+    "2024": 1360000000.0,
+    "2025": -745000000.0
+   },
+   "utile_operativo": {
+    "2022": 5170000000.0,
+    "2023": 3232000000.0,
+    "2024": 2867000000.0,
+    "2025": 831000000.0
+   }
+  },
+  "country": "Netherlands",
+  "currency": "USD",
+  "currentRatio": 1.777,
+  "debito_netto": 10456999424,
+  "debito_netto_su_ebitda": 2.47,
+  "debtToEquity": 120.547,
+  "dividendYield": 4.84,
+  "ebitda": 4228999936,
+  "enterpriseToEbitda": 6.856,
+  "fiftyTwoWeekHigh": 83.94,
+  "fiftyTwoWeekLow": 42.01,
+  "financialCurrency": "USD",
+  "forwardPE": 8.7897,
+  "freeCashflow": 1778625024,
+  "grossMargins": 0.1456,
+  "industry": "Specialty Chemicals",
+  "longBusinessSummary": "LyondellBasell Industries N.V. operates as a chemical company in the United States, Germany, China, Mexico, Italy, Japan, France, Poland, the Netherlands, and internationally. It operates in five segments: Olefins and PolyolefinsAmericas; Olefins and PolyolefinsEurope, Asia, International; Intermediates and Derivatives; Advanced Polymer Solutions; and Technology. The company produces and markets olefins and co-products, such as ethylene, aromatics, propylene and butadiene; polyolefins; polyethylene; polypropylene homopolymers and copolymers; propylene oxide and derivatives; oxyfuels and related products; and intermediate chemicals, such as styrene monomer and acetyls. It also produces and markets compounding and solutions, including polypropylene compounds, engineered plastics, masterbatches, and engineered composites and colors. In addition, it develops and licenses chemical and polyolefin process technologies; and manufactures and sells polyolefin catalysts and serves food…",
+  "longName": "LyondellBasell Industries N.V.",
+  "marketCap": 18004606976,
+  "numberOfAnalystOpinions": 18,
+  "operatingCashflow": 3705999872,
+  "operatingMargins": 0.0919,
+  "payoutRatio": 0.8329,
+  "priceToBook": 1.6001,
+  "profitMargins": 0.0405,
+  "quickRatio": 1.026,
+  "quoteType": "EQUITY",
+  "recommendationKey": "hold",
+  "returnOnAssets": 0.0536,
+  "returnOnEquity": 0.1218,
+  "revenueGrowth": 0.1,
+  "sector": "Basic Materials",
+  "targetMeanPrice": 71.6111,
+  "totalCash": 3254000128,
+  "totalDebt": 13710999552,
+  "trailingPE": 13.2936
+ },
+ "v": 3
+}

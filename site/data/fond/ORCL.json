@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-02",
+ "dati": {
+  "beta": 1.778,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2023": 49954000000.0,
+    "2024": 52961000000.0,
+    "2025": 57399000000.0,
+    "2026": 67357000000.0
+   },
+   "utile_netto": {
+    "2023": 8503000000.0,
+    "2024": 10467000000.0,
+    "2025": 12443000000.0,
+    "2026": 17087000000.0
+   },
+   "utile_operativo": {
+    "2023": 13773000000.0,
+    "2024": 16071000000.0,
+    "2025": 18052000000.0,
+    "2026": 22444000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.171,
+  "debito_netto": 132065992704,
+  "debito_netto_su_ebitda": 3.84,
+  "debtToEquity": 251.716,
+  "dividendYield": 1.83,
+  "earningsGrowth": 0.545,
+  "ebitda": 34432999424,
+  "enterpriseToEbitda": 13.584,
+  "fiftyTwoWeekHigh": 250.25,
+  "fiftyTwoWeekLow": 99.34,
+  "financialCurrency": "USD",
+  "forwardPE": 9.6927,
+  "freeCashflow": -45853626368,
+  "grossMargins": 0.6396,
+  "industry": "Software - Infrastructure",
+  "longBusinessSummary": "Oracle Corporation offers products and services that build, run and support enterprise information technology frameworks worldwide. Its Oracle cloud software as a service offering includes various cloud software applications, including Oracle Fusion cloud enterprise resource planning ERP, Oracle Fusion cloud enterprise performance management EPM, Oracle Fusion cloud supply chain and manufacturing management SCM, Oracle Fusion cloud human capital management HCM, and NetSuite applications suite, Oracle Health applications, as well as Oracle Fusion Sales, Service, and Marketing. The company also offers cloud-based industry solutions for various industries; Oracle cloud license and on-premise license; and Oracle license support services. In addition, it provides cloud and license business' infrastructure technologies, such as the Oracle Database and MySQL Database; Java, a software development language; and middleware, including development tools and others. The company's cloud and…",
+  "longName": "Oracle Corporation",
+  "marketCap": 334187134976,
+  "numberOfAnalystOpinions": 40,
+  "operatingCashflow": 46940000256,
+  "operatingMargins": 0.3427,
+  "payoutRatio": 0.3135,
+  "priceToBook": 5.2431,
+  "profitMargins": 0.2636,
+  "quickRatio": 1.02,
+  "quoteType": "EQUITY",
+  "recommendationKey": "strong_buy",
+  "returnOnAssets": 0.0636,
+  "returnOnEquity": 0.4119,
+  "revenueGrowth": 0.296,
+  "sector": "Technology",
+  "targetMeanPrice": 236.184,
+  "totalCash": 37077000192,
+  "totalDebt": 169142992896,
+  "trailingPE": 16.9873
+ },
+ "v": 3
+}
