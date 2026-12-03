@@ -1,0 +1,63 @@
+{
+ "aggiornato": "2026-12-03",
+ "dati": {
+  "beta": 0.374,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2023": 52881000000.0,
+    "2024": 53309000000.0,
+    "2025": 54441000000.0,
+    "2026": 56419000000.0
+   },
+   "utile_netto": {
+    "2023": -648000000.0,
+    "2024": 800000000.0,
+    "2025": 474000000.0,
+    "2026": 453000000.0
+   },
+   "utile_operativo": {
+    "2023": 386000000.0,
+    "2024": 1409000000.0,
+    "2025": 1441000000.0,
+    "2026": 1100000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.496,
+  "debito_netto": 7878999552,
+  "debito_netto_su_ebitda": 2.78,
+  "debtToEquity": 49.117,
+  "dividendYield": 3.31,
+  "ebitda": 2839000064,
+  "enterpriseToEbitda": 10.442,
+  "fiftyTwoWeekHigh": 69.48,
+  "fiftyTwoWeekLow": 49.96,
+  "financialCurrency": "USD",
+  "forwardPE": 13.2042,
+  "freeCashflow": 1432749952,
+  "grossMargins": 0.0646,
+  "industry": "Farm Products",
+  "longBusinessSummary": "Tyson Foods, Inc., together with its subsidiaries, operates as a food products company worldwide. It operates through four segments: Beef, Pork, Chicken, and Prepared Foods. The company processes live fed cattle and hog; fabricates dressed beef and pork carcasses into primal and sub-primal meat cuts, as well as case ready beef and pork, and fully cooked meats; raises and processes chicken into fresh, frozen, and value-added chicken products, including breaded chicken strips, nuggets, patties, and other ready-to-fix or fully cooked chicken parts; and supplies poultry breeding stock. It also manufactures and markets frozen and refrigerated food products, including ready-to-eat sandwich, flame-grilled hamburger, Philly steak, pepperoni, bacon, breakfast sausage, turkey, lunchmeat, hot dogs, flour and corn tortilla products, appetizers, snacks, prepared meals, ethnic foods, side dishes, meat dishes, breadstick, and processed meats under the Tyson, Jimmy Dean, Hillshire Farm, Ball Park,…",
+  "longName": "Tyson Foods, Inc.",
+  "marketCap": 21595152384,
+  "numberOfAnalystOpinions": 12,
+  "operatingCashflow": 2432999936,
+  "operatingMargins": 0.0284,
+  "payoutRatio": 1.5938,
+  "priceToBook": 1.2348,
+  "profitMargins": 0.008,
+  "quickRatio": 0.512,
+  "quoteType": "EQUITY",
+  "recommendationKey": "hold",
+  "returnOnAssets": 0.0279,
+  "returnOnEquity": 0.0263,
+  "revenueGrowth": 0.052,
+  "sector": "Consumer Defensive",
+  "targetMeanPrice": 66.9167,
+  "totalCash": 824000000,
+  "totalDebt": 8702999552,
+  "trailingPE": 48.9688
+ },
+ "v": 3
+}

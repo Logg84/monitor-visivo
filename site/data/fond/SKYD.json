@@ -1,0 +1,62 @@
+{
+ "aggiornato": "2026-12-03",
+ "dati": {
+  "beta": 1.679,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2021": 28586000000.0,
+    "2022": 30154000000.0,
+    "2023": 29652000000.0,
+    "2024": 29213000000.0
+   },
+   "utile_netto": {
+    "2021": 4543000000.0,
+    "2022": 1104000000.0,
+    "2023": -608000000.0,
+    "2024": -6190000000.0
+   },
+   "utile_operativo": {
+    "2021": 4054000000.0,
+    "2022": 2898000000.0,
+    "2023": -399000000.0,
+    "2024": 1608000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.097,
+  "debito_netto": 14696000000,
+  "debito_netto_su_ebitda": 4.21,
+  "debtToEquity": 123.335,
+  "dividendYield": 3.11,
+  "ebitda": 3491000064,
+  "enterpriseToEbitda": 13.805,
+  "fiftyTwoWeekHigh": 15.3,
+  "fiftyTwoWeekLow": 6.17,
+  "financialCurrency": "USD",
+  "forwardPE": 120.8562,
+  "freeCashflow": 16261624832,
+  "grossMargins": 0.33,
+  "industry": "Entertainment",
+  "longBusinessSummary": "Skydance Corporation operates as a media and entertainment company worldwide. It operates in three segments: Studios, Direct-to-Consumer, and TV Media. The company operates CBS Television Network, a domestic broadcast television network; CBS Stations, a television station; international free-to-air networks comprising Network 10, Channel 5, Telefe, and Chilevisión; and domestic premium and basic cable networks, such as Nickelodeon, MTV, CMT, Comedy Central, BET, Paramount+ with SHOWTIME, Paramount Network, The Smithsonian Channel, BET Media Group, CBS Sports Network, and international extensions of these brands. It also provides domestic and international television studio operations, including CBS Studios, Paramount Television Studios, and Showtime; CBS Media Ventures, which produces and distributes first-run syndicated programming; and digital properties consist of CBS News and CBS Sports HQ. In addition, the company offers a portfolio of domestic and international pay and free…",
+  "longName": "Skydance Corporation",
+  "marketCap": 32182138880,
+  "numberOfAnalystOpinions": 18,
+  "operatingCashflow": 844000000,
+  "operatingMargins": 0.069,
+  "payoutRatio": 0.932,
+  "priceToBook": 0.5993,
+  "profitMargins": -0.0099,
+  "quickRatio": 0.693,
+  "quoteType": "EQUITY",
+  "recommendationKey": "hold",
+  "returnOnAssets": 0.0288,
+  "returnOnEquity": -0.0175,
+  "revenueGrowth": 0.048,
+  "sector": "Communication Services",
+  "targetMeanPrice": 8.9194,
+  "totalCash": 1376999936,
+  "totalDebt": 16072999936
+ },
+ "v": 3
+}

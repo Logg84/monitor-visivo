@@ -1,0 +1,62 @@
+{
+ "aggiornato": "2026-12-03",
+ "dati": {
+  "beta": 0.871,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 16262700000.0,
+    "2023": 15426900000.0,
+    "2024": 14739300000.0,
+    "2025": 14299900000.0
+   },
+   "utile_netto": {
+    "2022": 2078600000.0,
+    "2023": 54700000.0,
+    "2024": -634200000.0,
+    "2025": -3514900000.0
+   },
+   "utile_operativo": {
+    "2022": 1655700000.0,
+    "2023": 1563400000.0,
+    "2024": 710300000.0,
+    "2025": 253500000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.552,
+  "debito_netto": 11572999808,
+  "debito_netto_su_ebitda": 2.64,
+  "debtToEquity": 99.224,
+  "dividendYield": 2.43,
+  "ebitda": 4376399872,
+  "enterpriseToEbitda": 7.821,
+  "fiftyTwoWeekHigh": 21.2,
+  "fiftyTwoWeekLow": 10.67,
+  "financialCurrency": "USD",
+  "forwardPE": 6.9539,
+  "freeCashflow": 3158449920,
+  "grossMargins": 0.4113,
+  "industry": "Drug Manufacturers - Specialty & Generic",
+  "longBusinessSummary": "Viatris Inc., together with its subsidiaries, operates as a healthcare company in North America, Europe, China, Taiwan, Hong Kong, Japan, Australia, New Zealand, rest of Asia, Africa, Latin America, and the Middle East. It operates in four segments: Developed Markets, Greater China, JANZ, and Emerging Markets. The company offers prescription brand drugs, generic drugs, complex generic drugs, and biosimilars. It also provides drugs in various therapeutic areas covering various noncommunicable and infectious diseases, including cardiovascular, CNS and anesthesia, dermatology, diabetes and metabolism, eye care, gastroenterology, immunology, oncology, and respiratory and allergy, as well as support services, such as diagnostic clinics, educational seminars, and digital tools to help patients better manage their health. In addition, the company offers medicines in the form of oral solid doses, injectables, and complex dosage forms to retail and pharmacy establishments, wholesalers and…",
+  "longName": "Viatris Inc.",
+  "marketCap": 22780057600,
+  "numberOfAnalystOpinions": 11,
+  "operatingCashflow": 2485299968,
+  "operatingMargins": 0.1149,
+  "payoutRatio": 9.6,
+  "priceToBook": 1.6646,
+  "profitMargins": -0.0413,
+  "quickRatio": 0.818,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0291,
+  "returnOnEquity": -0.0421,
+  "revenueGrowth": -0.003,
+  "sector": "Healthcare",
+  "targetMeanPrice": 21.9091,
+  "totalCash": 2006300032,
+  "totalDebt": 13579299840
+ },
+ "v": 3
+}

@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-03",
+ "dati": {
+  "beta": 0.769,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2023": 3037000000.0,
+    "2024": 2778000000.0,
+    "2025": 1898000000.0,
+    "2026": 1937000000.0
+   },
+   "utile_netto": {
+    "2022": 1033000000.0,
+    "2023": 231000000.0,
+    "2024": 250000000.0,
+    "2026": 1970000000.0
+   },
+   "utile_operativo": {
+    "2023": 448000000.0,
+    "2024": 527000000.0,
+    "2025": 359000000.0,
+    "2026": 366000000.0
+   }
+  },
+  "country": "United Kingdom",
+  "currency": "GBp",
+  "currentRatio": 2.774,
+  "debito_netto": -1730000000,
+  "debito_netto_su_ebitda": -3.97,
+  "debtToEquity": 47.063,
+  "dividendYield": 1.78,
+  "earningsGrowth": 15.501,
+  "ebitda": 436000000,
+  "enterpriseToEbitda": 14.938,
+  "fiftyTwoWeekHigh": 2885.0,
+  "fiftyTwoWeekLow": 2088.0,
+  "financialCurrency": "GBP",
+  "forwardPE": 19.4501,
+  "freeCashflow": 1153874944,
+  "grossMargins": 0.4171,
+  "industry": "Specialty Industrial Machinery",
+  "longBusinessSummary": "Smiths Group plc operates as an industrial engineering company in Americas, Europe, the Asia Pacific, and internationally. The company operates through two segments, John Crane and Flex-Tek. Its John Crane business offers mechanical seals, seal support systems, power transmission couplings, and specialized filtration systems. The Flex-Tek business offers engineered components, flexible hosing, and rigid tubing that heat and move fluids and gases. It serves energy, process industries, aerospace, construction, and other markets. The company was formerly known as Smiths Industries and changed its name to Smiths Group plc in 2000. Smiths Group plc was founded in 1851 and is headquartered in London, the United Kingdom.",
+  "longName": "Smiths Group plc",
+  "marketCap": 7470811648,
+  "numberOfAnalystOpinions": 15,
+  "operatingCashflow": 241000000,
+  "operatingMargins": 0.1915,
+  "payoutRatio": 0.9487,
+  "priceToBook": 3.1836,
+  "profitMargins": 1.017,
+  "quickRatio": 2.517,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0524,
+  "returnOnEquity": 0.0673,
+  "revenueGrowth": 0.049,
+  "sector": "Industrials",
+  "targetMeanPrice": 2954.667,
+  "totalCash": 2956000000,
+  "totalDebt": 1226000000,
+  "trailingPE": 57.0
+ },
+ "v": 3
+}

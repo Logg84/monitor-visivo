@@ -1,0 +1,63 @@
+{
+ "aggiornato": "2026-12-03",
+ "dati": {
+  "beta": 0.963,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 279050000000.0,
+    "2023": 322284000000.0,
+    "2024": 324655000000.0,
+    "2025": 321913000000.0
+   },
+   "utile_netto": {
+    "2022": 15457000000.0,
+    "2023": 16532000000.0,
+    "2024": 11351000000.0,
+    "2025": 7323000000.0
+   },
+   "utile_operativo": {
+    "2022": 18488000000.0,
+    "2023": 25699000000.0,
+    "2024": 21664000000.0,
+    "2025": 10794000000.0
+   }
+  },
+  "country": "Germany",
+  "currency": "EUR",
+  "currentRatio": 1.101,
+  "debito_netto": 213690003456,
+  "debito_netto_su_ebitda": 7.41,
+  "debtToEquity": 142.989,
+  "dividendYield": 7.73,
+  "ebitda": 28824000512,
+  "enterpriseToEbitda": 8.995,
+  "fiftyTwoWeekHigh": 109.15,
+  "fiftyTwoWeekLow": 61.62,
+  "financialCurrency": "EUR",
+  "forwardPE": 3.3739,
+  "freeCashflow": 10050654208,
+  "grossMargins": 0.1385,
+  "industry": "Auto Manufacturers",
+  "longBusinessSummary": "Volkswagen AG manufactures automobiles and commercial vehicles in Europe, Germany, North America, South America, the Asia-Pacific, and internationally. It operates through three segments: Passenger Cars and Light Commercial Vehicles; Commercial Vehicles; and Financial Services. The Passenger Cars and Light Commercial Vehicles segment develops vehicles, engines and motors, vehicle software, and vehicle batteries; produces and sells passenger cars and light commercial vehicles, and the parts. This segment also offers compact cars, luxury vehicles, and motorcycles, as well as mobility solutions. The Commercial Vehicles segment engages in the development of vehicles, engines, and motors; production and sale of trucks and buses, parts, and related services. The Financial Services segment engages in the dealership and customer financing, leasing, direct banking, and insurance activities; and provision of fleet management, and mobility services. In addition, the company is involved in the…",
+  "longName": "Volkswagen AG",
+  "marketCap": 32383672320,
+  "numberOfAnalystOpinions": 18,
+  "operatingCashflow": 15438000128,
+  "operatingMargins": 0.0499,
+  "payoutRatio": 2.4929,
+  "priceToBook": 0.1897,
+  "profitMargins": 0.0053,
+  "quickRatio": 0.815,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0152,
+  "returnOnEquity": 0.004,
+  "revenueGrowth": -0.063,
+  "sector": "Consumer Cyclical",
+  "targetMeanPrice": 98.1556,
+  "totalCash": 67136999424,
+  "totalDebt": 280827002880,
+  "trailingPE": 31.8227
+ },
+ "v": 3
+}

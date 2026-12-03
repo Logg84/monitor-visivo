@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-03",
+ "dati": {
+  "beta": 0.935,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 19523000000.0,
+    "2023": 23651000000.0,
+    "2024": 27716000000.0,
+    "2025": 31189000000.0
+   },
+   "utile_netto": {
+    "2022": -2459000000.0,
+    "2023": 3444000000.0,
+    "2024": -667000000.0,
+    "2025": 7177000000.0
+   },
+   "utile_operativo": {
+    "2022": 2715000000.0,
+    "2023": 3174000000.0,
+    "2024": 3990000000.0,
+    "2025": 4592000000.0
+   }
+  },
+  "country": "France",
+  "currency": "EUR",
+  "currentRatio": 0.918,
+  "debito_netto": -1562000384,
+  "debito_netto_su_ebitda": -0.26,
+  "debtToEquity": 33.745,
+  "dividendYield": 1.09,
+  "earningsGrowth": -0.651,
+  "ebitda": 6124000256,
+  "enterpriseToEbitda": 20.709,
+  "fiftyTwoWeekHigh": 366.5,
+  "fiftyTwoWeekLow": 262.6,
+  "financialCurrency": "EUR",
+  "forwardPE": 25.0784,
+  "freeCashflow": 3562749952,
+  "grossMargins": 0.4681,
+  "industry": "Aerospace & Defense",
+  "longBusinessSummary": "Safran SA, together with its subsidiaries, engages in the aerospace and defense businesses in France, rest of Europe, the Americas, the Asia-Pacific, Africa, and the Middle East. The company operates through three segments: Aerospace Propulsion; Aircraft Equipment, Defense and Aerosystems; and Aircraft Interiors. The Aerospace Propulsion segment designs, develops, produces, and markets propulsion and mechanical power transmission systems for commercial aircraft, military transport, training and combat aircraft, civil and military helicopters, and drones; and offers maintenance, repair, and overhaul (MRO) services, as well as sells spare parts. The Aircraft Equipment, Defense and Aerosystems segment provides landing gears and brakes; nacelles and reversers; avionics, such as flight controls and onboard information systems; security systems, including evacuation slides and oxygen masks; onboard computers and fuel systems; electrical power management systems and related engineering…",
+  "longName": "Safran SA",
+  "marketCap": 129813397504,
+  "numberOfAnalystOpinions": 22,
+  "operatingCashflow": 6695000064,
+  "operatingMargins": 0.1394,
+  "payoutRatio": 0.3598,
+  "priceToBook": 8.9759,
+  "profitMargins": 0.1156,
+  "quickRatio": 0.579,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0477,
+  "returnOnEquity": 0.2749,
+  "revenueGrowth": 0.16,
+  "sector": "Industrials",
+  "targetMeanPrice": 356.1363,
+  "totalCash": 6669000192,
+  "totalDebt": 5106999808,
+  "trailingPE": 33.7487
+ },
+ "v": 3
+}

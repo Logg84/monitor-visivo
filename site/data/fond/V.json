@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-03",
+ "dati": {
+  "beta": 0.786,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2023": 32653000000.0,
+    "2024": 35926000000.0,
+    "2025": 40000000000.0,
+    "2026": 45903000000.0
+   },
+   "utile_netto": {
+    "2023": 17273000000.0,
+    "2024": 19743000000.0,
+    "2025": 20058000000.0,
+    "2026": 23504000000.0
+   },
+   "utile_operativo": {
+    "2023": 21927000000.0,
+    "2024": 24057000000.0,
+    "2025": 26556000000.0,
+    "2026": 29874000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 0.965,
+  "debito_netto": 8871999488,
+  "debito_netto_su_ebitda": 0.28,
+  "debtToEquity": 63.568,
+  "dividendYield": 0.72,
+  "earningsGrowth": 0.219,
+  "ebitda": 31840000000,
+  "enterpriseToEbitda": 25.208,
+  "fiftyTwoWeekHigh": 442.23,
+  "fiftyTwoWeekLow": 293.89,
+  "financialCurrency": "USD",
+  "forwardPE": 25.1062,
+  "freeCashflow": 20983375872,
+  "grossMargins": 0.9768,
+  "industry": "Credit Services",
+  "longBusinessSummary": "Visa Inc. operates as a payments technology company in the United States and internationally. It operates VisaNet, a transaction processing network that enables authorization, clearing, and settlement of payment transactions. The company also offers credit, debit, and prepaid card products; tap to pay, tokenization, and click to pay services; Visa Direct, a platform which facilitates money movement, enabling clients to collect, hold, convert, and send funds across its network; and issuing solutions, such as airport lounge access, dining reservations, shopping experiences, event tickets, and seller offers. In addition, it provides acceptance solutions, an omnichannel payment integration with e-commerce platforms; risk detection and prevention solutions; and advisory and other services comprising consulting practice, proprietary analytics models, data scientists and economists, marketing services, and managed services. The company provides its services under the Visa, Visa Electron, V…",
+  "longName": "Visa Inc.",
+  "marketCap": 802909716480,
+  "numberOfAnalystOpinions": 38,
+  "operatingCashflow": 23728001024,
+  "operatingMargins": 0.6631,
+  "payoutRatio": 0.2175,
+  "priceToBook": 22.4516,
+  "profitMargins": 0.512,
+  "quickRatio": 0.645,
+  "quoteType": "EQUITY",
+  "recommendationKey": "strong_buy",
+  "returnOnAssets": 0.1961,
+  "returnOnEquity": 0.6351,
+  "revenueGrowth": 0.132,
+  "sector": "Financial Services",
+  "targetMeanPrice": 454.8937,
+  "totalCash": 14083000320,
+  "totalDebt": 22954999808,
+  "trailingPE": 34.9294
+ },
+ "v": 3
+}

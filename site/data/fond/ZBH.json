@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-03",
+ "dati": {
+  "beta": 0.472,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 6939900000.0,
+    "2023": 7394200000.0,
+    "2024": 7678600000.0,
+    "2025": 8231500000.0
+   },
+   "utile_netto": {
+    "2022": 231400000.0,
+    "2023": 1024000000.0,
+    "2024": 903800000.0,
+    "2025": 705100000.0
+   },
+   "utile_operativo": {
+    "2022": 1192100000.0,
+    "2023": 1451300000.0,
+    "2024": 1528300000.0,
+    "2025": 1356200000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.464,
+  "debito_netto": 7230399968,
+  "debito_netto_su_ebitda": 2.85,
+  "debtToEquity": 60.172,
+  "dividendYield": 0.91,
+  "earningsGrowth": -0.138,
+  "ebitda": 2541299968,
+  "enterpriseToEbitda": 10.722,
+  "fiftyTwoWeekHigh": 112.55,
+  "fiftyTwoWeekLow": 79.12,
+  "financialCurrency": "USD",
+  "forwardPE": 11.8372,
+  "freeCashflow": 1442050048,
+  "grossMargins": 0.6933,
+  "industry": "Medical Devices",
+  "longBusinessSummary": "Zimmer Biomet Holdings, Inc., together with its subsidiaries, operates as a medical technology company worldwide. The company designs, manufactures, and markets orthopedic reconstructive products, such as knee and hip products; S.E.T. products, including sports medicine, biologics, foot and ankle, upper extremities, and trauma and CMFT products; sports medicine products for the repair of soft tissue injuries, used in the knee and shoulder; and craniomaxillofacial and thoracic products comprising face and skull reconstruction products, as well as products that fixate and stabilize the bones of the chest to facilitate healing or reconstruction after open-heart surgery, trauma, or for deformities of the chest. It offers technology and data, bone cement, and surgical products; and a suite of integrated digital and robotic technologies that leverage data, data analytics and artificial intelligence. The company's products and solutions are used to treat patients suffering from disorders of,…",
+  "longName": "Zimmer Biomet Holdings, Inc.",
+  "marketCap": 20077944832,
+  "numberOfAnalystOpinions": 22,
+  "operatingCashflow": 1884600064,
+  "operatingMargins": 0.1674,
+  "payoutRatio": 0.2424,
+  "priceToBook": 1.5861,
+  "profitMargins": 0.0895,
+  "quickRatio": 0.64,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0381,
+  "returnOnEquity": 0.0603,
+  "revenueGrowth": 0.031,
+  "sector": "Healthcare",
+  "targetMeanPrice": 117.0909,
+  "totalCash": 426900000,
+  "totalDebt": 7657299968,
+  "trailingPE": 26.7229
+ },
+ "v": 3
+}

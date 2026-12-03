@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-03",
+ "dati": {
+  "beta": 0.767,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 4129193000.0,
+    "2023": 4497827000.0,
+    "2024": 4924266000.0,
+    "2025": 5833980000.0
+   },
+   "utile_netto": {
+    "2022": -47447000.0,
+    "2023": -40973000.0,
+    "2024": 81153000.0,
+    "2025": 251381000.0
+   },
+   "utile_operativo": {
+    "2022": 483846000.0,
+    "2023": 415514000.0,
+    "2024": 681230000.0,
+    "2025": 857524000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 0.371,
+  "debito_netto": 12465210976,
+  "debito_netto_su_ebitda": 5.06,
+  "debtToEquity": 77.464,
+  "dividendYield": 2.36,
+  "earningsGrowth": -0.091,
+  "ebitda": 2465501952,
+  "enterpriseToEbitda": 24.214,
+  "fiftyTwoWeekHigh": 101.6,
+  "fiftyTwoWeekLow": 73.82,
+  "financialCurrency": "USD",
+  "forwardPE": 141.0952,
+  "freeCashflow": 1476931712,
+  "grossMargins": 0.3934,
+  "industry": "REIT - Healthcare Facilities",
+  "longBusinessSummary": "Ventas, Inc. is an S&P 500 company enabling exceptional environments that benefit a large and growing aging population. With approximately 1,450 properties in North America and the United Kingdom, Ventas occupies an essential role in the longevity economy. The Company's growth is fueled by its more than 900 senior housing communities, which provide valuable services to residents and enable them to thrive in supported environments. Ventas aims to deliver outsized performance by leveraging its operational expertise, data-driven insights from its Ventas OITM platform, extensive relationships and strong financial position. The Ventas portfolio also includes outpatient medical buildings, research centers and healthcare facilities. Ventas, Inc. is based in Illinois, Chicago. Ventas, Inc. was incorporated in 1983 in Maryland.",
+  "longName": "Ventas, Inc.",
+  "marketCap": 47006810112,
+  "numberOfAnalystOpinions": 22,
+  "operatingCashflow": 1912422016,
+  "operatingMargins": 0.1462,
+  "payoutRatio": 3.9231,
+  "priceToBook": 2.9738,
+  "profitMargins": 0.0389,
+  "quickRatio": 0.296,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0214,
+  "returnOnEquity": 0.0186,
+  "revenueGrowth": 0.215,
+  "sector": "Real Estate",
+  "targetMeanPrice": 100.1818,
+  "totalCash": 202008992,
+  "totalDebt": 12667219968,
+  "trailingPE": 170.9423
+ },
+ "v": 3
+}

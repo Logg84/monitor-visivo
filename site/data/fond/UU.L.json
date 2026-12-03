@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-03",
+ "dati": {
+  "beta": 0.576,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2023": 1804200000.0,
+    "2024": 1949500000.0,
+    "2025": 2145200000.0,
+    "2026": 2616300000.0
+   },
+   "utile_netto": {
+    "2023": 204900000.0,
+    "2024": 126900000.0,
+    "2025": 264700000.0,
+    "2026": 586800000.0
+   },
+   "utile_operativo": {
+    "2023": 446200000.0,
+    "2024": 485900000.0,
+    "2025": 635700000.0,
+    "2026": 1100300000.0
+   }
+  },
+  "country": "United Kingdom",
+  "currency": "GBp",
+  "currentRatio": 2.876,
+  "debito_netto": 9358800384,
+  "debito_netto_su_ebitda": 5.51,
+  "debtToEquity": 364.43,
+  "dividendYield": 3.35,
+  "earningsGrowth": 0.556,
+  "ebitda": 1698099968,
+  "enterpriseToEbitda": 12.515,
+  "fiftyTwoWeekHigh": 1619.0,
+  "fiftyTwoWeekLow": 1119.0,
+  "financialCurrency": "GBP",
+  "forwardPE": 14.9783,
+  "freeCashflow": -807774976,
+  "grossMargins": 0.9878,
+  "industry": "Utilities - Regulated Water",
+  "longBusinessSummary": "United Utilities Group PLC provides water and wastewater services in the United Kingdom. It is also involved in the energy generation, corporate trustee, financing, and property management activities. The company operates approximately 122,000 kilometers of water and wastewater pipes. United Utilities Group PLC was incorporated in 2008 and is based in Warrington, the United Kingdom.",
+  "longName": "United Utilities Group PLC",
+  "marketCap": 11893253120,
+  "numberOfAnalystOpinions": 14,
+  "operatingCashflow": 1391800064,
+  "operatingMargins": 0.4235,
+  "payoutRatio": 0.5096,
+  "priceToBook": 3.7398,
+  "profitMargins": 0.2698,
+  "quickRatio": 2.83,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0395,
+  "returnOnEquity": 0.2889,
+  "revenueGrowth": 0.117,
+  "sector": "Utilities",
+  "targetMeanPrice": 1558.786,
+  "totalCash": 2229700096,
+  "totalDebt": 11588500480,
+  "trailingPE": 15.2476
+ },
+ "v": 3
+}

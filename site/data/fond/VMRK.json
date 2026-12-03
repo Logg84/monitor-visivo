@@ -1,0 +1,62 @@
+{
+ "aggiornato": "2026-12-03",
+ "dati": {
+  "beta": 0.549,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 2593446000.0,
+    "2023": 2767909000.0,
+    "2024": 2913757000.0,
+    "2025": 3040725000.0
+   },
+   "utile_netto": {
+    "2022": 1136775000.0,
+    "2023": 928825000.0,
+    "2024": 1081994000.0,
+    "2025": 1051301000.0
+   },
+   "utile_operativo": {
+    "2022": 785290000.0,
+    "2023": 886278000.0,
+    "2024": 915750000.0,
+    "2025": 919756000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 0.484,
+  "debito_netto": 17305784416,
+  "debito_netto_su_ebitda": 8.35,
+  "debtToEquity": 47.605,
+  "dividendYield": 4.31,
+  "ebitda": 2071750016,
+  "enterpriseToEbitda": 33.075,
+  "fiftyTwoWeekHigh": 71.5,
+  "fiftyTwoWeekLow": 57.57,
+  "financialCurrency": "USD",
+  "forwardPE": 162.6283,
+  "freeCashflow": 1613509376,
+  "grossMargins": 0.6224,
+  "industry": "REIT - Residential",
+  "longBusinessSummary": "Vivmark Residential focused on building, buying, and managing high-quality apartment communities across major U.S. metro areas. The company owns or held investments in more than 184,000 rental apartments across premier U.S. markets and over 11,100 apartments under construction. Vivmark Residential based in Chicago, Illinois.",
+  "longName": "AvalonBay Communities, Inc.",
+  "marketCap": 50702819328,
+  "numberOfAnalystOpinions": 21,
+  "operatingCashflow": 1442305024,
+  "operatingMargins": 0.1353,
+  "payoutRatio": 0.9694,
+  "priceToBook": 1.4121,
+  "profitMargins": -0.0254,
+  "quickRatio": 0.031,
+  "quoteType": "EQUITY",
+  "recommendationKey": "none",
+  "returnOnAssets": 0.0076,
+  "returnOnEquity": -0.0039,
+  "revenueGrowth": 0.551,
+  "sector": "Real Estate",
+  "targetMeanPrice": 71.781,
+  "totalCash": 111876000,
+  "totalDebt": 17417660416
+ },
+ "v": 3
+}

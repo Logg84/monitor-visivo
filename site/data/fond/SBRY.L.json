@@ -1,0 +1,63 @@
+{
+ "aggiornato": "2026-12-03",
+ "dati": {
+  "beta": 0.958,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2023": 31491000000.0,
+    "2024": 32238000000.0,
+    "2025": 32772000000.0,
+    "2026": 33647000000.0
+   },
+   "utile_netto": {
+    "2023": 207000000.0,
+    "2024": 137000000.0,
+    "2025": 253000000.0,
+    "2026": 393000000.0
+   },
+   "utile_operativo": {
+    "2023": 562000000.0,
+    "2024": 809000000.0,
+    "2025": 936000000.0,
+    "2026": 953000000.0
+   }
+  },
+  "country": "United Kingdom",
+  "currency": "GBp",
+  "currentRatio": 0.592,
+  "debito_netto": 5549999808,
+  "debito_netto_su_ebitda": 3.63,
+  "debtToEquity": 115.359,
+  "dividendYield": 4.04,
+  "ebitda": 1528999936,
+  "enterpriseToEbitda": 8.488,
+  "fiftyTwoWeekHigh": 380.3,
+  "fiftyTwoWeekLow": 293.7,
+  "financialCurrency": "GBP",
+  "forwardPE": 12.6891,
+  "freeCashflow": 1105500032,
+  "grossMargins": 0.0664,
+  "industry": "Grocery Stores",
+  "longBusinessSummary": "J Sainsbury plc, together with its subsidiaries, engages in the food, general merchandise and clothing retailing, and financial services activities in the United Kingdom. The company operates through Retail and Financial Services segments. It sells food, household, general merchandise, clothing, and fuel through convenience stores and supermarkets, as well as online channels. The company also provides banking and insurance services. It offers its products under the Sainsbury's, Argos, Habitat, Tu, Smart Charge, Nectar, Nectar360, and Sainsbury's Bank brand names. The company was founded in 1869 and is headquartered in London, the United Kingdom.",
+  "longName": "J Sainsbury plc",
+  "marketCap": 7260367872,
+  "numberOfAnalystOpinions": 14,
+  "operatingCashflow": 1506000000,
+  "operatingMargins": 0.0299,
+  "payoutRatio": 0.7211,
+  "priceToBook": 1.3519,
+  "profitMargins": 0.0022,
+  "quickRatio": 0.172,
+  "quoteType": "EQUITY",
+  "recommendationKey": "hold",
+  "returnOnAssets": 0.0338,
+  "returnOnEquity": 0.0733,
+  "revenueGrowth": 0.041,
+  "sector": "Consumer Defensive",
+  "targetMeanPrice": 366.429,
+  "totalCash": 789000000,
+  "totalDebt": 6338999808,
+  "trailingPE": 17.6105
+ },
+ "v": 3
+}

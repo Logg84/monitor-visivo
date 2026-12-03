@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-03",
+ "dati": {
+  "beta": 0.838,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2023": 10208580000.0,
+    "2024": 11207303000.0,
+    "2025": 11295654000.0,
+    "2026": 12392820000.0
+   },
+   "utile_netto": {
+    "2023": 1242408000.0,
+    "2024": 1291005000.0,
+    "2025": 1201118000.0,
+    "2026": 1153479000.0
+   },
+   "utile_operativo": {
+    "2023": 1649211000.0,
+    "2024": 1686539000.0,
+    "2025": 1578661000.0,
+    "2026": 1548813000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.345,
+  "debito_netto": 2310579968,
+  "debito_netto_su_ebitda": 1.19,
+  "debtToEquity": 95.472,
+  "dividendYield": 0.0,
+  "earningsGrowth": 0.133,
+  "ebitda": 1934352000,
+  "enterpriseToEbitda": 15.544,
+  "fiftyTwoWeekHigh": 714.97,
+  "fiftyTwoWeekLow": 443.6,
+  "financialCurrency": "USD",
+  "forwardPE": 19.8027,
+  "freeCashflow": 914087360,
+  "grossMargins": 0.431,
+  "industry": "Specialty Retail",
+  "longBusinessSummary": "Ulta Beauty, Inc. operates as a specialty beauty retailer in the United States, Mexico, and Kuwait. The company offers branded and private label beauty products, including cosmetics, fragrance, haircare, skincare, bath and body products, professional hair products, and salon styling tools through its Ulta Beauty stores, shop-in-shops, Ulta.com website, and its mobile applications. It also provides wellness products. The company was formerly known as ULTA Salon, Cosmetics & Fragrance, Inc. and changed its name to Ulta Beauty, Inc. in January 2017. Ulta Beauty, Inc. was incorporated in 1990 and is based in Bolingbrook, Illinois.",
+  "longName": "Ulta Beauty, Inc.",
+  "marketCap": 27212994560,
+  "numberOfAnalystOpinions": 25,
+  "operatingCashflow": 1567826944,
+  "operatingMargins": 0.1246,
+  "payoutRatio": 0.0,
+  "priceToBook": 10.3049,
+  "profitMargins": 0.0934,
+  "quickRatio": 0.203,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.1484,
+  "returnOnEquity": 0.4612,
+  "revenueGrowth": 0.089,
+  "sector": "Consumer Cyclical",
+  "targetMeanPrice": 663.8,
+  "totalCash": 213451008,
+  "totalDebt": 2524030976,
+  "trailingPE": 23.1942
+ },
+ "v": 3
+}

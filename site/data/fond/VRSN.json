@@ -1,0 +1,62 @@
+{
+ "aggiornato": "2026-12-03",
+ "dati": {
+  "beta": 0.67,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 1424900000.0,
+    "2023": 1493100000.0,
+    "2024": 1557400000.0,
+    "2025": 1656600000.0
+   },
+   "utile_netto": {
+    "2022": 673800000.0,
+    "2023": 817600000.0,
+    "2024": 785700000.0,
+    "2025": 825700000.0
+   },
+   "utile_operativo": {
+    "2022": 943100000.0,
+    "2023": 1000600000.0,
+    "2024": 1058200000.0,
+    "2025": 1121000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 0.415,
+  "debito_netto": 1315700064,
+  "debito_netto_su_ebitda": 1.09,
+  "dividendYield": 0.97,
+  "earningsGrowth": 0.035,
+  "ebitda": 1205200000,
+  "enterpriseToEbitda": 25.956,
+  "fiftyTwoWeekHigh": 338.28,
+  "fiftyTwoWeekLow": 208.86,
+  "financialCurrency": "USD",
+  "forwardPE": 29.7907,
+  "freeCashflow": 800412480,
+  "grossMargins": 0.8857,
+  "industry": "Software - Infrastructure",
+  "longBusinessSummary": "VeriSign, Inc., together with its subsidiaries, provides internet infrastructure and domain name registry services that enable internet navigation for various recognized domain names worldwide. The company provides root zone maintainer services operating two of thirteen internet root servers; and registration services and authoritative resolution for the .com and .net domains, which support global e-commerce. It also operates directory for .name and .cc; and back-end systems for .edu domain names. The company was incorporated in 1995 and is headquartered in Reston, Virginia.",
+  "longName": "VeriSign, Inc.",
+  "marketCap": 29295122432,
+  "numberOfAnalystOpinions": 5,
+  "operatingCashflow": 1061900032,
+  "operatingMargins": 0.6806,
+  "payoutRatio": 0.3445,
+  "priceToBook": -12.8366,
+  "profitMargins": 0.4907,
+  "quickRatio": 0.368,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.549,
+  "revenueGrowth": 0.057,
+  "sector": "Technology",
+  "targetMeanPrice": 339.6,
+  "totalCash": 476100000,
+  "totalDebt": 1791800064,
+  "trailingPE": 35.0795
+ },
+ "v": 3
+}

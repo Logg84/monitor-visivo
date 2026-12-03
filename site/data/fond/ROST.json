@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-03",
+ "dati": {
+  "beta": 0.859,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2023": 18695829000.0,
+    "2024": 20376941000.0,
+    "2025": 21129219000.0,
+    "2026": 22750559000.0
+   },
+   "utile_netto": {
+    "2023": 1512041000.0,
+    "2024": 1874520000.0,
+    "2025": 2090730000.0,
+    "2026": 2145044000.0
+   },
+   "utile_operativo": {
+    "2023": 1990331000.0,
+    "2024": 2307663000.0,
+    "2025": 2585586000.0,
+    "2026": 2707357000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.58,
+  "debito_netto": 738256128,
+  "debito_netto_su_ebitda": 0.18,
+  "debtToEquity": 71.072,
+  "dividendYield": 0.86,
+  "earningsGrowth": 0.209,
+  "ebitda": 4039713024,
+  "enterpriseToEbitda": 16.445,
+  "fiftyTwoWeekHigh": 257.0,
+  "fiftyTwoWeekLow": 175.64,
+  "financialCurrency": "USD",
+  "forwardPE": 22.9538,
+  "freeCashflow": 1877731456,
+  "grossMargins": 0.3419,
+  "industry": "Apparel Retail",
+  "longBusinessSummary": "Ross Stores, Inc., together with its subsidiaries, operates off-price retail apparel and home fashion stores under the Ross Dress for Less and dd's DISCOUNTS brands in the United States. The company offers designer apparel, accessories, footwear, and home-fashioned products for the entire family. It sells its products to middle income households and households with lower to more moderate incomes. Ross Stores, Inc. was incorporated in 1957 and is headquartered in Dublin, California.",
+  "longName": "Ross Stores, Inc.",
+  "marketCap": 66340737024,
+  "numberOfAnalystOpinions": 19,
+  "operatingCashflow": 3504271104,
+  "operatingMargins": 0.1386,
+  "payoutRatio": 0.2056,
+  "priceToBook": 9.4559,
+  "profitMargins": 0.1094,
+  "quickRatio": 0.844,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.136,
+  "returnOnEquity": 0.4301,
+  "revenueGrowth": 0.117,
+  "sector": "Consumer Cyclical",
+  "targetMeanPrice": 265.1053,
+  "totalCash": 4179980032,
+  "totalDebt": 4918236160,
+  "trailingPE": 24.0757
+ },
+ "v": 3
+}

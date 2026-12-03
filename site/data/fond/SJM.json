@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-03",
+ "dati": {
+  "beta": 0.252,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2023": 8529200000.0,
+    "2024": 8178700000.0,
+    "2025": 8726100000.0,
+    "2026": 9050900000.0
+   },
+   "utile_netto": {
+    "2023": -91300000.0,
+    "2024": 744000000.0,
+    "2025": -1230800000.0,
+    "2026": -138700000.0
+   },
+   "utile_operativo": {
+    "2023": 1180700000.0,
+    "2024": 1448900000.0,
+    "2025": 1654500000.0,
+    "2026": 1343000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 0.953,
+  "debito_netto": 6876100192,
+  "debito_netto_su_ebitda": 3.16,
+  "debtToEquity": 117.184,
+  "dividendYield": 3.4,
+  "earningsGrowth": 0.027,
+  "ebitda": 2175200000,
+  "enterpriseToEbitda": 9.646,
+  "fiftyTwoWeekHigh": 136.3,
+  "fiftyTwoWeekLow": 88.25,
+  "financialCurrency": "USD",
+  "forwardPE": 12.0545,
+  "freeCashflow": 1250162560,
+  "grossMargins": 0.376,
+  "industry": "Packaged Foods",
+  "longBusinessSummary": "The J. M. Smucker Company manufactures and markets branded food and beverage products worldwide. The company operates through five segments: U.S. Retail Coffee, U.S. Retail Frozen Handheld and Spreads, U.S. Retail Pet Foods, Sweet Baked Snacks, and Away From Home. It offers coffee, sweet baked goods, pet snacks, frozen handheld products, peanut butter, cat and dog food, fruit and specialty spreads, cookies, frozen sandwiches and snacks, hot beverages, portion control products, toppings and syrups, baking mixes and ingredients, and flour. The company provides its products under the Folgers, Café Bustelo, Dunkin', Jif, Smucker's, Uncrustables, Meow Mix, Milk-Bone, Pup-Peroni, Canine Carry Outs, Hostess, and 1850 brand names. It sells its products through direct sales and brokers to food retailers, club stores, discount and dollar stores, online retailers, pet specialty stores, distributors, drug stores, military commissaries, mass merchandisers, supermarket chains, national mass…",
+  "longName": "The J. M. Smucker Company",
+  "marketCap": 14179610624,
+  "numberOfAnalystOpinions": 16,
+  "operatingCashflow": 1857200000,
+  "operatingMargins": 0.1798,
+  "payoutRatio": 2.0091,
+  "priceToBook": 2.4628,
+  "profitMargins": 0.026,
+  "quickRatio": 0.318,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0603,
+  "returnOnEquity": 0.0396,
+  "revenueGrowth": -0.02,
+  "sector": "Consumer Defensive",
+  "targetMeanPrice": 143.8125,
+  "totalCash": 44100000,
+  "totalDebt": 6920200192,
+  "trailingPE": 61.9533
+ },
+ "v": 3
+}

@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-03",
+ "dati": {
+  "beta": 1.388,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 20028000000.0,
+    "2023": 17519000000.0,
+    "2024": 15641000000.0,
+    "2025": 17682000000.0
+   },
+   "utile_netto": {
+    "2022": 8749000000.0,
+    "2023": 6510000000.0,
+    "2024": 4799000000.0,
+    "2025": 5001000000.0
+   },
+   "utile_operativo": {
+    "2022": 10397000000.0,
+    "2023": 7331000000.0,
+    "2024": 5341000000.0,
+    "2025": 6140000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 5.595,
+  "debito_netto": 5413000192,
+  "debito_netto_su_ebitda": 0.51,
+  "debtToEquity": 70.654,
+  "dividendYield": 2.13,
+  "earningsGrowth": 0.77,
+  "ebitda": 10712999936,
+  "enterpriseToEbitda": 24.802,
+  "fiftyTwoWeekHigh": 334.03,
+  "fiftyTwoWeekLow": 173.44,
+  "financialCurrency": "USD",
+  "forwardPE": 25.0516,
+  "freeCashflow": 4778625024,
+  "grossMargins": 0.6024,
+  "industry": "Semiconductors",
+  "longBusinessSummary": "Texas Instruments Incorporated designs, manufactures, and sells semiconductors to electronics designers and manufacturers in the United States, China, the rest of Asia, Europe, the Middle East, Africa, Japan, and internationally. It operates through Analog and Embedded Processing segments. The Analog segment offers power products to manage power requirements across various voltage levels, including battery-management solutions, DC/DC switching regulators, AC/DC and isolated controllers and converters, power switches, linear regulators, voltage references, multiphase controllers and power stages, and lighting products. This segment also provides signal chain products that sense, condition, and measure real-world signals and convert them into data to be transferred or converted for further processing and control, such as amplifiers, data converters, interface products, motor drives, clocks, and logic and sensing products. The Embedded Processing segment offers microcontrollers,…",
+  "longName": "Texas Instruments Incorporated",
+  "marketCap": 269224148992,
+  "numberOfAnalystOpinions": 29,
+  "operatingCashflow": 9895999488,
+  "operatingMargins": 0.4109,
+  "payoutRatio": 0.7367,
+  "priceToBook": 14.0367,
+  "profitMargins": 0.3425,
+  "quickRatio": 3.932,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.1485,
+  "returnOnEquity": 0.3972,
+  "revenueGrowth": 0.277,
+  "sector": "Technology",
+  "targetMeanPrice": 342.2414,
+  "totalCash": 8142000128,
+  "totalDebt": 13555000320,
+  "trailingPE": 38.214
+ },
+ "v": 3
+}

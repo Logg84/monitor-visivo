@@ -1,0 +1,30 @@
+{
+ "aggiornato": "2026-12-03",
+ "dati": {
+  "bilancio_annuale": {
+   "ricavi": {
+    "2023": -2912533000.0,
+    "2024": 1377354000.0,
+    "2025": 1235966000.0,
+    "2026": 3109087000.0
+   },
+   "utile_netto": {
+    "2023": -2922138000.0,
+    "2024": 1365963000.0,
+    "2025": 1217759000.0,
+    "2026": 3101619000.0
+   }
+  },
+  "currency": "GBp",
+  "fiftyTwoWeekHigh": 1652.5,
+  "fiftyTwoWeekLow": 1054.772,
+  "financialCurrency": "GBP",
+  "longName": "Scottish Mortgage Ord",
+  "marketCap": 15753903104,
+  "priceToBook": 0.905,
+  "quoteType": "EQUITY",
+  "recommendationKey": "none",
+  "trailingPE": 3.4694
+ },
+ "v": 3
+}

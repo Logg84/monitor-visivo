@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-03",
+ "dati": {
+  "beta": 0.647,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2023": 76325000000.0,
+    "2024": 78844000000.0,
+    "2025": 81370000000.0,
+    "2026": 84553000000.0
+   },
+   "utile_netto": {
+    "2023": 1770000000.0,
+    "2024": 1955000000.0,
+    "2025": 1828000000.0,
+    "2026": 1757000000.0
+   },
+   "utile_operativo": {
+    "2023": 3039000000.0,
+    "2024": 3202000000.0,
+    "2025": 3088000000.0,
+    "2026": 3095000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.464,
+  "debito_netto": 12292999424,
+  "debito_netto_su_ebitda": 2.72,
+  "debtToEquity": 382.583,
+  "dividendYield": 2.69,
+  "earningsGrowth": 0.101,
+  "ebitda": 4524000256,
+  "enterpriseToEbitda": 11.612,
+  "fiftyTwoWeekHigh": 91.85,
+  "fiftyTwoWeekLow": 68.19,
+  "financialCurrency": "USD",
+  "forwardPE": 15.2225,
+  "freeCashflow": 2407624960,
+  "grossMargins": 0.1854,
+  "industry": "Food Distribution",
+  "longBusinessSummary": "Sysco Corporation, through its subsidiaries, engages in the sale, marketing, and distribution of food and related products to restaurants, healthcare and educational facilities, lodging establishments, and other foodservice customers. It operates through U.S. Foodservice Operations, International Foodservice Operations, SYGMA, and Other segments. The company distributes frozen food, such as meats, seafood, fully prepared entrées, fruits, vegetables, and desserts; canned and dry food; fresh meats and seafood; dairy and beverage products; imported specialties; and fresh produce. It also supplies paper products, including disposable napkins, plates, and cups; tableware comprising glassware and silverware; cookware consisting of pots, pans, and utensils; restaurant and kitchen equipment and supplies; and cleaning supplies. The company operates in the United States, Canada, the United Kingdom, France, Sweden, and internationally. Sysco Corporation was incorporated in 1969 and is…",
+  "longName": "Sysco Corporation",
+  "marketCap": 40444964864,
+  "numberOfAnalystOpinions": 12,
+  "operatingCashflow": 2830000128,
+  "operatingMargins": 0.0413,
+  "payoutRatio": 0.5798,
+  "priceToBook": 9.9988,
+  "profitMargins": 0.0212,
+  "quickRatio": 0.9,
+  "quoteType": "EQUITY",
+  "recommendationKey": "none",
+  "returnOnAssets": 0.0765,
+  "returnOnEquity": 0.5874,
+  "revenueGrowth": 0.028,
+  "sector": "Consumer Defensive",
+  "targetMeanPrice": 91.25,
+  "totalCash": 3171000064,
+  "totalDebt": 15463999488,
+  "trailingPE": 21.8511
+ },
+ "v": 3
+}

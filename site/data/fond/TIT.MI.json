@@ -1,0 +1,63 @@
+{
+ "aggiornato": "2026-12-03",
+ "dati": {
+  "beta": 1.044,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 15788000000.0,
+    "2023": 14311000000.0,
+    "2024": 13653000000.0,
+    "2025": 13734000000.0
+   },
+   "utile_netto": {
+    "2022": -2925000000.0,
+    "2023": -1441000000.0,
+    "2024": -610000000.0,
+    "2025": 297000000.0
+   },
+   "utile_operativo": {
+    "2022": 973000000.0,
+    "2023": 1926000000.0,
+    "2024": 1757000000.0,
+    "2025": 675000000.0
+   }
+  },
+  "country": "Italy",
+  "currency": "EUR",
+  "currentRatio": 0.91,
+  "debito_netto": 11064000000,
+  "debito_netto_su_ebitda": 2.91,
+  "debtToEquity": 102.707,
+  "dividendYield": 0.0,
+  "ebitda": 3808000000,
+  "enterpriseToEbitda": 6.342,
+  "fiftyTwoWeekHigh": 8.19,
+  "fiftyTwoWeekLow": 4.703,
+  "financialCurrency": "EUR",
+  "forwardPE": 19.1427,
+  "freeCashflow": 1815124992,
+  "grossMargins": 0.445,
+  "industry": "Telecom Services",
+  "longBusinessSummary": "Telecom Italia S.p.A., together with its subsidiaries, engages in the fixed and mobile telecommunications services and products for individuals, households, and supports small and medium-sized enterprises in Italy and internationally. It operates through Domestic, Brazil, and Other Operations segments. The company offers telephone and internet services, as well as products managed and developed in landline and mobile for individuals and families; voice, data, and internet services and products; and information and communications technology solutions for top, public sector and large account customers. It also provides connectivity services; mobile phone services and fiber optic data transmission using IP technology and residential broadband services; and internet of things services. Telecom Italia S.p.A. was incorporated in 1908 and is headquartered in Rome, Italy.",
+  "longName": "Telecom Italia S.p.A.",
+  "marketCap": 11632666624,
+  "numberOfAnalystOpinions": 11,
+  "operatingCashflow": 3687000064,
+  "operatingMargins": 0.097,
+  "payoutRatio": 0.0,
+  "priceToBook": 0.9492,
+  "profitMargins": 0.0141,
+  "quickRatio": 0.751,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.024,
+  "returnOnEquity": 0.0355,
+  "revenueGrowth": 0.068,
+  "sector": "Communication Services",
+  "targetMeanPrice": 6.77,
+  "totalCash": 2214000128,
+  "totalDebt": 13278000128,
+  "trailingPE": 38.95
+ },
+ "v": 3
+}

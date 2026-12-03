@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-03",
+ "dati": {
+  "beta": 1.096,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 548929000.0,
+    "2023": 409274000.0,
+    "2024": 543153000.0,
+    "2025": 628380000.0
+   },
+   "utile_netto": {
+    "2022": 147904000.0,
+    "2023": 96999000.0,
+    "2024": 63832000.0,
+    "2025": 97662000.0
+   },
+   "utile_operativo": {
+    "2022": 208446000.0,
+    "2023": 79842000.0,
+    "2024": 67110000.0,
+    "2025": 136286000.0
+   }
+  },
+  "country": "Italy",
+  "currency": "EUR",
+  "currentRatio": 5.24,
+  "debito_netto": -682460016,
+  "debito_netto_su_ebitda": -2.38,
+  "debtToEquity": 1.64,
+  "dividendYield": 0.0,
+  "earningsGrowth": 3.316,
+  "ebitda": 286148000,
+  "enterpriseToEbitda": 40.842,
+  "fiftyTwoWeekHigh": 38.58,
+  "fiftyTwoWeekLow": 12.06,
+  "financialCurrency": "EUR",
+  "forwardPE": 22.7303,
+  "freeCashflow": 56091124,
+  "grossMargins": 0.4904,
+  "industry": "Semiconductors",
+  "longBusinessSummary": "Technoprobe S.p.A., together with its subsidiaries, produces and sells electronic circuits in Italy, Asia, the United States, and rest of Europe. The company provides mechanical interfaces for electrical contacting of hybrid circuits and semiconductor devices; and engages in the design, development, and production of probe cards for testing the operation of chips. Its products are used in digital data and 5G, IoT, data center, automotive and self-driving car, telecommunications and media, industry and aerospace, and consumer electronics applications. Technoprobe S.p.A. was founded in 1993 and is headquartered in Cernusco Lombardone, Italy. Technoprobe S.p.A. operates as a subsidiary of T- Plus S.P.A.",
+  "longName": "Technoprobe S.p.A.",
+  "marketCap": 12972870656,
+  "numberOfAnalystOpinions": 12,
+  "operatingCashflow": 217067008,
+  "operatingMargins": 0.3035,
+  "payoutRatio": 0.0,
+  "priceToBook": 9.3407,
+  "profitMargins": 0.2691,
+  "quickRatio": 4.508,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0951,
+  "returnOnEquity": 0.1577,
+  "revenueGrowth": 0.424,
+  "sector": "Technology",
+  "targetMeanPrice": 38.3333,
+  "totalCash": 705318016,
+  "totalDebt": 22858000,
+  "trailingPE": 63.3125
+ },
+ "v": 3
+}

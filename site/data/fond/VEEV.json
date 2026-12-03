@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-03",
+ "dati": {
+  "beta": 0.881,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2023": 2155060000.0,
+    "2024": 2363673000.0,
+    "2025": 2746619000.0,
+    "2026": 3195311000.0
+   },
+   "utile_netto": {
+    "2023": 487706000.0,
+    "2024": 525705000.0,
+    "2025": 714138000.0,
+    "2026": 908906000.0
+   },
+   "utile_operativo": {
+    "2023": 459091000.0,
+    "2024": 429334000.0,
+    "2025": 691435000.0,
+    "2026": 916369000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 5.458,
+  "debito_netto": -7091252064,
+  "debito_netto_su_ebitda": -6.59,
+  "debtToEquity": 2.041,
+  "dividendYield": 0.0,
+  "earningsGrowth": 0.395,
+  "ebitda": 1075341056,
+  "enterpriseToEbitda": 34.389,
+  "fiftyTwoWeekHigh": 325.99,
+  "fiftyTwoWeekLow": 148.05,
+  "financialCurrency": "USD",
+  "forwardPE": 26.0796,
+  "freeCashflow": 1257709824,
+  "grossMargins": 0.7496,
+  "industry": "Health Information Services",
+  "longBusinessSummary": "Veeva Systems Inc. provides cloud-based software for the life sciences industry in North America, Europe, the Asia Pacific, the Middle East, Africa, and Latin America. The company offers Veeva Commercial Cloud comprising Veeva Vault CRM Suite for pharmaceutical and biotechnology companies; Veeva Medical that provides source of medical content across multiple channels and geographies; Veeva PromoMats, an end-to-end content and digital asset management solution; and Veeva Crossix, an analytics platform for pharmaceutical brands. It also provides Veeva Data Cloud, such as Veeva OpenData, a customer reference data solution; Veeva Link, which provides deep data; Veeva Compass, which includes de-identified and longitudinal patient data; and Veeva CRM Pulse that provides access and multichannel engagement metrics. In addition, the company offers Veeva Development Cloud consisting of Veeva Clinical Platform, which advances clinical trial execution; Veeva Clinical Data Management that helps…",
+  "longName": "Veeva Systems Inc.",
+  "marketCap": 43307380736,
+  "numberOfAnalystOpinions": 28,
+  "operatingCashflow": 1665458944,
+  "operatingMargins": 0.2993,
+  "payoutRatio": 0.0,
+  "priceToBook": 5.8249,
+  "profitMargins": 0.2934,
+  "quickRatio": 5.363,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0758,
+  "returnOnEquity": 0.1442,
+  "revenueGrowth": 0.176,
+  "sector": "Healthcare",
+  "targetMeanPrice": 325.5122,
+  "totalCash": 7242947072,
+  "totalDebt": 151695008,
+  "trailingPE": 43.8492
+ },
+ "v": 3
+}

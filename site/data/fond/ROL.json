@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-03",
+ "dati": {
+  "beta": 0.72,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 2695823000.0,
+    "2023": 3073278000.0,
+    "2024": 3388708000.0,
+    "2025": 3761050000.0
+   },
+   "utile_netto": {
+    "2022": 368599000.0,
+    "2023": 434957000.0,
+    "2024": 466379000.0,
+    "2025": 526705000.0
+   },
+   "utile_operativo": {
+    "2022": 493388000.0,
+    "2023": 588422000.0,
+    "2024": 657224000.0,
+    "2025": 726068000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 0.621,
+  "debito_netto": 996658032,
+  "debito_netto_su_ebitda": 1.15,
+  "debtToEquity": 80.96,
+  "dividendYield": 2.11,
+  "earningsGrowth": -0.023,
+  "ebitda": 867017984,
+  "enterpriseToEbitda": 22.052,
+  "fiftyTwoWeekHigh": 66.14,
+  "fiftyTwoWeekLow": 29.29,
+  "financialCurrency": "USD",
+  "forwardPE": 29.938,
+  "freeCashflow": 555143360,
+  "grossMargins": 0.5214,
+  "industry": "Personal Services",
+  "longBusinessSummary": "Rollins, Inc., through its subsidiaries, provides pest and wildlife control services and protection to residential and commercial customers in the United States and internationally. The company offers pest control services to residential properties protecting from common pests, including rodents, insects, and wildlife. It also provides workplace pest control solutions for customers across various end markets, such as healthcare, food service, and logistics. In addition, the company offers termite protection and ancillary services for both residential and commercial customers. It serves clients directly, as well as through franchisee operations. The company was formerly known as Rollins Broadcasting, Inc and changed its name to Rollins, Inc. in 1965. Rollins, Inc. was founded in 1901 and is headquartered in Atlanta, Georgia.",
+  "longName": "Rollins, Inc.",
+  "marketCap": 17620750336,
+  "numberOfAnalystOpinions": 17,
+  "operatingCashflow": 697475968,
+  "operatingMargins": 0.1846,
+  "payoutRatio": 0.671,
+  "priceToBook": 12.671,
+  "profitMargins": 0.1319,
+  "quickRatio": 0.44,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.1399,
+  "returnOnEquity": 0.36,
+  "revenueGrowth": 0.062,
+  "sector": "Consumer Cyclical",
+  "targetMeanPrice": 39.0588,
+  "totalCash": 129050000,
+  "totalDebt": 1125708032,
+  "trailingPE": 33.8165
+ },
+ "v": 3
+}

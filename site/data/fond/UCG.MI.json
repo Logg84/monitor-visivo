@@ -1,0 +1,50 @@
+{
+ "aggiornato": "2026-12-03",
+ "dati": {
+  "beta": 1.097,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 21037000000.0,
+    "2023": 25360000000.0,
+    "2024": 26579000000.0,
+    "2025": 25039000000.0
+   },
+   "utile_netto": {
+    "2022": 6458000000.0,
+    "2023": 9507000000.0,
+    "2024": 9719000000.0,
+    "2025": 10915000000.0
+   }
+  },
+  "country": "Italy",
+  "currency": "EUR",
+  "debito_netto": 24300003328,
+  "dividendYield": 7.49,
+  "earningsGrowth": 0.275,
+  "fiftyTwoWeekHigh": 86.42,
+  "fiftyTwoWeekLow": 57.36,
+  "financialCurrency": "EUR",
+  "forwardPE": 8.8521,
+  "grossMargins": 0.0,
+  "industry": "Banks - Regional",
+  "longBusinessSummary": "UniCredit S.p.A. provides commercial banking services in Italy, Germany, Central Europe, and Eastern Europe. The company offers retail, private, and wealth management solutions; and institutional investor solutions. It also provides corporate finance advisory, rating advisory, financial sponsor, patient capital, capital structure advisory, and sustainable finance solutions, as well as securities services. In addition, the company offers transactional and risk management, structured finance, debt funding, equity funding, project finance, commodity trade finance, and trade and export finance services; group trade and correspondent banking services; and payments solutions. It also owns and operates a digital platform that provides a one-stop-shop solution for the lending markets, offering a wide range of private debt transactions on both primary and secondary markets. The company serves SME, corporate, multinational corporate, financial institution, and public sector clients, as well as…",
+  "longName": "UniCredit S.p.A.",
+  "marketCap": 117240201216,
+  "numberOfAnalystOpinions": 18,
+  "operatingMargins": 0.638,
+  "payoutRatio": 0.4187,
+  "priceToBook": 1.5775,
+  "profitMargins": 0.4507,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0129,
+  "returnOnEquity": 0.1614,
+  "revenueGrowth": 0.116,
+  "sector": "Financial Services",
+  "targetMeanPrice": 100.7994,
+  "totalCash": 114500001792,
+  "totalDebt": 138800005120,
+  "trailingPE": 10.4056
+ },
+ "v": 3
+}

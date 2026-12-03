@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-03",
+ "dati": {
+  "beta": 1.306,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 5291447000.0,
+    "2023": 5658836000.0,
+    "2024": 5963798000.0,
+    "2025": 6364505000.0
+   },
+   "utile_netto": {
+    "2022": 2139535000.0,
+    "2023": 2283126000.0,
+    "2024": 2370896000.0,
+    "2025": 4627612000.0
+   },
+   "utile_operativo": {
+    "2022": 2583553000.0,
+    "2023": 2807022000.0,
+    "2024": 3092796000.0,
+    "2025": 3175396000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 0.26,
+  "debito_netto": 28643499008,
+  "debito_netto_su_ebitda": 5.42,
+  "debtToEquity": 540.113,
+  "dividendYield": 3.99,
+  "earningsGrowth": -0.171,
+  "ebitda": 5287326208,
+  "enterpriseToEbitda": 19.744,
+  "fiftyTwoWeekHigh": 238.5,
+  "fiftyTwoWeekLow": 177.88,
+  "financialCurrency": "USD",
+  "forwardPE": 34.0029,
+  "freeCashflow": 2844865536,
+  "grossMargins": 0.8131,
+  "industry": "REIT - Retail",
+  "longBusinessSummary": "Simon Property Group, Inc. is a self-administered and self-managed real estate investment trust (REIT). Simon Property Group, L.P., or the Operating Partnership, is our majority-owned partnership subsidiary that owns all of our real estate properties and other assets. In this package, the terms Simon, we, our, or the Company refer to Simon Property Group, Inc., the Operating Partnership, and its subsidiaries. We own, develop and manage premier shopping, dining, entertainment and mixed-use destinations, which consist primarily of malls, Premium Outlets, The Mills, and International Properties. At December 31, 2024, we owned or had an interest in 229 properties comprising 183 million square feet in North America, Asia and Europe. We also owned an 88% interest in The Taubman Realty Group, or TRG, which owns 22 regional, super-regional, and outlet malls in the U.S. and Asia. Additionally, at December 31, 2024, we had a 22.4% ownership interest in Klepierre, a publicly traded, Paris-based…",
+  "longName": "Simon Property Group, Inc.",
+  "marketCap": 87267262464,
+  "numberOfAnalystOpinions": 19,
+  "operatingCashflow": 4304358912,
+  "operatingMargins": 0.4587,
+  "payoutRatio": 0.6426,
+  "priceToBook": 18.3785,
+  "profitMargins": 0.6309,
+  "quickRatio": 0.257,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0564,
+  "returnOnEquity": 1.252,
+  "revenueGrowth": 0.133,
+  "sector": "Real Estate",
+  "targetMeanPrice": 238.7631,
+  "totalCash": 569940992,
+  "totalDebt": 29213440000,
+  "trailingPE": 16.6455
+ },
+ "v": 3
+}

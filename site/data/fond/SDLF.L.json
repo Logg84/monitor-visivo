@@ -1,0 +1,56 @@
+{
+ "aggiornato": "2026-12-03",
+ "dati": {
+  "beta": 0.94,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": -23503000000.0,
+    "2023": 16703000000.0,
+    "2024": 19515000000.0,
+    "2025": 31842000000.0
+   },
+   "utile_netto": {
+    "2022": -2724000000.0,
+    "2023": 56000000.0,
+    "2024": -1090000000.0,
+    "2025": -443000000.0
+   }
+  },
+  "country": "United Kingdom",
+  "currency": "GBp",
+  "currentRatio": 0.157,
+  "debito_netto": -4641999872,
+  "debito_netto_su_ebitda": -13.19,
+  "debtToEquity": 341.191,
+  "dividendYield": 6.32,
+  "ebitda": 352000000,
+  "enterpriseToEbitda": 13.452,
+  "fiftyTwoWeekHigh": 960.0,
+  "fiftyTwoWeekLow": 633.5,
+  "financialCurrency": "GBP",
+  "forwardPE": 11.5768,
+  "freeCashflow": 38990999552,
+  "grossMargins": 0.0632,
+  "industry": "Insurance - Life",
+  "longBusinessSummary": "Standard Life plc operates in the long-term savings and retirement business in Europe. It operates through Retirement Solutions, Pensions & Savings, With-Profits, and Europe & Other segments. The company offers defined contribution workplace pensions, retail savings for retirement, international bonds, and legacy savings and pension products; defined benefit pension income, income drawdown and lifetime annuities, fixed-term annuities, and smoothed managed funds. It also offers new and in-force individual annuity and pension risk transfer contracts written within shareholder funds; U.K. individual annuity; workplace pensions and self-invested personal pensions; new and in-force insurance and investment unit-linked products; and protection products. The company offers its products under the Standard Life, SunLife, Phoenix Life, Phoenix Wealth, Phoenix Corporate Investment Services, and ReAssure brands. Standard Life plc was formerly known as Phoenix Group Holdings plc and changed its…",
+  "longName": "Standard Life plc",
+  "marketCap": 8815410176,
+  "numberOfAnalystOpinions": 11,
+  "operatingCashflow": -968000000,
+  "operatingMargins": 0.0087,
+  "payoutRatio": 15.7576,
+  "priceToBook": -40.53,
+  "profitMargins": -0.0115,
+  "quickRatio": 0.05,
+  "quoteType": "EQUITY",
+  "recommendationKey": "hold",
+  "returnOnAssets": 0.0007,
+  "returnOnEquity": -0.3189,
+  "revenueGrowth": 1.349,
+  "sector": "Financial Services",
+  "targetMeanPrice": 934.665,
+  "totalCash": 7449999872,
+  "totalDebt": 2808000000
+ },
+ "v": 3
+}

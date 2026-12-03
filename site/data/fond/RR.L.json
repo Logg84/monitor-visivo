@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-03",
+ "dati": {
+  "beta": 1.291,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 13520000000.0,
+    "2023": 16486000000.0,
+    "2024": 18909000000.0,
+    "2025": 21207000000.0
+   },
+   "utile_netto": {
+    "2022": -1269000000.0,
+    "2023": 2412000000.0,
+    "2024": 2521000000.0,
+    "2025": 5841000000.0
+   },
+   "utile_operativo": {
+    "2022": 789000000.0,
+    "2023": 1771000000.0,
+    "2024": 2734000000.0,
+    "2025": 4412000000.0
+   }
+  },
+  "country": "United Kingdom",
+  "currency": "GBp",
+  "currentRatio": 1.239,
+  "debito_netto": -2110999552,
+  "debito_netto_su_ebitda": -0.41,
+  "debtToEquity": 151.735,
+  "dividendYield": 0.87,
+  "earningsGrowth": -0.63,
+  "ebitda": 5096999936,
+  "enterpriseToEbitda": 22.837,
+  "fiftyTwoWeekHigh": 1586.0,
+  "fiftyTwoWeekLow": 990.0,
+  "financialCurrency": "GBP",
+  "forwardPE": 28.0014,
+  "freeCashflow": 4602500096,
+  "grossMargins": 0.288,
+  "industry": "Aerospace & Defense",
+  "longBusinessSummary": "Rolls-Royce Holdings plc designs and manages mission-critical power systems in the United Kingdom and internationally. The company operates through three segments: Civil Aerospace, Defence, and Power Systems. The Civil Aerospace segment develops, manufactures, markets, and sells aero engines for large commercial aircraft, regional jet, and business aviation markets, as well as provides aftermarket services. The Defence segment is involved in the development, manufacture, marketing, and sale of military aero engines, naval engines, and submarine nuclear power plants, as well as offers aftermarket services. The Power Systems segment engages in the development, manufacture, marketing, and sale of integrated solutions for onsite power and propulsion under the mtu brand name. Rolls-Royce Holdings plc was founded in 1884 and is headquartered in London, the United Kingdom.",
+  "longName": "Rolls-Royce Holdings plc",
+  "marketCap": 116250755072,
+  "numberOfAnalystOpinions": 19,
+  "operatingCashflow": 5117000192,
+  "operatingMargins": 0.2072,
+  "payoutRatio": 0.2619,
+  "priceToBook": 41.5335,
+  "profitMargins": 0.1311,
+  "quickRatio": 0.753,
+  "quoteType": "EQUITY",
+  "recommendationKey": "strong_buy",
+  "returnOnAssets": 0.078,
+  "returnOnEquity": 1.1448,
+  "revenueGrowth": 0.206,
+  "sector": "Industrials",
+  "targetMeanPrice": 1745.105,
+  "totalCash": 6483999744,
+  "totalDebt": 4373000192,
+  "trailingPE": 39.5722
+ },
+ "v": 3
+}

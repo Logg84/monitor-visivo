@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-03",
+ "dati": {
+  "beta": 1.366,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 44955000000.0,
+    "2023": 53717000000.0,
+    "2024": 57063000000.0,
+    "2025": 59070000000.0
+   },
+   "utile_netto": {
+    "2022": 737000000.0,
+    "2023": 2618000000.0,
+    "2024": 3149000000.0,
+    "2025": 3353000000.0
+   },
+   "utile_operativo": {
+    "2022": 2477000000.0,
+    "2023": 5160000000.0,
+    "2024": 5208000000.0,
+    "2025": 4972000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 0.75,
+  "debito_netto": 19640999936,
+  "debito_netto_su_ebitda": 2.79,
+  "debtToEquity": 193.162,
+  "dividendYield": 0.0,
+  "earningsGrowth": 0.083,
+  "ebitda": 7041999872,
+  "enterpriseToEbitda": 7.725,
+  "fiftyTwoWeekHigh": 138.77,
+  "fiftyTwoWeekLow": 84.64,
+  "financialCurrency": "USD",
+  "forwardPE": 9.0051,
+  "freeCashflow": -576124992,
+  "grossMargins": 0.3087,
+  "industry": "Airlines",
+  "longBusinessSummary": "United Airlines Holdings, Inc., through its subsidiaries, provides air transportation services in the United States, Canada, Atlantic, the Pacific, and Latin America. It transports people and cargo through its mainline and regional fleets. The company also offers ground handling, flight academy, frequent flyer award non-travel redemptions, and maintenance services for third parties. In addition, it provides freight and mail transportation services to commercial businesses, freight forwarders, logistics firms, and national postal services, as well as loyalty programs. The company distributes its products through direct channels, such as the Company's website and the Company's mobile app; and traditional travel agencies, online travel agencies, and other intermediaries. The company was formerly known as United Continental Holdings, Inc. and changed its name to United Airlines Holdings, Inc. in June 2019. United Airlines Holdings, Inc. was incorporated in 1968 and is based in Chicago,…",
+  "longName": "United Airlines Holdings, Inc.",
+  "marketCap": 35397238784,
+  "numberOfAnalystOpinions": 23,
+  "operatingCashflow": 8160000000,
+  "operatingMargins": 0.0653,
+  "payoutRatio": 0.0,
+  "priceToBook": 1.9937,
+  "profitMargins": 0.0546,
+  "quickRatio": 0.649,
+  "quoteType": "EQUITY",
+  "recommendationKey": "strong_buy",
+  "returnOnAssets": 0.0331,
+  "returnOnEquity": 0.2231,
+  "revenueGrowth": 0.174,
+  "sector": "Industrials",
+  "targetMeanPrice": 151.5217,
+  "totalCash": 14652999680,
+  "totalDebt": 34293999616,
+  "trailingPE": 9.9771
+ },
+ "v": 3
+}

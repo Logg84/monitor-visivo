@@ -1,0 +1,51 @@
+{
+ "aggiornato": "2026-12-03",
+ "dati": {
+  "beta": 1.374,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 12125000000.0,
+    "2023": 11945000000.0,
+    "2024": 12919000000.0,
+    "2025": 13965000000.0
+   },
+   "utile_netto": {
+    "2022": 2774000000.0,
+    "2023": 1944000000.0,
+    "2024": 2687000000.0,
+    "2025": 2945000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "debito_netto": -108254994432,
+  "dividendYield": 2.21,
+  "earningsGrowth": 0.327,
+  "fiftyTwoWeekHigh": 195.93,
+  "fiftyTwoWeekLow": 116.15,
+  "financialCurrency": "USD",
+  "forwardPE": 10.5745,
+  "grossMargins": 0.0,
+  "industry": "Asset Management",
+  "longBusinessSummary": "State Street Corporation provides various financial products and services to institutional investors. It offers custody, accounting, and fund administration services for traditional and alternative assets, as well as multi-asset class investments; recordkeeping, client reporting, and investment book of record, transaction management, loans, cash, derivatives, and collateral services; investor services operations outsourcing; performance, risk, and compliance analytics; financial data management to support institutional investors; foreign exchange, brokerage, and other trading services; securities finance, such as prime services products; and deposit and short-term investment facilities. The company also provides the State Street Alpha platform that combines portfolio management, trading and execution, analytics and compliance tools, and advanced data aggregation and integration with other industry platforms and providers; front-office technology that automates and simplifies the…",
+  "longName": "State Street Corporation",
+  "marketCap": 44686098432,
+  "numberOfAnalystOpinions": 15,
+  "operatingCashflow": -2176999936,
+  "operatingMargins": 0.3319,
+  "payoutRatio": 0.281,
+  "priceToBook": 1.8175,
+  "profitMargins": 0.2378,
+  "quoteType": "EQUITY",
+  "recommendationKey": "none",
+  "returnOnAssets": 0.0095,
+  "returnOnEquity": 0.1308,
+  "revenueGrowth": 0.133,
+  "sector": "Financial Services",
+  "targetMeanPrice": 192.6333,
+  "totalCash": 160376995840,
+  "totalDebt": 52122001408,
+  "trailingPE": 13.4183
+ },
+ "v": 3
+}

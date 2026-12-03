@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-03",
+ "dati": {
+  "beta": 0.282,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 67074000000.0,
+    "2023": 68920000000.0,
+    "2024": 80738000000.0,
+    "2025": 88603000000.0
+   },
+   "utile_netto": {
+    "2022": 5197000000.0,
+    "2023": 3195000000.0,
+    "2024": 4774000000.0,
+    "2025": 6732000000.0
+   },
+   "utile_operativo": {
+    "2022": 5504000000.0,
+    "2023": 3561000000.0,
+    "2024": 6538000000.0,
+    "2025": 9300000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.045,
+  "debito_netto": 29701001216,
+  "debito_netto_su_ebitda": 1.75,
+  "debtToEquity": 54.758,
+  "dividendYield": 1.43,
+  "earningsGrowth": 0.34,
+  "ebitda": 16960000000,
+  "enterpriseToEbitda": 18.066,
+  "fiftyTwoWeekHigh": 226.88,
+  "fiftyTwoWeekLow": 168.65,
+  "financialCurrency": "USD",
+  "forwardPE": 25.3954,
+  "freeCashflow": 8301749760,
+  "grossMargins": 0.211,
+  "industry": "Aerospace & Defense",
+  "longBusinessSummary": "RTX Corporation, an aerospace and defense company, provides systems and services for commercial, military, and government customers worldwide. It operates through three segments: Collins Aerospace (Collins), Pratt & Whitney, and Raytheon. The Collins segment offers aerospace and defense products, and aftermarket services for civil and military aircraft manufacturers and commercial airlines, as well as regional, business, and general aviation, defense, and commercial space operations. This segment designs, manufactures, and supplies electric power generation and management and distribution, environmental control, flight control, air data and aircraft sensing, engine control, and engine nacelle systems, as well as engine components; cabin interiors, including seating, oxygen, food and beverage preparation, storage and galley, lavatory, and wastewater management systems; connected aviation solutions and services; and systems solutions for connected battlespace, test and training range…",
+  "longName": "RTX Corporation",
+  "marketCap": 277296545792,
+  "numberOfAnalystOpinions": 24,
+  "operatingCashflow": 12435000320,
+  "operatingMargins": 0.1311,
+  "payoutRatio": 0.4585,
+  "priceToBook": 4.0042,
+  "profitMargins": 0.0875,
+  "quickRatio": 0.673,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0456,
+  "returnOnEquity": 0.1285,
+  "revenueGrowth": 0.111,
+  "sector": "Industrials",
+  "targetMeanPrice": 227.875,
+  "totalCash": 9173000192,
+  "totalDebt": 38874001408,
+  "trailingPE": 32.6175
+ },
+ "v": 3
+}

@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-03",
+ "dati": {
+  "beta": 0.627,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 10965000000.0,
+    "2023": 10907000000.0,
+    "2024": 10503000000.0,
+    "2025": 11950000000.0
+   },
+   "utile_netto": {
+    "2022": 2049000000.0,
+    "2023": 3179000000.0,
+    "2024": 2225000000.0,
+    "2025": 2618000000.0
+   },
+   "utile_operativo": {
+    "2022": 3018000000.0,
+    "2023": 4192000000.0,
+    "2024": 3339000000.0,
+    "2025": 4408000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 0.748,
+  "debito_netto": 32178000128,
+  "debito_netto_su_ebitda": 4.58,
+  "debtToEquity": 157.877,
+  "dividendYield": 2.91,
+  "earningsGrowth": 0.059,
+  "ebitda": 7032999936,
+  "enterpriseToEbitda": 18.25,
+  "fiftyTwoWeekHigh": 80.08,
+  "fiftyTwoWeekLow": 58.09,
+  "financialCurrency": "USD",
+  "forwardPE": 28.9773,
+  "freeCashflow": -2855875072,
+  "grossMargins": 0.6305,
+  "industry": "Oil & Gas Midstream",
+  "longBusinessSummary": "The Williams Companies, Inc., together with its subsidiaries, operates as an energy infrastructure company primarily in the United States. It operates through Transmission, Power & Gulf, Northeast G&P, West, and Gas & NGL Marketing Services segments. The Transmission, Power & Gulf segment comprises Transco, NWP, and Mountain West interstate natural gas pipelines, and their related natural gas storage facilities, as well as natural gas gathering and processing; and crude oil production handling and transportation assets in the Gulf Coast region. The Northeast G&P segment engages in the midstream gathering, processing, and fractionation activities in the Marcellus Shale region primarily in Pennsylvania and New York, and the Utica Shale region of eastern Ohio. The West segment consists of gas gathering, processing, and treating operations in the Rocky Mountain region of Colorado and Wyoming, the Barnett Shale region of north-central Texas, the Eagle Ford Shale region of South Texas, the…",
+  "longName": "The Williams Companies, Inc.",
+  "marketCap": 92302450688,
+  "numberOfAnalystOpinions": 24,
+  "operatingCashflow": 6060000256,
+  "operatingMargins": 0.3663,
+  "payoutRatio": 0.8169,
+  "priceToBook": 5.8838,
+  "profitMargins": 0.2466,
+  "quickRatio": 0.588,
+  "quoteType": "EQUITY",
+  "recommendationKey": "strong_buy",
+  "returnOnAssets": 0.0459,
+  "returnOnEquity": 0.1831,
+  "revenueGrowth": 0.123,
+  "sector": "Energy",
+  "targetMeanPrice": 85.875,
+  "totalCash": 1756000000,
+  "totalDebt": 33934000128,
+  "trailingPE": 27.2435
+ },
+ "v": 3
+}

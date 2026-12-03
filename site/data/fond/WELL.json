@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-03",
+ "dati": {
+  "beta": 0.787,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 5776068000.0,
+    "2023": 6478231000.0,
+    "2024": 7853618000.0,
+    "2025": 10667136000.0
+   },
+   "utile_netto": {
+    "2022": 141214000.0,
+    "2023": 340094000.0,
+    "2024": 951680000.0,
+    "2025": 936845000.0
+   },
+   "utile_operativo": {
+    "2022": 746220000.0,
+    "2023": 940454000.0,
+    "2024": 1145698000.0,
+    "2025": 355168000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.662,
+  "debito_netto": 18914101504,
+  "debito_netto_su_ebitda": 5.12,
+  "debtToEquity": 42.494,
+  "dividendYield": 1.39,
+  "earningsGrowth": 0.303,
+  "ebitda": 3694594048,
+  "enterpriseToEbitda": 54.162,
+  "fiftyTwoWeekHigh": 255.2,
+  "fiftyTwoWeekLow": 181.47,
+  "financialCurrency": "USD",
+  "forwardPE": 84.2824,
+  "freeCashflow": 8672651264,
+  "grossMargins": 0.3923,
+  "industry": "REIT - Healthcare Facilities",
+  "longBusinessSummary": "Welltower Inc., an S&P 500 company, is positioned at the center of the silver economy, focusing on rental housing for aging seniors across the United States, United Kingdom, and Canada. Their portfolio of 2,500+ seniors and wellness housing communities are positioned at the intersection of housing and hospitality, creating vibrant communities for mature renters and older adults. They believe our real estate portfolio is unmatched, located in highly attractive micro markets with stunning built environments. Yet, Welltower is an unusual real estate organization as they view themselves as an operating company in a real estate wrapper, driven by highly aligned partnerships and an unconventional culture. Through their disciplined approach to capital allocation powered by their Data Science platform and superior operating results driven by the Welltower Business System - their end-to-end operating platform - they aspire to deliver long-term compounding of per share growth for their existing…",
+  "longName": "Welltower Inc.",
+  "marketCap": 183945347072,
+  "numberOfAnalystOpinions": 22,
+  "operatingCashflow": 3331016960,
+  "operatingMargins": 0.0718,
+  "payoutRatio": 1.3008,
+  "priceToBook": 3.778,
+  "profitMargins": 0.1208,
+  "quickRatio": 1.207,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0093,
+  "returnOnEquity": 0.0392,
+  "revenueGrowth": 0.384,
+  "sector": "Real Estate",
+  "targetMeanPrice": 266.6818,
+  "totalCash": 2274909952,
+  "totalDebt": 21189011456,
+  "trailingPE": 106.2458
+ },
+ "v": 3
+}

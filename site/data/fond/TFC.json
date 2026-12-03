@@ -1,0 +1,51 @@
+{
+ "aggiornato": "2026-12-03",
+ "dati": {
+  "beta": 0.871,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 19973000000.0,
+    "2023": 20022000000.0,
+    "2024": 13278000000.0,
+    "2025": 20319000000.0
+   },
+   "utile_netto": {
+    "2022": 6260000000.0,
+    "2023": -1091000000.0,
+    "2024": 4818000000.0,
+    "2025": 5307000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "debito_netto": 13738000384,
+  "dividendYield": 4.4,
+  "earningsGrowth": -0.462,
+  "fiftyTwoWeekHigh": 56.2,
+  "fiftyTwoWeekLow": 43.13,
+  "financialCurrency": "USD",
+  "forwardPE": 9.4888,
+  "grossMargins": 0.0,
+  "industry": "Banks - Regional",
+  "longBusinessSummary": "Truist Financial Corporation, a financial services company, provides banking and trust services in the Southeastern and Mid-Atlantic United States. The company operates through two segments, Consumer and Small Business Banking; and Wholesale Banking. Its deposit products include noninterest-bearing checking, interest-bearing checking, savings, and money market deposit accounts, as well as certificates of deposit and individual retirement accounts. The company also provides funding; asset management; credit card lending; home equity and mortgage lending; other direct retail lending; home mortgage lending; Investment brokerage services; mobile/online banking; payment solutions; point-of-sale lending; retail and small business deposit products; and small business lending. In addition, it offers asset-based lending, commercial deposit and treasury services; commercial lending; floor plan lending; derivatives; institutional trust services; insurance premium finance; international banking;…",
+  "longName": "Truist Financial Corporation",
+  "marketCap": 55609864192,
+  "numberOfAnalystOpinions": 19,
+  "operatingCashflow": 6063000064,
+  "operatingMargins": 0.3513,
+  "payoutRatio": 0.5361,
+  "priceToBook": 0.992,
+  "profitMargins": 0.2838,
+  "quoteType": "EQUITY",
+  "recommendationKey": "hold",
+  "returnOnAssets": 0.0095,
+  "returnOnEquity": 0.0816,
+  "revenueGrowth": -0.158,
+  "sector": "Financial Services",
+  "targetMeanPrice": 53.1921,
+  "totalCash": 56547999744,
+  "totalDebt": 70286000128,
+  "trailingPE": 11.9588
+ },
+ "v": 3
+}

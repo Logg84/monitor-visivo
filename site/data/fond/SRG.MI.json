@@ -1,0 +1,62 @@
+{
+ "aggiornato": "2026-12-03",
+ "dati": {
+  "beta": 0.634,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 3496000000.0,
+    "2023": 4244000000.0,
+    "2024": 3548000000.0,
+    "2025": 3852000000.0
+   },
+   "utile_netto": {
+    "2022": 671000000.0,
+    "2023": 1135000000.0,
+    "2024": 1259000000.0,
+    "2025": 1270000000.0
+   },
+   "utile_operativo": {
+    "2022": 1379000000.0,
+    "2023": 1483000000.0,
+    "2024": 1770000000.0,
+    "2025": 1924000000.0
+   }
+  },
+  "country": "Italy",
+  "currency": "EUR",
+  "currentRatio": 0.804,
+  "debito_netto": 18593000192,
+  "debito_netto_su_ebitda": 5.95,
+  "debtToEquity": 215.557,
+  "dividendYield": 4.87,
+  "ebitda": 3124000000,
+  "enterpriseToEbitda": 12.628,
+  "fiftyTwoWeekHigh": 6.87,
+  "fiftyTwoWeekLow": 5.402,
+  "financialCurrency": "EUR",
+  "forwardPE": 14.755,
+  "grossMargins": 0.8685,
+  "industry": "Utilities - Regulated Gas",
+  "longBusinessSummary": "Snam S.p.A., together with its subsidiaries, engages in the operation of natural gas transport and storage infrastructure. It operates through Natural gas transportation; Natural gas storage; LNG regasification; and Market solutions segments. The company offers natural gas transportation and dispatching services; and owns and manages liquified natural gas (LNG) regasification plants. It also provides natural gas storage services through an integrated group of infrastructure comprising deposits, wells, gas treatment and compression plants, and the operational dispatching systems; and operates storage concessions located in Lombardy, Emilia-Romagna, and Abruzzo. In addition, the company offers energy efficiency solutions for companies, condominiums, tertiary, and public administration sectors; and invests, constructs, develops, and operates biogas and biomethane plants. Further, the company provides technical consulting services; and sells automotive compressed natural gas (CNG)…",
+  "longName": "Snam S.p.A.",
+  "marketCap": 20863465472,
+  "numberOfAnalystOpinions": 19,
+  "operatingCashflow": 3376000000,
+  "operatingMargins": 0.4771,
+  "payoutRatio": 0.8748,
+  "priceToBook": 2.1659,
+  "profitMargins": 0.2906,
+  "quickRatio": 0.439,
+  "quoteType": "EQUITY",
+  "recommendationKey": "hold",
+  "returnOnAssets": 0.0374,
+  "returnOnEquity": 0.1247,
+  "revenueGrowth": 0.082,
+  "sector": "Utilities",
+  "targetMeanPrice": 6.4589,
+  "totalCash": 2260000000,
+  "totalDebt": 20853000192,
+  "trailingPE": 18.2824
+ },
+ "v": 3
+}

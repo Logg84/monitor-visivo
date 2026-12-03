@@ -1,0 +1,58 @@
+{
+ "aggiornato": "2026-12-03",
+ "dati": {
+  "beta": 0.221,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 11217429000.0,
+    "2023": 12111139000.0,
+    "2024": 13691128000.0,
+    "2025": 14639850000.0
+   },
+   "utile_netto": {
+    "2022": 1381062000.0,
+    "2023": 1381359000.0,
+    "2024": 1756115000.0,
+    "2025": 1779403000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 0.397,
+  "debito_netto": -420524800,
+  "debito_netto_su_ebitda": -0.17,
+  "debtToEquity": 32.223,
+  "dividendYield": 0.52,
+  "earningsGrowth": -0.109,
+  "ebitda": 2513812992,
+  "enterpriseToEbitda": 11.802,
+  "fiftyTwoWeekHigh": 79.78,
+  "fiftyTwoWeekLow": 62.87,
+  "financialCurrency": "USD",
+  "forwardPE": 15.798,
+  "freeCashflow": 2492405248,
+  "grossMargins": 0.436,
+  "industry": "Insurance - Property & Casualty",
+  "longBusinessSummary": "W. R. Berkley Corporation, an insurance holding company, operates as a commercial line writer worldwide. The company operates through Insurance and Reinsurance & Monoline Excess segments. The Insurance segment underwrites commercial insurance business, including excess and surplus lines, admitted lines, and specialty personal lines. This segment also provides accident and health insurance and reinsurance products; insurance for commercial risks; casualty and specialty environmental products; insurance coverages for fine arts and jewelry exposures; excess liability and inland marine coverage for small to medium-sized insureds; and commercial general liability, umbrella, professional liability, directors and officers, commercial property, and surety products, as well as products for technology, and life sciences and travel industries. In addition, it offers cyber risk solutions; crime and fidelity insurance products; medical professional coverages; workers' compensation insurance…",
+  "longName": "W. R. Berkley Corporation",
+  "marketCap": 28469252096,
+  "numberOfAnalystOpinions": 17,
+  "operatingCashflow": 3194369024,
+  "operatingMargins": 0.1648,
+  "payoutRatio": 0.0803,
+  "priceToBook": 3.1004,
+  "profitMargins": 0.1253,
+  "quickRatio": 0.239,
+  "quoteType": "EQUITY",
+  "recommendationKey": "hold",
+  "returnOnAssets": 0.0343,
+  "returnOnEquity": 0.1926,
+  "revenueGrowth": -0.008,
+  "sector": "Financial Services",
+  "targetMeanPrice": 70.0588,
+  "totalCash": 3520625920,
+  "totalDebt": 3100101120,
+  "trailingPE": 16.2008
+ },
+ "v": 3
+}

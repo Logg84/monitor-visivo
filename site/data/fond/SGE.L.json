@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-03",
+ "dati": {
+  "beta": 0.374,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 1947000000.0,
+    "2023": 2184000000.0,
+    "2024": 2332000000.0,
+    "2025": 2513000000.0
+   },
+   "utile_netto": {
+    "2022": 260000000.0,
+    "2023": 211000000.0,
+    "2024": 323000000.0,
+    "2025": 369000000.0
+   },
+   "utile_operativo": {
+    "2022": 333000000.0,
+    "2023": 315000000.0,
+    "2024": 452000000.0,
+    "2025": 530000000.0
+   }
+  },
+  "country": "United Kingdom",
+  "currency": "GBp",
+  "currentRatio": 0.66,
+  "debito_netto": 1582000000,
+  "debito_netto_su_ebitda": 2.36,
+  "debtToEquity": 492.875,
+  "dividendYield": 1.98,
+  "earningsGrowth": 0.162,
+  "ebitda": 669000000,
+  "enterpriseToEbitda": 17.603,
+  "fiftyTwoWeekHigh": 1208.0,
+  "fiftyTwoWeekLow": 771.66,
+  "financialCurrency": "GBP",
+  "forwardPE": 17.217,
+  "freeCashflow": 498875008,
+  "grossMargins": 0.9245,
+  "industry": "Software - Application",
+  "longBusinessSummary": "The Sage Group plc, together with its subsidiaries, offers technology solutions and services for small and medium businesses in the United States, the United Kingdom, France, and internationally. It offers Sage Intacct, a cloud accounting and financial management software for mid-sized and growing businesses; Sage People, an integrated HR and Payroll solution; Sage 200, a scalable management solution; Sage CRM, manage every customer relationship; Sage X3, a flexible, intuitive, and tailored business solution; Sage Accounting, a cloud software for managing invoicing, cash flow, tax, and more, from anywhere, ideal for small businesses; Sage Payroll for start-ups and small businesses manage their payroll; and Sage HR for small and mid-sized businesses for record management, leave management, staff scheduling, and expenses services. The company also provides Sage 50 accounts, that manage accounting, inventory, and payments, as well as Sage 50 payroll. Additionally, it offers Sage…",
+  "longName": "The Sage Group plc",
+  "marketCap": 10195334144,
+  "numberOfAnalystOpinions": 19,
+  "operatingCashflow": 592000000,
+  "operatingMargins": 0.2285,
+  "payoutRatio": 0.5244,
+  "priceToBook": 25.0442,
+  "profitMargins": 0.1441,
+  "quickRatio": 0.559,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.1033,
+  "returnOnEquity": 0.7116,
+  "revenueGrowth": 0.117,
+  "sector": "Technology",
+  "targetMeanPrice": 1267.737,
+  "totalCash": 424000000,
+  "totalDebt": 2006000000,
+  "trailingPE": 26.3256
+ },
+ "v": 3
+}

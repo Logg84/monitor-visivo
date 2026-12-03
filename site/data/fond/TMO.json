@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-03",
+ "dati": {
+  "beta": 0.845,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 44915000000.0,
+    "2023": 42857000000.0,
+    "2024": 42879000000.0,
+    "2025": 44557000000.0
+   },
+   "utile_netto": {
+    "2022": 6950000000.0,
+    "2023": 5995000000.0,
+    "2024": 6335000000.0,
+    "2025": 6704000000.0
+   },
+   "utile_operativo": {
+    "2022": 8507000000.0,
+    "2023": 7318000000.0,
+    "2024": 7717000000.0,
+    "2025": 8110000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.808,
+  "debito_netto": 35309001216,
+  "debito_netto_su_ebitda": 2.91,
+  "debtToEquity": 75.362,
+  "dividendYield": 0.27,
+  "earningsGrowth": 0.087,
+  "ebitda": 12131999744,
+  "enterpriseToEbitda": 24.376,
+  "fiftyTwoWeekHigh": 727.56,
+  "fiftyTwoWeekLow": 435.27,
+  "financialCurrency": "USD",
+  "forwardPE": 24.9945,
+  "freeCashflow": 6441625088,
+  "grossMargins": 0.4126,
+  "industry": "Diagnostics & Research",
+  "longBusinessSummary": "Thermo Fisher Scientific Inc. provides life sciences solutions, analytical instruments, specialty diagnostics, and laboratory products and biopharma services internationally. It operates through four segments: Life Sciences Solutions, Analytical Instruments, Specialty Diagnostics, and Laboratory Products and Biopharma Services. The Life Sciences Solutions segment includes reagents, instruments, and consumables for biological and medical research; discovery and production of drugs and vaccines; and diagnosis of infections and diseases. Its Analytical Instruments segment provides instruments, consumables, software, and services for pharmaceutical, biotechnology, academic, government, environmental, and other research and industrial markets, as well as clinical laboratories. The Specialty Diagnostics segment offers clinical diagnostics products, such as liquid ready-to-use and lyophilized immunodiagnostic reagent kits, calibrators, controls, protein detection assays, and instruments;…",
+  "longName": "Thermo Fisher Scientific Inc.",
+  "marketCap": 257326989312,
+  "numberOfAnalystOpinions": 26,
+  "operatingCashflow": 9324000256,
+  "operatingMargins": 0.1906,
+  "payoutRatio": 0.097,
+  "priceToBook": 4.6991,
+  "profitMargins": 0.1494,
+  "quickRatio": 1.226,
+  "quoteType": "EQUITY",
+  "recommendationKey": "strong_buy",
+  "returnOnAssets": 0.0519,
+  "returnOnEquity": 0.1338,
+  "revenueGrowth": 0.091,
+  "sector": "Healthcare",
+  "targetMeanPrice": 755.1223,
+  "totalCash": 6061000192,
+  "totalDebt": 41370001408,
+  "trailingPE": 36.6303
+ },
+ "v": 3
+}

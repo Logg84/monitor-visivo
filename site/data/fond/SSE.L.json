@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-03",
+ "dati": {
+  "beta": 0.534,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2023": 12490700000.0,
+    "2024": 10457200000.0,
+    "2025": 10131900000.0,
+    "2026": 10186500000.0
+   },
+   "utile_netto": {
+    "2023": -123000000.0,
+    "2024": 1710500000.0,
+    "2025": 1189400000.0,
+    "2026": 1208700000.0
+   },
+   "utile_operativo": {
+    "2023": -576300000.0,
+    "2024": 2889200000.0,
+    "2025": 2229100000.0,
+    "2026": 1992900000.0
+   }
+  },
+  "country": "United Kingdom",
+  "currency": "GBp",
+  "currentRatio": 1.176,
+  "debito_netto": 9985299968,
+  "debito_netto_su_ebitda": 3.39,
+  "debtToEquity": 67.517,
+  "dividendYield": 2.53,
+  "earningsGrowth": 0.356,
+  "ebitda": 2941600000,
+  "enterpriseToEbitda": 15.011,
+  "fiftyTwoWeekHigh": 2774.0,
+  "fiftyTwoWeekLow": 2076.0,
+  "financialCurrency": "GBP",
+  "forwardPE": 12.8367,
+  "freeCashflow": -2770224896,
+  "grossMargins": 0.3611,
+  "industry": "Utilities - Diversified",
+  "longBusinessSummary": "SSE plc engages in the generation, transmission, distribution, and supply of electricity. The company distributes electricity to approximately 4 million homes and businesses in southern central England and the north of Scotland; and owns, develops, and operates the high voltage electricity transmission system in the north of Scotland and other areas. Its diversified portfolio includes onshore and offshore wind farms, hydro-electric power, and batteries, flexible thermal generation, and electricity transmission and distribution networks. In addition, the company provides energy products and services; and invests in, develops, builds, and operates electricity infrastructure and businesses. The company was formerly known as Scottish and Southern Energy plc and changed its name to SSE plc in September 2011. SSE plc was incorporated in 1989 and is based in Perth, the United Kingdom.",
+  "longName": "SSE plc",
+  "marketCap": 33293312000,
+  "numberOfAnalystOpinions": 17,
+  "operatingCashflow": 3902400000,
+  "operatingMargins": 0.1993,
+  "payoutRatio": 0.5984,
+  "priceToBook": 2.6223,
+  "profitMargins": 0.121,
+  "quickRatio": 0.856,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0404,
+  "returnOnEquity": 0.1097,
+  "revenueGrowth": 0.213,
+  "sector": "Utilities",
+  "targetMeanPrice": 2865.765,
+  "totalCash": 1541400064,
+  "totalDebt": 11526700032,
+  "trailingPE": 23.8696
+ },
+ "v": 3
+}

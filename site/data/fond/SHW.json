@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-03",
+ "dati": {
+  "beta": 1.053,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 22148900000.0,
+    "2023": 23051900000.0,
+    "2024": 23098500000.0,
+    "2025": 23574300000.0
+   },
+   "utile_netto": {
+    "2022": 2020100000.0,
+    "2023": 2388800000.0,
+    "2024": 2681400000.0,
+    "2025": 2568500000.0
+   },
+   "utile_operativo": {
+    "2022": 3000600000.0,
+    "2023": 3606400000.0,
+    "2024": 3761900000.0,
+    "2025": 3796700000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 0.714,
+  "debito_netto": 14535499968,
+  "debito_netto_su_ebitda": 3.04,
+  "debtToEquity": 372.16,
+  "dividendYield": 0.89,
+  "earningsGrowth": 0.009,
+  "ebitda": 4777500160,
+  "enterpriseToEbitda": 21.06,
+  "fiftyTwoWeekHigh": 377.77,
+  "fiftyTwoWeekLow": 289.86,
+  "financialCurrency": "USD",
+  "forwardPE": 27.3732,
+  "freeCashflow": 2478099968,
+  "grossMargins": 0.486,
+  "industry": "Specialty Chemicals",
+  "longBusinessSummary": "The Sherwin-Williams Company engages in the development, manufacture, distribution, and sale of paint, coatings, and related products to professional, industrial, commercial and retail customers. The company operates through three segments: Paint Stores Group, Consumer Brands Group, and Performance Coatings Group. The Paint Stores Group segment offers architectural paint and coatings; protective and marine products; and OEM product finishes and related products for architectural and industrial paint contractors, and do-it-yourself homeowners under the Sherwin-Williams brand. The Consumer Brands Group segment supplies a portfolio of branded and private-label architectural paints, stains, varnishes, industrial products, wood finishes products, wood preservatives, applicators, corrosion inhibitors, aerosols, caulks, and adhesives to retailers, including home centers and hardware stores, and dedicated dealers and distributors. The Performance Coatings Group segment develops and sells…",
+  "longName": "The Sherwin-Williams Company",
+  "marketCap": 87097327616,
+  "numberOfAnalystOpinions": 24,
+  "operatingCashflow": 3683599872,
+  "operatingMargins": 0.1618,
+  "payoutRatio": 0.2935,
+  "priceToBook": 21.7732,
+  "profitMargins": 0.1074,
+  "quickRatio": 0.403,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0948,
+  "returnOnEquity": 0.637,
+  "revenueGrowth": 0.079,
+  "sector": "Basic Materials",
+  "targetMeanPrice": 373.8333,
+  "totalCash": 264200000,
+  "totalDebt": 14799699968,
+  "trailingPE": 33.1665
+ },
+ "v": 3
+}

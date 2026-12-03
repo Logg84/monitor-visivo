@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-03",
+ "dati": {
+  "beta": 1.633,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 5781000000.0,
+    "2023": 4584000000.0,
+    "2024": 4981000000.0,
+    "2025": 5396000000.0
+   },
+   "utile_netto": {
+    "2022": 463000000.0,
+    "2023": 296000000.0,
+    "2024": 528000000.0,
+    "2025": 419000000.0
+   },
+   "utile_operativo": {
+    "2022": 936000000.0,
+    "2023": 585000000.0,
+    "2024": 765000000.0,
+    "2025": 800000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 0.567,
+  "debito_netto": 2594000000,
+  "debito_netto_su_ebitda": 2.09,
+  "debtToEquity": 77.803,
+  "dividendYield": 0.0,
+  "earningsGrowth": 0.741,
+  "ebitda": 1244000000,
+  "enterpriseToEbitda": 14.555,
+  "fiftyTwoWeekHigh": 392.78,
+  "fiftyTwoWeekLow": 199.05,
+  "financialCurrency": "USD",
+  "forwardPE": 14.7663,
+  "freeCashflow": 699374976,
+  "grossMargins": 0.489,
+  "industry": "Communication Equipment",
+  "longBusinessSummary": "Zebra Technologies Corporation, together with its subsidiaries, operates in the automatic identification and data capture solutions industry worldwide. It operates in two segments, Connected Frontline, and Asset Visibility and Automation. The company designs, manufactures, and sells printers that produce labels, wristbands, tickets, receipts, and plastic cards; dye-sublimination thermal card printers that produce images, which are used for personal identification, access control, and financial transactions; radio frequency identification device (RFID) printers that encode data into passive RFID transponders; accessories and options for printers, including carrying cases, vehicle mounts, and battery chargers; stock and customized thermal labels, receipts, ribbons, plastic cards, and RFID tags for printers; and electronic sensors and temperature-monitoring labels. It also provides various maintenance, technical support, repair, and managed and professional services; fixed readers, RFID…",
+  "longName": "Zebra Technologies Corporation",
+  "marketCap": 15486594048,
+  "numberOfAnalystOpinions": 16,
+  "operatingCashflow": 1068000000,
+  "operatingMargins": 0.1653,
+  "payoutRatio": 0.0,
+  "priceToBook": 4.3486,
+  "profitMargins": 0.098,
+  "quickRatio": 0.32,
+  "quoteType": "EQUITY",
+  "recommendationKey": "none",
+  "returnOnAssets": 0.0751,
+  "returnOnEquity": 0.1646,
+  "revenueGrowth": 0.223,
+  "sector": "Technology",
+  "targetMeanPrice": 411.4869,
+  "totalCash": 182000000,
+  "totalDebt": 2776000000,
+  "trailingPE": 26.5877
+ },
+ "v": 3
+}

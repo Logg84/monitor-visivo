@@ -1,0 +1,63 @@
+{
+ "aggiornato": "2026-12-03",
+ "dati": {
+  "beta": 0.736,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 14429000000.0,
+    "2023": 14845000000.0,
+    "2024": 14741000000.0,
+    "2025": 13550000000.0
+   },
+   "utile_netto": {
+    "2022": 683000000.0,
+    "2023": 110000000.0,
+    "2024": 542000000.0,
+    "2025": -215000000.0
+   },
+   "utile_operativo": {
+    "2022": 1358000000.0,
+    "2023": 531000000.0,
+    "2024": 1325000000.0,
+    "2025": 382000000.0
+   }
+  },
+  "country": "United Kingdom",
+  "currency": "GBp",
+  "currentRatio": 0.866,
+  "debito_netto": 4819000064,
+  "debito_netto_su_ebitda": 8.31,
+  "debtToEquity": 257.604,
+  "dividendYield": 3.68,
+  "earningsGrowth": -0.575,
+  "ebitda": 580000000,
+  "enterpriseToEbitda": 16.053,
+  "fiftyTwoWeekHigh": 429.8,
+  "fiftyTwoWeekLow": 218.5,
+  "financialCurrency": "GBP",
+  "forwardPE": 7.0848,
+  "freeCashflow": 744249984,
+  "grossMargins": 0.1594,
+  "industry": "Advertising Agencies",
+  "longBusinessSummary": "WPP plc, a creative transformation company, provides communications, experience, commerce, and technology services in North America, the United Kingdom, Western Continental Europe, the Asia Pacific, Latin America, Africa, the Middle East, and Central and Eastern Europe. The company operates through three segments: Global Integrated Agencies, Public Relations, and Specialist Agencies. It offers marketing strategy, creative ideation, production, commerce, influencer marketing, social media management, and technology implementation services; media strategy, planning, buying and activation, commerce media, data analytics, and consulting services; and media management, public affairs, reputation, risk and crisis management, social media management, and strategic advisory services. The company also provides brand consulting, brand identity, product and service design, and corporate and brand publication services. WPP plc was founded in 1985 and is based in London, the United Kingdom.",
+  "longName": "WPP plc",
+  "marketCap": 4311956992,
+  "numberOfAnalystOpinions": 15,
+  "operatingCashflow": 1100000000,
+  "operatingMargins": 0.0312,
+  "payoutRatio": 1.1387,
+  "priceToBook": 1.6548,
+  "profitMargins": -0.0181,
+  "quickRatio": 0.866,
+  "quoteType": "EQUITY",
+  "recommendationKey": "hold",
+  "returnOnAssets": 0.011,
+  "returnOnEquity": -0.0662,
+  "revenueGrowth": -0.044,
+  "sector": "Communication Services",
+  "targetMeanPrice": 405.0,
+  "totalCash": 2363000064,
+  "totalDebt": 7182000128
+ },
+ "v": 3
+}

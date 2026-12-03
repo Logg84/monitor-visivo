@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-03",
+ "dati": {
+  "beta": 0.526,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2023": 611289000000.0,
+    "2024": 648125000000.0,
+    "2025": 680985000000.0,
+    "2026": 713163000000.0
+   },
+   "utile_netto": {
+    "2023": 11680000000.0,
+    "2024": 15511000000.0,
+    "2025": 19436000000.0,
+    "2026": 21893000000.0
+   },
+   "utile_operativo": {
+    "2023": 20428000000.0,
+    "2024": 27012000000.0,
+    "2025": 29348000000.0,
+    "2026": 29825000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 0.814,
+  "debito_netto": 69101998080,
+  "debito_netto_su_ebitda": 1.51,
+  "debtToEquity": 77.307,
+  "dividendYield": 0.78,
+  "earningsGrowth": -0.195,
+  "ebitda": 45858000896,
+  "enterpriseToEbitda": 23.517,
+  "fiftyTwoWeekHigh": 135.16,
+  "fiftyTwoWeekLow": 102.15,
+  "financialCurrency": "USD",
+  "forwardPE": 39.0422,
+  "freeCashflow": 4599124992,
+  "grossMargins": 0.2492,
+  "industry": "Discount Stores",
+  "longBusinessSummary": "Walmart Inc. engages in the operation of retail and wholesale stores and clubs, ecommerce websites, and mobile applications worldwide. The company operates through three segments: Walmart U.S., Walmart International, and Sam's Club U.S. It operates supercenters, supermarkets, warehouse clubs, cash and carry stores, and discount stores under Walmart and Walmart Neighborhood Market brands; membership-only warehouse clubs; and ecommerce websites, such as walmart.com.mx, walmart.ca, flipkart.com, PhonePe and other sites. It offers grocery items, including dry grocery, snacks, dairy, meat, produce, deli and bakery, frozen foods, alcoholic and nonalcoholic beverages, as well as consumables, such as health and beauty aids, pet supplies, household chemicals, paper goods, and baby products; and fuel and other categories. In addition, it is involved in the provision of health and wellness products covering pharmacy, optical and hearing services, over-the-counter drugs, and protein and nutrition…",
+  "longName": "Walmart Inc.",
+  "marketCap": 998044008448,
+  "numberOfAnalystOpinions": 41,
+  "operatingCashflow": 43548999680,
+  "operatingMargins": 0.0407,
+  "payoutRatio": 0.3731,
+  "priceToBook": 10.19,
+  "profitMargins": 0.028,
+  "quickRatio": 0.21,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0632,
+  "returnOnEquity": 0.2055,
+  "revenueGrowth": 0.052,
+  "sector": "Consumer Defensive",
+  "targetMeanPrice": 136.8049,
+  "totalCash": 13432000512,
+  "totalDebt": 82533998592,
+  "trailingPE": 45.6667
+ },
+ "v": 3
+}

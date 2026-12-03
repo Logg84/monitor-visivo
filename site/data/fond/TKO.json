@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-03",
+ "dati": {
+  "beta": 0.65,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 1140147000.0,
+    "2023": 3224796000.0,
+    "2024": 4884241000.0,
+    "2025": 4735151000.0
+   },
+   "utile_netto": {
+    "2022": 387275000.0,
+    "2023": 223476000.0,
+    "2024": 9408000.0,
+    "2025": 195403000.0
+   },
+   "utile_operativo": {
+    "2022": 544387000.0,
+    "2023": 397309000.0,
+    "2024": 30946000.0,
+    "2025": 835015000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.349,
+  "debito_netto": 4316513856,
+  "debito_netto_su_ebitda": 2.39,
+  "debtToEquity": 59.727,
+  "dividendYield": 1.55,
+  "earningsGrowth": 1.859,
+  "ebitda": 1802556032,
+  "enterpriseToEbitda": 13.313,
+  "fiftyTwoWeekHigh": 226.94,
+  "fiftyTwoWeekLow": 170.14,
+  "financialCurrency": "USD",
+  "forwardPE": 46.5892,
+  "freeCashflow": 832125504,
+  "grossMargins": 0.6032,
+  "industry": "Entertainment",
+  "longBusinessSummary": "TKO Group Holdings, Inc. operates as a sports and entertainment company. The company operates through three segments: UFC, WWE and IMG. The UFC segment distributes programming content; ticket sales and site fees associated with the business's global live events; partnerships and marketing; and consumer products licensing agreements of UFC-branded products. The WWE segment consists of media rights fees associated with the distribution of its programming content; ticket sales and site fees associated with the business's global live events; partnerships and marketing; and consumer products licensing agreements of WWE-branded products. The IMG segment specializing in media rights management and sales, multi-channel content production and distribution, brand partnerships, strategic consulting, digital services, and event management. This segment also offers hospitality business, offering ticketing, curated guest experiences, live event production and travel management services. It is also…",
+  "longName": "TKO Group Holdings, Inc.",
+  "marketCap": 38466621440,
+  "numberOfAnalystOpinions": 19,
+  "operatingCashflow": 1850560000,
+  "operatingMargins": 0.2388,
+  "payoutRatio": 0.8418,
+  "priceToBook": 4.416,
+  "profitMargins": 0.0518,
+  "quickRatio": 0.747,
+  "quoteType": "EQUITY",
+  "recommendationKey": "strong_buy",
+  "returnOnAssets": 0.0522,
+  "returnOnEquity": 0.0939,
+  "revenueGrowth": 0.215,
+  "sector": "Communication Services",
+  "targetMeanPrice": 232.3684,
+  "totalCash": 630937024,
+  "totalDebt": 4947450880,
+  "trailingPE": 54.681
+ },
+ "v": 3
+}

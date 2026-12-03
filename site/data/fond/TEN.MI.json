@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-03",
+ "dati": {
+  "beta": 0.425,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 11762526000.0,
+    "2023": 14868860000.0,
+    "2024": 12523934000.0,
+    "2025": 11981157000.0
+   },
+   "utile_netto": {
+    "2022": 2553280000.0,
+    "2023": 3918065000.0,
+    "2024": 2036445000.0,
+    "2025": 1932813000.0
+   },
+   "utile_operativo": {
+    "2022": 3041764000.0,
+    "2023": 4274325000.0,
+    "2024": 2519435000.0,
+    "2025": 2293442000.0
+   }
+  },
+  "country": "Luxembourg",
+  "currency": "EUR",
+  "currentRatio": 3.245,
+  "debito_netto": -2466573056,
+  "debito_netto_su_ebitda": -0.9,
+  "debtToEquity": 2.834,
+  "dividendYield": 3.93,
+  "earningsGrowth": 0.186,
+  "ebitda": 2742546944,
+  "enterpriseToEbitda": 9.072,
+  "fiftyTwoWeekHigh": 27.95,
+  "fiftyTwoWeekLow": 16.1,
+  "financialCurrency": "USD",
+  "forwardPE": 12.4937,
+  "freeCashflow": 1930310016,
+  "grossMargins": 0.3854,
+  "industry": "Oil & Gas Equipment & Services",
+  "longBusinessSummary": "Tenaris S.A., together with its subsidiaries, manufactures and supplies steel pipe products and related services for the energy industry and other industrial applications in North America, South America, Europe, the Middle East and Africa, and the Asia Pacific. It provides steel casings to sustain the walls of oil and gas wells during and after drilling; steel tubing for conducting crude oil and natural gas to the surface after drilling has been completed; steel line pipes to transport crude oil and natural gas from wells to refineries, storage tanks, and loading and distribution centers; and mechanical and structural pipes for the transportation of other forms of gas and liquids under high pressure. The company also offers cold-drawn pipes for use in boilers, superheaters, condensers, heat exchangers, automobile production, and other industrial applications; premium joints and couplings for use in high temperature or high pressure environments under the TenarisHydril brand name;…",
+  "longName": "Tenaris S.A.",
+  "marketCap": 27078537216,
+  "numberOfAnalystOpinions": 15,
+  "operatingCashflow": 2288406016,
+  "operatingMargins": 0.182,
+  "payoutRatio": 0.4564,
+  "priceToBook": 1.8051,
+  "profitMargins": 0.1624,
+  "quickRatio": 1.901,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0669,
+  "returnOnEquity": 0.1186,
+  "revenueGrowth": 0.042,
+  "sector": "Energy",
+  "targetMeanPrice": 30.5746,
+  "totalCash": 2951779072,
+  "totalDebt": 485206016,
+  "trailingPE": 15.9643
+ },
+ "v": 3
+}

@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-03",
+ "dati": {
+  "beta": 0.662,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 5371800000.0,
+    "2023": 6177800000.0,
+    "2024": 7039200000.0,
+    "2025": 7902500000.0
+   },
+   "utile_netto": {
+    "2022": 4544700000.0,
+    "2023": 1384200000.0,
+    "2024": 1549300000.0,
+    "2025": 1536300000.0
+   },
+   "utile_operativo": {
+    "2022": 1524500000.0,
+    "2023": 1745200000.0,
+    "2024": 1996800000.0,
+    "2025": 2235400000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 0.426,
+  "debito_netto": 9408700480,
+  "debito_netto_su_ebitda": 2.86,
+  "debtToEquity": 50.696,
+  "dividendYield": 0.82,
+  "earningsGrowth": 0.326,
+  "ebitda": 3292800000,
+  "enterpriseToEbitda": 17.55,
+  "fiftyTwoWeekHigh": 507.24,
+  "fiftyTwoWeekLow": 305.96,
+  "financialCurrency": "USD",
+  "forwardPE": 19.7573,
+  "freeCashflow": 2435237376,
+  "grossMargins": 0.6967,
+  "industry": "Software - Application",
+  "longBusinessSummary": "Roper Technologies, Inc. designs and develops vertical software and technology enabled products in the United States, Canada, Europe, Asia, and internationally. Its Application Software segment offers comprehensive management, diagnostic and laboratory information management, enterprise software and information solutions, K-12 school administration, transportation management, financial and compliance management, cloud-based and integrated payment processing, campus technology and payment, and cloud-based financial analytics, performance management software, and data solutions; cloud-based software for the property and casualty insurance industry; and foodservice technologies. The Network Software segment provides cloud-based data, collaboration, and estimating automation software; electronic marketplace; visual effects and 3D content software; cloud-based software and AI-enabled analytics solutions for the life insurance and financial services industries; supply chain software; health…",
+  "longName": "Roper Technologies, Inc.",
+  "marketCap": 48082186240,
+  "numberOfAnalystOpinions": 14,
+  "operatingCashflow": 2620199936,
+  "operatingMargins": 0.2805,
+  "payoutRatio": 0.1407,
+  "priceToBook": 2.5069,
+  "profitMargins": 0.3071,
+  "quickRatio": 0.328,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0429,
+  "returnOnEquity": 0.1323,
+  "revenueGrowth": 0.076,
+  "sector": "Technology",
+  "targetMeanPrice": 469.1779,
+  "totalCash": 311000000,
+  "totalDebt": 9719700480,
+  "trailingPE": 19.2125
+ },
+ "v": 3
+}

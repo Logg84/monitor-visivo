@@ -1,0 +1,54 @@
+{
+ "aggiornato": "2026-12-03",
+ "dati": {
+  "beta": 0.753,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 20762000000.0,
+    "2023": 18837000000.0,
+    "2024": 19606000000.0,
+    "2025": 23921000000.0
+   },
+   "utile_netto": {
+    "2022": 7183000000.0,
+    "2023": 5067000000.0,
+    "2024": 5942000000.0,
+    "2025": 8852000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 0.679,
+  "debito_netto": -19118006272,
+  "debtToEquity": 150.811,
+  "dividendYield": 1.39,
+  "earningsGrowth": 0.286,
+  "fiftyTwoWeekHigh": 114.53,
+  "fiftyTwoWeekLow": 83.96,
+  "financialCurrency": "USD",
+  "forwardPE": 11.6116,
+  "grossMargins": 0.9751,
+  "industry": "Capital Markets",
+  "longBusinessSummary": "The Charles Schwab Corporation, together with its subsidiaries, operates as a savings and loan holding company that provides wealth management, securities brokerage, banking, asset management, custody, and financial advisory services in the United States and internationally. The company operates in two segments, Investor Services and Advisor Services. It offers brokerage accounts with equity and fixed income trading, margin lending, options trading, futures and forex trading, and cash management capabilities, including money market funds, and certificates of deposit; third-party mutual funds through the Mutual Fund Marketplace and Mutual Fund OneSource service, as well as mutual fund trading and clearing services to broker-dealers; exchange-traded funds; advisory solutions for managed portfolios, separately managed accounts, customized personal advice for tailored portfolios, specialized planning, and full-time portfolio management; banking products comprising checking and savings…",
+  "longName": "The Charles Schwab Corporation",
+  "marketCap": 156255469568,
+  "numberOfAnalystOpinions": 22,
+  "operatingCashflow": 12492999680,
+  "operatingMargins": 0.5111,
+  "payoutRatio": 0.2103,
+  "priceToBook": 3.4534,
+  "profitMargins": 0.3933,
+  "quickRatio": 0.679,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0216,
+  "returnOnEquity": 0.2111,
+  "revenueGrowth": 0.169,
+  "sector": "Financial Services",
+  "targetMeanPrice": 116.5455,
+  "totalCash": 96704004096,
+  "totalDebt": 77585997824,
+  "trailingPE": 15.4752
+ },
+ "v": 3
+}

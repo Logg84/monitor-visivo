@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-03",
+ "dati": {
+  "beta": 1.336,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2023": 74882000000.0,
+    "2024": 75930000000.0,
+    "2025": 78914000000.0,
+    "2026": 83372000000.0
+   },
+   "utile_netto": {
+    "2023": 7949000000.0,
+    "2024": 8301000000.0,
+    "2025": 9620000000.0,
+    "2026": 8488000000.0
+   },
+   "utile_operativo": {
+    "2023": 9402000000.0,
+    "2024": 9498000000.0,
+    "2025": 9594000000.0,
+    "2026": 11243000000.0
+   }
+  },
+  "country": "Germany",
+  "currency": "EUR",
+  "currentRatio": 1.448,
+  "debito_netto": 34316001280,
+  "debito_netto_su_ebitda": 2.33,
+  "debtToEquity": 61.777,
+  "dividendYield": 2.07,
+  "earningsGrowth": 0.357,
+  "ebitda": 14753000448,
+  "enterpriseToEbitda": 16.452,
+  "fiftyTwoWeekHigh": 291.7,
+  "fiftyTwoWeekLow": 198.0,
+  "financialCurrency": "EUR",
+  "forwardPE": 20.1945,
+  "freeCashflow": 3870500096,
+  "grossMargins": 0.3957,
+  "industry": "Specialty Industrial Machinery",
+  "longBusinessSummary": "Siemens Aktiengesellschaft, a technology company, focuses in the areas of automation and digitalization across the world. The company operates through Digital Industries, Smart Infrastructure, Mobility, Siemens Healthineers, and Siemens Financial Services (SFS) segments. The Digital Industries segment provides automation systems and software for factories, numerical control systems, servo motors, drives and inverters, and integrated automation systems for machine tools and production machines; process control systems, machine-to-machine communication products, sensors and radio frequency identification systems; production and product lifecycle management software, and simulation and testing of mechatronic system. The Smart Infrastructure segment offers products, systems, solutions, services, and software to support transition from fossil and renewable energy sources; sustainable buildings and infrastructures; and buildings, electrification, and electrical products. The Mobility…",
+  "longName": "Siemens Aktiengesellschaft",
+  "marketCap": 205764837376,
+  "numberOfAnalystOpinions": 24,
+  "operatingCashflow": 14666000384,
+  "operatingMargins": 0.1349,
+  "payoutRatio": 0.4986,
+  "priceToBook": 2.9983,
+  "profitMargins": 0.1018,
+  "quickRatio": 0.887,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0418,
+  "returnOnEquity": 0.1298,
+  "revenueGrowth": 0.105,
+  "sector": "Industrials",
+  "targetMeanPrice": 311.4546,
+  "totalCash": 12906000384,
+  "totalDebt": 47222001664,
+  "trailingPE": 24.3225
+ },
+ "v": 3
+}

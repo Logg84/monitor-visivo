@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-03",
+ "dati": {
+  "beta": 0.888,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 21714000000.0,
+    "2023": 21680000000.0,
+    "2024": 22363000000.0,
+    "2026": 23630000000.0
+   },
+   "utile_netto": {
+    "2022": 2038000000.0,
+    "2023": 1509000000.0,
+    "2024": 1942000000.0,
+    "2026": 2214000000.0
+   },
+   "utile_operativo": {
+    "2022": 2924000000.0,
+    "2023": 2133000000.0,
+    "2024": 2809000000.0,
+    "2026": 3194000000.0
+   }
+  },
+  "country": "Germany",
+  "currency": "EUR",
+  "currentRatio": 1.184,
+  "debito_netto": 12195000320,
+  "debito_netto_su_ebitda": 2.99,
+  "debtToEquity": 73.992,
+  "dividendYield": 2.31,
+  "earningsGrowth": -0.008,
+  "ebitda": 4084999936,
+  "enterpriseToEbitda": 14.94,
+  "fiftyTwoWeekHigh": 47.26,
+  "fiftyTwoWeekLow": 32.81,
+  "financialCurrency": "EUR",
+  "forwardPE": 16.5644,
+  "freeCashflow": 1856249984,
+  "grossMargins": 0.3857,
+  "industry": "Medical Devices",
+  "longBusinessSummary": "Siemens Healthineers AG, through its subsidiaries, develops, manufactures, and sells a range of diagnostic and therapeutic products and services to healthcare providers in Germany, the United States, rest of Europe, CIS, Africa, the Middle East, the Americas, the Asia Pacific, Japan, and China. It operates in four segments: Imaging, Diagnostics, Varian, and Advanced Therapies. The Imaging segment offers magnetic resonance imaging, computed tomography, X-ray, molecular imaging, and ultrasound systems; and software solutions to support the reading and structured reporting of diagnostic images from different modalities. Its Diagnostics segment provides in-vitro diagnostic products and services to healthcare providers in the fields of general and specialty laboratory, and point-of-care diagnostics; and workflow solutions for laboratories and informatics products. The Varian segment offers microwave, cryoablation, and embolization technologies, as well as clinical professional services for…",
+  "longName": "Siemens Healthineers AG",
+  "marketCap": 48767987712,
+  "numberOfAnalystOpinions": 20,
+  "operatingCashflow": 3287000064,
+  "operatingMargins": 0.1352,
+  "payoutRatio": 0.5076,
+  "priceToBook": 2.4436,
+  "profitMargins": 0.0937,
+  "quickRatio": 0.797,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0438,
+  "returnOnEquity": 0.118,
+  "revenueGrowth": 0.073,
+  "sector": "Healthcare",
+  "targetMeanPrice": 47.17,
+  "totalCash": 2542000128,
+  "totalDebt": 14737000448,
+  "trailingPE": 22.1675
+ },
+ "v": 3
+}

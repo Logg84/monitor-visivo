@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-03",
+ "dati": {
+  "beta": 1.148,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 2971956000.0,
+    "2023": 2956416000.0,
+    "2024": 2958387000.0,
+    "2025": 3165286000.0
+   },
+   "utile_netto": {
+    "2022": 707755000.0,
+    "2023": 642234000.0,
+    "2024": 637834000.0,
+    "2025": 642629000.0
+   },
+   "utile_operativo": {
+    "2022": 883192000.0,
+    "2023": 817676000.0,
+    "2024": 837921000.0,
+    "2025": 802588000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.892,
+  "debito_netto": 4921999808,
+  "debito_netto_su_ebitda": 2.8,
+  "debtToEquity": 36.067,
+  "dividendYield": 0.0,
+  "earningsGrowth": -0.67,
+  "ebitda": 1758048000,
+  "enterpriseToEbitda": 29.668,
+  "fiftyTwoWeekHigh": 485.52,
+  "fiftyTwoWeekLow": 282.77,
+  "financialCurrency": "USD",
+  "forwardPE": 29.3209,
+  "freeCashflow": -169077632,
+  "grossMargins": 0.5544,
+  "industry": "Diagnostics & Research",
+  "longBusinessSummary": "Waters Corporation provides analytical workflow solutions in Asia, the Americas, and Europe. The company operates through two segments, Waters and TA. The company designs, manufactures, sells, and services liquid chromatography, as well as mass spectrometry (MS) technology systems and supports products, including chromatography columns, and other consumable products. It also designs, manufactures, sells, and services thermal analysis, rheometry, and calorimetry instruments for use in predicting the suitability and stability of fine chemicals, pharmaceuticals, water, polymers, metals, and viscous liquids for various industrial, consumer goods, and healthcare products, as well as for life science research; and develops and supplies software-based products that interface with its instruments, as well as other manufacturers' instruments. In addition, the company offers MS technology, which is used in drug discovery and development comprising clinical trial testing, the analysis of…",
+  "longName": "Waters Corporation",
+  "marketCap": 95151808512,
+  "numberOfAnalystOpinions": 23,
+  "operatingCashflow": 479555008,
+  "operatingMargins": 0.1598,
+  "payoutRatio": 0.0,
+  "priceToBook": 3.1115,
+  "profitMargins": 0.0176,
+  "quickRatio": 0.944,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0387,
+  "returnOnEquity": 0.0112,
+  "revenueGrowth": 1.209,
+  "sector": "Healthcare",
+  "targetMeanPrice": 505.463,
+  "totalCash": 593000000,
+  "totalDebt": 5514999808,
+  "trailingPE": 202.5732
+ },
+ "v": 3
+}

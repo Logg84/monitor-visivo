@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-03",
+ "dati": {
+  "beta": 0.141,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 398675000000.0,
+    "2023": 334697000000.0,
+    "2024": 339247000000.0,
+    "2025": 323905000000.0
+   },
+   "utile_netto": {
+    "2022": 55740000000.0,
+    "2023": 36010000000.0,
+    "2024": 33680000000.0,
+    "2025": 28844000000.0
+   },
+   "utile_operativo": {
+    "2022": 64028000000.0,
+    "2023": 44461000000.0,
+    "2024": 39652000000.0,
+    "2025": 33938000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.193,
+  "debito_netto": 22097000448,
+  "debito_netto_su_ebitda": 0.28,
+  "debtToEquity": 12.568,
+  "dividendYield": 2.62,
+  "earningsGrowth": 1.114,
+  "ebitda": 77964001280,
+  "enterpriseToEbitda": 8.901,
+  "fiftyTwoWeekHigh": 188.5,
+  "fiftyTwoWeekLow": 114.61,
+  "financialCurrency": "USD",
+  "forwardPE": 12.9249,
+  "freeCashflow": 28318750720,
+  "grossMargins": 0.2981,
+  "industry": "Oil & Gas Integrated",
+  "longBusinessSummary": "ExxonMobil Holdings Corporation engages in the exploration and production of crude oil and natural gas in the United States, Canada, and internationally. The company operates through Upstream, Energy Products, Chemical Products, and Specialty Products segments. Its Upstream segment explores for and produces crude oil and natural gas. The Energy Products segment offers fuels, aromatics, and catalysts, as well as licensing services. Its Chemical Products segment manufactures and sells olefins, polyolefins, and intermediates. The Specialty Products segment offers finished lubricants, basestocks, waxes, synthetics, elastomers, and resins. It is also involved in the manufacture, trade, transport, and sale of crude oil, natural gas, petroleum products, petrochemicals, and other specialty products; and pursuit of lower-emission and business opportunities, including carbon capture and storage, hydrogen, lower-emission fuels, Proxxima resin systems, carbon materials, low-carbon data center,…",
+  "longName": "ExxonMobil Holdings Corporation",
+  "marketCap": 658264096768,
+  "numberOfAnalystOpinions": 22,
+  "operatingCashflow": 70588997632,
+  "operatingMargins": 0.1288,
+  "payoutRatio": 0.4239,
+  "priceToBook": 2.4766,
+  "profitMargins": 0.1046,
+  "quickRatio": 0.872,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0675,
+  "returnOnEquity": 0.1553,
+  "revenueGrowth": 0.326,
+  "sector": "Energy",
+  "targetMeanPrice": 184.4091,
+  "totalCash": 12152999936,
+  "totalDebt": 34250000384,
+  "trailingPE": 16.6018
+ },
+ "v": 3
+}

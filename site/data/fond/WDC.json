@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-03",
+ "dati": {
+  "beta": 2.344,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2023": 6255000000.0,
+    "2024": 6317000000.0,
+    "2025": 9520000000.0,
+    "2026": 12919000000.0
+   },
+   "utile_netto": {
+    "2023": -1684000000.0,
+    "2024": -798000000.0,
+    "2025": 1861000000.0,
+    "2026": 9298000000.0
+   },
+   "utile_operativo": {
+    "2023": -402000000.0,
+    "2024": 97000000.0,
+    "2025": 2130000000.0,
+    "2026": 4599000000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 1.434,
+  "debito_netto": -392000000,
+  "debito_netto_su_ebitda": -0.06,
+  "debtToEquity": 9.863,
+  "dividendYield": 0.22,
+  "earningsGrowth": 0.509,
+  "ebitda": 6312000000,
+  "enterpriseToEbitda": 19.105,
+  "fiftyTwoWeekHigh": 799.87,
+  "fiftyTwoWeekLow": 153.01,
+  "financialCurrency": "USD",
+  "forwardPE": 8.3076,
+  "freeCashflow": 2729499904,
+  "grossMargins": 0.526,
+  "industry": "Computer Hardware",
+  "longBusinessSummary": "Western Digital Corporation engages in the development, manufacture, and sale of data storage devices and solutions based on hard disk drive (HDD) technology in the United States, Asia, Europe, the Middle East, and Africa. The company offers internal HDDs, data center drives, data center platforms, external drives, portable drives, NAS for home and office, and accessories. It sells its data storage devices and solutions through its computer sales personnel, dealers, distributors, retailers, and subsidiaries. The company has a collaboration with Open Quantum Design for the development of quantum error correction technology and related systems to advance reliable quantum computing. Western Digital Corporation was founded in 1970 and is headquartered in San Jose, California.",
+  "longName": "Western Digital Corporation",
+  "marketCap": 123444322304,
+  "numberOfAnalystOpinions": 24,
+  "operatingCashflow": 4861000192,
+  "operatingMargins": 0.4088,
+  "payoutRatio": 0.0193,
+  "priceToBook": 13.1938,
+  "profitMargins": 0.692,
+  "quickRatio": 0.867,
+  "quoteType": "EQUITY",
+  "recommendationKey": "strong_buy",
+  "returnOnAssets": 0.2588,
+  "returnOnEquity": 1.296,
+  "revenueGrowth": 0.555,
+  "sector": "Technology",
+  "targetMeanPrice": 571.5,
+  "totalCash": 1314000000,
+  "totalDebt": 922000000,
+  "trailingPE": 11.5997
+ },
+ "v": 3
+}

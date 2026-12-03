@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-03",
+ "dati": {
+  "beta": 0.942,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 13509000000.0,
+    "2023": 12093000000.0,
+    "2024": 21109000000.0,
+    "2025": 31179000000.0
+   },
+   "utile_netto": {
+    "2022": 1034000000.0,
+    "2023": 825000000.0,
+    "2024": 319000000.0,
+    "2025": 699000000.0
+   },
+   "utile_operativo": {
+    "2022": 1729000000.0,
+    "2023": 1482000000.0,
+    "2024": 1458000000.0,
+    "2025": 2224000000.0
+   }
+  },
+  "country": "Ireland",
+  "currency": "USD",
+  "currentRatio": 1.476,
+  "debito_netto": 13326000448,
+  "debito_netto_su_ebitda": 2.96,
+  "debtToEquity": 77.989,
+  "dividendYield": 4.39,
+  "earningsGrowth": -0.106,
+  "ebitda": 4502000128,
+  "enterpriseToEbitda": 7.758,
+  "fiftyTwoWeekHigh": 52.65,
+  "fiftyTwoWeekLow": 35.04,
+  "financialCurrency": "USD",
+  "forwardPE": 13.2825,
+  "freeCashflow": 986000000,
+  "grossMargins": 0.1767,
+  "industry": "Packaging & Containers",
+  "longBusinessSummary": "Smurfit Westrock Plc, together with its subsidiaries, manufactures, distributes, and sells containerboard, corrugated containers, and other paper-based packaging products in North America, South America, Europe, Asia, Africa, Australia, and internationally. The company produces containerboard and paperboard; packaging of corrugated containers; consumer packaging; and offers solid board, kraft paper, and graphic board, as well as other packaging products, such as solidboard packaging, paper sacks and bag-in-box. It produces linerboard and corrugated medium and paperboard; and other paper-based packaging, such as folding cartons, inserts, labels and displays. The company primarily serves food and beverage, healthcare, beauty and personal care, garden, consumer goods, industrial, and foodservice markets. It markets its products through its own sales force, independent sales representatives, and independent distributors. Smurfit Westrock Plc was founded in 1934 and is headquartered in…",
+  "longName": "Smurfit Westrock Plc",
+  "marketCap": 22108813312,
+  "numberOfAnalystOpinions": 15,
+  "operatingCashflow": 3038000128,
+  "operatingMargins": 0.0577,
+  "payoutRatio": 1.9863,
+  "priceToBook": 1.2271,
+  "profitMargins": 0.015,
+  "quickRatio": 0.775,
+  "quoteType": "EQUITY",
+  "recommendationKey": "strong_buy",
+  "returnOnAssets": 0.025,
+  "returnOnEquity": 0.0257,
+  "revenueGrowth": 0.02,
+  "sector": "Consumer Cyclical",
+  "targetMeanPrice": 53.5133,
+  "totalCash": 723000000,
+  "totalDebt": 14049000448,
+  "trailingPE": 49.0116
+ },
+ "v": 3
+}

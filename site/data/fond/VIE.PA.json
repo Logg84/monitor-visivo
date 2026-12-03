@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-03",
+ "dati": {
+  "beta": 0.986,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2022": 42886000000.0,
+    "2023": 45351000000.0,
+    "2024": 44692000000.0,
+    "2025": 44396000000.0
+   },
+   "utile_netto": {
+    "2022": 716000000.0,
+    "2023": 937000000.0,
+    "2024": 1098000000.0,
+    "2025": 1217000000.0
+   },
+   "utile_operativo": {
+    "2022": 2922000000.0,
+    "2023": 3110000000.0,
+    "2024": 3252000000.0,
+    "2025": 3498000000.0
+   }
+  },
+  "country": "France",
+  "currency": "EUR",
+  "currentRatio": 0.818,
+  "debito_netto": 24271000576,
+  "debito_netto_su_ebitda": 4.21,
+  "debtToEquity": 250.259,
+  "dividendYield": 4.14,
+  "earningsGrowth": 0.056,
+  "ebitda": 5768999936,
+  "enterpriseToEbitda": 9.255,
+  "fiftyTwoWeekHigh": 37.66,
+  "fiftyTwoWeekLow": 28.78,
+  "financialCurrency": "EUR",
+  "forwardPE": 13.5307,
+  "freeCashflow": 2206125056,
+  "grossMargins": 0.1786,
+  "industry": "Waste Management",
+  "longBusinessSummary": "Veolia Environnement SA designs and provides water, waste, and energy management solutions. It operates through France and Hazardous Waste Europe; Europe; Americas, Asia Pacific, Africa Middle-East; Water Technologies; and Other segments. The company is involved in resource management; production, treatment, distribution, and delivery of drinking and industrial process water; customer relationship management; collection, treatment, and recycling of wastewater; provision of organic matter, salts, metals, complex molecules, and energy; design and construction of water treatment and network infrastructure; and sale of water treatment equipment, technologies, and facilities. It also provides waste collection, product and waste material recovery, and waste-to-energy processing, including sale of recycled products; material recovery of organic waste; dismantling and remediation; hazardous waste processing and treatment; urban cleaning; and industrial maintenance and cleaning services. In…",
+  "longName": "Veolia Environnement SA",
+  "marketCap": 26081093632,
+  "numberOfAnalystOpinions": 18,
+  "operatingCashflow": 5184999936,
+  "operatingMargins": 0.0787,
+  "payoutRatio": 0.8721,
+  "priceToBook": 3.6566,
+  "profitMargins": 0.0279,
+  "quickRatio": 0.75,
+  "quoteType": "EQUITY",
+  "recommendationKey": "buy",
+  "returnOnAssets": 0.0305,
+  "returnOnEquity": 0.1343,
+  "revenueGrowth": 0.007,
+  "sector": "Industrials",
+  "targetMeanPrice": 38.3167,
+  "totalCash": 9509000192,
+  "totalDebt": 33780000768,
+  "trailingPE": 20.7151
+ },
+ "v": 3
+}
