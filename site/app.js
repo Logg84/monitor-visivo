@@ -254,6 +254,7 @@
     const ba_ = eEl("button", "link", "🧠 Analisi AI"); ba_.type = "button";
     ba_.addEventListener("click", () => analisiAI(g));
     az.append(ba_);
+    if (window.Ricerca) az.append(window.Ricerca.bottone(g.ticker, (titoli[g.ticker] || {}).nome || (scr[g.ticker] || {}).nome, "link"));
     card.append(testa, box);
     if (scr[g.ticker] || wl[g.ticker]) card.append(barraLivelli(g));
     card.append(dati, nota, az, dettaglioCompleto(g));

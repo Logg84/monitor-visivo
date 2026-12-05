@@ -117,7 +117,7 @@ window.Scheda = (() => {
     if (w) badge.append(el("span", "badge", w.origin === "manual" ? "👀 watchlist 👤" : "👀 watchlist 🤖"));
     const tv = el("a", "link", "📈 TradingView"); tv.href = "https://www.tradingview.com/chart/?symbol=" + encodeURIComponent(ticker); tvMappa().then((m) => { if (window.TvLink) tv.href = window.TvLink.url(ticker, m); }); tv.target = "_blank"; tv.rel = "noopener noreferrer";
     const yf = el("a", "link", "Yahoo Finance"); yf.href = "https://finance.yahoo.com/quote/" + encodeURIComponent(ticker); yf.target = "_blank"; yf.rel = "noopener noreferrer";
-    badge.append(tv, yf); corpo.append(badge);
+    badge.append(tv, yf); if (window.Ricerca) badge.append(window.Ricerca.bottone(ticker, sc && (sc.nome || (sc.extra || {}).Nome), "link")); corpo.append(badge);
     if (d.puoMod && !w) {                                           // «Promuovi in watchlist»: solo per chi può scrivere
       const bw = el("button", "az pri", "👀 Aggiungi alla watchlist"); bw.type = "button";
       const es = el("span", "muted"); bw.addEventListener("click", async () => {

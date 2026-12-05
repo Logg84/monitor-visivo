@@ -32,6 +32,12 @@ const srv = http.createServer((q, r) => {
   ok("canvas grafico", !!(await p.$("#scheda-ov canvas")));
   const tx = await p.textContent("#scheda-ov");
   ok("POC e punteggio nella scheda", tx.includes("POC") && tx.includes("4/6"));
+  await p.context().grantPermissions(["clipboard-read", "clipboard-write"]);
+  await p.context().route("https://gemini.google.com/**", (r) => r.fulfill({ contentType: "text/html", body: "ok" }));
+  const [nuova] = await Promise.all([p.context().waitForEvent("page"), p.click('#scheda-ov a:has-text("Ricerca notizie")')]);
+  ok("Ricerca notizie apre Gemini", nuova.url().startsWith("https://gemini.google.com/")); await nuova.close();
+  const copiato = await p.evaluate(() => navigator.clipboard.readText());
+  ok("domanda copiata con ticker, senza livelli personali", copiato.includes("ADBE") && copiato.includes("ultimi 7 giorni") && !copiato.includes("250"));
   ok("livelli in scala: POC e zona Z1 di ADBE restano elencati", tx.includes("270.0–290.0") && !tx.includes("troppo lontani"));
   await p.screenshot({ path: out + "/scheda.png" });
   await p.keyboard.press("Escape"); ok("Esc chiude", !(await p.$("#scheda-ov")));
