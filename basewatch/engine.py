@@ -99,6 +99,8 @@ def aggiorna(stato: dict, ticker: str, tf: str, close: pd.Series,
 
     def aggiorna_prezzo(b: dict) -> None:
         b.update(ultimo=round(ultimo, 4), aggiornato=str(oggi), data_ultimo=data_ult)
+        if b.get("inizio"):                       # «barre dal minimo» cresce ogni giorno: prima restava quello del giorno del congelamento
+            b["barre"] = int((c.index >= pd.Timestamp(b["inizio"])).sum()) - 1
 
     # 0) Range modificato a mano (data/override.json, scritto dal sito): vince sul
     #    calcolo automatico. Quando i valori cambiano, lo stato si riallinea al

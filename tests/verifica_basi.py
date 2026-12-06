@@ -265,4 +265,16 @@ check("riallineo: rettifica dividendo (-1%) riscala i livelli", abs(st_r["DIV|1W
 engine.aggiorna(st_r, "NOP", "1W", base_r, dt.date(2026, 11, 6)); n0 = dict(st_r["NOP|1W"])
 engine.aggiorna(st_r, "NOP", "1W", base_r, dt.date(2026, 11, 9))
 check("riallineo: dati identici → nessun riallineo", "riallineato_il" not in st_r["NOP|1W"] and st_r["NOP|1W"]["top"] == n0["top"])
+
+# ── «barre dal minimo» si aggiorna ogni giorno anche a range congelato (6/12/2026: prima restava quello del congelamento) ──
+st_b = {}
+engine.aggiorna(st_b, "BAR", "1W", base_r, dt.date(2026, 11, 6))
+b_0 = st_b["BAR|1W"]
+if b_0["stato"] in ("in_range", "rallenta", "uscito_sopra"):
+    ext = pd.concat([base_r, pd.Series([base_r.iloc[-1]] * 3, index=pd.date_range(base_r.index[-1] + pd.Timedelta(days=7), periods=3, freq="7D"))])
+    n0_b = b_0["barre"]
+    engine.aggiorna(st_b, "BAR", "1W", ext, dt.date(2026, 11, 30))
+    b_1 = st_b.get("BAR|1W")
+    check("barre: a range congelato cresce con le barre nuove (+3), non resta fermo",
+          b_1 is None or b_1["stato"] != "in_range" or b_1["barre"] == n0_b + 3)
 print("\nTUTTI I CHECK PASSATI (verifica_basi)")
