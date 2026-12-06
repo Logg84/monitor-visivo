@@ -22,16 +22,23 @@ from basewatch import allert_archivio as aa  # noqa: E402
 
 ORIZZONTI = (5, 20, 60)
 ORA_CHIUSURA_USA_UTC = 21.5      # un allert creato prima non può avere ancora la chiusura del giorno (barra aperta)
+ORA_CHIUSURA_EUROPA_UTC = 17.0   # Euronext, Xetra, Milano, Londra, Madrid, Zurigo, Stoccolma chiudono entro le 16:30 UTC
+SUFFISSI_EUROPA = (".MI", ".PA", ".DE", ".MC", ".AS", ".L", ".SW", ".ST", ".BR")
+
+
+def ora_chiusura(ticker: str | None) -> float:
+    """Ora UTC dopo la quale la barra del giorno è chiusa: 17:00 per i titoli europei (suffisso di borsa), 21:30 per gli altri."""
+    return ORA_CHIUSURA_EUROPA_UTC if ticker and str(ticker).upper().endswith(SUFFISSI_EUROPA) else ORA_CHIUSURA_USA_UTC
 
 
 def _creato(s: str) -> dt.datetime:
     return dt.datetime.fromisoformat(str(s).replace("Z", "+00:00")).astimezone(dt.timezone.utc)
 
 
-def esiti_da_serie(close: pd.Series, creato: dt.datetime, orizzonti=ORIZZONTI) -> dict:
+def esiti_da_serie(close: pd.Series, creato: dt.datetime, orizzonti=ORIZZONTI, ticker: str | None = None) -> dict:
     """{giorni: (rend_pct, base, chiuso, data_barra)} per gli orizzonti già maturati.
-    Riferimento = ultima chiusura con data < giorno dell'allert (se partito prima delle 21:30 UTC: la barra del giorno è ancora
-    aperta) oppure ≤ giorno dell'allert (se partito dopo la chiusura). Solo barre realmente presenti: nessuna stima."""
+    Riferimento = ultima chiusura con data < giorno dell'allert (se partito prima della chiusura della borsa del titolo, 21:30 UTC
+    per gli USA e 17:00 UTC per l'Europa: la barra del giorno è ancora aperta) oppure ≤ giorno dell'allert (se partito dopo la chiusura). Solo barre realmente presenti: nessuna stima."""
     s = close.dropna().astype(float)
     if s.empty:
         return {}
@@ -39,7 +46,7 @@ def esiti_da_serie(close: pd.Series, creato: dt.datetime, orizzonti=ORIZZONTI) -
     idx = idx.tz_localize(None) if idx.tz is not None else idx
     s.index = idx.normalize()
     giorno = pd.Timestamp(creato.date())
-    dopo_chiusura = creato.hour + creato.minute / 60 >= ORA_CHIUSURA_USA_UTC
+    dopo_chiusura = creato.hour + creato.minute / 60 >= ora_chiusura(ticker)
     pos = int(s.index.searchsorted(giorno, side="right" if dopo_chiusura else "left")) - 1
     if pos < 0:
         return {}
@@ -79,7 +86,7 @@ def calcola_e_scrivi(q, scarica, ora: dt.datetime | None = None) -> int:
         df = prezzi.get(a["ticker"])
         if df is None or "Close" not in df.columns:
             continue
-        for g, (rend, base, chiuso, data) in esiti_da_serie(df["Close"], _creato(a["creato"])).items():
+        for g, (rend, base, chiuso, data) in esiti_da_serie(df["Close"], _creato(a["creato"]), ticker=a["ticker"]).items():
             if (a["id"], g) in fatti:
                 continue
             q("INSERT OR IGNORE INTO allert_esiti (allert_id, giorni, rend, base, chiuso, data) VALUES (?,?,?,?,?,?)", [a["id"], g, rend, base, chiuso, data])

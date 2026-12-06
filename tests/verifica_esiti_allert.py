@@ -58,4 +58,14 @@ check("esiti di allert eliminati: ripuliti", db.execute("SELECT COUNT(*) FROM al
 check("senza variabili CF_*: main() salta senza errori", E.main() == 0)
 src = (ROOT / ".github" / "workflows" / "bases.yml").read_text(encoding="utf-8")
 check("bases.yml: passo «Esiti allert» dopo il giro, non bloccante", "scripts/esiti_allert.py" in src and "continue-on-error: true" in src)
+
+# ── titoli europei: allert delle 18:30 UTC, la chiusura del giorno è già nota (6/12/2026) ──
+_s = pd.Series([100.0 + i for i in range(70)], index=pd.bdate_range("2026-01-05", periods=70))
+_g = _s.index[10]
+_c = dt.datetime(_g.year, _g.month, _g.day, 18, 30, tzinfo=UTC)
+check("EU (.DE) alle 18:30 UTC: base = chiusura del giorno stesso", E.esiti_da_serie(_s, _c, (5,), ticker="SAP.DE")[5][1] == _s.iloc[10])
+check("USA alle 18:30 UTC: base = chiusura del giorno prima (barra ancora aperta)", E.esiti_da_serie(_s, _c, (5,), ticker="AAPL")[5][1] == _s.iloc[9])
+check("senza ticker: comportamento di prima (USA)", E.esiti_da_serie(_s, _c, (5,))[5][1] == _s.iloc[9])
+check("EU alle 12:00 UTC: barra aperta, base = giorno prima", E.esiti_da_serie(_s, dt.datetime(_g.year, _g.month, _g.day, 12, 0, tzinfo=UTC), (5,), ticker="ENI.MI")[5][1] == _s.iloc[9])
+check("BRK-B (trattino) è un titolo USA", E.ora_chiusura("BRK-B") == 21.5 and E.ora_chiusura("GSK.L") == 17.0 and E.ora_chiusura(None) == 21.5)
 print("OK: verifica_esiti_allert")
