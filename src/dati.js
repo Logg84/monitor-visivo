@@ -8,7 +8,7 @@
  *  - `scheduler_log` è l'unica tabella creata e scritta dal Worker (ultime MAX_LOG righe).
  */
 
-export const MAX_LOG = 400;
+export const MAX_LOG = 800;       // ogni lancio produce 2 righe (avvio + esito del run)
 
 const DDL_LOG = `CREATE TABLE IF NOT EXISTS scheduler_log (
   id INTEGER PRIMARY KEY AUTOINCREMENT, quando TEXT NOT NULL, job TEXT NOT NULL, esito TEXT NOT NULL, dettaglio TEXT)`;
@@ -170,9 +170,69 @@ export async function eseguiCron(cron, env, opz = {}) {
   return esiti;
 }
 
+// ── Esito dei run lanciati ───────────────────────────────────────────────────────────────────────────
+// «ok» nel log = GitHub ha accettato il lancio (204), NON che il workflow sia finito bene. Ad ogni tick il Worker controlla,
+// per qualche lancio recente senza verdetto, come è finito il run (API GitHub «list workflow runs»): se è fallito o è stato
+// annullato (anche dal gruppo di concurrency) scrive «run_fallito» nel log e avvisa su Telegram. Il Worker NON rilancia nulla:
+// un lancio doppio di un lavoro a metà è peggio di un lavoro mancante, e la decisione resta a chi legge l'avviso.
+export const ESITO_ETA_MIN_MIN = 20;       // prima di 20 minuti un run è quasi sempre ancora in corso
+export const ESITO_ETA_MAX_ORE = 8;        // oltre, non si controlla più (il run è comunque nella lista di GitHub Actions)
+export const ESITO_MAX_PER_TICK = 3;       // limite di richieste per tick (CPU Free 10 ms, subrequest 50)
+const OK_RUN = new Set(["success", "skipped", "neutral"]);
+
+/** Righe «ok» recenti senza verdetto (run_ok / run_fallito con la stessa data di avvio nel dettaglio). */
+async function daVerificare(db, adesso) {
+  const fine = new Date(adesso.getTime() - ESITO_ETA_MIN_MIN * 60000).toISOString();
+  const inizio = new Date(adesso.getTime() - ESITO_ETA_MAX_ORE * 3600000).toISOString();
+  const { results } = await db.prepare(
+    "SELECT l.quando AS quando, l.job AS job FROM scheduler_log l WHERE l.esito = 'ok' AND l.quando <= ? AND l.quando >= ? " +
+    "AND NOT EXISTS (SELECT 1 FROM scheduler_log v WHERE v.job = l.job AND v.esito IN ('run_ok','run_fallito') AND v.dettaglio LIKE l.quando || '%') " +
+    "ORDER BY l.id LIMIT ?").bind(fine, inizio, ESITO_MAX_PER_TICK).all();
+  return results || [];
+}
+
+/** Controlla l'esito dei lanci recenti. `opz`: adesso, fetchFn, piano, notifica(testo). Ritorna [{job, quando, esito}]. Mai eccezioni. */
+export async function controllaEsiti(env, opz = {}) {
+  if (!env.DB) return [];
+  const adesso = opz.adesso || new Date(), fetchFn = opz.fetchFn || fetch, piano = opz.piano || PIANO;
+  const out = [];
+  let righe;
+  try { righe = await daVerificare(env.DB, adesso); } catch (e) { return out; }       // tabella non ancora creata
+  for (const riga of righe) {
+    try {
+      const l = piano.find((x) => x.id === riga.job);
+      const verdetto = async (esito, testo) => { await scriviLog(env, riga.job, esito, `${riga.quando} ${testo}`.slice(0, 300), adesso); out.push({ job: riga.job, quando: riga.quando, esito }); };
+      if (!l) { await verdetto("run_ok", "lavoro non più nel piano: non controllato"); continue; }
+      if (!env[l.token]) continue;
+      const lancio = Date.parse(riga.quando);
+      const r = await fetchFn(`https://api.github.com/repos/${l.repo}/actions/workflows/${l.workflow}/runs?event=workflow_dispatch&per_page=5`, {
+        headers: { Authorization: `Bearer ${env[l.token]}`, Accept: "application/vnd.github+json", "User-Agent": "basewatch-worker", "X-GitHub-Api-Version": "2022-11-28" } });
+      if (!r.ok) continue;                                                      // permessi o GitHub a singhiozzo: si riprova al tick dopo
+      const runs = ((await r.json()).workflow_runs || []).filter((x) => Date.parse(x.created_at) >= lancio - 60000)
+        .sort((a, b) => Date.parse(a.created_at) - Date.parse(b.created_at));
+      const run = runs[0];
+      if (!run) {
+        if (adesso.getTime() - lancio > 60 * 60000) await segnala(env, opz, verdetto, l, riga, "nessun run trovato dopo il lancio", null);
+        continue;
+      }
+      if (run.status !== "completed") continue;                                  // ancora in corso: si ricontrolla
+      if (OK_RUN.has(run.conclusion)) await verdetto("run_ok", `${run.conclusion} ${run.html_url || ""}`);
+      else await segnala(env, opz, verdetto, l, riga, run.conclusion || "esito sconosciuto", run.html_url);
+    } catch (e) { console.log("controllo esito non riuscito:", e.message); }
+  }
+  return out;
+}
+
+async function segnala(env, opz, verdetto, l, riga, motivo, url) {
+  await verdetto("run_fallito", `${motivo}${url ? " " + url : ""}`);
+  const testo = `⚠️ Scheduler: «${riga.job}» (lanciato ${riga.quando.slice(0, 16).replace("T", " ")} UTC) non è andato a buon fine: ${motivo}.` +
+    `${url ? "\n" + url : ""}\nIl Worker non lo rilancia: se serve, avvialo da GitHub → Actions → ${l.workflow} → Run workflow.`;
+  if (opz.notifica) { try { await opz.notifica(testo); } catch (e) { /* l'avviso è best-effort */ } }
+}
+
 export async function ultimiLog(db, n = 5) {
   try {
-    const { results } = await db.prepare("SELECT quando, job, esito, dettaglio FROM scheduler_log ORDER BY id DESC LIMIT ?").bind(n).all();
+    const { results } = await db.prepare("SELECT quando, job, esito, dettaglio FROM scheduler_log WHERE esito != 'run_ok' ORDER BY id DESC LIMIT ?").bind(n).all();
     return results || [];
   } catch (e) { return []; }                      // tabella non ancora creata: nessun lavoro eseguito
 }

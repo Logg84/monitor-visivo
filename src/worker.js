@@ -11,7 +11,7 @@ import { leggiWatchlistPersonale, uidValido, COL_COND, COL_PORT, costruisciTabel
 import { avviaWorkflow } from "./dati.js";
 import * as ut from "./utenti.js";
 import * as al from "./allert.js";
-import { CHIAVE_PAGINA, corpoPagina, corpoScreening, eseguiCron, leggiPunteggi, ultimiLog, unisci } from "./dati.js";
+import { CHIAVE_PAGINA, controllaEsiti, corpoPagina, corpoScreening, eseguiCron, leggiPunteggi, ultimiLog, unisci } from "./dati.js";
 
 export const SYSTEM = `Sei un assistente che riassume in italiano, in prosa chiara e discorsiva, dati di analisi tecnica e fondamentale già calcolati da un portale di monitoraggio personale. Regole assolute:
 - Usa SOLO i dati forniti. Non inventare numeri, notizie, eventi, date o dividendi. Se un dato manca, dillo.
@@ -243,7 +243,11 @@ export default {
   async scheduled(controller, env, ctx) {
     // scheduledTime = istante previsto del tick (ms): decide quali lavori sono dovuti anche se l'esecuzione parte con qualche secondo di ritardo.
     const tick = controller.scheduledTime ? new Date(controller.scheduledTime) : undefined;
-    ctx.waitUntil(eseguiCron(controller.cron, env, { adesso: tick }));
+    // Prima i lanci dovuti, poi il verdetto sui lanci precedenti; un errore dell'una parte non impedisce l'altra.
+    ctx.waitUntil((async () => {
+      try { await eseguiCron(controller.cron, env, { adesso: tick }); } catch (e) { console.log("scheduler:", e.message); }
+      try { await controllaEsiti(env, { adesso: tick, notifica: (t) => ut.notificaTelegram(env, t) }); } catch (e) { console.log("esiti:", e.message); }
+    })());
   },
   async fetch(request, env, ctx) {
     const url = new URL(request.url);

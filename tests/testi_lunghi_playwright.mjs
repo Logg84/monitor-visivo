@@ -27,7 +27,8 @@ const unif = { aggiornato: "2026-11-12T22:35:00+00:00", punteggi_data: "2026-11-
   righe: [{ ticker: "TESTLUNGO", dist_ath: -0.32, punteggio: { punti: 4, segnale: SEGNALE }, basi: { "1D": { stato: "in_range", pos: 0.7, uscito_il: null } } }],
   scheduler: [{ quando: "2026-11-12T22:35:00+00:00", job: "screening", esito: "ok", dettaglio: DETTAGLIO }] };
 const calendario = { aggiornato: "2026-11-12T23:30:00+00:00", dati: { settori: ["Tecnologia"], log: [],
-  eventi: [{ data_attesa: "2026-11-18", ticker: "TESTLUNGO", nome: NOME_LUNGO, settore: "Tecnologia", tipo: "Utili", descrizione: DESCR, fonte: "Yahoo Finance", stato_data: "confermata", orientamento: "futuro", link_ufficiale: "", verified: true }] } };
+  eventi: [{ data_attesa: new Date().toISOString().slice(0, 8) + "28",   // sempre nel mese corrente: la pagina nasconde per default gli eventi dei mesi passati (il test si rompeva a ogni cambio di mese)
+     ticker: "TESTLUNGO", nome: NOME_LUNGO, settore: "Tecnologia", tipo: "Utili", descrizione: DESCR, fonte: "Yahoo Finance", stato_data: "confermata", orientamento: "futuro", link_ufficiale: "", verified: true }] } };
 const utenti = { accesso_aperto: true, editors: [], richieste: [{ nome: "Mirko", email: "mirko@example.com", creato: "2026-11-11", messaggio: "Vorrei l'accesso per seguire il portafoglio condiviso", stato: "attesa" }],
   utenti: [{ nome: "Marco", email: "capo@example.com", uid: "marco", canale: "Telegram", creato: "2026-09-01", attivo: true }] };
 

@@ -5,7 +5,7 @@ import { readFileSync } from "node:fs";
 import worker from "../src/worker.js";
 import { ENV_ACCESSO, accesso } from "./_accesso.mjs";
 import * as ut from "../src/utenti.js";
-import { eseguiCron, leggiPunteggi, ultimiLog, unisci, compatta, MAX_LOG, CRON_UNICO, PIANO, FINESTRA_MIN, lavoriDovuti, conflitti } from "../src/dati.js";
+import { controllaEsiti, scriviLog, eseguiCron, leggiPunteggi, ultimiLog, unisci, compatta, MAX_LOG, CRON_UNICO, PIANO, FINESTRA_MIN, lavoriDovuti, conflitti } from "../src/dati.js";
 
 const ok = (n) => console.log("✓ " + n);
 
@@ -276,4 +276,64 @@ db.raw.prepare("DELETE FROM pagine WHERE parte = 3").run();
 res = await getP(envP, "macro"); j = await res.json();
 assert.equal(res.status, 200); assert.equal(j.aggiornato, "2026-11-05T21:00:00+00:00"); assert.deepEqual(j.dati, JSON.parse(full)); ok("parti rimesse insieme nell'ordine giusto → JSON identico");
 insp.run("rotta", 0, "x", '{"a":'); assert.equal((await getP(envP, "rotta")).status, 404); ok("JSON troncato non viene servito");
+
+// ── Esito dei run lanciati (6/12/2026): «ok» nel log = lancio accettato, non workflow riuscito ──
+{
+  const PJ = [{ id: "j1", repo: "o/r", workflow: "w.yml", token: "TK" }, { id: "j2", repo: "o/r", workflow: "x.yml", token: "TK" }, { id: "j3", repo: "o/q", workflow: "y.yml", token: "ASSENTE" }];
+  const T0 = new Date("2026-12-07T07:00:00Z");
+  const dopo = (min) => new Date(T0.getTime() + min * 60000);
+  let rispondi, chiamateGh, avvisi;
+  const fetchGh = async (url) => { chiamateGh.push(url); return rispondi(url); };
+  const runs = (...r) => new Response(JSON.stringify({ workflow_runs: r }), { status: 200 });
+  const run = (conclusion, status = "completed", creato = "2026-12-07T07:00:20Z") => ({ created_at: creato, status, conclusion, html_url: "https://github.com/o/r/actions/runs/1" });
+  const nuovo = async () => { const d = fakeD1(); await scriviLog({ DB: d }, "j1", "ok", "avviato", T0); return d; };
+  const esegui = (d, minuti, piano = PJ) => controllaEsiti({ DB: d, TK: "tok" }, { adesso: dopo(minuti), fetchFn: fetchGh, piano, notifica: async (t) => { avvisi.push(t); } });
+  const reset = () => { chiamateGh = []; avvisi = []; };
+
+  reset(); let d = await nuovo(); rispondi = () => runs(run("success"));
+  assert.deepEqual(await esegui(d, 10), []); assert.equal(chiamateGh.length, 0); ok("esito: un lancio di meno di 20 minuti non si controlla ancora");
+  let e = await esegui(d, 30); assert.deepEqual(e.map((x) => x.esito), ["run_ok"]);
+  assert.match(chiamateGh[0], /repos\/o\/r\/actions\/workflows\/w\.yml\/runs\?event=workflow_dispatch/); assert.equal(avvisi.length, 0); ok("esito: run riuscito → run_ok, nessun avviso");
+  chiamateGh = []; assert.deepEqual(await esegui(d, 35), []); assert.equal(chiamateGh.length, 0); ok("esito: già verificato → nessuna nuova richiesta");
+  assert.ok(!(await ultimiLog(d, 10)).some((r) => r.esito === "run_ok")); ok("esito: i run_ok non riempiono il riquadro dello scheduler");
+
+  reset(); d = await nuovo(); rispondi = () => runs(run("failure"));
+  e = await esegui(d, 30); assert.deepEqual(e.map((x) => x.esito), ["run_fallito"]);
+  assert.equal(avvisi.length, 1); assert.ok(avvisi[0].includes("j1") && avvisi[0].includes("failure") && avvisi[0].includes("actions/runs/1") && avvisi[0].includes("w.yml")); ok("esito: run fallito → run_fallito + un avviso con link e istruzioni");
+  await esegui(d, 40); assert.equal(avvisi.length, 1); ok("esito: l'avviso non si ripete");
+  assert.equal((await ultimiLog(d, 3))[0].esito, "run_fallito"); ok("esito: il fallimento è visibile nel riquadro");
+
+  reset(); d = await nuovo(); rispondi = () => runs(run("cancelled"));
+  e = await esegui(d, 30); assert.equal(e[0].esito, "run_fallito"); assert.ok(avvisi[0].includes("cancelled")); ok("esito: run annullato (es. scartato dal gruppo di concurrency) → segnalato");
+
+  reset(); d = await nuovo(); rispondi = () => runs(run(null, "in_progress"));
+  assert.deepEqual(await esegui(d, 30), []); rispondi = () => runs(run("success")); assert.equal((await esegui(d, 45))[0].esito, "run_ok"); ok("esito: run ancora in corso → si ricontrolla dopo");
+
+  reset(); d = await nuovo(); rispondi = () => runs(run("failure", "completed", "2026-12-06T07:00:20Z"));
+  assert.deepEqual(await esegui(d, 30), []); ok("esito: un run PRECEDENTE al lancio non conta (non si attribuisce l'esito di ieri)");
+  rispondi = () => runs(); assert.deepEqual(await esegui(d, 30), []); e = await esegui(d, 90);
+  assert.equal(e[0].esito, "run_fallito"); assert.ok(avvisi[0].includes("nessun run trovato")); ok("esito: nessun run dopo un'ora → segnalato");
+
+  reset(); d = await nuovo(); rispondi = () => new Response("x", { status: 403 });
+  assert.deepEqual(await esegui(d, 30), []); assert.equal(avvisi.length, 0); ok("esito: permessi/GitHub in errore → nessun verdetto e nessun falso allarme");
+  d = await nuovo(); assert.deepEqual(await controllaEsiti({ DB: d }, { adesso: dopo(30), fetchFn: fetchGh, piano: PJ }), []); ok("esito: senza token nessuna chiamata");
+  d = await nuovo(); assert.deepEqual(await esegui(d, 30, []), [{ job: "j1", quando: T0.toISOString(), esito: "run_ok" }]); ok("esito: lavoro tolto dal piano → chiuso senza chiamate");
+  d = await nuovo(); assert.deepEqual(await esegui(d, 9 * 60), []); ok("esito: oltre 8 ore non si controlla più");
+
+  reset(); d = fakeD1(); for (let i = 0; i < 6; i++) await scriviLog({ DB: d }, "j" + (i % 2 + 1), "ok", "avviato", new Date(T0.getTime() + i * 60000));
+  rispondi = () => runs(run("success", "completed", "2026-12-07T07:10:00Z"));
+  assert.equal((await esegui(d, 40)).length, 3); ok("esito: al massimo 3 controlli per tick");
+  assert.deepEqual(await controllaEsiti({}, {}), []); assert.deepEqual(await controllaEsiti({ DB: fakeD1() }, { fetchFn: fetchGh }), []); ok("esito: senza database o tabella → nessun errore");
+
+  // il gestore scheduled esegue i lanci e poi il controllo (con il piano vero)
+  reset(); d = fakeD1(); const P0 = PIANO[0]; await scriviLog({ DB: d }, P0.id, "ok", "avviato", T0);
+  rispondi = () => runs(run("failure"));
+  const prec = globalThis.fetch; const tg = [];
+  globalThis.fetch = async (url, init) => { if (String(url).includes("api.telegram.org")) { tg.push(JSON.parse(init.body).text); return new Response("{}", { status: 200 }); } return fetchGh(url, init); };
+  try {
+    let pend; const ctx = { waitUntil(p) { pend = p; } };
+    await worker.scheduled({ cron: CRON, scheduledTime: dopo(30).getTime() }, { DB: d, [P0.token]: "tok", TELEGRAM_BOT_TOKEN: "b", TELEGRAM_CHAT_ID: "1" }, ctx); await pend;
+  } finally { globalThis.fetch = prec; }
+  assert.equal(tg.length, 1); assert.ok(tg[0].includes(P0.id)); ok("scheduled: il fallimento arriva su Telegram");
+}
 console.log("OK: verifica_dati");

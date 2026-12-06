@@ -49,3 +49,12 @@ tiene un titolo solo se l'ultima barra ha la data di oggi nel fuso della sua bor
 (prezzo e variazione sulla chiusura precedente). Il sito (Screening, Watchlist, scheda) lo sovrappone a «Prezzo live» / «Var oggi %»
 solo se il file ha meno di 3 ore; altrimenti mostra la chiusura dello screening. Informativo: non entra in punteggi, segnali o alert.
 Se si scarica meno della metà dei titoli il file precedente non viene toccato e il giro fallisce (si vede in Actions).
+
+## Esito dei run (6/12/2026)
+
+«ok» in `scheduler_log` significa solo che GitHub ha accettato il lancio (204), non che il workflow sia finito bene. Ad ogni tick, dopo i lanci dovuti, il Worker controlla (`controllaEsiti`, API GitHub «list workflow runs») fino a 3 lanci recenti senza verdetto, di età tra 20 minuti e 8 ore:
+- run riuscito (`success`/`skipped`/`neutral`) → riga `run_ok` (nascosta nel riquadro);
+- run fallito o annullato, oppure nessun run trovato dopo 60 minuti → riga `run_fallito` + avviso Telegram con link al run;
+- run ancora in corso, errori di GitHub o permessi mancanti → nessun verdetto, si riprova al tick dopo.
+
+Il Worker **non rilancia** nulla: la decisione resta a chi legge l'avviso. Serve che il token del lavoro (es. `PRIVATE_REPO_TOKEN`) abbia il permesso **Actions: Read**.
