@@ -7,10 +7,11 @@
  * compatibile OpenAI (Groq, OpenRouter, Gemini compat…) via AI_BASE_URL / AI_MODEL.
  * L'AI vede SOLO i dati calcolati (index.json + fond/<ticker>.json): niente notizie.
  */
-import { leggiWatchlistPersonale, uidValido, COL_COND, COL_PORT, costruisciTabella, csvLeggi, leggiEditor, leggiFile, modificaWatchlist, puoModificareCondiviso, scriviFile } from "./archivio.js";
+import { aggiungiVoci, leggiWatchlistPersonale, uidValido, COL_COND, COL_PORT, costruisciTabella, csvLeggi, leggiEditor, leggiFile, modificaWatchlist, puoModificareCondiviso, scriviFile } from "./archivio.js";
 import { avviaWorkflow } from "./dati.js";
 import * as ut from "./utenti.js";
 import * as al from "./allert.js";
+import * as tv from "./tv.js";
 import { CHIAVE_PAGINA, controllaEsiti, corpoPagina, corpoScreening, eseguiCron, leggiPunteggi, ultimiLog, unisci } from "./dati.js";
 
 export const SYSTEM = `Sei un assistente che riassume in italiano, in prosa chiara e discorsiva, dati di analisi tecnica e fondamentale già calcolati da un portale di monitoraggio personale. Regole assolute:
@@ -265,6 +266,19 @@ export default {
       return json({ ok: true });
     }
 
+    // Webhook di TradingView: senza login (Access lo lascia passare con una policy Bypass su questo solo percorso).
+    // La difesa è il token personale (48 caratteri, in URL o nel messaggio): senza token valido non si scrive nulla. Scrive solo in D1.
+    if (url.pathname === "/api/tv/webhook") {
+      if (request.method !== "POST") return json({ errore: "metodo non consentito" }, 405);
+      if (!env.DB) return json({ errore: "servizio non disponibile" }, 503);
+      const c = tv.leggiCorpo((await request.text()).slice(0, tv.MAX_CORPO + 1), url.searchParams.get("k"));
+      if (!c.ok) return json({ errore: c.errore }, c.stato);
+      try {
+        const r = await tv.registra(env.DB, env, c.dati);
+        return r.ok ? json({ ok: true, ticker: r.ticker, stato: r.stato }) : json({ errore: r.errore }, r.stato || 400);
+      } catch (e) { return json({ errore: "database non raggiungibile" }, 502); }
+    }
+
     // Porta del portale: chi passa da Access ma non è amministratore né abilitato vede solo la richiesta di accesso.
     if (modoAccess(env) && env.DB && url.pathname !== "/api/richiedi" && url.pathname !== "/api/me"
         && url.pathname !== "/api/utenti/me" && url.pathname !== "/api/utenti/richiesta") {
@@ -323,6 +337,29 @@ export default {
         let b; try { b = await request.json(); } catch (e) { return json({ errore: "richiesta non valida" }, 400); }
         const r = url.pathname === "/api/allert/commento" ? await al.commenta(env.DB, io, b) : await al.elimina(env.DB, io, b);
         return r.ok ? json({ ok: true }) : json({ errore: r.errore }, r.stato || 400);
+      } catch (e) { return json({ errore: "database non raggiungibile: " + e.message }, 502); }
+    }
+
+    if (url.pathname === "/api/tv/token" || url.pathname === "/api/tv/livelli") {   // token personale TradingView e livelli ricevuti: solo con login
+      const io = await identita(request, env);
+      if (!io || io.modalita !== "access") return json({ errore: "non autenticato" }, 401);
+      if (!env.DB) return json({ errore: "database non collegato" }, 503);
+      try {
+        const abil = await tv.abilitato(env.DB, env, io.email);
+        if (url.pathname === "/api/tv/livelli") {
+          if (request.method !== "GET") return json({ errore: "metodo non consentito" }, 405);
+          return json(abil ? { disponibile: true, ...(await tv.livelli(env.DB, io.email)) } : { disponibile: false, livelli: [] });
+        }
+        if (request.method === "GET") return json({ disponibile: abil, ...(abil ? await tv.statoToken(env.DB, io.email) : {}) });
+        if (request.method !== "POST") return json({ errore: "metodo non consentito" }, 405);
+        const origine = request.headers.get("origin");
+        if (origine && origine !== url.origin) return json({ errore: "origine non consentita" }, 403);
+        if (!abil) return json({ errore: "funzione non ancora abilitata per il tuo account" }, 403);
+        let b; try { b = await request.json(); } catch (e) { return json({ errore: "richiesta non valida" }, 400); }
+        if (b.azione === "revoca") return json(await tv.revocaToken(env.DB, io.email));
+        if (b.azione !== "genera") return json({ errore: "azione sconosciuta" }, 400);
+        const token = await tv.generaToken(env.DB, io.email);      // mostrato una sola volta: nel database resta solo l'impronta
+        return json({ ok: true, token, url: `${url.origin}/api/tv/webhook?k=${token}` });
       } catch (e) { return json({ errore: "database non raggiungibile: " + e.message }, 502); }
     }
 
@@ -458,6 +495,7 @@ export default {
       }
       if (url.pathname.startsWith("/api/dati/")) {
         if (request.method !== "GET") return json({ errore: "metodo non consentito" }, 405);
+        if (nome === "watchlist" && env.DB) await tv.applicaInCoda(env.DB, env, io.email, uid, aggiungiVoci);   // allert TradingView in coda → un solo commit
         const f = nome === "watchlist" && uid ? await leggiWatchlistPersonale(env, uid) : await leggiFile(env, nome, fetch, uid);
         if (!f.ok) return json({ errore: f.errore }, f.stato);
         const puo = personale ? true : puoModificareCondiviso(io, await leggiEditor(env));

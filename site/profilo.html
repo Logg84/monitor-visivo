@@ -22,6 +22,18 @@
 </header>
 <main class="col">
   <div id="admin" class="box" hidden><b>Sei l'amministratore.</b> Usi i file storici del portale e gli alert del repo privato. Gestisci le richieste di accesso dalla pagina <a href="utenti.html">Utenti</a>.</div>
+  <section id="tv" class="box" hidden>
+    <b>Allert di TradingView nel portale</b>
+    <p class="muted" style="margin:0;font-size:12.5px">Gli allert che imposti in TradingView arrivano qui: il titolo entra nella tua watchlist con il livello dell'allert e il portale ti mostra se è sopra o sotto quel livello. Richiede un piano TradingView con i webhook (Essential o superiore) e l'autenticazione a due fattori attiva. È solo un registro: il portale non fa previsioni né dà consigli.</p>
+    <div id="tv-stato" class="muted" style="font-size:13px"></div>
+    <div><button class="primario" type="button" id="tv-gen">Genera token</button> <button type="button" id="tv-rev" hidden>Revoca</button> <span id="tv-esito" role="status"></span></div>
+    <div id="tv-out" hidden><div style="display:grid;gap:8px">
+      <label>1) Webhook URL (incollalo nell'alert di TradingView, scheda «Notifiche»)<input id="tv-url" readonly onclick="this.select()"></label>
+      <label>2) Messaggio dell'alert (incollalo nel campo «Messaggio»)<input id="tv-msg" readonly onclick="this.select()"></label>
+      <p class="muted" style="margin:0;font-size:12.5px"><b>Si vede una sola volta</b>: copialo ora. Se lo perdi, rigeneralo (il vecchio token smette di funzionare). Nel messaggio <code>{{close}}</code> è il prezzo al momento dello scatto: per usare un livello preciso scrivi al suo posto il numero (es. <code>"liv":152.5</code>). Per una borsa non riconosciuta puoi aggiungere il simbolo di Yahoo: <code>"y":"RY.TO"</code>.</p>
+    </div></div>
+    <details><summary class="muted" style="font-size:12.5px">Titoli ricevuti da TradingView</summary><div id="tv-liv" style="font-size:13px;margin-top:6px"></div></details>
+  </section>
   <form id="fb" class="box" hidden>
     <b>Briefing LLM ogni mattina per email</b>
     <p class="muted" style="margin:0;font-size:12.5px">Ogni giorno lavorativo alle 09:00 (ora italiana) ricevi per email, nel testo e come allegato .md, lo stesso briefing della pagina «Briefing LLM» con la <b>tua</b> watchlist (senza portafoglio): pensato per essere letto in automatico da un assistente AI collegato alla tua casella. Disattivalo quando vuoi.</p>
@@ -66,6 +78,35 @@
     const j = await x.json().catch(() => ({}));
     if (x.ok) { es.className = "ok"; es.textContent = "Salvato."; } else { es.className = "err"; es.textContent = j.errore || "errore " + x.status; }
   });
+  // Allert di TradingView: token personale (generato dal portale, mostrato una sola volta) e titoli ricevuti.
+  try {
+    const t = await (await fetch("/api/tv/token", { cache: "no-store" })).json().catch(() => ({}));
+    if (t.disponibile) {
+      $("tv").hidden = false;
+      const stato = (x) => { $("tv-stato").textContent = x.attivo ? "Token attivo dal " + String(x.creato || "").slice(0, 10) + ". Per vederlo di nuovo devi rigenerarlo." : "Nessun token: generalo per collegare TradingView."; $("tv-rev").hidden = !x.attivo; $("tv-gen").textContent = x.attivo ? "Rigenera token" : "Genera token"; };
+      stato(t);
+      const liv = async () => {
+        const l = await (await fetch("/api/tv/livelli", { cache: "no-store" })).json().catch(() => ({})); const b = $("tv-liv"); b.textContent = "";
+        if (!(l.livelli || []).length) { b.textContent = "Nessun allert ricevuto finora."; return; }
+        for (const x of l.livelli) { const d = document.createElement("div"); d.textContent = `${x.ticker}${x.livello ? " · livello " + x.livello : ""}${x.stato === "da_verificare" ? " · ⚠️ simbolo da verificare (aggiungi il campo y con il simbolo Yahoo)" : ""} · ${String(x.aggiornato || "").slice(0, 16).replace("T", " ")} UTC · ${x.n} allert`; b.appendChild(d); }
+      };
+      await liv();
+      $("tv-gen").addEventListener("click", async () => {
+        if (t.attivo && !confirm("Rigenerando, il token attuale smette di funzionare e dovrai aggiornare gli alert in TradingView. Continuare?")) return;
+        const es = $("tv-esito"); es.className = ""; es.textContent = "Genero…";
+        const x = await fetch("/api/tv/token", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ azione: "genera" }) });
+        const j = await x.json().catch(() => ({}));
+        if (!x.ok) { es.className = "err"; es.textContent = j.errore || "errore " + x.status; return; }
+        es.className = "ok"; es.textContent = "Token generato."; t.attivo = true; stato({ attivo: true, creato: new Date().toISOString() });
+        $("tv-url").value = j.url; $("tv-msg").value = '{"t":"{{exchange}}:{{ticker}}","liv":{{close}}}'; $("tv-out").hidden = false;
+      });
+      $("tv-rev").addEventListener("click", async () => {
+        if (!confirm("Revocare il token? Gli alert di TradingView smetteranno di arrivare al portale.")) return;
+        const x = await fetch("/api/tv/token", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ azione: "revoca" }) });
+        if (x.ok) { t.attivo = false; stato({ attivo: false }); $("tv-out").hidden = true; $("tv-esito").className = "ok"; $("tv-esito").textContent = "Token revocato."; }
+      });
+    }
+  } catch (e) { /* facoltativo: la funzione non è disponibile */ }
   if (m.admin) { $("admin").hidden = false; return; }
   $("f").hidden = false; $("canale").value = m.canale || "telegram"; $("chat").value = m.telegram_chat_id || ""; $("mail").value = m.email_alert || m.email; $("nome").value = m.nome || "";
   const mostra = () => { const c = $("canale").value; $("l-chat").hidden = $("aiuto-chat").hidden = !(c === "telegram" || c === "entrambi"); $("l-mail").hidden = !(c === "email" || c === "entrambi"); };

@@ -253,6 +253,35 @@ export async function modificaWatchlist(env, op, utente, fetchFn = fetch, uid = 
   return { ok: false, stato: 409, errore: "la watchlist è stata modificata nel frattempo: riprova" };
 }
 
+/** Aggiunge più voci alla watchlist con UN solo commit (allert di TradingView). `voci` = [{ticker, notes}]. Le voci già presenti restano
+ *  com'erano. Un allert esplicito dell'utente riporta il titolo anche se lo aveva tolto (esce da «esclusi»). */
+export async function aggiungiVoci(env, voci, utente, fetchFn = fetch, uid = "") {
+  for (let tentativo = 0; tentativo < 2; tentativo++) {
+    let f = await leggiFile(env, "watchlist", fetchFn, uid);
+    if (f.ok && f.assente && uid) f = await creaWatchlistPersonale(env, uid, fetchFn);
+    if (!f.ok) return f;
+    if (f.assente && !uid) return { ok: false, stato: 404, errore: "watchlist.json non trovato nel repo privato" };
+    let doc; try { doc = JSON.parse(f.testo); } catch (e) { return { ok: false, stato: 502, errore: "watchlist.json illeggibile" }; }
+    if (!doc || !Array.isArray(doc.entries)) return { ok: false, stato: 502, errore: "watchlist.json senza elenco" };
+    let entries = doc.entries, cambiato = false, aggiunte = 0;
+    const esclusi = new Set(doc.esclusi || []);
+    for (const v of voci) {
+      const r = applicaOp(entries, { op: "add", ticker: v.ticker, levels: {}, notes: v.notes });
+      if (!r.ok) continue;                                        // simbolo non valido: si salta, le altre voci entrano
+      if (r.cambiato) { entries = r.voci; cambiato = true; aggiunte++; }
+      if (uid && esclusi.delete(String(v.ticker).toUpperCase())) cambiato = true;
+    }
+    if (!cambiato) return { ok: true, invariato: true, aggiunte: 0 };
+    const nuovoDoc = { ...doc, updated: adesso(), entries };
+    if (uid) nuovoDoc.esclusi = [...esclusi].sort();
+    const w = await scriviFile(env, "watchlist", JSON.stringify(nuovoDoc, null, 2) + "\n", f.sha,
+      `chore(portale): watchlist +${aggiunte} da TradingView (${utente})`, fetchFn, uid);
+    if (w.ok) return { ok: true, aggiunte };
+    if (!w.conflitto) return w;
+  }
+  return { ok: false, stato: 409, errore: "la watchlist è stata modificata nel frattempo: riprova" };
+}
+
 // ── Permessi del portafoglio condiviso ───────────────────────────────────────
 export function puoModificareCondiviso(io, editors) {
   if (!io || io.modalita !== "access") return false;
