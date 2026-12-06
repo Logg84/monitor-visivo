@@ -37,37 +37,19 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements.txt
-      - name: Test sintetici
+      # Solo i test che proteggono il giro (rilevatore, alert, invio, stato). Tutti gli altri (sito, Worker, briefing…) girano
+      # in tests.yml a ogni push: un test rotto del sito non deve bloccare l'avviso delle 22:30 (6/12/2026).
+      - name: Test del giro
         run: |
           python tests/verifica_basi.py
           python tests/verifica_storico.py
           python tests/verifica_alert.py
           python tests/verifica_iscritti.py
           python tests/verifica_alert_grafico.py
+          python tests/verifica_pendenti.py
+          python tests/verifica_retest.py
           python tests/verifica_allert_archivio.py
           python tests/verifica_esiti_allert.py
-          python tests/verifica_retest.py
-          node tests/verifica_worker.mjs
-          node tests/verifica_access.mjs
-          node tests/verifica_utenti.mjs
-          node tests/verifica_collegamento.mjs
-          node tests/verifica_sintesi.mjs
-          node tests/verifica_ritorni.mjs
-          node tests/verifica_grafici_settori.mjs
-          node tests/verifica_tvlink.mjs
-          node tests/verifica_livelli.mjs
-          node tests/verifica_briefing.mjs
-          node tests/verifica_dati.mjs
-          node tests/verifica_porta.mjs
-          node tests/verifica_analisi_briefing.mjs
-          node tests/verifica_quota_analisi.mjs
-          node tests/verifica_archivio.mjs
-          node tests/verifica_alert_utenti.mjs
-          node tests/verifica_personali.mjs
-          node tests/verifica_live.mjs
-          node tests/verifica_allert.mjs
-          python tests/verifica_prezzi_live.py
-          python tests/verifica_fondamentali.py
       - name: Giro basi
         env:
           OLD_REPO: ${{ secrets.OLD_REPO }}

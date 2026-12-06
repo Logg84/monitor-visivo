@@ -10,7 +10,7 @@ sys.path.insert(0, str(ROOT))
 
 import pandas as pd  # noqa: E402
 
-from basewatch import alert, allert_archivio as aa, detect, engine, fond, grafico_alert as gf, io as bio, retest as rt  # noqa: E402
+from basewatch import alert, allert_archivio as aa, detect, engine, fond, grafico_alert as gf, io as bio, pendenti as pend, retest as rt  # noqa: E402
 
 DATA = ROOT / "data"
 BARRE_GRAFICO = {"1W": 365, "1D": 780}   # ~7 anni di settimanali, ~3 di giornalieri
@@ -98,8 +98,13 @@ def main() -> int:
             if t in silenziosi or (b and (b["stato"] in ("rallenta", "in_range") or not b.get("prima_vista"))):   # indici/materie prime: grafico sempre
                 serie.setdefault(t, {})[tf] = bio.serie_grafico(df, BARRE_GRAFICO[tf])
     # titoli usciti dall'elenco del vecchio portale: si tolgono
-    for k in [k for k in stato if k.split("|")[0] not in prezzi]:
+    # Si tolgono SOLO i titoli non più richiesti. Un titolo richiesto ma non scaricato in questo giro (Yahoo a singhiozzo, lotto caduto)
+    # resta com'è: prima veniva cancellato con range congelato, retest già avvisato e correzioni a mano (bug trovato il 6/12/2026).
+    for k in [k for k in stato if k.split("|")[0] not in set(tickers)]:
         stato.pop(k)
+    mancanti = [t for t in tickers if t not in prezzi]
+    if mancanti:
+        print(f"⚠️ Non scaricati in questo giro ({len(mancanti)}): stato e grafici precedenti conservati: {', '.join(mancanti[:20])}{'…' if len(mancanti) > 20 else ''}")
 
     # Retest tenuti nuovi delle uscite osservate (info di lettura): usa le barre giornaliere CHIUSE.
     chiuse = {t: detect.barre_chiuse_giornaliere(d, adesso) for t, d in prezzi.items()}
@@ -108,6 +113,13 @@ def main() -> int:
     engine.salva_stato(stato, DATA / "bases.json")
     sito = SITO
     sito.mkdir(parents=True, exist_ok=True)
+    try:      # titoli non scaricati in questo giro: restano ATH/ultimo e grafico dell'ultimo giro riuscito
+        vecchi_titoli = json.loads((sito / "index.json").read_text(encoding="utf-8")).get("titoli", {})
+    except Exception:
+        vecchi_titoli = {}
+    for t in mancanti:
+        if t in vecchi_titoli and t not in titoli:
+            titoli[t] = vecchi_titoli[t]
     (sito / "index.json").write_text(json.dumps(
         {"aggiornato": adesso.isoformat(timespec="seconds"),
          "titoli": {t: v for t, v in titoli.items() if any(k.startswith(t + "|") for k in stato)},
@@ -117,8 +129,10 @@ def main() -> int:
     # (git salva solo le righe cambiate) e il sito scarica solo i grafici che apre.
     cartella = sito / "serie"
     cartella.mkdir(exist_ok=True)
+    conservare = {bio.nome_file(t) for t in mancanti}      # grafico dell'ultimo giro riuscito
     for vecchio in cartella.glob("*.json"):
-        vecchio.unlink()
+        if vecchio.stem not in conservare:
+            vecchio.unlink()
     for t, per_tf in serie.items():
         corpo = ",\n".join(
             f'"{tf}":[\n' + ",\n".join(json.dumps(b, separators=(",", ":")) for b in barre) + "\n]"
@@ -159,11 +173,22 @@ def main() -> int:
     avvisi = [e for e in uscite + retest if e["ticker"] not in silenziosi]
     uscite = [e for e in uscite if e["ticker"] not in silenziosi]
     retest = [e for e in retest if e["ticker"] not in silenziosi]
-    punteggi = alert.leggi_punteggi([e["ticker"] for e in avvisi])     # da D1; {} se non raggiungibile
+    # Avvisi non consegnati nei giri precedenti (Telegram giù, 429…): si ritentano. Ogni avviso (nuovo o pendente) è scritto in
+    # data/alert_pendenti.json PRIMA dell'invio e tolto solo a consegna avvenuta: lo stato è già salvato e un'uscita non si rigenera.
+    FILE_PENDENTI = DATA / "alert_pendenti.json"
+    da_inviare, scartati = pend.unisci(pend.carica(FILE_PENDENTI), avvisi, oggi)
+    for v in scartati:
+        print(f"⚠️ avviso scartato dopo {pend.ETA_MAX_GIORNI} giorni di tentativi: {v.get('evento', {}).get('ticker')} {v.get('evento', {}).get('tipo')}")
+    pend.salva(FILE_PENDENTI, da_inviare)
+    nuovi_chiavi = {pend.chiave(e) for e in avvisi}
+    punteggi = alert.leggi_punteggi([v["evento"]["ticker"] for v in da_inviare])     # da D1; {} se non raggiungibile
     mappa_us = gf.carica_mappa_us()
     # Link TradingView SEMPRE nel messaggio (Telegram ed email); grafico a candele come immagine (28/11/2026, richiesta di Marco).
     testi = [alert.messaggio_unificato(e, punteggi.get(e["ticker"]), oggi, link=gf.url_tv(e["ticker"], mappa_us)) for e in avvisi]
-    for e, testo in zip(avvisi, testi):
+    rimasti = []
+    for v in da_inviare:
+        e = v["evento"]
+        testo = alert.messaggio_unificato(e, punteggi.get(e["ticker"]), oggi, link=gf.url_tv(e["ticker"], mappa_us))
         foto = None
         try:
             giorn = chiuse.get(e["ticker"])
@@ -171,12 +196,22 @@ def main() -> int:
                 foto = gf.grafico_png(e, giorn if e["tf"] == "1D" else detect.settimanali_chiuse(giorn, adesso))
         except Exception as x:
             print(f"⚠️ grafico non creato per {e['ticker']}: {type(x).__name__}: {x}")
-        ok = bio.invia_telegram(testo, foto)
+        # chi l'ha già ricevuto (iscritti, se il fallimento riguardava solo le chat dei secret) non lo riceve due volte
+        esito = bio.invia_telegram_esito(testo, foto, a="principali" if v.get("iscritti_ok") else "tutti")
+        v["iscritti_ok"] = bool(v.get("iscritti_ok") or esito["iscritti"])
+        ok = esito["principali"] and v["iscritti_ok"]
         if ok:    # copia nell'archivio del sito (pagina «Allert», 90 giorni); best-effort, non blocca nulla
             aa.archivia(testo, "range" if e["tipo"] == "uscita_sopra" else "retest", e["ticker"], gf.url_tv(e["ticker"], mappa_us),
                         chiave=f"{e['tipo']}:{e['ticker']}:{e['tf']}:{e['data']}")
-        print(f"{e['tipo']} {e['ticker']} {e['tf']}: Telegram {'ok' if ok else 'NON inviato'} · grafico {'sì' if foto else 'no'} · punteggio {'sì' if e['ticker'] in punteggi else 'no'}")
-    if avvisi:
+        else:
+            v["tentativi"] = int(v.get("tentativi", 0)) + 1
+            rimasti.append(v)
+        print(f"{e['tipo']} {e['ticker']} {e['tf']}: Telegram {'ok' if ok else 'NON consegnato (si ritenta al prossimo giro)'} · grafico {'sì' if foto else 'no'} · punteggio {'sì' if e['ticker'] in punteggi else 'no'}"
+              + ("" if pend.chiave(e) in nuovi_chiavi else " · (pendente da un giro precedente)"))
+    pend.salva(FILE_PENDENTI, rimasti)
+    if rimasti:
+        print(f"::warning::{len(rimasti)} avviso/i Telegram non consegnato/i: restano in data/alert_pendenti.json")
+    if avvisi:      # email solo per gli eventi NUOVI di questo giro: i pendenti l'hanno già avuta
         ogg, corpo = engine.email_uscite(uscite, os.environ.get("SITO_URL", ""), testi)
         if retest:
             ogg = (f"Basewatch: {len(uscite)} uscite e {len(retest)} retest" if uscite

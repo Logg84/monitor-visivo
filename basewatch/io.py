@@ -96,39 +96,81 @@ def registra_iscritti(iscritti: dict[str, list[str]]) -> None:
 DIDASCALIA_MAX = 1024        # limite di Telegram per la didascalia di una foto
 
 
-def invia_telegram(testo: str, foto: bytes | None = None) -> bool:
-    """Invia il messaggio a ogni chat. Con `foto` (PNG) manda un'immagine con il testo come didascalia; se la foto non parte
-    (o la didascalia supera 1024 caratteri) l'alert arriva comunque come messaggio di testo: mai un avviso perso per il grafico."""
+PAUSE_RETRY = (2, 6)         # secondi tra i tentativi su errori temporanei (rete, 429, 5xx); 3 tentativi in tutto
+RETRY_AFTER_MAX = 20         # tetto all'attesa chiesta da Telegram con un 429
+
+
+def _post_telegram(url: str, **kw):
+    """POST con tentativi su errori TEMPORANEI (eccezioni di rete, 429, 5xx). Ritorna (risposta | None, temporaneo):
+    `temporaneo` = l'ultimo errore poteva passare da solo (si riprova al giro dopo); un 4xx (chat inesistente, bot bloccato) è definitivo."""
+    ultimo, temp = None, False
+    for i in range(len(PAUSE_RETRY) + 1):
+        try:
+            ultimo = requests.post(url, **kw)
+            codice = getattr(ultimo, "status_code", 0) or 0
+            if ultimo.ok:
+                return ultimo, False
+            temp = codice == 429 or codice >= 500
+            attesa = PAUSE_RETRY[i] if i < len(PAUSE_RETRY) else 0
+            if codice == 429:
+                try:
+                    attesa = max(attesa, min(RETRY_AFTER_MAX, int(ultimo.json().get("parameters", {}).get("retry_after", 0))))
+                except Exception:
+                    pass
+        except Exception as e:
+            ultimo, temp = None, True
+            attesa = PAUSE_RETRY[i] if i < len(PAUSE_RETRY) else 0
+            print(f"⚠️ Telegram: {type(e).__name__}")
+        if not temp or i >= len(PAUSE_RETRY):
+            break
+        time.sleep(attesa)
+    return ultimo, temp
+
+
+def invia_telegram_esito(testo: str, foto: bytes | None = None, a: str = "tutti") -> dict:
+    """Invia a ogni chat e dice COME è andata: {"principali": bool, "iscritti": bool}.
+    principali = tutte le chat dei secret hanno ricevuto il messaggio; iscritti = nessun errore TEMPORANEO sugli iscritti
+    (un iscritto che ha bloccato il bot è un errore definitivo e non conta). `a`: "tutti", "principali" o "iscritti"
+    (serve a ritentare senza mandare due volte la stessa cosa a chi l'ha già ricevuta). Un errore su una chat non ferma le altre."""
     token, chat = os.environ.get("TELEGRAM_BOT_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
     if not token or not chat:
-        return False
+        return {"principali": False, "iscritti": False}
     base = f"https://api.telegram.org/bot{token}"
     principali = [c.strip() for c in chat.split(",") if c.strip()]
-    for chat_id in principali + [c for c in ISCRITTI["chat"] if c not in principali]:
-        es_iscritto = chat_id not in principali
-        try:
-            if foto:
-                lunga = len(testo) > DIDASCALIA_MAX
-                dati = {"chat_id": chat_id} if lunga else {"chat_id": chat_id, "caption": testo}
-                r = requests.post(f"{base}/sendPhoto", data=dati, files={"photo": ("grafico.png", foto, "image/png")}, timeout=30)
-                if r.ok and not lunga:
-                    continue                       # foto + didascalia consegnate
-                if not r.ok:
-                    print(f"⚠️ Telegram foto {r.status_code}: {r.text[:200]}: ripiego sul solo testo")
-            r = requests.post(f"{base}/sendMessage",
-                              json={"chat_id": chat_id, "text": testo,
-                                    "disable_web_page_preview": True}, timeout=15)
-            if not r.ok:
-                print(f"⚠️ Telegram {'(iscritto) ' if es_iscritto else ''}{r.status_code}" + ("" if es_iscritto else f": {r.text[:200]}"))
-                if es_iscritto:
-                    continue          # un iscritto che ha bloccato il bot non deve far fallire l'alert degli altri
-                return False
-        except Exception as e:
-            print(f"⚠️ Telegram: {type(e).__name__}" + ("" if es_iscritto else f": {e}"))
+    esito = {"principali": True, "iscritti": True}
+    destinatari = []
+    if a in ("tutti", "principali"):
+        destinatari += [(c, False) for c in principali]
+    if a in ("tutti", "iscritti"):
+        destinatari += [(c, True) for c in ISCRITTI["chat"] if c not in principali]
+    for chat_id, es_iscritto in destinatari:
+        consegnato, temporaneo = False, False
+        if foto:
+            lunga = len(testo) > DIDASCALIA_MAX
+            dati = {"chat_id": chat_id} if lunga else {"chat_id": chat_id, "caption": testo}
+            r, temporaneo = _post_telegram(f"{base}/sendPhoto", data=dati, files={"photo": ("grafico.png", foto, "image/png")}, timeout=30)
+            if r is not None and r.ok and not lunga:
+                continue                           # foto + didascalia consegnate
+            if r is not None and not r.ok:
+                print(f"⚠️ Telegram foto {r.status_code}: {r.text[:200]}: ripiego sul solo testo")
+        r, temporaneo = _post_telegram(f"{base}/sendMessage", json={"chat_id": chat_id, "text": testo, "disable_web_page_preview": True}, timeout=15)
+        consegnato = r is not None and r.ok
+        if not consegnato:
+            codice = getattr(r, "status_code", "rete")
+            print(f"⚠️ Telegram {'(iscritto) ' if es_iscritto else ''}{codice}" + ("" if es_iscritto or r is None else f": {r.text[:200]}"))
             if es_iscritto:
-                continue
-            return False
-    return True
+                if temporaneo:
+                    esito["iscritti"] = False
+            else:
+                esito["principali"] = False
+    return esito
+
+
+def invia_telegram(testo: str, foto: bytes | None = None) -> bool:
+    """Invia il messaggio a ogni chat. Con `foto` (PNG) manda un'immagine con il testo come didascalia; se la foto non parte
+    (o la didascalia supera 1024 caratteri) l'alert arriva comunque come messaggio di testo: mai un avviso perso per il grafico.
+    True = consegnato a tutte le chat dei secret."""
+    return invia_telegram_esito(testo, foto)["principali"]
 
 
 def serie_grafico(df: pd.DataFrame, n: int) -> list[dict]:

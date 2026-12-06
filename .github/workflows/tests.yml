@@ -1,0 +1,36 @@
+name: tests
+
+# Tutta la suite (Python e Node, nessuna rete) a ogni modifica del codice, così un test rotto emerge al commit e non alle 22:30
+# nel giro delle basi (bases.yml esegue solo i test del giro). I commit dei bot (data/, site/data/) non la fanno partire.
+# I test Playwright (tests/*_playwright.mjs) richiedono un browser e si lanciano a mano.
+on:
+  push:
+    branches: [main]
+    paths-ignore: ["data/**", "site/data/**", "docs/**", "**.md"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: tests-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  suite:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Test Python
+        run: |
+          for t in tests/verifica_*.py; do echo "== $t"; python "$t" || exit 1; done
+      - name: Test Node (Worker, sito, briefing)
+        run: |
+          for t in tests/verifica_*.mjs; do echo "== $t"; node "$t" || exit 1; done

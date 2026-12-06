@@ -123,7 +123,7 @@ sys.modules.pop("yfinance", None)
 # ── run.py: il giro passa link e grafico agli avvisi ──
 src = (ROOT / "scripts" / "run.py").read_text(encoding="utf-8")
 check("run.py: link TradingView sempre passato al messaggio", "link=gf.url_tv(e[\"ticker\"], mappa_us)" in src)
-check("run.py: grafico creato per timeframe (settimanale dal giornaliero) e inviato", "gf.grafico_png(e," in src and "bio.invia_telegram(testo, foto)" in src)
+check("run.py: grafico creato per timeframe (settimanale dal giornaliero) e inviato", "gf.grafico_png(e," in src and "bio.invia_telegram_esito(testo, foto" in src)
 check("run.py: avvisi solo per l'uscita verso l'alto (invariato)", 'e["tipo"] == "uscita_sopra"' in src and 'startswith("uscita")' not in src)
 
 print("OK: verifica_alert_grafico")
