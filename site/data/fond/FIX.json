@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-11-30",
+ "aggiornato": "2026-12-07",
  "dati": {
-  "beta": 1.643,
+  "beta": 1.66,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 4140364000.0,
-    "2023": 5206760000.0,
-    "2024": 7027476000.0,
-    "2025": 9101641000.0
-   },
    "utile_netto": {
     "2022": 245947000.0,
     "2023": 323398000.0,
@@ -28,37 +22,37 @@
   "debito_netto": -1849366048,
   "debito_netto_su_ebitda": -0.81,
   "debtToEquity": 11.227,
-  "dividendYield": 0.35,
+  "dividendYield": 0.34,
   "earningsGrowth": 0.686,
   "ebitda": 2272187904,
-  "enterpriseToEbitda": 16.535,
+  "enterpriseToEbitda": 17.374,
   "fiftyTwoWeekHigh": 2073.99,
   "fiftyTwoWeekLow": 878.59,
   "financialCurrency": "USD",
-  "forwardPE": 17.1341,
+  "forwardPE": 16.9213,
   "freeCashflow": 2128619008,
   "grossMargins": 0.257,
   "industry": "Engineering & Construction",
   "longBusinessSummary": "Comfort Systems USA, Inc., together with its subsidiaries, provides mechanical and electrical installation, renovation, maintenance, repair, and replacement services for the mechanical and electrical services industry in the United States. The company operates through two segments: Mechanical and Electrical. It offers heating, ventilation, and air conditioning systems, as well as plumbing, electrical, piping and controls, off-site construction, monitoring, and fire protection. The company is also involved in the design, engineering, integration, installation, and start-up of mechanical, electrical, and plumbing (MEP) and related systems in new buildings; and renovation, expansion, maintenance, monitoring, repair, and replacement of systems in existing buildings. In addition, it provides remote monitoring of power usage, temperature, pressure, humidity and air flow for MEP and other building systems. The company serves building owners and developers, general contractors, architects,…",
   "longName": "Comfort Systems USA, Inc.",
-  "marketCap": 40339447808,
-  "numberOfAnalystOpinions": 11,
+  "marketCap": 39838445568,
+  "numberOfAnalystOpinions": 12,
   "operatingCashflow": 3006919936,
   "operatingMargins": 0.1678,
   "payoutRatio": 0.0648,
-  "priceToBook": 12.0777,
+  "priceToBook": 11.9277,
   "profitMargins": 0.1301,
   "quickRatio": 1.105,
   "quoteType": "EQUITY",
-  "recommendationKey": "strong_buy",
+  "recommendationKey": "buy",
   "returnOnAssets": 0.1688,
   "returnOnEquity": 0.5861,
   "revenueGrowth": 0.537,
   "sector": "Industrials",
-  "targetMeanPrice": 1772.2727,
+  "targetMeanPrice": 1738.5834,
   "totalCash": 2223799040,
   "totalDebt": 374432992,
-  "trailingPE": 24.9032
+  "trailingPE": 24.4514
  },
  "v": 3
 }

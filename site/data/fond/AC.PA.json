@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-11-30",
+ "aggiornato": "2026-12-07",
  "dati": {
-  "beta": 0.833,
+  "beta": 0.806,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 4224000000.0,
-    "2023": 5056000000.0,
-    "2024": 5606000000.0,
-    "2025": 5639000000.0
-   },
    "utile_netto": {
     "2022": 402000000.0,
     "2023": 633000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 3540999936,
   "debito_netto_su_ebitda": 3.43,
   "debtToEquity": 106.677,
-  "dividendYield": 2.77,
+  "dividendYield": 2.76,
   "earningsGrowth": -0.588,
   "ebitda": 1033000000,
-  "enterpriseToEbitda": 14.888,
+  "enterpriseToEbitda": 14.879,
   "fiftyTwoWeekHigh": 53.04,
   "fiftyTwoWeekLow": 37.54,
   "financialCurrency": "EUR",
-  "forwardPE": 18.4758,
+  "forwardPE": 18.6203,
   "freeCashflow": -134375008,
   "grossMargins": 0.2255,
   "industry": "Lodging",
   "longBusinessSummary": "Accor SA operates a chain of hotels worldwide. The company operates through Premium, Midscale and Economy; and Luxury & Lifestyle segments. Its Premium, Midscale and Economy segment includes the Ibis, Novotel, Mercure, Swissôtel, Mövenpick, and Pullman brands operating in Europe and North Africa, the Middle East, Africa, the Asia-Pacific, the Americas, and China. The company Luxury & Lifestyle segment includes the Raffles and Fairmont, Sofitel, MGallery and Emblems, and Ennismore brands. It also owns, leases, manages, and franchises hotels. In addition, the company provides discount card programs; catering and event management; digital, hotel booking, and concierge services; and other services in events, fine dining, and entertainment, as well as operation of performance venues and coworking spaces. Further, it offers hotel management, personnel, procurement, treasury and management, IT, advertising, and other advice services. Accor SA was incorporated in 1960 and is headquartered in…",
   "longName": "Accor SA",
-  "marketCap": 11117407232,
+  "marketCap": 11205911552,
   "numberOfAnalystOpinions": 17,
   "operatingCashflow": 842000000,
   "operatingMargins": 0.1558,
   "payoutRatio": 1.1842,
-  "priceToBook": 3.7446,
+  "priceToBook": 3.7744,
   "profitMargins": 0.0584,
   "quickRatio": 0.754,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.0796,
   "revenueGrowth": 0.005,
   "sector": "Consumer Cyclical",
-  "targetMeanPrice": 55.1529,
+  "targetMeanPrice": 55.3588,
   "totalCash": 1236000000,
   "totalDebt": 4776999936,
-  "trailingPE": 42.9737
+  "trailingPE": 43.3158
  },
  "v": 3
 }

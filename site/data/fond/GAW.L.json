@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-11-30",
+ "aggiornato": "2026-12-07",
  "dati": {
-  "beta": 0.908,
+  "beta": 0.889,
   "bilancio_annuale": {
-   "ricavi": {
-    "2023": 470800000.0,
-    "2024": 525700000.0,
-    "2025": 617500000.0,
-    "2026": 659700000.0
-   },
    "utile_netto": {
     "2023": 134700000.0,
     "2024": 151100000.0,
@@ -28,29 +22,29 @@
   "debito_netto": -126900000,
   "debito_netto_su_ebitda": -0.43,
   "debtToEquity": 16.701,
-  "dividendYield": 2.53,
+  "dividendYield": 2.47,
   "earningsGrowth": -0.006,
   "ebitda": 292300000,
-  "enterpriseToEbitda": 17.925,
+  "enterpriseToEbitda": 18.705,
   "fiftyTwoWeekHigh": 23540.0,
   "fiftyTwoWeekLow": 15640.0,
   "financialCurrency": "GBP",
-  "forwardPE": 24.8613,
+  "forwardPE": 25.9176,
   "freeCashflow": 178350000,
   "grossMargins": 0.7252,
   "industry": "Leisure",
   "longBusinessSummary": "Games Workshop Group PLC, together with its subsidiaries, engages in the design, manufacture, distribution, and sale of fantasy miniature figures and games in the United Kingdom, Continental Europe, North America, Australia, New Zealand, Asia, and internationally. The company operates in two segments, Core and Licensing. It offers games under the Warhammer 40,000; Warhammer: The Horus Heresy; Warhammer: The Old World; Warhammer: Age of Sigmar; and Necromunda and Blood Bowl brand names, as well as has a licensed property for the Lord of the Rings. The company also publishes short stories, audio dramas, full length novels, and audio books under the Black Library name. In addition, it engages in the magazine newsstand business; and grants licences to third parties for the development of video games, PC games, media, and other products. The company sells its products through its own retail stores, third party independent retailers, and online stores. The company was incorporated in 1991…",
   "longName": "Games Workshop Group PLC",
-  "marketCap": 5373338112,
+  "marketCap": 5601638912,
   "numberOfAnalystOpinions": 2,
   "operatingCashflow": 267700000,
   "operatingMargins": 0.4169,
   "payoutRatio": 0.7791,
-  "priceToBook": 16.0047,
+  "priceToBook": 16.6847,
   "profitMargins": 0.3123,
   "quickRatio": 2.775,
   "quoteType": "EQUITY",
-  "recommendationKey": "buy",
+  "recommendationKey": "none",
   "returnOnAssets": 0.4046,
   "returnOnEquity": 0.6687,
   "revenueGrowth": 0.03,
@@ -58,7 +52,7 @@
   "targetMeanPrice": 22075.0,
   "totalCash": 182900000,
   "totalDebt": 56000000,
-  "trailingPE": 26.0674
+  "trailingPE": 27.175
  },
  "v": 3
 }

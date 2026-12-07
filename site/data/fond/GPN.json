@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-11-30",
+ "aggiornato": "2026-12-07",
  "dati": {
-  "beta": 0.816,
+  "beta": 0.813,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 8975515000.0,
-    "2023": 7379784000.0,
-    "2024": 7735970000.0,
-    "2025": 7705878000.0
-   },
    "utile_netto": {
     "2022": 111493000.0,
     "2023": 986233000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 18133976576,
   "debito_netto_su_ebitda": 3.67,
   "debtToEquity": 98.88,
-  "dividendYield": 1.03,
+  "dividendYield": 1.06,
   "earningsGrowth": -0.599,
   "ebitda": 4947757056,
-  "enterpriseToEbitda": 9.025,
+  "enterpriseToEbitda": 8.892,
   "fiftyTwoWeekHigh": 102.91,
   "fiftyTwoWeekLow": 61.16,
   "financialCurrency": "USD",
-  "forwardPE": 5.8612,
+  "forwardPE": 5.7815,
   "freeCashflow": 7467536384,
   "grossMargins": 0.6158,
   "industry": "Specialty Business Services",
   "longBusinessSummary": "Global Payments Inc. provides payment technology and software solutions for card, check, and digital-based payments in the Americas, Europe, and the Asia-Pacific. It offers authorization, settlement and funding, customer support, chargeback resolution, reconciliation and dispute management, terminal rental, sales and deployment, payment security, and consolidated billing and reporting services. The company also provides an array of enterprise software solutions that streamline business operations of its customers in various vertical markets; and value-added solutions and services, such as point-of-sale software, analytics and customer engagement, payroll and reporting, and human capital management. It markets its products and services through direct sales force, trade associations, agent and enterprise software providers, referral arrangements with value-added resellers, independent sales organizations, payment facilitators, and financial institutions. The company was founded in 1967…",
   "longName": "Global Payments Inc.",
-  "marketCap": 25108643840,
-  "numberOfAnalystOpinions": 33,
+  "marketCap": 24809607168,
+  "numberOfAnalystOpinions": 34,
   "operatingCashflow": 728121024,
   "operatingMargins": 0.1721,
   "payoutRatio": 1.7857,
-  "priceToBook": 1.0849,
+  "priceToBook": 1.072,
   "profitMargins": -0.1121,
   "quickRatio": 0.533,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.0084,
   "revenueGrowth": 0.637,
   "sector": "Industrials",
-  "targetMeanPrice": 109.303,
+  "targetMeanPrice": 109.6176,
   "totalCash": 5570667008,
   "totalDebt": 23704643584,
-  "trailingPE": 169.4286
+  "trailingPE": 167.4107
  },
  "v": 3
 }

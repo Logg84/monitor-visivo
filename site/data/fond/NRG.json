@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-11-30",
+ "aggiornato": "2026-12-07",
  "dati": {
-  "beta": 1.201,
+  "beta": 1.194,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 31543000000.0,
-    "2023": 28823000000.0,
-    "2024": 28130000000.0,
-    "2025": 30713000000.0
-   },
    "utile_netto": {
     "2022": 1221000000.0,
     "2023": -202000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 22975999360,
   "debito_netto_su_ebitda": 5.6,
   "debtToEquity": 438.733,
-  "dividendYield": 2.02,
+  "dividendYield": 1.91,
   "earningsGrowth": 2.754,
   "ebitda": 4105999872,
-  "enterpriseToEbitda": 10.553,
+  "enterpriseToEbitda": 10.838,
   "fiftyTwoWeekHigh": 189.96,
   "fiftyTwoWeekLow": 79.65,
   "financialCurrency": "USD",
-  "forwardPE": 10.0314,
+  "forwardPE": 10.2042,
   "freeCashflow": 1384625024,
   "grossMargins": 0.202,
   "industry": "Utilities - Independent Power Producers",
   "longBusinessSummary": "NRG Energy, Inc., together with its subsidiaries, operates as an energy and home services company in the United States and Canada. It operates through the Texas, East, West/Other, Vivint Smart Home, and Corporate Activities segments. The company offers retail electricity, energy management, demand response and virtual power plant programs, carbon offsets, smart home security, and automation services. It also offers system power, distributed and backup generation, energy storage, energy management, renewable and low-carbon products, and carbon management solutions for large business and commercial customers; a cloud-based home platform, including hardware, software, sales, installation, customer service, technical support, and professional monitoring solutions; and generation portfolio includes fossil fuel and renewable generation assets diversified by fuel type and dispatch level, with ongoing development of new natural gas and renewable projects. In addition, the company trades in…",
   "longName": "NRG Energy, Inc.",
-  "marketCap": 20183044096,
+  "marketCap": 20727001088,
   "numberOfAnalystOpinions": 17,
   "operatingCashflow": 2168000000,
   "operatingMargins": 0.0789,
   "payoutRatio": 0.326,
-  "priceToBook": 4.366,
+  "priceToBook": 4.4837,
   "profitMargins": 0.036,
   "quickRatio": 0.416,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.3474,
   "revenueGrowth": 0.24,
   "sector": "Utilities",
-  "targetMeanPrice": 155.9412,
+  "targetMeanPrice": 154.3529,
   "totalCash": 154000000,
   "totalDebt": 23129999360,
-  "trailingPE": 16.8007
+  "trailingPE": 17.2535
  },
  "v": 3
 }

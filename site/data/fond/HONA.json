@@ -1,12 +1,7 @@
 {
- "aggiornato": "2026-11-30",
+ "aggiornato": "2026-12-07",
  "dati": {
   "bilancio_annuale": {
-   "ricavi": {
-    "2023": 13790000000.0,
-    "2024": 15445000000.0,
-    "2025": 17404000000.0
-   },
    "utile_netto": {
     "2023": 2886000000.0,
     "2024": 2817000000.0,
@@ -23,24 +18,24 @@
   "currentRatio": 1.643,
   "debito_netto": 14621000320,
   "debito_netto_su_ebitda": 3.43,
-  "dividendYield": 0.95,
+  "dividendYield": 0.97,
   "earningsGrowth": 0.128,
   "ebitda": 4260000000,
-  "enterpriseToEbitda": 15.925,
+  "enterpriseToEbitda": 15.725,
   "fiftyTwoWeekHigh": 297.5,
   "fiftyTwoWeekLow": 147.4,
   "financialCurrency": "USD",
-  "forwardPE": 18.8534,
+  "forwardPE": 18.6978,
   "grossMargins": 0.3464,
   "industry": "Aerospace & Defense",
   "longBusinessSummary": "Honeywell Aerospace Inc. supplies mission critical systems and technologies that enable the production, maintenance, and safe operation of aerospace and defense platforms. It operates through three segments: Electronic Solutions (ES), Engines & Power Systems (E&PS), and Control Systems (CS). The ES segment provides avionics, radars, flight management systems, precision inertial navigation systems, and space components; solutions that enable complex sensing protection, targeting, and communications operations in the electromagnetic spectrum; and electronic warfare solutions, as well as solutions that focus on in-flight connectivity, cockpit safety, defense radiofrequency, and counter unmanned aerial systems. It serves OEMs, airlines, defense prime contractors, and space-system integrators, as well as aftermarket maintenance, repair, and overhaul providers. The E&PS segment offers propulsion engines, small and military auxiliary power units (APUs), narrowbody and widebody APUs, electric…",
   "longName": "Honeywell Aerospace Inc.",
-  "marketCap": 52227825664,
+  "marketCap": 51796664320,
   "numberOfAnalystOpinions": 16,
   "operatingCashflow": 2855000064,
   "operatingMargins": 0.2106,
   "payoutRatio": 0.0,
-  "priceToBook": -20.3057,
+  "priceToBook": -20.138,
   "profitMargins": 0.1125,
   "quickRatio": 0.835,
   "quoteType": "EQUITY",
@@ -50,7 +45,7 @@
   "targetMeanPrice": 191.8125,
   "totalCash": 1558000000,
   "totalDebt": 16179000320,
-  "trailingPE": 43.9307
+  "trailingPE": 46.2833
  },
  "v": 3
 }

@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-11-30",
+ "aggiornato": "2026-12-07",
  "dati": {
-  "beta": 1.184,
+  "beta": 1.201,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 4615714000.0,
-    "2023": 5318014000.0,
-    "2024": 6127436000.0,
-    "2025": 7054178000.0
-   },
    "utile_netto": {
     "2022": 984594000.0,
     "2023": 1229888000.0,
@@ -31,22 +25,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": 0.893,
   "ebitda": 2075485952,
-  "enterpriseToEbitda": 42.271,
+  "enterpriseToEbitda": 41.014,
   "fiftyTwoWeekHigh": 539.48,
   "fiftyTwoWeekLow": 362.55,
   "financialCurrency": "USD",
-  "forwardPE": 22.8464,
+  "forwardPE": 21.2558,
   "freeCashflow": 3425542400,
   "grossMargins": 0.8292,
   "industry": "Software - Infrastructure",
   "longBusinessSummary": "Synopsys, Inc. provides design IP solutions in the semiconductor and electronics industries. It operates in two segments, Design Automation and Design IP. The company offers Digital and Custom IC Design solution that provides digital design implementation solutions; Verification solution that offers virtual prototyping, static and formal verification, simulation, emulation, field programmable gate array (FPGA)-based prototyping, and debug solutions; FPGA design products that are programmed to perform specific functions; synopsys technology computer-aided design (TCAD), mask synthesis, and manufacturing analytic solutions; and AI-driven EDA solutions. It also provides pre-verified and silicon-proven IP solutions, logic libraries and embedded memories, processor and security solutions, IP Offerings for the automotive market, SOC infrastructure IP, data path and building block IP, and mathematical and floating-point components. Synopsys, Inc. has a strategic collaboration with Arm…",
   "longName": "Synopsys, Inc.",
-  "marketCap": 81903583232,
-  "numberOfAnalystOpinions": 26,
+  "marketCap": 76635488256,
+  "numberOfAnalystOpinions": 25,
   "operatingCashflow": 2938341120,
   "operatingMargins": 0.1103,
   "payoutRatio": 0.0,
-  "priceToBook": 2.6287,
+  "priceToBook": 2.4596,
   "profitMargins": 0.1143,
   "quickRatio": 1.166,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.0366,
   "revenueGrowth": 0.424,
   "sector": "Technology",
-  "targetMeanPrice": 591.4865,
+  "targetMeanPrice": 596.196,
   "totalCash": 3607668992,
   "totalDebt": 10841789440,
-  "trailingPE": 72.8092
+  "trailingPE": 70.6537
  },
  "v": 3
 }

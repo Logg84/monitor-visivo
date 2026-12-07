@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-11-30",
+ "aggiornato": "2026-12-07",
  "dati": {
-  "beta": 1.972,
+  "beta": 1.97,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 6583000000.0,
-    "2023": 8635000000.0,
-    "2024": 10722000000.0,
-    "2025": 13717000000.0
-   },
    "utile_netto": {
     "2022": -1365000000.0,
     "2023": -558000000.0,
@@ -31,34 +25,34 @@
   "dividendYield": 0.0,
   "earningsGrowth": 0.916,
   "ebitda": 1710000000,
-  "enterpriseToEbitda": 41.244,
+  "enterpriseToEbitda": 42.133,
   "fiftyTwoWeekHigh": 239.0,
   "fiftyTwoWeekLow": 143.3,
   "financialCurrency": "USD",
-  "forwardPE": 22.0442,
+  "forwardPE": 23.6792,
   "freeCashflow": 6371375104,
   "grossMargins": 0.5266,
   "industry": "Internet Retail",
   "longBusinessSummary": "DoorDash, Inc., together with its subsidiaries, operates a commerce platform that connects merchants, consumers, and dashers in the United States and internationally. The company operates DoorDash Marketplace, Wolt Marketplace, and Deliveroo Marketplace, which provide various services, such as customer acquisition, demand generation, order fulfillment, merchandising, payment processing, and customer support. It also offers consumer membership programs, DashPass, Wolt+, and Deliveroo Plus; advertising as a value-added service through its marketplaces; and white-label delivery fulfillment services, as well as services that help merchants establish online ordering, build branded mobile apps, manage reservations and in-store dining, manage consumer relationships, enable tableside order and pay, and improve customer support. The company was formerly known as Palo Alto Delivery Inc. and changed its name to DoorDash, Inc. in 2015. DoorDash, Inc. was founded in 2013 and is headquartered in…",
   "longName": "DoorDash, Inc.",
-  "marketCap": 73296338944,
-  "numberOfAnalystOpinions": 38,
+  "marketCap": 78732959744,
+  "numberOfAnalystOpinions": 37,
   "operatingCashflow": 2952999936,
   "operatingMargins": 0.0618,
   "payoutRatio": 0.0,
-  "priceToBook": 6.8389,
+  "priceToBook": 7.3461,
   "profitMargins": 0.0623,
   "quickRatio": 1.16,
   "quoteType": "EQUITY",
-  "recommendationKey": "strong_buy",
+  "recommendationKey": "none",
   "returnOnAssets": 0.0342,
   "returnOnEquity": 0.1048,
   "revenueGrowth": 0.34,
   "sector": "Consumer Cyclical",
-  "targetMeanPrice": 250.3911,
+  "targetMeanPrice": 250.4016,
   "totalCash": 5982000128,
   "totalDebt": 3297999872,
-  "trailingPE": 69.1852
+  "trailingPE": 74.9336
  },
  "v": 3
 }

@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-11-30",
+ "aggiornato": "2026-12-07",
  "dati": {
-  "beta": 0.455,
+  "beta": 0.456,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 8799000000.0,
-    "2023": 9447000000.0,
-    "2024": 9850000000.0,
-    "2025": 9852000000.0
-   },
    "utile_netto": {
     "2022": 755000000.0,
     "2023": 736000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": -2731999872,
   "debito_netto_su_ebitda": -1.73,
   "debtToEquity": 1.221,
-  "dividendYield": 1.21,
+  "dividendYield": 1.22,
   "earningsGrowth": 0.019,
   "ebitda": 1580000000,
-  "enterpriseToEbitda": 9.465,
+  "enterpriseToEbitda": 9.716,
   "fiftyTwoWeekHigh": 110.15,
   "fiftyTwoWeekLow": 67.08,
   "financialCurrency": "EUR",
-  "forwardPE": 20.3648,
+  "forwardPE": 20.7594,
   "freeCashflow": 559750016,
   "grossMargins": 0.5713,
   "industry": "Household & Personal Products",
   "longBusinessSummary": "Beiersdorf Aktiengesellschaft, together with its subsidiaries, manufactures and distributes consumer goods in Europe, the United States, Africa, Asia, and Australia. The company operates through two segments: Consumer Business and Tesa Business. The Consumer Business Segment offers skin and body care products. The Tesa Business segment provides adhesive tapes and self-adhesive solutions for industries, craft businesses, and consumers. This segment also offers its system solutions to the automotive, consumer electronics, printing and packaging, and electrical systems sectors. It operates an online store. The company offers its products under the NIVEA, Eucerin, Hansaplast, La Prairie, Chantecaille, Coppertone, Labello / NIVEA Lip / Liposan, ATRIX, 8x4, HIDROFUGAL, tesa, SKIN STORIES, GAMMON, Aquaphor, Elastoplast, and CURITAS brand names, as well as regionally focused brands. Beiersdorf Aktiengesellschaft was founded in 1882 and is headquartered in Hamburg, Germany. Beiersdorf…",
   "longName": "Beiersdorf Aktiengesellschaft",
-  "marketCap": 17676965888,
+  "marketCap": 18093768704,
   "numberOfAnalystOpinions": 21,
   "operatingCashflow": 1021000000,
   "operatingMargins": 0.1361,
   "payoutRatio": 0.2326,
-  "priceToBook": 1.9641,
+  "priceToBook": 2.0063,
   "profitMargins": 0.0976,
   "quickRatio": 1.501,
   "quoteType": "EQUITY",
@@ -58,7 +52,7 @@
   "targetMeanPrice": 81.9524,
   "totalCash": 2841999872,
   "totalDebt": 110000000,
-  "trailingPE": 18.8512
+  "trailingPE": 19.2558
  },
  "v": 3
 }

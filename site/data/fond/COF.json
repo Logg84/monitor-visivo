@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-11-30",
+ "aggiornato": "2026-12-07",
  "dati": {
-  "beta": 1.088,
+  "beta": 1.112,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 34250000000.0,
-    "2023": 36787000000.0,
-    "2024": 39112000000.0,
-    "2025": 53434000000.0
-   },
    "utile_netto": {
     "2022": 7360000000.0,
     "2023": 4887000000.0,
@@ -19,22 +13,22 @@
   "country": "United States",
   "currency": "USD",
   "debito_netto": 2859999232,
-  "dividendYield": 1.73,
+  "dividendYield": 1.81,
   "earningsGrowth": 0.162,
   "fiftyTwoWeekHigh": 259.64,
   "fiftyTwoWeekLow": 174.24,
   "financialCurrency": "USD",
-  "forwardPE": 7.7023,
+  "forwardPE": 7.4455,
   "grossMargins": 0.0,
   "industry": "Credit Services",
   "longBusinessSummary": "Capital One Financial Corporation operates as the financial services holding company for the Capital One, National Association, which engages in the provision of various financial products and services in the United States, Canada, and the United Kingdom. It operates through three segments: Credit Card, Consumer Banking, and Commercial Banking. The company accepts checking accounts, money market deposits, negotiable order of withdrawals, savings deposits, time deposits, and sweep accounts. Its loan products include credit card and personal loans; auto and retail banking loans; and commercial and multifamily real estate, and commercial and industrial loans. The company offers credit and debit card products; bank lending; and provides advisory, capital markets, net interchange, treasury management, and depository services. It serves consumers, small businesses, and commercial clients through digital channels, branches, cafés, and other distribution channels located in New York,…",
   "longName": "Capital One Financial Corporation",
-  "marketCap": 110603902976,
+  "marketCap": 106916511744,
   "numberOfAnalystOpinions": 22,
   "operatingCashflow": 28010000384,
   "operatingMargins": 0.3113,
   "payoutRatio": 0.1961,
-  "priceToBook": 1.051,
+  "priceToBook": 1.016,
   "profitMargins": 0.2223,
   "quoteType": "EQUITY",
   "recommendationKey": "strong_buy",
@@ -42,10 +36,10 @@
   "returnOnEquity": 0.0939,
   "revenueGrowth": 0.062,
   "sector": "Financial Services",
-  "targetMeanPrice": 252.6073,
+  "targetMeanPrice": 251.9255,
   "totalCash": 52224000000,
   "totalDebt": 55083999232,
-  "trailingPE": 11.2665
+  "trailingPE": 10.8909
  },
  "v": 3
 }

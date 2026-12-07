@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-11-30",
+ "aggiornato": "2026-12-07",
  "dati": {
-  "beta": 2.234,
+  "beta": 2.164,
   "bilancio_annuale": {
-   "ricavi": {
-    "2023": 5160100000.0,
-    "2024": 4707688000.0,
-    "2025": 5810115000.0,
-    "2026": 7118181000.0
-   },
    "utile_netto": {
     "2023": -259458000.0,
     "2024": -156154000.0,
@@ -31,22 +25,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": 0.601,
   "ebitda": 1662311040,
-  "enterpriseToEbitda": 28.275,
+  "enterpriseToEbitda": 30.705,
   "fiftyTwoWeekHigh": 440.0,
-  "fiftyTwoWeekLow": 158.21,
+  "fiftyTwoWeekLow": 160.23,
   "financialCurrency": "USD",
-  "forwardPE": 15.4044,
+  "forwardPE": 15.1701,
   "freeCashflow": -1684611840,
   "grossMargins": 0.3816,
   "industry": "Scientific & Technical Instruments",
   "longBusinessSummary": "Coherent Corp. develops, manufactures, and markets lasers, transceivers, other optical and optoelectronic devices, modules, and systems worldwide. Its products include critical components consisting of detectors, passive optics, thermal solutions, and PICS; silicon photonics and other advanced optical technologies; and coherent transmission components, transport products, optical amplifiers, passive optical components, optical line systems, and multi-rail platform. The company's Datacenter and Communications segment offers transceivers, co-packaged optics, and optical circuit switches, as well as other systems, such as subsystems, modules, and semiconductor devices for datacenter and communications applications; and VCSELS, EELS, pump lasers, and other components, optics, and ICs for datacenter and communication applications. Its Industrial segment offers excimer lasers, solid-state lasers, and CO2 lasers; laser systems for various industrial applications, including semiconductor…",
   "longName": "Coherent Corp.",
-  "marketCap": 47790051328,
+  "marketCap": 47063273472,
   "numberOfAnalystOpinions": 25,
   "operatingCashflow": -59122000,
   "operatingMargins": 0.1411,
   "payoutRatio": 0.0,
-  "priceToBook": 4.2174,
+  "priceToBook": 4.1533,
   "profitMargins": 0.1218,
   "quickRatio": 0.972,
   "quoteType": "EQUITY",
@@ -58,7 +52,7 @@
   "targetMeanPrice": 367.1185,
   "totalCash": 1754929024,
   "totalDebt": 4346979840,
-  "trailingPE": 44.0363
+  "trailingPE": 49.4721
  },
  "v": 3
 }

@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-11-30",
+ "aggiornato": "2026-12-07",
  "dati": {
-  "beta": 1.151,
+  "beta": 1.131,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 6260077000.0,
-    "2023": 5866152000.0,
-    "2024": 5814810000.0,
-    "2025": 5496389000.0
-   },
    "utile_netto": {
     "2022": 1377159000.0,
     "2023": 1239502000.0,
@@ -28,25 +22,25 @@
   "debito_netto": -446226000,
   "debito_netto_su_ebitda": -0.24,
   "debtToEquity": 0.428,
-  "dividendYield": 0.66,
+  "dividendYield": 0.64,
   "earningsGrowth": 0.289,
   "ebitda": 1881671040,
-  "enterpriseToEbitda": 19.036,
+  "enterpriseToEbitda": 19.683,
   "fiftyTwoWeekHigh": 252.03,
-  "fiftyTwoWeekLow": 136.0,
+  "fiftyTwoWeekLow": 147.86,
   "financialCurrency": "USD",
-  "forwardPE": 26.027,
+  "forwardPE": 26.077,
   "freeCashflow": 997019136,
   "grossMargins": 0.3988,
   "industry": "Trucking",
   "longBusinessSummary": "Old Dominion Freight Line, Inc. operates as a less-than-truckload motor carrier in the United States and North America. The company offers regional, inter-regional, and national less-than-truckload services, as well as expedited transportation services. It also provides various value-added services, including container drayage, truckload brokerage, and supply chain consulting. In addition, the company operates fleet maintenance centers. As of December 31, 2025, it owned and operated 10,184 tractors, 30,824 linehaul trailers, and 14,313 pickup and delivery trailers. Old Dominion Freight Line, Inc. was founded in 1934 and is headquartered in Thomasville, North Carolina.",
   "longName": "Old Dominion Freight Line, Inc.",
-  "marketCap": 36240355328,
+  "marketCap": 36326891520,
   "numberOfAnalystOpinions": 21,
   "operatingCashflow": 1426096000,
   "operatingMargins": 0.2617,
   "payoutRatio": 0.2065,
-  "priceToBook": 7.7796,
+  "priceToBook": 7.7982,
   "profitMargins": 0.2008,
   "quickRatio": 1.9,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.2601,
   "revenueGrowth": 0.131,
   "sector": "Industrials",
-  "targetMeanPrice": 213.4762,
+  "targetMeanPrice": 212.8571,
   "totalCash": 466224000,
   "totalDebt": 19998000,
-  "trailingPE": 31.3529
+  "trailingPE": 31.6535
  },
  "v": 3
 }

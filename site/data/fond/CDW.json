@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-11-30",
+ "aggiornato": "2026-12-07",
  "dati": {
-  "beta": 0.924,
+  "beta": 0.876,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 23748700000.0,
-    "2023": 21376000000.0,
-    "2024": 20998700000.0,
-    "2025": 22424100000.0
-   },
    "utile_netto": {
     "2022": 1114500000.0,
     "2023": 1104300000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 6328100096,
   "debito_netto_su_ebitda": 3.01,
   "debtToEquity": 298.448,
-  "dividendYield": 1.52,
+  "dividendYield": 1.48,
   "earningsGrowth": 0.113,
   "ebitda": 2099800064,
-  "enterpriseToEbitda": 13.659,
-  "fiftyTwoWeekHigh": 180.43,
+  "enterpriseToEbitda": 13.95,
+  "fiftyTwoWeekHigh": 188.86,
   "fiftyTwoWeekLow": 97.12,
   "financialCurrency": "USD",
-  "forwardPE": 13.6597,
+  "forwardPE": 14.7818,
   "freeCashflow": 867612480,
   "grossMargins": 0.21,
   "industry": "Information Technology Services",
   "longBusinessSummary": "CDW Corporation provides information technology (IT) solutions in the United States, the United Kingdom, and Canada. It operates through three segments: Commercial, Government, and Education. The company offers discrete hardware and software products and services, as well as integrated IT solutions, including on-premise and cloud capabilities across hybrid infrastructure, digital experience, and security. It also provides hardware products comprising notebooks/mobile devices, tablets, network communications, collaboration hardware, data storage and servers, desktop computers, and other hardware; and software products, such as cloud solutions, software assurance, application suites, security, virtualization, collaboration and productivity applications, operating systems, and network management. In addition, the company offers advisory and design, software development, implementation, and managed services, as well as warranties. It serves business, government, education, and healthcare…",
   "longName": "CDW Corporation",
-  "marketCap": 21226321920,
+  "marketCap": 22969907200,
   "numberOfAnalystOpinions": 9,
   "operatingCashflow": 1052300032,
   "operatingMargins": 0.0734,
   "payoutRatio": 0.294,
-  "priceToBook": 8.0652,
+  "priceToBook": 8.7277,
   "profitMargins": 0.0448,
   "quickRatio": 1.115,
   "quoteType": "EQUITY",
@@ -58,7 +52,7 @@
   "targetMeanPrice": 185.8889,
   "totalCash": 1538700032,
   "totalDebt": 7866800128,
-  "trailingPE": 19.8448
+  "trailingPE": 21.4749
  },
  "v": 3
 }

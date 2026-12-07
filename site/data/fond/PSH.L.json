@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-11-30",
+ "aggiornato": "2026-12-07",
  "dati": {
-  "beta": 0.525,
+  "beta": 0.503,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": -1182853477.0,
-    "2023": 2570527155.0,
-    "2024": 1204848725.0,
-    "2025": 2574533458.0
-   },
    "utile_netto": {
     "2022": -1172083602.0,
     "2023": 2486054201.0,
@@ -21,7 +15,7 @@
   "currentRatio": 155.543,
   "debito_netto": -12942792960,
   "debtToEquity": 27.996,
-  "dividendYield": 1.41,
+  "dividendYield": 1.38,
   "fiftyTwoWeekHigh": 6045.912,
   "fiftyTwoWeekLow": 3582.198,
   "financialCurrency": "USD",
@@ -30,11 +24,11 @@
   "industry": "Asset Management",
   "longBusinessSummary": "Pershing Square Holdings, Ltd. is a closed-ended balanced fund launched and managed by Pershing Square Capital Management, L.P. It invests in public equity and fixed income markets across the globe. The fund seeks to invest in stocks of companies operating across diversified sectors. It primarily invests in value stocks of companies. For its fixed income portion, the fund primarily invests in convertible securities and debt securities. It also invests through derivatives. The fund employs long/short strategy to create its portfolio. It benchmarks the performance of its portfolio against the S&P 500 Index and HFRX Global Hedge Fund Index. Pershing Square Holdings, Ltd. was formed on February 2, 2012 and is domiciled in Guernsey.",
   "longName": "Pershing Square Holdings, Ltd.",
-  "marketCap": 6925193728,
+  "marketCap": 6946104832,
   "operatingCashflow": -1235972352,
   "operatingMargins": 1.4134,
   "payoutRatio": 0.0468,
-  "priceToBook": 0.7171,
+  "priceToBook": 0.7192,
   "profitMargins": 0.0,
   "quickRatio": 154.268,
   "quoteType": "EQUITY",

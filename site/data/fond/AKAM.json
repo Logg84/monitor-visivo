@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-11-30",
+ "aggiornato": "2026-12-07",
  "dati": {
-  "beta": 0.664,
+  "beta": 0.65,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 3616654000.0,
-    "2023": 3811920000.0,
-    "2024": 3991168000.0,
-    "2025": 4208175000.0
-   },
    "utile_netto": {
     "2022": 523672000.0,
     "2023": 547629000.0,
@@ -31,22 +25,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": -0.206,
   "ebitda": 1034856000,
-  "enterpriseToEbitda": 18.359,
+  "enterpriseToEbitda": 20.896,
   "fiftyTwoWeekHigh": 165.45,
   "fiftyTwoWeekLow": 77.37,
   "financialCurrency": "USD",
-  "forwardPE": 13.6196,
+  "forwardPE": 15.5186,
   "freeCashflow": 190033248,
   "grossMargins": 0.5639,
   "industry": "Software - Infrastructure",
   "longBusinessSummary": "Akamai Technologies, Inc. engages in the provision of security, delivery, and cloud computing solutions in the United States and internationally. It offers security solutions that include web application and application programming interfaces (API) protection solutions, which protect web, API, and mobile app traffic from attacks; Bot & Abuse portfolio, which provides solutions to help customers protect against threats; full account lifecycle protections including the ability to defend against account takeover and opening abuse, adversarial bot protection, protection against credential stuffing, inventory scalping, and hoarding; and solutions designed to stop persistent scrapers from stealing content; API security, which discovers, audits, and monitors API; and microservice and application component protection that analyzes and protects application traffic that moves between application components. The company also offers cloud computing services, which include compute, storage, and…",
   "longName": "Akamai Technologies, Inc.",
-  "marketCap": 13571964928,
+  "marketCap": 15464251392,
   "numberOfAnalystOpinions": 22,
   "operatingCashflow": 1438395008,
   "operatingMargins": 0.1049,
   "payoutRatio": 0.0,
-  "priceToBook": 2.6333,
+  "priceToBook": 3.0004,
   "profitMargins": 0.0884,
   "quickRatio": 1.982,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.0785,
   "revenueGrowth": 0.064,
   "sector": "Technology",
-  "targetMeanPrice": 128.6004,
+  "targetMeanPrice": 131.8732,
   "totalCash": 3519318016,
   "totalDebt": 9448298496,
-  "trailingPE": 35.7795
+  "trailingPE": 41.7198
  },
  "v": 3
 }

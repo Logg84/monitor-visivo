@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-11-30",
+ "aggiornato": "2026-12-07",
  "dati": {
-  "beta": 1.134,
+  "beta": 1.113,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 22511000000.0,
-    "2023": 21427000000.0,
-    "2024": 23683000000.0,
-    "2025": 24811000000.0
-   },
    "utile_netto": {
     "2022": 612000000.0,
     "2023": -75000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 4332999936,
   "debito_netto_su_ebitda": 1.46,
   "debtToEquity": 89.85,
-  "dividendYield": 1.61,
+  "dividendYield": 1.63,
   "earningsGrowth": 0.581,
   "ebitda": 2958000128,
-  "enterpriseToEbitda": 11.534,
+  "enterpriseToEbitda": 11.644,
   "fiftyTwoWeekHigh": 188.8,
   "fiftyTwoWeekLow": 129.95,
   "financialCurrency": "EUR",
-  "forwardPE": 14.5312,
+  "forwardPE": 14.6642,
   "freeCashflow": 1745549952,
   "grossMargins": 0.5227,
   "industry": "Footwear & Accessories",
   "longBusinessSummary": "adidas AG, together with its subsidiaries, designs, develops, produces, and markets a range of athletic and sports lifestyle products in Europe, Greater China, Japan, South Korea, Latin America, North America, and internationally. The company offers footwear and apparel, as well as accessories and gear, including bags, balls, sunglasses, and fitness equipment under the adidas brand; golf footwear and apparel under the adidas Golf brand; and outdoor footwear under the Five Ten brand. It sells its products through its own retail stores, mono-branded franchise stores, shop-in-shops, joint ventures with retail partners, and co-branded stores, as well as through its wholesale and e-commerce platforms. The company was formerly known as adidas-Salomon AG and changed its name to adidas AG in June 2006. adidas AG was founded in 1920 and is headquartered in Herzogenaurach, Germany.",
   "longName": "adidas AG",
-  "marketCap": 28808312832,
+  "marketCap": 29129535488,
   "numberOfAnalystOpinions": 31,
   "operatingCashflow": 2996999936,
   "operatingMargins": 0.0918,
   "payoutRatio": 0.3021,
-  "priceToBook": 4.6968,
+  "priceToBook": 4.7492,
   "profitMargins": 0.0609,
   "quickRatio": 0.593,
   "quoteType": "EQUITY",
@@ -58,7 +52,7 @@
   "targetMeanPrice": 197.8387,
   "totalCash": 1651000064,
   "totalDebt": 5984000000,
-  "trailingPE": 18.3819
+  "trailingPE": 19.4032
  },
  "v": 3
 }

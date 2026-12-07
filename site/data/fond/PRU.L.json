@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-11-30",
+ "aggiornato": "2026-12-07",
  "dati": {
-  "beta": 0.863,
+  "beta": 0.835,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": -21220000000.0,
-    "2023": 19148000000.0,
-    "2024": 16211000000.0,
-    "2025": 27393000000.0
-   },
    "utile_netto": {
     "2022": -1007000000.0,
     "2023": 1701000000.0,
@@ -22,25 +16,25 @@
   "debito_netto": 30000128,
   "debito_netto_su_ebitda": 0.01,
   "debtToEquity": 28.701,
-  "dividendYield": 2.12,
+  "dividendYield": 2.13,
   "earningsGrowth": -0.23,
   "ebitda": 5922999808,
-  "enterpriseToEbitda": 4.23,
+  "enterpriseToEbitda": 4.239,
   "fiftyTwoWeekHigh": 1238.0,
   "fiftyTwoWeekLow": 867.4,
   "financialCurrency": "USD",
-  "forwardPE": 9.3716,
+  "forwardPE": 9.3911,
   "freeCashflow": 4138874880,
   "grossMargins": 0.3781,
   "industry": "Insurance - Life",
   "longBusinessSummary": "Prudential plc, through its subsidiaries, provides life and health insurance, and asset management solutions to individuals in Asia and Africa. It offers savings and investments products; and wealth, health, and protection products. The company was founded in 1848 and is headquartered in Central, Hong Kong.",
   "longName": "Prudential plc",
-  "marketCap": 23417044992,
+  "marketCap": 23461681152,
   "numberOfAnalystOpinions": 13,
   "operatingCashflow": 1708999936,
   "operatingMargins": 0.3781,
   "payoutRatio": 0.1856,
-  "priceToBook": 1.6371,
+  "priceToBook": 1.6405,
   "profitMargins": 0.2549,
   "quickRatio": 0.963,
   "quoteType": "EQUITY",
@@ -52,7 +46,7 @@
   "targetMeanPrice": 1417.191,
   "totalCash": 5888999936,
   "totalDebt": 5919000064,
-  "trailingPE": 9.0792
+  "trailingPE": 9.0131
  },
  "v": 3
 }

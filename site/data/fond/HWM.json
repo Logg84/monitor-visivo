@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-11-30",
+ "aggiornato": "2026-12-07",
  "dati": {
-  "beta": 1.295,
+  "beta": 1.254,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 5663000000.0,
-    "2023": 6640000000.0,
-    "2024": 7430000000.0,
-    "2025": 8252000000.0
-   },
    "utile_netto": {
     "2022": 469000000.0,
     "2023": 765000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 4114000192,
   "debito_netto_su_ebitda": 1.35,
   "debtToEquity": 80.198,
-  "dividendYield": 0.26,
+  "dividendYield": 0.24,
   "earningsGrowth": 0.495,
   "ebitda": 3056999936,
-  "enterpriseToEbitda": 29.627,
+  "enterpriseToEbitda": 31.088,
   "fiftyTwoWeekHigh": 310.0,
   "fiftyTwoWeekLow": 183.52,
   "financialCurrency": "USD",
-  "forwardPE": 33.2927,
+  "forwardPE": 34.224,
   "freeCashflow": 1291250048,
   "grossMargins": 0.3663,
   "industry": "Aerospace & Defense",
   "longBusinessSummary": "Howmet Aerospace Inc. provides advanced engineered solutions for the aerospace and transportation industries in the United States, Japan, France, Germany, the United Kingdom, Mexico, Italy, Canada, Poland, China, and internationally. It operates through four segments: Engine Products, Fastening Systems, Engineered Structures, and Forged Wheels. The Engine Products segment offers airfoils and seamless rolled rings primarily for aircraft engines and industrial gas turbines; and rotating and structural parts. The Fastening Systems segment produces aerospace fastening systems, as well as commercial transportation, industrial, and other fasteners; and latches, bearings, fluid fittings, and installation tools. The Engineered Structures segment provides titanium ingots and mill products, aluminum and nickel forgings, and machined components and assemblies for aerospace and defense applications; and titanium forgings, extrusions, and forming and machining services for airframe, wing,…",
   "longName": "Howmet Aerospace Inc.",
-  "marketCap": 87998283776,
+  "marketCap": 90459807744,
   "numberOfAnalystOpinions": 21,
   "operatingCashflow": 2399000064,
   "operatingMargins": 0.2808,
   "payoutRatio": 0.098,
-  "priceToBook": 15.2719,
+  "priceToBook": 15.6991,
   "profitMargins": 0.211,
   "quickRatio": 0.733,
   "quoteType": "EQUITY",
@@ -58,7 +52,7 @@
   "targetMeanPrice": 296.2857,
   "totalCash": 507000000,
   "totalDebt": 4621000192,
-  "trailingPE": 43.3902
+  "trailingPE": 44.6039
  },
  "v": 3
 }

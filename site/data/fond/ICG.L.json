@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-11-30",
+ "aggiornato": "2026-12-07",
  "dati": {
-  "beta": 1.447,
+  "beta": 1.431,
   "bilancio_annuale": {
-   "ricavi": {
-    "2023": 599000000.0,
-    "2024": 925900000.0,
-    "2025": 951400000.0,
-    "2026": 1029800000.0
-   },
    "utile_netto": {
     "2023": 280600000.0,
     "2024": 473400000.0,
@@ -21,22 +15,22 @@
   "currentRatio": 1.74,
   "debito_netto": -131900032,
   "debtToEquity": 43.227,
-  "dividendYield": 4.73,
+  "dividendYield": 4.92,
   "earningsGrowth": -0.203,
   "fiftyTwoWeekHigh": 2148.0,
   "fiftyTwoWeekLow": 1424.875,
   "financialCurrency": "GBP",
-  "forwardPE": 9.7557,
+  "forwardPE": 9.5801,
   "grossMargins": 1.0,
   "industry": "Asset Management",
   "longBusinessSummary": "ICG plc is a private equity firm specializing in direct and fund of fund investments. Within direct it specializes in private debt, venture debt, credit and equity investments. It invests in middle market, mature, growth capital, reinvestment, industry consolidations, bridge financing, restructuring of a shareholder base, acquisitions, public to private transactions with or without private equity backing, leveraged and acquisition finance, leveraged credit, partnership equity, management buyouts and management buyins, secondary (direct) and secondary (indirect) investments, traditional, development capital, public quoted company finance, off-balance-sheet finance, refinancing and recapitalizations, and pre-IPO financing. The firm does not invest in property companies, early-stage funds or start-ups. Within fund of fund, it specializes in secondary investments. It also invests in the debt, fixed income and alternate asset markets. The firm's alternative capital solutions invest in…",
   "longName": "ICG plc",
-  "marketCap": 5240667648,
+  "marketCap": 5146491904,
   "numberOfAnalystOpinions": 15,
   "operatingCashflow": 270100000,
   "operatingMargins": 0.4923,
   "payoutRatio": 0.6075,
-  "priceToBook": 1.9042,
+  "priceToBook": 1.8699,
   "profitMargins": 0.4378,
   "quickRatio": 1.74,
   "quoteType": "EQUITY",
@@ -48,7 +42,7 @@
   "targetMeanPrice": 2483.8,
   "totalCash": 1322200064,
   "totalDebt": 1190300032,
-  "trailingPE": 12.8182
+  "trailingPE": 12.5874
  },
  "v": 3
 }

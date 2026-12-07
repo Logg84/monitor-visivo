@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-11-30",
+ "aggiornato": "2026-12-07",
  "dati": {
-  "beta": 1.029,
+  "beta": 1.016,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 6161000000.0,
-    "2023": 5851000000.0,
-    "2024": 5662000000.0,
-    "2025": 6150000000.0
-   },
    "utile_netto": {
     "2022": 867000000.0,
     "2023": 1169000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 13109999872,
   "debito_netto_su_ebitda": 5.88,
   "debtToEquity": 75.024,
-  "dividendYield": 0.62,
+  "dividendYield": 0.6,
   "earningsGrowth": -0.425,
   "ebitda": 2231000064,
-  "enterpriseToEbitda": 23.173,
+  "enterpriseToEbitda": 23.601,
   "fiftyTwoWeekHigh": 710.97,
   "fiftyTwoWeekLow": 464.92,
   "financialCurrency": "USD",
-  "forwardPE": 30.5644,
+  "forwardPE": 30.2599,
   "freeCashflow": 1672625024,
   "grossMargins": 0.2674,
   "industry": "Building Materials",
   "longBusinessSummary": "Martin Marietta Materials, Inc., a natural resource-based building materials company, supplies aggregates and heavy-side building materials to the construction industry in the United States and internationally. It operates through East Group and West Group segments. The company offers crushed stone, sand, and gravel products; ready mixed concrete and asphalt; and paving products and services for use in the infrastructure projects, and nonresidential and residential construction projects, as well as in the railroad, agricultural, utility, and environmental industries. It also produces magnesia-based chemicals products, and dolomitic lime primarily to customers for steel production and soil stabilization. Its chemical products are used in flame retardants, wastewater treatment, pulp and paper production, and other applications. The company was founded in 1939 and is based in Raleigh, North Carolina.",
   "longName": "Martin Marietta Materials, Inc.",
-  "marketCap": 38695567360,
+  "marketCap": 38310105088,
   "numberOfAnalystOpinions": 24,
   "operatingCashflow": 1524999936,
   "operatingMargins": 0.2021,
   "payoutRatio": 0.2485,
-  "priceToBook": 2.1913,
+  "priceToBook": 2.1694,
   "profitMargins": 0.3188,
   "quickRatio": 0.834,
   "quoteType": "EQUITY",
@@ -58,7 +52,7 @@
   "targetMeanPrice": 626.0,
   "totalCash": 140000000,
   "totalDebt": 13249999872,
-  "trailingPE": 40.6045
+  "trailingPE": 40.5023
  },
  "v": 3
 }

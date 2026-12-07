@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-11-30",
+ "aggiornato": "2026-12-07",
  "dati": {
-  "beta": 0.806,
+  "beta": 0.784,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 20646000000.0,
-    "2023": 23454000000.0,
-    "2024": 25328000000.0,
-    "2025": 26261000000.0
-   },
    "utile_netto": {
     "2022": 5306000000.0,
     "2023": 6348000000.0,
@@ -19,21 +13,21 @@
   "country": "France",
   "currency": "EUR",
   "debito_netto": -376400019456,
-  "dividendYield": 10.88,
+  "dividendYield": 10.78,
   "earningsGrowth": 0.075,
   "fiftyTwoWeekHigh": 20.4,
   "fiftyTwoWeekLow": 14.685,
   "financialCurrency": "EUR",
-  "forwardPE": 6.3783,
+  "forwardPE": 6.5236,
   "grossMargins": 0.0,
   "industry": "Banks - Diversified",
   "longBusinessSummary": "Crédit Agricole S.A. provides retail and corporate banking, insurance, and investment banking products and services in France, Italy, rest of the European Union, rest of Europe, North America, Central and South America, Africa, the Middle East, the Asia Pacific, and Japan. It operates in five segments: Asset Gathering, Large Customers, Specialized Financial Services, French Retail Banking  LCL, and International Retail Banking. The company offers savings/retirement, death and disability/creditor/group, and property and casualty insurance products; asset management; investment solutions; banking products and services, savings, wealth management, payment, cash flow management, and online banking services; personal finance and mobility; and specialized financial services. It also provides investment banking, structured finance, international trade finance, commercial banking, capital market, and syndication services; leasing, factoring, and energy and territorial financing; and asset…",
   "longName": "Crédit Agricole S.A.",
-  "marketCap": 47149551616,
+  "marketCap": 48223195136,
   "numberOfAnalystOpinions": 15,
   "operatingMargins": 0.4164,
   "payoutRatio": 0.5467,
-  "priceToBook": 0.591,
+  "priceToBook": 0.6045,
   "profitMargins": 0.2604,
   "quoteType": "EQUITY",
   "recommendationKey": "buy",
@@ -44,7 +38,7 @@
   "targetMeanPrice": 20.74,
   "totalCash": 894700027904,
   "totalDebt": 518300008448,
-  "trailingPE": 7.5314
+  "trailingPE": 7.7029
  },
  "v": 3
 }

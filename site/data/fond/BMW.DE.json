@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-11-30",
+ "aggiornato": "2026-12-07",
  "dati": {
-  "beta": 0.809,
+  "beta": 0.793,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 142610000000.0,
-    "2023": 155498000000.0,
-    "2024": 142380000000.0,
-    "2025": 133453000000.0
-   },
    "utile_netto": {
     "2022": 17941000000.0,
     "2023": 11290000000.0,
@@ -28,24 +22,24 @@
   "debito_netto": 102714996736,
   "debito_netto_su_ebitda": 7.71,
   "debtToEquity": 120.725,
-  "dividendYield": 7.5,
+  "dividendYield": 7.67,
   "ebitda": 13326999552,
-  "enterpriseToEbitda": 10.468,
+  "enterpriseToEbitda": 10.422,
   "fiftyTwoWeekHigh": 97.92,
   "fiftyTwoWeekLow": 51.98,
   "financialCurrency": "EUR",
-  "forwardPE": 7.3006,
+  "forwardPE": 7.3829,
   "freeCashflow": 3478267904,
   "grossMargins": 0.1224,
   "industry": "Auto Manufacturers",
   "longBusinessSummary": "Bayerische Motoren Werke Aktiengesellschaft develops, manufactures, and sells automobiles and motorcycles, spare parts, and accessories worldwide. It operates through Automotive, Motorcycles, and Financial Services segments. The company offers automobiles under the BMW, MINI, and Rolls-Royce brands. It also develops, manufactures, and sells scooters, and motorcycles for private use and special-purpose vehicles for operational use under the BMW Motorrad brand. In addition, the company provides car rentals; credit financing; leasing that include insurance and service products; financing for dealership and customer deposits; vehicle fleet financing services for corporate car fleets under the Alphabet brand; and financial services for the automotive sector. It sells its products through retail outlet, agent, and independent dealerships. Bayerische Motoren Werke Aktiengesellschaft was founded in 1916 and is headquartered in Munich, Germany.",
   "longName": "Bayerische Motoren Werke Aktiengesellschaft",
-  "marketCap": 34593144832,
+  "marketCap": 34072946688,
   "numberOfAnalystOpinions": 19,
   "operatingCashflow": 4696000000,
   "operatingMargins": 0.0565,
   "payoutRatio": 0.4352,
-  "priceToBook": 0.3597,
+  "priceToBook": 0.3543,
   "profitMargins": 0.0483,
   "quickRatio": 0.706,
   "quoteType": "EQUITY",
@@ -54,10 +48,10 @@
   "returnOnEquity": 0.0625,
   "revenueGrowth": -0.058,
   "sector": "Consumer Cyclical",
-  "targetMeanPrice": 66.7737,
+  "targetMeanPrice": 66.3,
   "totalCash": 15932000256,
   "totalDebt": 118646996992,
-  "trailingPE": 5.7883
+  "trailingPE": 5.7013
  },
  "v": 3
 }

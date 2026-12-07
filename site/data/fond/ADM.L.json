@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-11-30",
+ "aggiornato": "2026-12-07",
  "dati": {
-  "beta": 0.207,
+  "beta": 0.199,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 3049000000.0,
-    "2023": 3553100000.0,
-    "2024": 4673800000.0,
-    "2025": 5058800000.0
-   },
    "utile_netto": {
     "2022": 286500000.0,
     "2023": 338000000.0,
@@ -22,25 +16,25 @@
   "debito_netto": 352400000,
   "debito_netto_su_ebitda": 0.36,
   "debtToEquity": 139.039,
-  "dividendYield": 3.65,
+  "dividendYield": 3.52,
   "earningsGrowth": -0.178,
   "ebitda": 983200000,
-  "enterpriseToEbitda": 12.474,
-  "fiftyTwoWeekHigh": 4128.0,
+  "enterpriseToEbitda": 12.977,
+  "fiftyTwoWeekHigh": 4132.0,
   "fiftyTwoWeekLow": 2624.0,
   "financialCurrency": "GBP",
-  "forwardPE": 14.4657,
+  "forwardPE": 14.9943,
   "freeCashflow": -4439737344,
   "grossMargins": 0.4026,
   "industry": "Insurance - Property & Casualty",
   "longBusinessSummary": "Admiral Group plc, a financial services company, provides insurance and personal lending products in the United Kingdom, France, Italy, and Spain. It operates through four segments: UK Insurance, European Insurance, Admiral Money, and Other. The company offers underwriting services that include motor, household, pet, travel, and other insurance, as well as car and home insurance; and distributes and underwrites unsecured personal loans, car finance products, and secured homeowner loans. It provides its insurance products and services under the Admiral, Admiral Business, Admiral Money, Admiral Pioneer, Balumba, Bell, Connect by Admiral, ConTe.it Assicurazioni, ConTe.it Prestiti, Diamond, Gladiator, L'olivier  assurance, More Than, Qualitas Auto, and Veygo brand names. The company was formerly known as Admiral Group Limited and changed its name to Admiral Group plc in September 2004. Admiral Group plc was founded in 1993 and is headquartered in Cardiff, the United Kingdom.",
   "longName": "Admiral Group plc",
-  "marketCap": 11829810176,
-  "numberOfAnalystOpinions": 14,
+  "marketCap": 12321469440,
+  "numberOfAnalystOpinions": 15,
   "operatingCashflow": 496700000,
   "operatingMargins": 0.1915,
   "payoutRatio": 0.7287,
-  "priceToBook": 7.9492,
+  "priceToBook": 8.2796,
   "profitMargins": 0.1336,
   "quickRatio": 3.98,
   "quoteType": "EQUITY",
@@ -49,10 +43,10 @@
   "returnOnEquity": 0.4556,
   "revenueGrowth": -0.0,
   "sector": "Financial Services",
-  "targetMeanPrice": 4001.429,
+  "targetMeanPrice": 4055.334,
   "totalCash": 1731100032,
   "totalDebt": 2083500032,
-  "trailingPE": 18.1009
+  "trailingPE": 18.8532
  },
  "v": 3
 }

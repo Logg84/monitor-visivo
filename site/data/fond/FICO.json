@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-11-30",
+ "aggiornato": "2026-12-07",
  "dati": {
-  "beta": 1.338,
+  "beta": 1.329,
   "bilancio_annuale": {
-   "ricavi": {
-    "2023": 1513557000.0,
-    "2024": 1717526000.0,
-    "2025": 1990869000.0,
-    "2026": 2534873000.0
-   },
    "utile_netto": {
     "2023": 429375000.0,
     "2024": 512811000.0,
@@ -30,22 +24,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": 0.265,
   "ebitda": 1309704960,
-  "enterpriseToEbitda": 15.44,
+  "enterpriseToEbitda": 14.541,
   "fiftyTwoWeekHigh": 1858.91,
   "fiftyTwoWeekLow": 586.05,
   "financialCurrency": "USD",
-  "forwardPE": 13.8807,
+  "forwardPE": 12.8219,
   "freeCashflow": 843796608,
   "grossMargins": 0.8613,
   "industry": "Software - Application",
-  "longBusinessSummary": "Fair Isaac Corporation provides analytics software in the Americas, Europe, the Middle East, Africa, and the Asia Pacific. It operates through two segments, Scores and Software. The Scores segment offers business-to-business scoring solutions and services that give clients access to predictive credit and other scores that can be integrated into their transaction streams and decision-making processes, as well as business-to-consumer scoring solutions comprising myFICO.com subscription offerings. Its Software segment provides pre-configured analytic and decision management solution designed for various business needs or processes, such as account origination, customer management, customer engagement, fraud detection, and marketing, as well as associated professional services. This segment also offers FICO Platform, a modular software offering designed to support advanced analytic and decision use cases, as well as stand-alone analytic and decisioning software that can be configured by…",
+  "longBusinessSummary": "Fair Isaac Corporation provides analytics software in the Americas, Europe, the Middle East, Africa, and the Asia Pacific. It operates through two segments, Scores and Software. The Scores segment offers business-to-business scoring solutions and services that give clients access to predictive credit and other scores that can be integrated into their transaction streams and decision-making processes, as well as business-to-consumer scoring solutions comprising myFICO.com subscription offerings. The Software segment provides decisioning capabilities, models and solutions designed for various business needs or processes, such as account origination, customer management, customer engagement, fraud detection, and marketing, as well as associated professional services. This segment also offers FICO Platform, a modern and modular set of multi-purpose intelligent decisioning capabilities designed to support artificial intelligence, and advanced analytic and decision use cases. In addition,…",
   "longName": "Fair Isaac Corporation",
-  "marketCap": 15120378880,
+  "marketCap": 13967091712,
   "numberOfAnalystOpinions": 19,
   "operatingCashflow": 1072065024,
   "operatingMargins": 0.5101,
   "payoutRatio": 0.0,
-  "priceToBook": -3.9038,
+  "priceToBook": -3.6061,
   "profitMargins": 0.3294,
   "quickRatio": 0.944,
   "quoteType": "EQUITY",
@@ -56,7 +50,7 @@
   "targetMeanPrice": 814.3142,
   "totalCash": 217599008,
   "totalDebt": 5290003968,
-  "trailingPE": 19.4711
+  "trailingPE": 18.5635
  },
  "v": 3
 }

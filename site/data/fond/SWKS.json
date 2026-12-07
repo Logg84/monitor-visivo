@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-11-30",
+ "aggiornato": "2026-12-07",
  "dati": {
-  "beta": 1.493,
+  "beta": 1.482,
   "bilancio_annuale": {
-   "ricavi": {
-    "2023": 4772400000.0,
-    "2024": 4178000000.0,
-    "2025": 4086900000.0,
-    "2026": 3959600000.0
-   },
    "utile_netto": {
     "2023": 982800000.0,
     "2024": 596000000.0,
@@ -31,22 +25,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": -0.841,
   "ebitda": 888099968,
-  "enterpriseToEbitda": 22.968,
+  "enterpriseToEbitda": 21.653,
   "fiftyTwoWeekHigh": 93.24,
   "fiftyTwoWeekLow": 51.93,
   "financialCurrency": "USD",
-  "forwardPE": 11.2858,
+  "forwardPE": 10.4118,
   "freeCashflow": 307487488,
   "grossMargins": 0.4078,
   "industry": "Semiconductors",
-  "longBusinessSummary": "Skyworks Solutions, Inc., together with its subsidiaries, develops, manufactures, and markets analog and mixed-signal semiconductor products and solutions in the United States, Taiwan, China, South Korea, Europe, the Middle East, Africa, and the Asia Pacific. The company offers amplifiers, antenna tuners, attenuators, automotive tuners and digital radios, wireless ASoC, DC/DC converters, demodulators, detectors, digital power isolators, diodes, directional couplers, diversity receive modules, filters, front-end modules, hybrids, light emitting diode drivers, low noise amplifiers, mixers, modulators, and optocouplers/optoisolators. It also provides phase locked loops, phase shifters, power dividers/combiners, power over ethernet, power isolators, ProSLIC family of subscriber line interface circuits, receivers, system in package, switches, synthesizers, timing devices, voltage-controlled oscillators/synthesizers, and voltage regulators. The company sells its products through direct…",
+  "longBusinessSummary": "Skyworks Solutions, Inc., together with its subsidiaries, develops, manufactures, and markets analog and mixed-signal semiconductor products and solutions in the United States, Taiwan, China, South Korea, Europe, the Middle East, Africa, and the Asia Pacific. The company offers amplifiers, antenna tuners, attenuators, automotive tuners and digital radios, wireless ASoC, Beamformers and antenna solutions, DC/DC converters, demodulators, detectors, digital power isolators, diodes, directional couplers, diversity receive modules, filters, front-end modules, hybrids, light emitting diode drivers, low noise amplifiers, led drivers, mixers, modulators, and optocouplers/optoisolators. It also provides phase locked loops, phase shifters, power dividers/combiners, power over ethernet, power isolators, power management and motor control solutions, ProSLIC family of subscriber line interface circuits, receivers, system in package, switches, synthesizers, timing devices, voltage-controlled…",
   "longName": "Skyworks Solutions, Inc.",
-  "marketCap": 19990827008,
+  "marketCap": 18365630464,
   "numberOfAnalystOpinions": 18,
   "operatingCashflow": 549900032,
   "operatingMargins": 0.1075,
   "payoutRatio": 1.8684,
-  "priceToBook": 2.2204,
+  "priceToBook": 2.0399,
   "profitMargins": 0.0435,
   "quickRatio": 3.318,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.03,
   "revenueGrowth": -0.05,
   "sector": "Technology",
-  "targetMeanPrice": 79.1111,
+  "targetMeanPrice": 79.5,
   "totalCash": 2606099968,
   "totalDebt": 2651200000,
-  "trailingPE": 74.6667
+  "trailingPE": 68.5965
  },
  "v": 3
 }

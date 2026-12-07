@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-11-30",
+ "aggiornato": "2026-12-07",
  "dati": {
-  "beta": 0.812,
+  "beta": 0.786,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 2238121000.0,
-    "2023": 2432278000.0,
-    "2024": 2618942000.0,
-    "2025": 2729296000.0
-   },
    "utile_netto": {
     "2022": 383329000.0,
     "2023": 519470000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 8667613072,
   "debito_netto_su_ebitda": 5.83,
   "debtToEquity": 99.406,
-  "dividendYield": 4.31,
+  "dividendYield": 4.32,
   "earningsGrowth": 0.219,
   "ebitda": 1485821952,
-  "enterpriseToEbitda": 16.659,
+  "enterpriseToEbitda": 16.62,
   "fiftyTwoWeekHigh": 30.893,
   "fiftyTwoWeekLow": 24.25,
   "financialCurrency": "USD",
-  "forwardPE": 39.2151,
+  "forwardPE": 40.011,
   "freeCashflow": 1162354816,
   "grossMargins": 0.5502,
   "industry": "REIT - Residential",
   "longBusinessSummary": "Invitation Homes Inc., is nation's premier single-family home leasing and management company, helping to expand housing through new development and strategic partnerships. Their purpose, Unlock the Power of Home, reflects their commitment to address America's housing needs by delivering high-quality living solutions and genuine care to those who choose the flexibility and value of leasing. Invitation Homes Inc. was incorporated in 6th June 2012 and is based in Dallas, United States.",
   "longName": "Invitation Homes Inc.",
-  "marketCap": 15962490880,
+  "marketCap": 15939355648,
   "numberOfAnalystOpinions": 23,
   "operatingCashflow": 1189225984,
   "operatingMargins": 0.2502,
   "payoutRatio": 1.0526,
-  "priceToBook": 1.8205,
+  "priceToBook": 1.8178,
   "profitMargins": 0.2389,
   "quickRatio": 0.244,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.074,
   "revenueGrowth": 0.013,
   "sector": "Real Estate",
-  "targetMeanPrice": 32.5435,
+  "targetMeanPrice": 32.4565,
   "totalCash": 138790000,
   "totalDebt": 8806403072,
-  "trailingPE": 24.2105
+  "trailingPE": 24.1754
  },
  "v": 3
 }

@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-11-30",
+ "aggiornato": "2026-12-07",
  "dati": {
-  "beta": 1.158,
+  "beta": 1.119,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 16947400000.0,
-    "2023": 15781100000.0,
-    "2024": 15365700000.0,
-    "2025": 15130400000.0
-   },
    "utile_netto": {
     "2022": 1062500000.0,
     "2023": -310500000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 4408899968,
   "debito_netto_su_ebitda": 2.69,
   "debtToEquity": 58.249,
-  "dividendYield": 3.03,
+  "dividendYield": 3.07,
   "earningsGrowth": 4.388,
   "ebitda": 1640800000,
-  "enterpriseToEbitda": 12.739,
+  "enterpriseToEbitda": 12.618,
   "fiftyTwoWeekHigh": 122.68,
   "fiftyTwoWeekLow": 65.76,
   "financialCurrency": "USD",
-  "forwardPE": 16.7216,
+  "forwardPE": 16.6928,
   "freeCashflow": 1942300032,
   "grossMargins": 0.3216,
   "industry": "Tools & Accessories",
   "longBusinessSummary": "Stanley Black & Decker, Inc. provides hand tools, power tools, outdoor products, and related accessories in the United States, Canada, Other Americas, Europe, and Asia. Its Tools & Outdoor segment offers professional grade corded and cordless electric power tools and equipment, including drills, impact wrenches and drivers, grinders, saws, routers, concrete prep and placement tools, and sanders; pneumatic tools and fasteners; corded and cordless electric power tools; household power tools, hand-held vacuums, and small appliances; leveling and layout tools, planes, hammers, demolition tools, clamps, vises, knives, saws, chisels, and industrial and automotive tools; drill, screwdriver, router bits, abrasives, saw blades, and threading products; tool boxes, sawhorses, medical cabinets, and engineered storage solutions; and electric and gas-powered lawn and garden products. This segment sells its products under the DEWALT, CRAFTSMAN, CUB CADET, STANLEY, BLACK+DECKER, and HUSTLER brands…",
   "longName": "Stanley Black & Decker, Inc.",
-  "marketCap": 16375914496,
+  "marketCap": 16347663360,
   "numberOfAnalystOpinions": 11,
   "operatingCashflow": 1988499968,
   "operatingMargins": 0.0765,
   "payoutRatio": 0.5968,
-  "priceToBook": 1.852,
+  "priceToBook": 1.8488,
   "profitMargins": 0.0553,
   "quickRatio": 0.467,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.0944,
   "revenueGrowth": -0.007,
   "sector": "Industrials",
-  "targetMeanPrice": 115.2727,
+  "targetMeanPrice": 116.4545,
   "totalCash": 741200000,
   "totalDebt": 5150099968,
-  "trailingPE": 19.4233
+  "trailingPE": 19.7025
  },
  "v": 3
 }

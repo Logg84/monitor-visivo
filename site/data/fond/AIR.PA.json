@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-11-30",
+ "aggiornato": "2026-12-07",
  "dati": {
-  "beta": 0.861,
+  "beta": 0.853,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 58763000000.0,
-    "2023": 65446000000.0,
-    "2024": 69230000000.0,
-    "2025": 73420000000.0
-   },
    "utile_netto": {
     "2022": 4247000000.0,
     "2023": 3789000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 1925000192,
   "debito_netto_su_ebitda": 0.21,
   "debtToEquity": 51.538,
-  "dividendYield": 1.64,
+  "dividendYield": 1.59,
   "earningsGrowth": 0.206,
   "ebitda": 8970999808,
-  "enterpriseToEbitda": 17.249,
+  "enterpriseToEbitda": 17.892,
   "fiftyTwoWeekHigh": 221.3,
   "fiftyTwoWeekLow": 157.42,
   "financialCurrency": "EUR",
-  "forwardPE": 22.3256,
+  "forwardPE": 23.0621,
   "freeCashflow": 978875008,
   "grossMargins": 0.1665,
   "industry": "Aerospace & Defense",
   "longBusinessSummary": "Airbus SE, together with its subsidiaries, engages in the design, manufacture, and delivery of aeronautics and aerospace products, services, and solutions worldwide. It operates through three segments: Airbus, Airbus Helicopters, and Airbus Defence and Space. The Airbus segment develops, manufactures, markets, and sells commercial jet passenger aircraft, freighter aircraft, regional turboprop aircraft, and aircraft components, as well as provides aircraft conversion and related services. The Airbus Helicopters segment develops, manufactures, markets, and sells civil and military helicopters; and provides uncrewed aerial systems and their related services. The Airbus Defence and Space segment designs, develops, delivers, and supports crewed and uncrewed military air systems and related services. This segment also offers civil and defence space systems for telecommunications, earth observations, navigation, and science and orbital systems; and services around data processing from…",
   "longName": "Airbus SE",
-  "marketCap": 152730386432,
+  "marketCap": 156612968448,
   "numberOfAnalystOpinions": 24,
   "operatingCashflow": 7894000128,
   "operatingMargins": 0.0877,
   "payoutRatio": 0.4103,
-  "priceToBook": 5.7113,
+  "priceToBook": 5.8565,
   "profitMargins": 0.0805,
   "quickRatio": 0.335,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.2353,
   "revenueGrowth": -0.02,
   "sector": "Industrials",
-  "targetMeanPrice": 231.5417,
+  "targetMeanPrice": 232.0417,
   "totalCash": 11900999680,
   "totalDebt": 13825999872,
-  "trailingPE": 24.8128
+  "trailingPE": 25.4436
  },
  "v": 3
 }

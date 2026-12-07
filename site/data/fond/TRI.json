@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-11-30",
+ "aggiornato": "2026-12-07",
  "dati": {
-  "beta": 0.188,
+  "beta": 0.213,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 6627000000.0,
-    "2023": 6794000000.0,
-    "2024": 7258000000.0,
-    "2025": 7476000000.0
-   },
    "utile_netto": {
     "2022": 1338000000.0,
     "2023": 2695000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 2619000064,
   "debito_netto_su_ebitda": 1.11,
   "debtToEquity": 36.957,
-  "dividendYield": 2.35,
+  "dividendYield": 2.38,
   "earningsGrowth": -0.187,
   "ebitda": 2355000064,
-  "enterpriseToEbitda": 21.675,
-  "fiftyTwoWeekHigh": 135.93,
+  "enterpriseToEbitda": 21.408,
+  "fiftyTwoWeekHigh": 134.13,
   "fiftyTwoWeekLow": 76.28,
   "financialCurrency": "USD",
-  "forwardPE": 22.9535,
+  "forwardPE": 23.4008,
   "freeCashflow": 1178000000,
   "grossMargins": 0.3974,
   "industry": "Specialty Business Services",
   "longBusinessSummary": "Thomson Reuters Corporation operates as a content and technology company in the Americas, Europe, the Middle East, Africa, and the Asia Pacific. It operates through five segments: Legal Professionals, Corporates, Tax, Audit & Accounting Professionals, Reuters News, and Global Print. The Legal Professionals segment offers research and workflow products focusing on legal research and integrated legal workflow solutions that combine content, tools, and analytics to law firms and governments. The Corporates segment provides a suite of content-driven technologies, including generative AI and integrated compliance workflow solutions to small businesses and multinational organizations. Tax, Audit & Accounting Professionals segment offers research and workflow products to tax, audit, and accounting firms. The Reuters News segment provides business, financial, and international news to media organizations, professional, and news consumers through Reuters News Agency, Reuters.com, Reuters…",
   "longName": "Thomson Reuters Corporation",
-  "marketCap": 46718197760,
+  "marketCap": 47628460032,
   "numberOfAnalystOpinions": 13,
   "operatingCashflow": 2820000000,
   "operatingMargins": 0.2758,
   "payoutRatio": 0.7909,
-  "priceToBook": 4.1624,
+  "priceToBook": 4.2435,
   "profitMargins": 0.1969,
   "quickRatio": 0.841,
   "quoteType": "EQUITY",
@@ -58,7 +52,7 @@
   "targetMeanPrice": 128.4231,
   "totalCash": 1528999936,
   "totalDebt": 4148000000,
-  "trailingPE": 32.3664
+  "trailingPE": 33.7055
  },
  "v": 3
 }

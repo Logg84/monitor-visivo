@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-11-30",
+ "aggiornato": "2026-12-07",
  "dati": {
-  "beta": 0.87,
+  "beta": 0.854,
   "bilancio_annuale": {
-   "ricavi": {
-    "2023": 19750000000.0,
-    "2024": 20073000000.0,
-    "2025": 19459000000.0,
-    "2026": 19582000000.0
-   },
    "utile_netto": {
     "2023": 1044000000.0,
     "2024": 1455000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 2842999936,
   "debito_netto_su_ebitda": 1.31,
   "debtToEquity": 32.736,
-  "dividendYield": 3.12,
+  "dividendYield": 3.22,
   "earningsGrowth": -0.018,
   "ebitda": 2176999936,
-  "enterpriseToEbitda": 7.665,
+  "enterpriseToEbitda": 7.673,
   "fiftyTwoWeekHigh": 2187.0,
   "fiftyTwoWeekLow": 1729.45,
   "financialCurrency": "GBP",
-  "forwardPE": 11.7877,
+  "forwardPE": 11.9537,
   "freeCashflow": 628625024,
   "grossMargins": 0.0697,
   "industry": "Packaged Foods",
   "longBusinessSummary": "Associated British Foods plc engages in the food, ingredients, and retail businesses in the United Kingdom, Europe, the Americas, Africa, and the Asia Pacific. It operates through Retail, Grocery, and Ingredients segments. The Retail segment is involved in buying and merchandising clothing and accessories through the Primark and Penneys retail chains, which offer women's, men's, and kidswear, as well as beauty, homeware, and accessories. The Grocery segment offers hot beverages, sugar, vegetable oils, balsamic vinegars, bread and baked goods, cereals, international food and meat products to retail, wholesale, and foodservice businesses. The Ingredients segment manufactures yeast and bakery ingredients; specialty ingredients focused on enzymes, procession extracts, health and nutrition; and pharmaceutical delivery systems. The company was incorporated in 1934 and is headquartered in London, the United Kingdom. Associated British Foods plc operates as a subsidiary of Wittington…",
   "longName": "Associated British Foods plc",
-  "marketCap": 13679841280,
+  "marketCap": 13697331200,
   "numberOfAnalystOpinions": 18,
   "operatingCashflow": 2483000064,
   "operatingMargins": 0.0743,
   "payoutRatio": 0.4776,
-  "priceToBook": 1.1786,
+  "priceToBook": 1.1801,
   "profitMargins": 0.0475,
   "quickRatio": 0.639,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.0818,
   "revenueGrowth": 0.016,
   "sector": "Consumer Defensive",
-  "targetMeanPrice": 1811.6671,
+  "targetMeanPrice": 1803.889,
   "totalCash": 1010000000,
   "totalDebt": 3852999936,
-  "trailingPE": 14.8144
+  "trailingPE": 14.8333
  },
  "v": 3
 }

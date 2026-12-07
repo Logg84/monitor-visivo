@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-11-30",
+ "aggiornato": "2026-12-07",
  "dati": {
-  "beta": 1.045,
+  "beta": 1.029,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 3108581000.0,
-    "2023": 3273569000.0,
-    "2024": 3407719000.0,
-    "2025": 3482279000.0
-   },
    "utile_netto": {
     "2022": 848947000.0,
     "2023": 190215000.0,
@@ -28,24 +22,24 @@
   "debito_netto": 15844052864,
   "debito_netto_su_ebitda": 9.55,
   "debtToEquity": 222.013,
-  "dividendYield": 4.36,
+  "dividendYield": 4.47,
   "ebitda": 1658919040,
-  "enterpriseToEbitda": 17.31,
+  "enterpriseToEbitda": 17.163,
   "fiftyTwoWeekHigh": 74.94,
   "fiftyTwoWeekLow": 49.72,
   "financialCurrency": "USD",
-  "forwardPE": 34.181,
+  "forwardPE": 34.3603,
   "freeCashflow": 1114296960,
   "grossMargins": 0.5699,
   "industry": "REIT - Office",
   "longBusinessSummary": "BXP, Inc. is the largest publicly traded developer, owner, and manager of premier workplaces in the United States. It is concentrated in six dynamic gateway markets - Boston, Los Angeles, New York, San Francisco, Seattle, and Washington, DC. BXP has delivered places that power progress for our clients and communities for more than 55 years. BXP is a fully integrated real estate company, organized as a real estate investment trust (REIT). As of June 30, 2026, including properties owned by joint ventures, BXP's portfolio totals 50.6 million square feet and 162 properties, including six properties under construction/redevelopment. BXP's portfolio consists of 141 office properties, 13 retail properties, seven residential properties (including four residential properties under construction) and one hotel. BXP is well known for its in-house building management expertise and responsiveness to clients' needs. BXP holds a superior track record of developing premium Central Business District…",
   "longName": "BXP, Inc.",
-  "marketCap": 11367747584,
+  "marketCap": 11427358720,
   "numberOfAnalystOpinions": 20,
   "operatingCashflow": 1345144064,
   "operatingMargins": 0.2266,
   "payoutRatio": 0.8383,
-  "priceToBook": 1.9355,
+  "priceToBook": 1.9457,
   "profitMargins": 0.1647,
   "quickRatio": 0.646,
   "quoteType": "EQUITY",
@@ -54,10 +48,10 @@
   "returnOnEquity": 0.0896,
   "revenueGrowth": 0.053,
   "sector": "Real Estate",
-  "targetMeanPrice": 73.0,
+  "targetMeanPrice": 72.95,
   "totalCash": 1481635968,
   "totalDebt": 17325688832,
-  "trailingPE": 18.7851
+  "trailingPE": 18.9401
  },
  "v": 3
 }

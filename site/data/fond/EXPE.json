@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-11-30",
+ "aggiornato": "2026-12-07",
  "dati": {
-  "beta": 1.391,
+  "beta": 1.423,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 11667000000.0,
-    "2023": 12839000000.0,
-    "2024": 13691000000.0,
-    "2025": 14733000000.0
-   },
    "utile_netto": {
     "2022": 352000000.0,
     "2023": 797000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 121999872,
   "debito_netto_su_ebitda": 0.04,
   "debtToEquity": 195.096,
-  "dividendYield": 0.78,
+  "dividendYield": 0.74,
   "earningsGrowth": 0.149,
   "ebitda": 3135000064,
-  "enterpriseToEbitda": 9.77,
+  "enterpriseToEbitda": 10.209,
   "fiftyTwoWeekHigh": 342.0,
   "fiftyTwoWeekLow": 185.34,
   "financialCurrency": "USD",
-  "forwardPE": 9.9889,
+  "forwardPE": 10.2215,
   "freeCashflow": 2346500096,
   "grossMargins": 0.9048,
   "industry": "Travel Services",
   "longBusinessSummary": "Expedia Group, Inc. operates as an online travel company in the United States and internationally. The company operates through B2C, B2B, and trivago segments. The B2C segment includes Brand Expedia, a full-service online travel brand offers various travel products and services; Hotels.com for lodging accommodations; Vrbo, an online marketplace for the alternative accommodations; and Orbitz, Travelocity, ebookers, and Wotif Group. The B2B segment provides various travel and non-travel companies including airlines, offline travel agents, online retailers, corporate travel management, and financial institutions who leverage its travel technology and tap into its diverse supply to augment their offerings and market Expedia Group rates and availabilities to its travelers. The trivago segment sends referrals to online travel companies and travel service providers from hotel metasearch websites. In addition, it provides brand advertising through online and offline channels, loyalty…",
   "longName": "Expedia Group, Inc.",
-  "marketCap": 29489428480,
+  "marketCap": 30175975424,
   "numberOfAnalystOpinions": 33,
   "operatingCashflow": 4556000256,
   "operatingMargins": 0.1839,
   "payoutRatio": 0.1079,
-  "priceToBook": 17.8612,
+  "priceToBook": 18.2771,
   "profitMargins": 0.1298,
   "quickRatio": 0.606,
   "quoteType": "EQUITY",
@@ -58,7 +52,7 @@
   "targetMeanPrice": 332.0303,
   "totalCash": 5567000064,
   "totalDebt": 5688999936,
-  "trailingPE": 14.2603
+  "trailingPE": 14.9174
  },
  "v": 3
 }

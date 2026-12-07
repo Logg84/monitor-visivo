@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-11-30",
+ "aggiornato": "2026-12-07",
  "dati": {
-  "beta": 0.842,
+  "beta": 0.835,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 9645400000.0,
-    "2023": 10012200000.0,
-    "2024": 10127200000.0,
-    "2025": 10644600000.0
-   },
    "utile_netto": {
     "2022": 1765800000.0,
     "2023": 1483300000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 43422298752,
   "debito_netto_su_ebitda": 6.14,
   "debtToEquity": 463.814,
-  "dividendYield": 3.87,
+  "dividendYield": 3.81,
   "earningsGrowth": -0.099,
   "ebitda": 7076599808,
-  "enterpriseToEbitda": 19.138,
+  "enterpriseToEbitda": 19.325,
   "fiftyTwoWeekHigh": 202.5,
   "fiftyTwoWeekLow": 160.06,
   "financialCurrency": "USD",
-  "forwardPE": 26.4428,
+  "forwardPE": 27.0546,
   "freeCashflow": 3017250048,
   "grossMargins": 0.7352,
   "industry": "REIT - Specialty",
   "longBusinessSummary": "American Tower Corporation one of the largest global REITs, is a leading independent owner, operator and developer of multitenant communications real estate with a portfolio of over 147,000 communications sites and a highly interconnected footprint of U.S. data center facilities. American Tower Corporation was incorporated in 1995 in Delaware and is based in Massachusetts, Boston.",
   "longName": "American Tower Corporation",
-  "marketCap": 85596839936,
+  "marketCap": 87577108480,
   "numberOfAnalystOpinions": 24,
   "operatingCashflow": 5707700224,
   "operatingMargins": 0.4549,
   "payoutRatio": 0.9958,
-  "priceToBook": 24.3625,
+  "priceToBook": 24.9261,
   "profitMargins": 0.301,
   "quickRatio": 0.306,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.3296,
   "revenueGrowth": 0.025,
   "sector": "Real Estate",
-  "targetMeanPrice": 216.125,
+  "targetMeanPrice": 217.125,
   "totalCash": 1871900032,
   "totalDebt": 45294198784,
-  "trailingPE": 25.9592
+  "trailingPE": 26.5972
  },
  "v": 3
 }

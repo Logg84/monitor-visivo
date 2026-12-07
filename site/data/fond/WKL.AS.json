@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-11-30",
+ "aggiornato": "2026-12-07",
  "dati": {
-  "beta": 0.2,
+  "beta": 0.194,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 5453000000.0,
-    "2023": 5584000000.0,
-    "2024": 5916000000.0,
-    "2025": 6125000000.0
-   },
    "utile_netto": {
     "2022": 1027000000.0,
     "2023": 1007000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 4054000256,
   "debito_netto_su_ebitda": 2.08,
   "debtToEquity": 590.213,
-  "dividendYield": 2.93,
+  "dividendYield": 2.83,
   "earningsGrowth": 0.089,
   "ebitda": 1947000064,
-  "enterpriseToEbitda": 12.163,
+  "enterpriseToEbitda": 12.622,
   "fiftyTwoWeekHigh": 93.38,
   "fiftyTwoWeekLow": 54.64,
   "financialCurrency": "EUR",
-  "forwardPE": 14.1619,
+  "forwardPE": 14.8962,
   "freeCashflow": 1247874944,
   "grossMargins": 0.7407,
   "industry": "Specialty Business Services",
   "longBusinessSummary": "Wolters Kluwer N.V. provides information, software solutions, and services for professionals in the Netherlands, rest of Europe, the United States, Canada, the Asia Pacific, and internationally. The company operates through Health; Tax & Accounting; Financial & Corporate Compliance; Legal & Regulatory; and Corporate Performance & ESG segments. The Health segment offers clinical solutions and develops GenAI and agentic solutions to drive better patient care and health outcomes. It serves hospitals, healthcare organizations, clinicians, students, schools, libraries, payers, life sciences, digital health companies, and pharmacies. The Tax & Accounting segment offers AI-powered, cloud-based and on-premise software suites, research solutions to tax and accounting firms; and professional services to support professional workflows, including compliance, audit, and firm management. It also serves businesses, government agencies, and academia. The Financial & Corporate Compliance segment…",
   "longName": "Wolters Kluwer N.V.",
-  "marketCap": 19560808448,
+  "marketCap": 20571846656,
   "numberOfAnalystOpinions": 16,
   "operatingCashflow": 1692000000,
   "operatingMargins": 0.2555,
   "payoutRatio": 0.4308,
-  "priceToBook": 20.8834,
+  "priceToBook": 21.9663,
   "profitMargins": 0.2186,
   "quickRatio": 0.675,
   "quoteType": "EQUITY",
@@ -58,7 +52,7 @@
   "targetMeanPrice": 98.9375,
   "totalCash": 1494000000,
   "totalDebt": 5548000256,
-  "trailingPE": 15.0325
+  "trailingPE": 15.812
  },
  "v": 3
 }

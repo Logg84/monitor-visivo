@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-11-30",
+ "aggiornato": "2026-12-07",
  "dati": {
-  "beta": 1.102,
+  "beta": 1.114,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 3561718000.0,
-    "2023": 4089986000.0,
-    "2024": 4641264000.0,
-    "2025": 5296759000.0
-   },
    "utile_netto": {
     "2022": 848952000.0,
     "2023": 1041144000.0,
@@ -31,22 +25,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": 0.0,
   "ebitda": 2220476928,
-  "enterpriseToEbitda": 38.125,
+  "enterpriseToEbitda": 36.73,
   "fiftyTwoWeekHigh": 416.69,
   "fiftyTwoWeekLow": 262.75,
   "financialCurrency": "USD",
-  "forwardPE": 31.1744,
+  "forwardPE": 29.4293,
   "freeCashflow": 1746447872,
   "grossMargins": 0.8568,
   "industry": "Software - Application",
   "longBusinessSummary": "Cadence Design Systems, Inc. develops computational, AI-driven software, hardware, and silicon intellectual property products and solutions. The company offers functional verification services, such as Jasper, a formal verification platform; Xcelium, a parallel logic simulation platform; Verisium, a generative AI solution; Palladium, an enterprise emulation platform; and Protium, a prototyping platform for chip verification, as well as digital IC design and sign off products, including Innovus platform; and custom IC design and simulation product include Virtuoso, a platform to design and verify analog. It also provides Xcelium logic simulator and other front-end verification and virtual prototyping technologies; controllers and physical interfaces; PCI Express, universal accelerator and compute express links, and multiple memory interfaces; and Tensilica, a digital signal processor. In addition, the company's design IP portfolio includes serializer/deserializer, peripheral component…",
   "longName": "Cadence Design Systems, Inc.",
-  "marketCap": 84212408320,
-  "numberOfAnalystOpinions": 25,
+  "marketCap": 79608332288,
+  "numberOfAnalystOpinions": 24,
   "operatingCashflow": 1967931008,
   "operatingMargins": 0.2994,
   "payoutRatio": 0.0,
-  "priceToBook": 12.2489,
+  "priceToBook": 11.5792,
   "profitMargins": 0.2251,
   "quickRatio": 1.093,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.2287,
   "revenueGrowth": 0.22,
   "sector": "Technology",
-  "targetMeanPrice": 411.89,
+  "targetMeanPrice": 411.3679,
   "totalCash": 1543213056,
   "totalDebt": 2812517120,
-  "trailingPE": 59.251
+  "trailingPE": 57.6819
  },
  "v": 3
 }

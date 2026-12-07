@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-11-30",
+ "aggiornato": "2026-12-07",
  "dati": {
-  "beta": 0.888,
+  "beta": 0.859,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 2954000000.0,
-    "2023": 3350000000.0,
-    "2024": 3468000000.0,
-    "2025": 3589000000.0
-   },
    "utile_netto": {
     "2022": -308000000.0,
     "2023": -1019000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 1852999936,
   "debito_netto_su_ebitda": 2.9,
   "debtToEquity": 71.808,
-  "dividendYield": 1.5,
+  "dividendYield": 1.41,
   "earningsGrowth": -0.73,
   "ebitda": 640000000,
-  "enterpriseToEbitda": 12.585,
+  "enterpriseToEbitda": 13.235,
   "fiftyTwoWeekHigh": 685.0,
   "fiftyTwoWeekLow": 409.9,
   "financialCurrency": "GBP",
-  "forwardPE": 11.1273,
+  "forwardPE": 11.7788,
   "freeCashflow": 448750016,
   "grossMargins": 0.2721,
   "industry": "Specialty Industrial Machinery",
   "longBusinessSummary": "Melrose Industries PLC, together with its subsidiaries, designs and delivers aerospace components and systems for civil and defence markets in the United Kingdom, rest of Europe, North America, and internationally. The company operates through Engines and Airframes segments. The Engines segment offers structural engineered components; parts repair; commercial and aftermarket contracts; engine mount structures; fan cases and turbine cases; and shafts and rotating components to engines original equipment manufacturers. The Airframes segment provides civil and defence air frames, including lightweight composite and metallic structures; electrical distribution systems and components; wing structures; empennage; fuselage; electrical wiring interconnection systems (EWIS); landing gear and ice protection systems; and aircraft transparencies to airframe original equipment manufacturers. The company was formerly known as New Melrose Industries PLC and changed its name to Melrose Industries…",
   "longName": "Melrose Industries PLC",
-  "marketCap": 6181889536,
+  "marketCap": 6596840448,
   "numberOfAnalystOpinions": 15,
   "operatingCashflow": 289000000,
   "operatingMargins": 0.0828,
   "payoutRatio": 0.5625,
-  "priceToBook": 2.1692,
+  "priceToBook": 2.3148,
   "profitMargins": 0.0428,
   "quickRatio": 0.705,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.056,
   "revenueGrowth": 0.089,
   "sector": "Industrials",
-  "targetMeanPrice": 661.533,
+  "targetMeanPrice": 652.2,
   "totalCash": 200000000,
   "totalDebt": 2052999936,
-  "trailingPE": 38.1615
+  "trailingPE": 40.7231
  },
  "v": 3
 }

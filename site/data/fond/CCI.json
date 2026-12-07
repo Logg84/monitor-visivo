@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-11-30",
+ "aggiornato": "2026-12-07",
  "dati": {
   "beta": 0.909,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 6986000000.0,
-    "2023": 4734000000.0,
-    "2024": 4460000000.0,
-    "2025": 4264000000.0
-   },
    "utile_netto": {
     "2022": 1675000000.0,
     "2023": 1502000000.0,
@@ -27,25 +21,25 @@
   "currentRatio": 0.231,
   "debito_netto": 22789000384,
   "debito_netto_su_ebitda": 8.61,
-  "dividendYield": 5.05,
+  "dividendYield": 4.95,
   "earningsGrowth": -0.105,
   "ebitda": 2646000128,
-  "enterpriseToEbitda": 22.152,
+  "enterpriseToEbitda": 22.425,
   "fiftyTwoWeekHigh": 95.07,
   "fiftyTwoWeekLow": 65.32,
   "financialCurrency": "USD",
-  "forwardPE": 29.0432,
+  "forwardPE": 29.138,
   "freeCashflow": 981000000,
   "grossMargins": 0.7368,
   "industry": "REIT - Specialty",
   "longBusinessSummary": "Crown Castle owns, operates and leases approximately 40,000 cell towers across the U.S. This nationwide portfolio serves as the foundation of wireless connectivity that provides cities and communities access to essential data, technology and wireless service  bringing information, ideas, innovations and the connectivity of modern life to help people and businesses thrive. Crown Castle Inc. was established in 1994 and was incorporated in Delaware.",
   "longName": "Crown Castle Inc.",
-  "marketCap": 36195684352,
+  "marketCap": 36527558656,
   "numberOfAnalystOpinions": 22,
   "operatingCashflow": 1966000000,
   "operatingMargins": 0.4782,
   "payoutRatio": 1.7068,
-  "priceToBook": -10.5835,
+  "priceToBook": -10.6805,
   "profitMargins": 0.2013,
   "quickRatio": 0.138,
   "quoteType": "EQUITY",
@@ -53,10 +47,10 @@
   "returnOnAssets": 0.0469,
   "revenueGrowth": -0.072,
   "sector": "Real Estate",
-  "targetMeanPrice": 93.6091,
+  "targetMeanPrice": 94.0182,
   "totalCash": 133000000,
   "totalDebt": 22922000384,
-  "trailingPE": 33.8924
+  "trailingPE": 34.4779
  },
  "v": 3
 }

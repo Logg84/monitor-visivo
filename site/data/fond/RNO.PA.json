@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-11-30",
+ "aggiornato": "2026-12-07",
  "dati": {
-  "beta": 0.834,
+  "beta": 0.804,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 46328000000.0,
-    "2023": 52376000000.0,
-    "2024": 56232000000.0,
-    "2025": 57922000000.0
-   },
    "utile_netto": {
     "2022": -354000000.0,
     "2023": 2198000000.0,
@@ -28,24 +22,24 @@
   "debito_netto": 51081000960,
   "debito_netto_su_ebitda": 8.23,
   "debtToEquity": 327.722,
-  "dividendYield": 7.51,
+  "dividendYield": 8.27,
   "ebitda": 6209999872,
-  "enterpriseToEbitda": 9.838,
+  "enterpriseToEbitda": 9.714,
   "fiftyTwoWeekHigh": 37.97,
   "fiftyTwoWeekLow": 24.38,
   "financialCurrency": "EUR",
-  "forwardPE": 4.6893,
+  "forwardPE": 4.2952,
   "freeCashflow": 3082249984,
   "grossMargins": 0.1786,
   "industry": "Auto Manufacturers",
   "longBusinessSummary": "Renault SA engages in the design, manufacture, sale, repair, maintenance, and leasing of motor vehicles in Europe, Eurasia, Africa, the Middle East, the Asia Pacific, and the Americas. The company operates through Automotive, Sales Financing, and Mobility Services segments. The Automotive segment produces, sells, and distributes passenger cars and light commercial vehicles. The Sale Financing segment is involved in the sales financing, rental, maintenance, and service contracts under the Mobilize Financial Services trade name. The Mobility Services segment provides mobility and energy solutions for electric vehicle users under the Mobilize Beyond Automotive brand. It offers used vehicles and spare parts; and engages in the business-to-business powertrain activities, and research and advanced engineering activities. The company also engages in the design and production of parts and equipment used for manufacturing and operation of vehicles. It serves commercial, light commercial and…",
   "longName": "Renault SA",
-  "marketCap": 8472853504,
+  "marketCap": 7740738560,
   "numberOfAnalystOpinions": 19,
   "operatingCashflow": 4945999872,
   "operatingMargins": 0.0576,
   "payoutRatio": 0.6728,
-  "priceToBook": 0.413,
+  "priceToBook": 0.3773,
   "profitMargins": 0.0158,
   "quickRatio": 0.889,
   "quoteType": "EQUITY",
@@ -54,10 +48,10 @@
   "returnOnEquity": 0.05,
   "revenueGrowth": 0.094,
   "sector": "Consumer Cyclical",
-  "targetMeanPrice": 37.6579,
+  "targetMeanPrice": 37.5,
   "totalCash": 21280000000,
   "totalDebt": 72361000960,
-  "trailingPE": 8.9541
+  "trailingPE": 8.1804
  },
  "v": 3
 }

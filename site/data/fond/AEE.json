@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-11-30",
+ "aggiornato": "2026-12-07",
  "dati": {
-  "beta": 0.423,
+  "beta": 0.41,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 7957000000.0,
-    "2023": 7500000000.0,
-    "2024": 7623000000.0,
-    "2025": 8799000000.0
-   },
    "utile_operativo": {
     "2022": 1515000000.0,
     "2023": 1558000000.0,
@@ -22,25 +16,25 @@
   "debito_netto": 22473000448,
   "debito_netto_su_ebitda": 5.62,
   "debtToEquity": 157.038,
-  "dividendYield": 2.61,
+  "dividendYield": 2.64,
   "earningsGrowth": 0.03,
   "ebitda": 4001999872,
-  "enterpriseToEbitda": 13.595,
+  "enterpriseToEbitda": 13.52,
   "fiftyTwoWeekHigh": 118.32,
   "fiftyTwoWeekLow": 96.57,
   "financialCurrency": "USD",
-  "forwardPE": 19.5686,
+  "forwardPE": 19.4519,
   "freeCashflow": -2546125056,
   "grossMargins": 0.5259,
   "industry": "Utilities - Regulated Electric",
   "longBusinessSummary": "Ameren Corporation, together with its subsidiaries, operates as a public utility holding company in the United States. The company operates through four segments: Ameren Missouri, Ameren Illinois Electric Distribution, Ameren Illinois Natural Gas, and Ameren Transmission. It engages in the rate-regulated electric generation, transmission, and distribution business and natural gas transmission and distribution business. The company also generates electricity through coal, nuclear, and natural gas, as well as renewable energy, including hydroelectric, wind, methane gas, and solar energy centers. It serves residential, commercial, and industrial customers. Ameren Corporation was founded in 1881 and is headquartered in Saint Louis, Missouri.",
   "longName": "Ameren Corporation",
-  "marketCap": 31568105472,
+  "marketCap": 31379787776,
   "numberOfAnalystOpinions": 18,
   "operatingCashflow": 3148999936,
   "operatingMargins": 0.2859,
   "payoutRatio": 0.5148,
-  "priceToBook": 2.2217,
+  "priceToBook": 2.2085,
   "profitMargins": 0.1863,
   "quickRatio": 0.392,
   "quoteType": "EQUITY",
@@ -49,10 +43,10 @@
   "returnOnEquity": 0.1177,
   "revenueGrowth": 0.067,
   "sector": "Utilities",
-  "targetMeanPrice": 117.9833,
+  "targetMeanPrice": 119.4278,
   "totalCash": 40000000,
   "totalDebt": 22513000448,
-  "trailingPE": 19.8243
+  "trailingPE": 19.7061
  },
  "v": 3
 }

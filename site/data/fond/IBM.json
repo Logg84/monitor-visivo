@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-11-30",
+ "aggiornato": "2026-12-07",
  "dati": {
-  "beta": 0.764,
+  "beta": 0.777,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 60530000000.0,
-    "2023": 61860000000.0,
-    "2024": 62753000000.0,
-    "2025": 67536000000.0
-   },
    "utile_netto": {
     "2022": 1640000000.0,
     "2023": 7502000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 56082001920,
   "debito_netto_su_ebitda": 3.37,
   "debtToEquity": 185.439,
-  "dividendYield": 2.72,
+  "dividendYield": 2.5,
   "earningsGrowth": 0.25,
   "ebitda": 16634000384,
-  "enterpriseToEbitda": 17.507,
+  "enterpriseToEbitda": 18.787,
   "fiftyTwoWeekHigh": 332.46,
   "fiftyTwoWeekLow": 199.19,
   "financialCurrency": "USD",
-  "forwardPE": 18.5189,
+  "forwardPE": 20.2436,
   "freeCashflow": 12354875392,
   "grossMargins": 0.5796,
   "industry": "Information Technology Services",
   "longBusinessSummary": "International Business Machines Corporation, together with its subsidiaries, provides integrated solutions and services in the Americas, Europe, the Middle East, Africa, and the Asia Pacific. It operates through Software, Consulting, Infrastructure, and Financing segments. The Software segment offers hybrid cloud and AI platforms that allow clients to realize their digital and AI transformations across the applications, data, and environments in which they operate. The Consulting segment delivers strategy and technology services and intelligent operations, providing business transformation, technology implementation, managed services, application modernization, and AI-powered solutions. The Infrastructure segment provides on-premises and cloud-based server, and storage solutions, as well as life-cycle services for hybrid cloud infrastructure deployment. The Financing segment offers client and commercial financing, and facilitates IBM clients' acquisition of hardware, software, and…",
   "longName": "International Business Machines Corporation",
-  "marketCap": 231781433344,
+  "marketCap": 253367975936,
   "numberOfAnalystOpinions": 24,
   "operatingCashflow": 15831000064,
   "operatingMargins": 0.1838,
   "payoutRatio": 0.5751,
-  "priceToBook": 6.5223,
+  "priceToBook": 7.1298,
   "profitMargins": 0.1599,
   "quickRatio": 0.681,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.3477,
   "revenueGrowth": 0.047,
   "sector": "Technology",
-  "targetMeanPrice": 260.5204,
+  "targetMeanPrice": 259.3538,
   "totalCash": 11057999872,
   "totalDebt": 67140001792,
-  "trailingPE": 20.5394
+  "trailingPE": 22.8737
  },
  "v": 3
 }

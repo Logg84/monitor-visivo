@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-11-30",
+ "aggiornato": "2026-12-07",
  "dati": {
-  "beta": 1.036,
+  "beta": 1.016,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": -11922300000.0,
-    "2023": 18885900000.0,
-    "2024": 25947500000.0,
-    "2025": 30139300000.0
-   },
    "utile_netto": {
     "2022": 406800000.0,
     "2023": -10100000.0,
@@ -22,25 +16,25 @@
   "debito_netto": 98900000,
   "debito_netto_su_ebitda": 0.06,
   "debtToEquity": 33.043,
-  "dividendYield": 1.67,
+  "dividendYield": 1.74,
   "earningsGrowth": 0.151,
   "ebitda": 1774000000,
-  "enterpriseToEbitda": 3.072,
+  "enterpriseToEbitda": 3.012,
   "fiftyTwoWeekHigh": 1575.5,
   "fiftyTwoWeekLow": 1011.5,
   "financialCurrency": "GBP",
-  "forwardPE": 9.8652,
+  "forwardPE": 9.6693,
   "freeCashflow": 1368462464,
   "grossMargins": 0.1025,
   "industry": "Asset Management",
   "longBusinessSummary": "St. James's Place plc is a publicly owned investment manager. The firm launches and manages equity, fixed income, and balanced mutual funds for its clients. It invests in public equity and fixed income market across the globe. The firm was formerly known as St. James's Place Capital plc. St. James's Place plc was founded in 1991 and is based in Cirencester, United Kingdom.",
   "longName": "St. James's Place plc",
-  "marketCap": 5232479232,
+  "marketCap": 5128646656,
   "numberOfAnalystOpinions": 16,
   "operatingCashflow": 557299968,
   "operatingMargins": 0.0394,
   "payoutRatio": 0.1689,
-  "priceToBook": 3.4295,
+  "priceToBook": 3.3614,
   "profitMargins": 0.0126,
   "quickRatio": 0.507,
   "quoteType": "EQUITY",
@@ -52,7 +46,7 @@
   "targetMeanPrice": 1619.125,
   "totalCash": 416600000,
   "totalDebt": 515500000,
-  "trailingPE": 10.1731
+  "trailingPE": 9.6916
  },
  "v": 3
 }

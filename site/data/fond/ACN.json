@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-11-30",
+ "aggiornato": "2026-12-07",
  "dati": {
-  "beta": 1.004,
+  "beta": 1.017,
   "bilancio_annuale": {
-   "ricavi": {
-    "2023": 64111745000.0,
-    "2024": 64896464000.0,
-    "2025": 69672977000.0,
-    "2026": 74183445000.0
-   },
    "utile_netto": {
     "2023": 6871557000.0,
     "2024": 7264787000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 559220736,
   "debito_netto_su_ebitda": 0.04,
   "debtToEquity": 40.283,
-  "dividendYield": 2.83,
+  "dividendYield": 2.67,
   "earningsGrowth": 0.464,
   "ebitda": 13419352064,
-  "enterpriseToEbitda": 10.814,
+  "enterpriseToEbitda": 11.465,
   "fiftyTwoWeekHigh": 291.09,
   "fiftyTwoWeekLow": 118.15,
   "financialCurrency": "USD",
-  "forwardPE": 14.977,
+  "forwardPE": 15.6075,
   "freeCashflow": 10684486656,
   "grossMargins": 0.3205,
   "industry": "Information Technology Services",
   "longBusinessSummary": "Accenture plc provides consulting and managed services in the Americas, Europe, the Middle East, Africa, and the Asia Pacific. It offers artificial intelligence and data; cloud consulting; cybersecurity consulting; digital engineering and manufacturing; ecosystem partners; emerging technology; finance and risk management consulting; infrastructure and capital projects; digital learning; supply chain consulting; technology consulting; sustainability consulting; and metaverse solutions, as well as customer services. The company also provides proprietary assets and platforms, such as GenWizard, SynOps and reinvention.AI to clients. It serves aerospace and defense, automotive, banking, capital markets, chemicals, communications and media, consumer goods and services, energy, health, high tech, industrial, insurance, life sciences, natural resources, private equity, public service, retail, software and platforms, travel, and utilities industries. Accenture plc was founded in 1951 and is…",
   "longName": "Accenture plc",
-  "marketCap": 140802277376,
+  "marketCap": 146473353216,
   "numberOfAnalystOpinions": 25,
   "operatingCashflow": 12363345920,
   "operatingMargins": 0.1642,
   "payoutRatio": 0.4808,
-  "priceToBook": 4.4966,
+  "priceToBook": 4.6777,
   "profitMargins": 0.1128,
   "quickRatio": 1.308,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.2602,
   "revenueGrowth": 0.062,
   "sector": "Technology",
-  "targetMeanPrice": 237.2436,
+  "targetMeanPrice": 243.7636,
   "totalCash": 12837769216,
   "totalDebt": 13396989952,
-  "trailingPE": 17.4743
+  "trailingPE": 18.2854
  },
  "v": 3
 }

@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-11-30",
+ "aggiornato": "2026-12-07",
  "dati": {
-  "beta": 2.151,
+  "beta": 2.143,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 8326200000.0,
-    "2023": 8253000000.0,
-    "2024": 7082300000.0,
-    "2025": 5995400000.0
-   },
    "utile_netto": {
     "2022": 1902200000.0,
     "2023": 2183700000.0,
@@ -31,22 +25,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": 0.261,
   "ebitda": 1941500032,
-  "enterpriseToEbitda": 13.467,
+  "enterpriseToEbitda": 13.497,
   "fiftyTwoWeekHigh": 134.92,
-  "fiftyTwoWeekLow": 49.13,
+  "fiftyTwoWeekLow": 53.1,
   "financialCurrency": "USD",
-  "forwardPE": 14.438,
+  "forwardPE": 13.5183,
   "freeCashflow": 1614162560,
   "grossMargins": 0.399,
   "industry": "Semiconductors",
   "longBusinessSummary": "ON Semiconductor Corporation provides intelligent sensing and power solutions in Hong Kong, Singapore, the United Kingdom, the United States, and internationally. It operates through three segments: Power Solutions Group, Analog and Mixed-Signal Group, and Intelligent Sensing Group. The Power Solutions Group segment offers discrete, module, and integrated semiconductor devices designed to enable power conversion, including power switching, signal conditioning, and circuit protection technologies. Its Analog and Mixed-Signal Group segment designs and develops analog and mixed-signal solutions, including power management, sensor interface, connectivity, and standard products for automotive, industrial automation, AI data centers, computing, and mobile end markets. The Intelligent Sensing Group segment develops complementary metal-oxide-semiconductor image sensors, image signal processors, short-wave infrared sensors, and other products, as well as photon-counting technologies, including…",
   "longName": "ON Semiconductor Corporation",
-  "marketCap": 26584238080,
+  "marketCap": 24890849280,
   "numberOfAnalystOpinions": 25,
   "operatingCashflow": 1769699968,
   "operatingMargins": 0.2041,
   "payoutRatio": 0.0,
-  "priceToBook": 3.5158,
+  "priceToBook": 3.2918,
   "profitMargins": 0.1082,
   "quickRatio": 2.409,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.0891,
   "revenueGrowth": 0.111,
   "sector": "Technology",
-  "targetMeanPrice": 95.36,
+  "targetMeanPrice": 94.48,
   "totalCash": 4367699968,
   "totalDebt": 4707800064,
-  "trailingPE": 37.7293
+  "trailingPE": 37.3918
  },
  "v": 3
 }

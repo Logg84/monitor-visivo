@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-11-30",
+ "aggiornato": "2026-12-07",
  "dati": {
-  "beta": 0.538,
+  "beta": 0.544,
   "bilancio_annuale": {
-   "ricavi": {
-    "2023": 14694000000.0,
-    "2024": 13640000000.0,
-    "2025": 15009000000.0,
-    "2026": 23506000000.0
-   },
    "utile_netto": {
     "2023": 1048000000.0,
     "2024": 730000000.0,
@@ -26,27 +20,27 @@
   "currency": "USD",
   "currentRatio": 1.398,
   "debito_netto": 14901999616,
-  "debito_netto_su_ebitda": 4.29,
+  "debito_netto_su_ebitda": 4.28,
   "debtToEquity": 133.986,
-  "dividendYield": 5.79,
+  "dividendYield": 5.82,
   "earningsGrowth": -0.081,
-  "ebitda": 3472999936,
-  "enterpriseToEbitda": 10.353,
+  "ebitda": 3480999936,
+  "enterpriseToEbitda": 10.305,
   "fiftyTwoWeekHigh": 50.94,
   "fiftyTwoWeekLow": 36.25,
   "financialCurrency": "USD",
-  "forwardPE": 10.9296,
-  "freeCashflow": 888625024,
+  "forwardPE": 10.7375,
+  "freeCashflow": 896625024,
   "grossMargins": 0.1978,
   "industry": "Packaging & Containers",
   "longBusinessSummary": "Amcor plc, together with its subsidiaries, develops and produces packaging solutions for nutrition, health, beauty, and wellness categories in Europe, North America, Latin America, and the Asia Pacific. Its products include apparel, applicators, bags and bulk bags, bottles and vials, building materials, canisters and jerrycans, drinking cups, films and laminates, jars, lids, tapes and adhesives, trays, tubes, wipes packaging solutions, and miscellaneous and accessories, as well as tubs and pots. The company's Global Flexible Packaging Solutions segment develops and supplies flexible packaging; and supplies polymer resin, aluminum, and fiber based flexible packaging solutions. Its Global Rigid Packaging Solutions segment manufactures rigid packaging containers, closures, dispensing and pharma delivery devices, and related products. The company sells its products through its direct sales force. Amcor plc was incorporated in 1926 and is headquartered in Zurich, Switzerland.",
   "longName": "Amcor plc",
-  "marketCap": 21023215616,
+  "marketCap": 20653740032,
   "numberOfAnalystOpinions": 12,
   "operatingCashflow": 1756999936,
   "operatingMargins": 0.0869,
   "payoutRatio": 1.1159,
-  "priceToBook": 1.792,
+  "priceToBook": 1.7605,
   "profitMargins": 0.0455,
   "quickRatio": 0.694,
   "quoteType": "EQUITY",
@@ -58,7 +52,7 @@
   "targetMeanPrice": 49.0658,
   "totalCash": 832000000,
   "totalDebt": 15733999616,
-  "trailingPE": 19.453
+  "trailingPE": 19.1931
  },
  "v": 3
 }

@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-11-30",
+ "aggiornato": "2026-12-07",
  "dati": {
-  "beta": 1.134,
+  "beta": 1.104,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 1610600000.0,
-    "2023": 1682600000.0,
-    "2024": 1665200000.0,
-    "2025": 1702900000.0
-   },
    "utile_netto": {
     "2022": 224700000.0,
     "2023": 183600000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 707499936,
   "debito_netto_su_ebitda": 1.83,
   "debtToEquity": 86.781,
-  "dividendYield": 2.24,
+  "dividendYield": 2.23,
   "earningsGrowth": 0.557,
   "ebitda": 386600000,
-  "enterpriseToEbitda": 16.577,
+  "enterpriseToEbitda": 16.358,
   "fiftyTwoWeekHigh": 8050.0,
   "fiftyTwoWeekLow": 5950.0,
   "financialCurrency": "GBP",
-  "forwardPE": 21.2095,
+  "forwardPE": 20.904,
   "freeCashflow": 162750000,
   "grossMargins": 0.7533,
   "industry": "Specialty Industrial Machinery",
   "longBusinessSummary": "Spirax Group plc provides thermal energy and fluid technology solutions in Europe, the Middle East, Africa, the Asia Pacific, and the Americas. It operates through three segments: Steam Thermal Solutions, Electric Thermal Solutions, and Watson-Marlow Fluid Technology Solutions. The company offers industrial and commercial steam systems, including condensate management, controls, and thermal energy management products and solutions for heating, curing, cooking, drying, cleaning, sterilizing, space heating, humidifying, vacuum packing, and producing hot water; electrical process heating and temperature management solutions, such as industrial heaters and systems, heat tracing, and various component technologies; and designs and manufactures peristaltic and niche pumps and associated fluid path technologies, including tubing, specialised filling systems and products for single use applications. The company serves food and beverage, pharmaceutical and biotechnology, oil and gas, chemical,…",
   "longName": "Spirax Group plc",
-  "marketCap": 5700731392,
+  "marketCap": 5615866368,
   "numberOfAnalystOpinions": 19,
   "operatingCashflow": 283000000,
   "operatingMargins": 0.1815,
   "payoutRatio": 0.6334,
-  "priceToBook": 4.5573,
+  "priceToBook": 4.4894,
   "profitMargins": 0.1136,
   "quickRatio": 1.405,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.1662,
   "revenueGrowth": 0.051,
   "sector": "Industrials",
-  "targetMeanPrice": 8221.054,
+  "targetMeanPrice": 8207.895,
   "totalCash": 378300000,
   "totalDebt": 1085799936,
-  "trailingPE": 28.8246
+  "trailingPE": 28.3955
  },
  "v": 3
 }

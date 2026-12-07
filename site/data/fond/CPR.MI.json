@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-11-30",
+ "aggiornato": "2026-12-07",
  "dati": {
-  "beta": 0.483,
+  "beta": 0.442,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 2697600000.0,
-    "2023": 2918600000.0,
-    "2024": 3069800000.0,
-    "2025": 3051100000.0
-   },
    "utile_netto": {
     "2022": 333000000.0,
     "2023": 330500000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 2095000128,
   "debito_netto_su_ebitda": 3.26,
   "debtToEquity": 70.273,
-  "dividendYield": 1.47,
+  "dividendYield": 1.39,
   "earningsGrowth": -0.366,
   "ebitda": 643200000,
-  "enterpriseToEbitda": 15.946,
-  "fiftyTwoWeekHigh": 6.91,
+  "enterpriseToEbitda": 16.64,
+  "fiftyTwoWeekHigh": 7.274,
   "fiftyTwoWeekLow": 5.274,
   "financialCurrency": "EUR",
-  "forwardPE": 19.2448,
+  "forwardPE": 20.3938,
   "freeCashflow": 172050000,
   "grossMargins": 0.5974,
   "industry": "Beverages - Wineries & Distilleries",
   "longBusinessSummary": "Davide Campari-Milano N.V., together with its subsidiaries, trades in alcoholic and non-alcoholic beverages in the Americas, Europe, the Middle East, Africa, and the Asia-Pacific. It offers a range of products, including aperitifs, vodka, whisky, rum, agave, cognac, and champagne under the Aperol, Campari, Picon, Cynar, Sarti Rosa, Campari Soda, Crodino, Aperol Spritz RTE, Wild Turkey, Appleton Estate, Wray and Nephew, The GlenGrant, Wilderness Trail, Espolòn, Ancho Reyes, Montelobos, Grand Marnier, Courvoisier, Bisquit, Champagne Lallier, SKYY Vodka, Bulldog Gin, Averna, Braulio, Forty Creek, Frangelico, Cabo Wabo, Del Professore, Mondoro, Riccadonna, La Mauny, Trois Rivieres, Kingston 62, O'ndina, Bickens, Dreher, Ouzo 12, Sagabita, and Zedda Piras brand names. Davide Campari-Milano N.V. was founded in 1860 and is headquartered in Sesto San Giovanni, Italy. Davide Campari-Milano N.V. operates as a subsidiary of Lagfin S.C.A.",
   "longName": "Davide Campari-Milano N.V.",
-  "marketCap": 8160460800,
+  "marketCap": 8645003264,
   "numberOfAnalystOpinions": 21,
   "operatingCashflow": 556600000,
   "operatingMargins": 0.1811,
   "payoutRatio": 0.6462,
-  "priceToBook": 2.0445,
+  "priceToBook": 2.1659,
   "profitMargins": 0.0887,
   "quickRatio": 1.014,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.0668,
   "revenueGrowth": -0.01,
   "sector": "Consumer Defensive",
-  "targetMeanPrice": 7.2238,
+  "targetMeanPrice": 7.25,
   "totalCash": 711000000,
   "totalDebt": 2806000128,
-  "trailingPE": 45.36
+  "trailingPE": 48.0533
  },
  "v": 3
 }

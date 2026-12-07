@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-11-30",
+ "aggiornato": "2026-12-07",
  "dati": {
-  "beta": 1.089,
+  "beta": 1.071,
   "bilancio_annuale": {
-   "ricavi": {
-    "2023": 383285000000.0,
-    "2024": 391035000000.0,
-    "2025": 416161000000.0,
-    "2026": 478834000000.0
-   },
    "utile_netto": {
     "2023": 96995000000.0,
     "2024": 93736000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 37756997632,
   "debito_netto_su_ebitda": 0.22,
   "debtToEquity": 84.286,
-  "dividendYield": 0.3,
+  "dividendYield": 0.31,
   "earningsGrowth": 0.141,
   "ebitda": 171486003200,
-  "enterpriseToEbitda": 30.604,
+  "enterpriseToEbitda": 29.53,
   "fiftyTwoWeekHigh": 360.83,
   "fiftyTwoWeekLow": 243.42,
   "financialCurrency": "USD",
-  "forwardPE": 33.4824,
+  "forwardPE": 33.044,
   "freeCashflow": 105658376192,
   "grossMargins": 0.4879,
   "industry": "Consumer Electronics",
   "longBusinessSummary": "Apple Inc. designs, manufactures, and markets smartphones, personal computers, tablets, wearables, and accessories. The company offers iPhone, a line of smartphones; Mac, a line of personal computers; iPad, a line of multi-purpose tablets; and wearables, home, and accessories, including Apple Watch, AirPods, Beats products, Apple Vision Pro, Apple TV 4K, HomePod, and Apple HomeView, as well as Apple branded and third-party accessories. It also provides advertising services comprising third-party licensing arrangements and own advertising platforms; AppleCare and cloud services; and payment services, including Apple Card and Apple Pay. In addition, the company operates App Store that allow customers to discover and download applications and digital content, such as books, music, video, games, and podcasts. Further, it provides digital content through subscription-based services, including Apple Arcade, a game service; Apple Fitness+, a personalized fitness service; Apple Music, which…",
   "longName": "Apple Inc.",
-  "marketCap": 5144392499200,
+  "marketCap": 5078416097280,
   "numberOfAnalystOpinions": 38,
   "operatingCashflow": 145096998912,
   "operatingMargins": 0.3301,
   "payoutRatio": 0.118,
-  "priceToBook": 45.8965,
+  "priceToBook": 45.3079,
   "profitMargins": 0.276,
   "quickRatio": 0.827,
   "quoteType": "EQUITY",
@@ -58,7 +52,7 @@
   "targetMeanPrice": 347.3584,
   "totalCash": 56722001920,
   "totalDebt": 94478999552,
-  "trailingPE": 39.116
+  "trailingPE": 38.9154
  },
  "v": 3
 }

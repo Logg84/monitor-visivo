@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-11-30",
+ "aggiornato": "2026-12-07",
  "dati": {
-  "beta": 0.705,
+  "beta": 0.696,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 2019866000.0,
-    "2023": 2148468000.0,
-    "2024": 2191015000.0,
-    "2025": 2209126000.0
-   },
    "utile_netto": {
     "2022": 637436000.0,
     "2023": 552806000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 5836458168,
   "debito_netto_su_ebitda": 4.72,
   "debtToEquity": 107.995,
-  "dividendYield": 5.21,
+  "dividendYield": 5.17,
   "earningsGrowth": -0.149,
   "ebitda": 1236660992,
-  "enterpriseToEbitda": 15.856,
+  "enterpriseToEbitda": 15.939,
   "fiftyTwoWeekHigh": 144.41,
   "fiftyTwoWeekLow": 111.71,
   "financialCurrency": "USD",
-  "forwardPE": 35.3705,
+  "forwardPE": 35.6297,
   "freeCashflow": 928550528,
   "grossMargins": 0.5822,
   "industry": "REIT - Residential",
   "longBusinessSummary": "Mid-America Apartment Communities, Inc. is a real estate investment trust (REIT) focused on delivering full-cycle and superior investment performance for shareholders through the ownership, management, acquisition, development and redevelopment of quality apartment communities primarily in the Southeast, Southwest and Mid-Atlantic regions of the United States. As of September 30, 2026, MAA had ownership interest in 105,136 apartment units, including communities in development, across 16 states and the District of Columbia. Mid-America Apartment Communities, Inc. was incorporated in 1977 in Tennessee and is based in Germantown, Tennessee.",
   "longName": "Mid-America Apartment Communities, Inc.",
-  "marketCap": 13795092480,
+  "marketCap": 13896176640,
   "numberOfAnalystOpinions": 25,
   "operatingCashflow": 1001307008,
   "operatingMargins": 0.263,
   "payoutRatio": 1.85,
-  "priceToBook": 2.5463,
+  "priceToBook": 2.5649,
   "profitMargins": 0.1743,
   "quickRatio": 0.017,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.0691,
   "revenueGrowth": 0.01,
   "sector": "Real Estate",
-  "targetMeanPrice": 131.64,
+  "targetMeanPrice": 131.44,
   "totalCash": 25693000,
   "totalDebt": 5862151168,
-  "trailingPE": 35.1515
+  "trailingPE": 35.4091
  },
  "v": 3
 }

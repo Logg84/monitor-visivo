@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-11-30",
+ "aggiornato": "2026-12-07",
  "dati": {
-  "beta": 0.971,
+  "beta": 0.97,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 6150530000.0,
-    "2023": 6596950000.0,
-    "2024": 6941180000.0,
-    "2025": 7401116000.0
-   },
    "utile_netto": {
     "2022": 1159542000.0,
     "2023": 1313188000.0,
@@ -28,37 +22,37 @@
   "debito_netto": 6300559808,
   "debito_netto_su_ebitda": 2.41,
   "debtToEquity": 59.564,
-  "dividendYield": 0.59,
+  "dividendYield": 0.56,
   "earningsGrowth": 0.156,
   "ebitda": 2610917888,
-  "enterpriseToEbitda": 22.645,
+  "enterpriseToEbitda": 23.626,
   "fiftyTwoWeekHigh": 261.16,
-  "fiftyTwoWeekLow": 195.3,
+  "fiftyTwoWeekLow": 195.82,
   "financialCurrency": "USD",
-  "forwardPE": 24.4206,
+  "forwardPE": 24.3917,
   "freeCashflow": 1512989440,
   "grossMargins": 0.3697,
   "industry": "Specialty Industrial Machinery",
   "longBusinessSummary": "AMETEK, Inc. manufactures and sells electronic instruments (EIG) and electromechanical (EMG) devices in the United States and internationally. It operates through EIG and EMG segments. The company offers advanced instruments for the process, aerospace, power, and industrial markets; process and analytical instruments for the oil and gas, petrochemical, pharmaceutical, semiconductor, automation, and food and beverage industries; instruments to the laboratory equipment, ultra-precision manufacturing, medical, and test and measurement markets; power quality monitoring and metering devices, uninterruptible power supplies, programmable power and electromagnetic compatibility test equipment, and gas turbines sensors; dashboard instruments for heavy trucks and other vehicles; instrumentation and controls for food and beverage industries; and aircraft and engine sensors, embedded computing, monitoring, power supplies, fuel and fluid measurement, and data acquisition systems for aerospace and…",
   "longName": "AMETEK, Inc.",
-  "marketCap": 54139686912,
+  "marketCap": 54075478016,
   "numberOfAnalystOpinions": 18,
   "operatingCashflow": 2080120960,
   "operatingMargins": 0.2659,
   "payoutRatio": 0.1876,
-  "priceToBook": 4.6289,
+  "priceToBook": 4.6234,
   "profitMargins": 0.1991,
   "quickRatio": 0.84,
   "quoteType": "EQUITY",
-  "recommendationKey": "buy",
+  "recommendationKey": "none",
   "returnOnAssets": 0.0706,
   "returnOnEquity": 0.1468,
   "revenueGrowth": 0.173,
   "sector": "Industrials",
-  "targetMeanPrice": 288.8333,
+  "targetMeanPrice": 287.3889,
   "totalCash": 666152000,
   "totalDebt": 6966711808,
-  "trailingPE": 32.8816
+  "trailingPE": 32.3471
  },
  "v": 3
 }

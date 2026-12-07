@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-11-30",
+ "aggiornato": "2026-12-07",
  "dati": {
-  "beta": 0.496,
+  "beta": 0.525,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 19429300000.0,
-    "2023": 16815100000.0,
-    "2024": 16237400000.0,
-    "2025": 15171500000.0
-   },
    "utile_netto": {
     "2022": 886800000.0,
     "2023": 714900000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 2937000000,
   "debito_netto_su_ebitda": 2.7,
   "debtToEquity": 84.192,
-  "dividendYield": 3.36,
+  "dividendYield": 3.35,
   "earningsGrowth": 0.141,
   "ebitda": 1087500032,
-  "enterpriseToEbitda": 10.258,
+  "enterpriseToEbitda": 10.285,
   "fiftyTwoWeekHigh": 66.86,
   "fiftyTwoWeekLow": 43.72,
   "financialCurrency": "EUR",
-  "forwardPE": 13.8574,
+  "forwardPE": 14.0636,
   "freeCashflow": 296212512,
   "grossMargins": 0.258,
   "industry": "Specialty Chemicals",
   "longBusinessSummary": "Brenntag SE distributes chemicals and ingredients in Germany, the United States, the United Kingdom, China, Canada, Italy, Poland, France, and internationally. The company operates in two segments, Brenntag Essentials and Brenntag Specialties. It provides just-in-time delivery, product mixing, blending, repackaging, inventory management, and drum return handling, as well as application, marketing and supply chain solutions, technical and formulation support, comprehensive regulatory know-how, and digital solutions, such as digital sales channels and product platforms. The company serves customers in various industries, including nutrition, pharma, beauty and care, and water treatment; and industrial markets, as well as coatings, adhesives, sealants and elastomers, and constructions, polymers, and rubber industries. The company was founded in 1874 and is headquartered in Essen, Germany.",
   "longName": "Brenntag SE",
-  "marketCap": 8177987584,
+  "marketCap": 8206864896,
   "numberOfAnalystOpinions": 15,
   "operatingCashflow": 683699968,
   "operatingMargins": 0.0527,
   "payoutRatio": 0.7224,
-  "priceToBook": 1.7794,
+  "priceToBook": 1.7857,
   "profitMargins": 0.0242,
   "quickRatio": 1.316,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.0865,
   "revenueGrowth": 0.147,
   "sector": "Basic Materials",
-  "targetMeanPrice": 59.2667,
+  "targetMeanPrice": 58.7333,
   "totalCash": 967000000,
   "totalDebt": 3904000000,
-  "trailingPE": 21.5361
+  "trailingPE": 21.6122
  },
  "v": 3
 }

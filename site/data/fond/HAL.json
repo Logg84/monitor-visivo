@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-11-30",
+ "aggiornato": "2026-12-07",
  "dati": {
-  "beta": 0.749,
+  "beta": 0.779,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 20297000000.0,
-    "2023": 23018000000.0,
-    "2024": 22944000000.0,
-    "2025": 22184000000.0
-   },
    "utile_netto": {
     "2022": 1572000000.0,
     "2023": 2638000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 6355000064,
   "debito_netto_su_ebitda": 1.54,
   "debtToEquity": 73.452,
-  "dividendYield": 2.1,
+  "dividendYield": 2.15,
   "earningsGrowth": 24.0,
   "ebitda": 4139000064,
-  "enterpriseToEbitda": 8.019,
+  "enterpriseToEbitda": 7.873,
   "fiftyTwoWeekHigh": 43.59,
-  "fiftyTwoWeekLow": 26.04,
+  "fiftyTwoWeekLow": 26.79,
   "financialCurrency": "USD",
-  "forwardPE": 11.0513,
+  "forwardPE": 10.6596,
   "freeCashflow": 1632999936,
   "grossMargins": 0.1482,
   "industry": "Oil & Gas Equipment & Services",
   "longBusinessSummary": "Halliburton Company provides products and services to the energy industry worldwide. It operates in two segments, Completion and Production, and Drilling and Evaluation. The Completion and Production segment offers production enhancement services that include stimulation and sand control services; cementing services, such as well bonding and casing, and casing equipment; and completion tools that offer downhole solutions and services, including well completion products and services, intelligent well completions, liner hanger systems, sand control systems, multilateral systems, and service tools. This segment also provides electrical submersible pumps, as well as artificial lift services; production solutions comprising coiled tubing, hydraulic workover units, downhole tools, and pumping and nitrogen services; pipeline and process services, such as pre-commissioning, commissioning, maintenance, and decommissioning; and specialty chemicals and services. The Drilling and Evaluation…",
   "longName": "Halliburton Company",
-  "marketCap": 26831976448,
+  "marketCap": 25880782848,
   "numberOfAnalystOpinions": 25,
   "operatingCashflow": 2630000128,
   "operatingMargins": 0.1318,
   "payoutRatio": 0.2857,
-  "priceToBook": 2.413,
+  "priceToBook": 2.3274,
   "profitMargins": 0.089,
   "quickRatio": 1.224,
   "quoteType": "EQUITY",
@@ -58,7 +52,7 @@
   "targetMeanPrice": 43.56,
   "totalCash": 1843000064,
   "totalDebt": 8198000128,
-  "trailingPE": 13.2951
+  "trailingPE": 13.1471
  },
  "v": 3
 }

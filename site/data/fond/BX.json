@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-11-30",
+ "aggiornato": "2026-12-07",
  "dati": {
-  "beta": 1.534,
+  "beta": 1.505,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 7132632000.0,
-    "2023": 7006649000.0,
-    "2024": 10930540000.0,
-    "2025": 12410012000.0
-   },
    "utile_netto": {
     "2022": 1747631000.0,
     "2023": 1390880000.0,
@@ -26,17 +20,17 @@
   "fiftyTwoWeekHigh": 165.14,
   "fiftyTwoWeekLow": 101.73,
   "financialCurrency": "USD",
-  "forwardPE": 16.5346,
+  "forwardPE": 16.2412,
   "grossMargins": 1.0,
   "industry": "Asset Management",
   "longBusinessSummary": "Blackstone Inc. is an alternative asset management firm specializing in private equity, venture capital, real estate, hedge fund solutions, credit, secondary funds of funds, public debt and equity and multi-asset class strategies. The firm typically invests in early-stage, seed, middle market, mature, late venture, growth capital, emerging growth, turnaround, and later stage companies. It also provide capital markets services. The real estate segment specializes in opportunistic, core+ investments as well as debt investment opportunities collateralized by commercial real estate, and stabilized income-oriented commercial real estate across North America, Europe and Asia. Within fund of fund investments, it seeks to invest in private equity funds, venture capital funds, mezzanine funds, distressed debt/turnaround funds, secondary investment funds & real estate funds. The firm's corporate private equity business pursues transactions throughout the world across a variety of transaction…",
   "longName": "Blackstone Inc.",
-  "marketCap": 150235594752,
+  "marketCap": 147569360896,
   "numberOfAnalystOpinions": 23,
   "operatingCashflow": 5963182080,
   "operatingMargins": 0.4928,
   "payoutRatio": 1.1648,
-  "priceToBook": 11.0135,
+  "priceToBook": 10.818,
   "profitMargins": 0.2299,
   "quickRatio": 0.849,
   "quoteType": "EQUITY",
@@ -48,7 +42,7 @@
   "targetMeanPrice": 139.0435,
   "totalCash": 3203692032,
   "totalDebt": 15491808256,
-  "trailingPE": 26.4587
+  "trailingPE": 26.6258
  },
  "v": 3
 }
