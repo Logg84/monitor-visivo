@@ -31,7 +31,8 @@ chiamate = []
 
 def post_ok(url, json, timeout, headers):
     chiamate.append((url, json, headers))
-    righe = [{"ticker": t, "data": "2026-11-04", "segnale": "🟢 5/6", "punti": 5} for t in json["params"] if t != "ASSENTE"]
+    righe = [{"ticker": t, "data": "2026-11-04", "segnale": "🟢 5/6", "punti": 5,
+              "extra": '{"DD%": -31.46, "Settore": "Technology", "Sotto-settore": "Semiconductors"}'} for t in json["params"] if t != "ASSENTE"]
     return R({"success": True, "result": [{"results": righe}]})
 
 
@@ -43,6 +44,9 @@ check("endpoint e query D1 corretti, ultima data, parametri legati", u.endswith(
 chiamate.clear()
 alert.leggi_punteggi([f"T{i}" for i in range(200)], ENV, post_ok)
 check("lotti ≤ 90 parametri (limite D1 100)", len(chiamate) == 3 and max(len(c[1]["params"]) for c in chiamate) <= 90)
+check("drawdown, settore e sotto-settore letti da extra", p["AAA"]["dd"] == -31.46 and p["AAA"]["settore"] == "Technology" and p["AAA"]["sotto"] == "Semiconductors")
+check("query D1 legge anche extra", "extra" in js["sql"])
+check("extra rotto o assente: l'alert parte, campi None", alert._extra("{rotto") == {} and alert._extra(None) == {} and alert._num("nan") is None and alert._testo("n/d") is None)
 check("senza credenziali → {} senza chiamate", alert.leggi_punteggi(["A"], {}, post_ok) == {} and alert.leggi_punteggi([], ENV, post_ok) == {})
 
 
@@ -63,10 +67,16 @@ m = alert.messaggio_unificato(e, p["AAA"], oggi)
 check("messaggio: uscita, range, punteggio con data, nota retest, avviso",
       "USCITA DAL RANGE verso l'alto" in m and "80 – 100" in m and "🟢 5/6 (screening del 2026-11-04)" in m
       and "61–66%" in m and "non è un ordine" in m and "⚠️" not in m)
+check("messaggio: drawdown e settore", "Drawdown max 5a: −31.5% · Settore: Technology / Semiconductors" in m)
+m = alert.messaggio_unificato({**e, "tipo": "retest_tenuto", "data_uscita": "2026-10-30"}, p["AAA"], oggi)
+check("retest: drawdown, settore e punteggio presenti", "RETEST" in m and "Drawdown max 5a" in m and "Settore: Technology" in m and "🟢 5/6" in m)
 m = alert.messaggio_unificato({**e, "tipo": "uscita_sotto"}, p["AAA"], oggi)
 check("uscita sotto: niente nota sul retest", "verso il basso" in m and "61–66%" not in m)
 m = alert.messaggio_unificato(e, None, oggi)
 check("senza punteggio: lo dice, l'alert resta", "non disponibile" in m and "USCITA" in m)
+check("fuori screening: drawdown e settore n.d.", "Drawdown max 5a: n.d. · Settore: n.d." in m)
+check("simbolo del punteggio anche senza etichetta", "🟢 5/6" in alert.riga_punteggio({"segnale": None, "punti": 5, "data": "2026-11-05"}, oggi)
+      and "🟡 4/6" in alert.riga_punteggio({"segnale": "4/6", "punti": 4, "data": "2026-11-05"}, oggi))
 m = alert.messaggio_unificato(e, {"segnale": "🟡 2/6", "punti": 2, "data": "2026-10-20"}, oggi)
 check("punteggio vecchio → avviso di dato non recente", "dato non recente" in m)
 check("punteggio senza etichetta → n/6", "3/6" in alert.riga_punteggio({"segnale": None, "punti": 3, "data": "2026-11-05"}, oggi))
