@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-01",
+ "aggiornato": "2026-12-08",
  "dati": {
-  "beta": 0.78,
+  "beta": 0.731,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 2182400000.0,
-    "2023": 2455000000.0,
-    "2024": 2736000000.0,
-    "2025": 3247000000.0
-   },
    "utile_netto": {
     "2022": 369500000.0,
     "2023": 375000000.0,
@@ -30,22 +24,22 @@
   "debtToEquity": 14.665,
   "dividendYield": 0.0,
   "ebitda": 558000000,
-  "enterpriseToEbitda": 25.274,
+  "enterpriseToEbitda": 25.202,
   "fiftyTwoWeekHigh": 70.57,
   "fiftyTwoWeekLow": 25.89,
   "financialCurrency": "USD",
-  "forwardPE": 18.1847,
+  "forwardPE": 19.5892,
   "freeCashflow": 442449984,
   "grossMargins": 0.7831,
   "industry": "Real Estate Services",
   "longBusinessSummary": "CoStar Group, Inc. provides information, analytics, and online marketplace services to real estate and related business communities in the United States, Australia, Canada, Europe, the Asia Pacific, and Latin America. It offers CoStar Property that provides inventory of office, industrial, retail, multifamily, hospitality, and student housing, and land properties; CoStar Leasing, a data on lease transactions and tools to manage user-entered lease data; CoStar Sales, a database of commercial real estate sales transactions; CoStar Owners provides detailed portfolio information; CoStar Markets to view and report on market and submarket trends; and CoStar Tenant that provides tenant information. The company also provides hospitality benchmarking that allows hotels to measure performance against competitors; Debt Solutions, a tool for lenders to manage loan portfolios and risk; and real estate and lease management technology solutions, such as lease administration, lease accounting, and…",
   "longName": "CoStar Group, Inc.",
-  "marketCap": 12919052288,
-  "numberOfAnalystOpinions": 20,
+  "marketCap": 13916849152,
+  "numberOfAnalystOpinions": 21,
   "operatingCashflow": 617000000,
   "operatingMargins": 0.0577,
   "payoutRatio": 0.0,
-  "priceToBook": 1.6182,
+  "priceToBook": 1.7432,
   "profitMargins": 0.0487,
   "quickRatio": 1.131,
   "quoteType": "EQUITY",
@@ -54,10 +48,10 @@
   "returnOnEquity": 0.0215,
   "revenueGrowth": 0.141,
   "sector": "Real Estate",
-  "targetMeanPrice": 35.85,
+  "targetMeanPrice": 35.6667,
   "totalCash": 500000000,
   "totalDebt": 1172000000,
-  "trailingPE": 74.6744
+  "trailingPE": 80.4419
  },
  "v": 3
 }

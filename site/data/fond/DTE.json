@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-01",
+ "aggiornato": "2026-12-08",
  "dati": {
-  "beta": 0.355,
+  "beta": 0.347,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 19228000000.0,
-    "2023": 12745000000.0,
-    "2024": 12457000000.0,
-    "2025": 15814000000.0
-   },
    "utile_netto": {
     "2022": 1083000000.0,
     "2023": 1397000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 28749000128,
   "debito_netto_su_ebitda": 8.0,
   "debtToEquity": 227.149,
-  "dividendYield": 3.39,
+  "dividendYield": 3.38,
   "earningsGrowth": 0.119,
   "ebitda": 3592000000,
-  "enterpriseToEbitda": 15.97,
+  "enterpriseToEbitda": 16.006,
   "fiftyTwoWeekHigh": 155.75,
   "fiftyTwoWeekLow": 119.68,
   "financialCurrency": "USD",
-  "forwardPE": 16.8904,
+  "forwardPE": 16.7507,
   "freeCashflow": -2702000128,
   "grossMargins": 0.2889,
   "industry": "Utilities - Regulated Electric",
   "longBusinessSummary": "DTE Energy Company engages in energy-related businesses and services. The company operates through four segments: Electric, Gas, DTE Vantage, and Energy Trading. The company's Electric segment generates, purchases, distributes, and sells electricity to approximately 2.3 million residential, commercial, and industrial customers in southeastern Michigan. It generates electricity through coal-fired plants, natural gas plant, hydroelectric pumped storage, and nuclear plants, as well as wind and solar assets. This segment owns and operates 702 distribution substations with a capacity of approximately 37,870,000 kilovolt-amperes (kVA) and approximately 4,56,900 line transformers with a capacity of approximately 33,770,000 kVA. The company's Gas segment purchases, stores, transports, distributes, and sells natural gas to approximately 1.4 million residential, commercial, and industrial customers throughout Michigan; and sells storage and transportation capacity. This segment has…",
   "longName": "DTE Energy Company",
-  "marketCap": 28676546560,
+  "marketCap": 28439240704,
   "numberOfAnalystOpinions": 14,
   "operatingCashflow": 3495000064,
   "operatingMargins": 0.1376,
   "payoutRatio": 0.7104,
-  "priceToBook": 2.264,
+  "priceToBook": 2.2453,
   "profitMargins": 0.0821,
   "quickRatio": 0.281,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.1102,
   "revenueGrowth": 0.057,
   "sector": "Utilities",
-  "targetMeanPrice": 152.0357,
+  "targetMeanPrice": 152.1071,
   "totalCash": 33000000,
   "totalDebt": 28782000128,
-  "trailingPE": 21.0
+  "trailingPE": 20.8262
  },
  "v": 3
 }

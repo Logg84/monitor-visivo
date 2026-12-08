@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-01",
+ "aggiornato": "2026-12-08",
  "dati": {
-  "beta": 0.762,
+  "beta": 0.766,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 2028446000.0,
-    "2023": 2547549000.0,
-    "2024": 3596515000.0,
-    "2025": 4344275000.0
-   },
    "utile_netto": {
     "2022": 1439507000.0,
     "2023": 1391277000.0,
@@ -23,16 +17,16 @@
   "fiftyTwoWeekHigh": 14820.0,
   "fiftyTwoWeekLow": 8840.0,
   "financialCurrency": "GEL",
-  "forwardPE": 6.1798,
+  "forwardPE": 6.3281,
   "grossMargins": 0.0,
   "industry": "Banks - Regional",
   "longBusinessSummary": "Lion Finance Group PLC, through its subsidiaries, provides banking and financial services with focus on the Georgian and Armenian markets. The company operates through Georgian Financial Services, Armenian Financial Services, and Other Businesses segments. The Georgian Financial Services segment provides retail banking, SME, and corporate and investment banking, and corporate center services; and brokerage and asset management services. The Armenian Financial Services offers retail banking, and investment banking services. The Other Businesses segment provides retail and corporate banking services for retail and SME clients in Belarus; and e-commerce, ticketing, and inventory management SaaS services. It also offers information sharing and market research services, charitable activities, leasing, digital, transportation, trade, registrar, card processing, electronic payment services, communication services, business servicing, and consulting services. The company was formerly known as…",
   "longName": "Lion Finance Group PLC",
-  "marketCap": 5186849280,
+  "marketCap": 5310522368,
   "numberOfAnalystOpinions": 5,
   "operatingMargins": 0.0,
   "payoutRatio": 0.202,
-  "priceToBook": 0.657,
+  "priceToBook": 0.6728,
   "profitMargins": 0.5216,
   "quoteType": "EQUITY",
   "recommendationKey": "none",
@@ -41,7 +35,7 @@
   "revenueGrowth": 0.175,
   "sector": "Financial Services",
   "targetMeanPrice": 15160.001,
-  "trailingPE": 7.7055
+  "trailingPE": 7.8904
  },
  "v": 3
 }

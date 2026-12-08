@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-01",
+ "aggiornato": "2026-12-08",
  "dati": {
-  "beta": 0.997,
+  "beta": 0.95,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 3995519000.0,
-    "2023": 4317489000.0,
-    "2024": 4313037000.0,
-    "2025": 4518779000.0
-   },
    "utile_netto": {
     "2022": 458786000.0,
     "2023": 966545000.0,
@@ -31,22 +25,22 @@
   "dividendYield": 1.55,
   "earningsGrowth": -0.153,
   "ebitda": 1153592064,
-  "enterpriseToEbitda": 6.247,
+  "enterpriseToEbitda": 6.296,
   "fiftyTwoWeekHigh": 54.75,
   "fiftyTwoWeekLow": 35.53,
   "financialCurrency": "EUR",
-  "forwardPE": 9.2175,
+  "forwardPE": 9.2898,
   "freeCashflow": 19885500,
   "grossMargins": 0.426,
   "industry": "Building Materials",
   "longBusinessSummary": "Buzzi S.p.A., together with its subsidiaries, manufactures, distributes, and sells cement, ready-mix concrete, and natural aggregates. It has operations primarily in Italy, United States of America, Germany, Luxembourg, Netherlands, United Arab Emirates, Poland, Czech Republic and Slovakia, Brazil, Russia, Algeria, Slovenia, and Mexico. The company was formerly known as Buzzi Unicem S.p.A. and changed its name to Buzzi S.p.A. in May 2023. The company was founded in 1872 and is headquartered in Casale Monferrato, Italy.",
   "longName": "Buzzi S.p.A.",
-  "marketCap": 7781941248,
-  "numberOfAnalystOpinions": 16,
+  "marketCap": 7804700672,
+  "numberOfAnalystOpinions": 17,
   "operatingCashflow": 821296000,
   "operatingMargins": 0.1866,
   "payoutRatio": 0.147,
-  "priceToBook": 1.0776,
+  "priceToBook": 1.0807,
   "profitMargins": 0.1896,
   "quickRatio": 2.866,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.123,
   "revenueGrowth": 0.001,
   "sector": "Basic Materials",
-  "targetMeanPrice": 48.3438,
+  "targetMeanPrice": 47.8529,
   "totalCash": 1208824064,
   "totalDebt": 501640000,
-  "trailingPE": 9.3382
+  "trailingPE": 9.3655
  },
  "v": 3
 }

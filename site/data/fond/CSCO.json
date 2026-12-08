@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-01",
+ "aggiornato": "2026-12-08",
  "dati": {
-  "beta": 1.002,
+  "beta": 1.014,
   "bilancio_annuale": {
-   "ricavi": {
-    "2023": 56998000000.0,
-    "2024": 53803000000.0,
-    "2025": 56654000000.0,
-    "2026": 63325000000.0
-   },
    "utile_netto": {
     "2023": 12613000000.0,
     "2024": 10320000000.0,
@@ -28,29 +22,29 @@
   "debito_netto": 15608000512,
   "debito_netto_su_ebitda": 0.75,
   "debtToEquity": 60.965,
-  "dividendYield": 1.71,
+  "dividendYield": 1.52,
   "earningsGrowth": 0.583,
   "ebitda": 20699000832,
-  "enterpriseToEbitda": 19.444,
+  "enterpriseToEbitda": 21.827,
   "fiftyTwoWeekHigh": 130.37,
   "fiftyTwoWeekLow": 72.8,
   "financialCurrency": "USD",
-  "forwardPE": 16.7876,
+  "forwardPE": 19.3186,
   "freeCashflow": 10410250240,
   "grossMargins": 0.6407,
   "industry": "Communication Equipment",
   "longBusinessSummary": "Cisco Systems, Inc. designs, develops, and sells technologies to power, help, secure, and draw insights from the internet in the Americas, Europe, the Middle East, Africa, the Asia Pacific, Japan, and China. The company provides data center switching; network security, identity and access management, and secure access service edge; identity and agentic security solutions; interconnects public and private wireline and mobile networks, delivering connectivity to campus, data center, and branch networks; WEBEX suite, collaboration devices, and contact center; communication platform as a service software, including perpetual licenses, subscription arrangements, and hardware solutions; network assurance and observability suite; accelerated issue resolution, software support, and hardware replacement; professional services, such as planning, design, implementation, and high-value consulting; service and support packages, financing, and managed network services; and regional, national, and…",
   "longName": "Cisco Systems, Inc.",
-  "marketCap": 400868114432,
+  "marketCap": 461305872384,
   "numberOfAnalystOpinions": 24,
   "operatingCashflow": 15322000384,
   "operatingMargins": 0.2717,
   "payoutRatio": 0.4441,
-  "priceToBook": 7.753,
+  "priceToBook": 8.9218,
   "profitMargins": 0.2234,
   "quickRatio": 0.692,
   "quoteType": "EQUITY",
-  "recommendationKey": "buy",
+  "recommendationKey": "none",
   "returnOnAssets": 0.0908,
   "returnOnEquity": 0.3038,
   "revenueGrowth": 0.244,
@@ -58,7 +52,7 @@
   "targetMeanPrice": 129.0417,
   "totalCash": 15854000128,
   "totalDebt": 31462000640,
-  "trailingPE": 27.0426
+  "trailingPE": 31.1197
  },
  "v": 3
 }

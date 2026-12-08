@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-01",
+ "aggiornato": "2026-12-08",
  "dati": {
-  "beta": 0.581,
+  "beta": 0.48,
   "bilancio_annuale": {
-   "ricavi": {
-    "2023": 7389000000.0,
-    "2024": 7093000000.0,
-    "2025": 7104000000.0,
-    "2026": 6720000000.0
-   },
    "utile_netto": {
     "2023": 149000000.0,
     "2024": 280000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 5409999872,
   "debito_netto_su_ebitda": 4.17,
   "debtToEquity": 4623.14,
-  "dividendYield": 4.48,
+  "dividendYield": 4.4,
   "earningsGrowth": 1.138,
   "ebitda": 1296999936,
-  "enterpriseToEbitda": 14.723,
+  "enterpriseToEbitda": 14.912,
   "fiftyTwoWeekHigh": 128.9,
   "fiftyTwoWeekLow": 79.12,
   "financialCurrency": "USD",
-  "forwardPE": 17.6561,
+  "forwardPE": 18.3824,
   "freeCashflow": 207124992,
   "grossMargins": 0.4194,
   "industry": "Household & Personal Products",
   "longBusinessSummary": "The Clorox Company manufactures and markets consumer and professional products worldwide. It operates through four segments: Health and Wellness, Household, Lifestyle, and International. The company home care cleaning and disinfecting products and laundry additives, skin sanitization and cleaning products, professional cleaning and disinfecting products, and professional food service products under the Clorox, Clorox2, Pine-Sol, Scentiva, Tilex, Liquid-Plumr, Formula 409, Purell, GOJO, CloroxPro, Clorox Healthcare, Hidden Valley, Poett, Clorinda, and Chux brands. It also provides bags and wraps, cat litter, and grilling products under the Glad, Fresh Step, Scoop Away, Kingsford, and Ever Clean brands; and dressings, dips, seasonings, sauces, water-filtration products, and natural personal care products under the Brita and Burt's Bees brands. The company sells its products through mass retailers; grocery outlets; warehouse clubs; dollar stores; home hardware centers; drug, pet, and…",
   "longName": "The Clorox Company",
-  "marketCap": 13194163200,
+  "marketCap": 13736902656,
   "numberOfAnalystOpinions": 16,
   "operatingCashflow": 662000000,
   "operatingMargins": 0.1429,
   "payoutRatio": 0.8939,
-  "priceToBook": -338.2298,
+  "priceToBook": -352.1429,
   "profitMargins": 0.0941,
   "quickRatio": 0.314,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 5.3436,
   "revenueGrowth": 0.333,
   "sector": "Consumer Defensive",
-  "targetMeanPrice": 97.6875,
+  "targetMeanPrice": 97.9375,
   "totalCash": 184000000,
   "totalDebt": 5593999872,
-  "trailingPE": 19.5881
+  "trailingPE": 20.9207
  },
  "v": 3
 }

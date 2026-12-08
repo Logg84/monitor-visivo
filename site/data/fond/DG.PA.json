@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-01",
+ "aggiornato": "2026-12-08",
  "dati": {
-  "beta": 0.714,
+  "beta": 0.686,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 62514000000.0,
-    "2023": 69885000000.0,
-    "2024": 72768000000.0,
-    "2025": 75702000000.0
-   },
    "utile_netto": {
     "2022": 4259000000.0,
     "2023": 4702000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 25782998016,
   "debito_netto_su_ebitda": 2.02,
   "debtToEquity": 120.742,
-  "dividendYield": 4.38,
+  "dividendYield": 4.29,
   "earningsGrowth": 0.108,
   "ebitda": 12780000256,
-  "enterpriseToEbitda": 7.379,
+  "enterpriseToEbitda": 7.429,
   "fiftyTwoWeekHigh": 143.15,
   "fiftyTwoWeekLow": 104.25,
   "financialCurrency": "EUR",
-  "forwardPE": 11.882,
+  "forwardPE": 12.2025,
   "freeCashflow": 8071124992,
   "grossMargins": 0.1701,
   "industry": "Engineering & Construction",
   "longBusinessSummary": "Vinci SA, together with its subsidiaries, engages in concessions, energy, and construction businesses in France and internationally. It operates through Concessions, Energy Solutions, and Construction segments. The company's Concessions segment operates motorways, autoroutes, airports, highways, railways, and stadiums. Its Energy segment provides services to the manufacturing sector, infrastructure, building solutions and facilities management, and information and communication technology; and industrial and energy-related services, which includes development of renewable energy assets, as well as engineering, procurement, construction projects in the energy sector, and development of renewable energy production facilities of solar, and wind farms. The company's Construction segment engages in designing and undertaking projects, which includes general contractor; geotechnical, and structural engineering and related digital activities, as well as provision of services in nuclear…",
   "longName": "Vinci SA",
-  "marketCap": 64388911104,
-  "numberOfAnalystOpinions": 20,
+  "marketCap": 65131540480,
+  "numberOfAnalystOpinions": 21,
   "operatingCashflow": 12147000320,
   "operatingMargins": 0.1234,
   "payoutRatio": 0.5549,
-  "priceToBook": 2.1204,
+  "priceToBook": 2.1448,
   "profitMargins": 0.0671,
   "quickRatio": 0.616,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.1632,
   "revenueGrowth": 0.023,
   "sector": "Industrials",
-  "targetMeanPrice": 140.2,
+  "targetMeanPrice": 138.8571,
   "totalCash": 15564000256,
   "totalDebt": 41346998272,
-  "trailingPE": 12.9911
+  "trailingPE": 13.141
  },
  "v": 3
 }

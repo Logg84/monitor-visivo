@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-01",
+ "aggiornato": "2026-12-08",
  "dati": {
-  "beta": 1.426,
+  "beta": 1.353,
   "bilancio_annuale": {
-   "ricavi": {
-    "2023": 88898000000.0,
-    "2024": 91361000000.0,
-    "2025": 94425000000.0,
-    "2026": 102344000000.0
-   },
    "utile_netto": {
     "2023": 2354000000.0,
     "2024": 4972000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 41207000064,
   "debito_netto_su_ebitda": 1.83,
   "debtToEquity": 40.34,
-  "dividendYield": 1.56,
+  "dividendYield": 1.5,
   "earningsGrowth": 1.073,
   "ebitda": 22557999104,
-  "enterpriseToEbitda": 11.878,
-  "fiftyTwoWeekHigh": 131.59,
+  "enterpriseToEbitda": 12.208,
+  "fiftyTwoWeekHigh": 133.76,
   "fiftyTwoWeekLow": 92.19,
   "financialCurrency": "USD",
-  "forwardPE": 15.2973,
+  "forwardPE": 15.5414,
   "freeCashflow": 7451375104,
   "grossMargins": 0.3802,
   "industry": "Entertainment",
-  "longBusinessSummary": "The Walt Disney Company operates as an entertainment company in Americas, Europe, and the Asia Pacific. It operates in three segments: Entertainment, Sports, and Experiences. The company produces and distributes film and television content under the ABC Television Network, Disney, Freeform, FX, Fox, National Geographic, and Star brand television channels, as well as ABC television stations and A+E television networks; and produces original content under the Disney Branded Television, FX Productions, Lucasfilm, Marvel, National Geographic Studios, Pixar, Searchlight Pictures, Twentieth Century Studios, 20th Television, and Walt Disney Pictures banners. It also provides direct-to-consumer streaming services through Disney+, Disney+ Hotstar, and Hulu; sports-related video streaming content through ESPN, ESPN on ABC, ESPN+ DTC, and Star; sale/licensing of film and episodic content to television and video-on-demand services; theatrical, home entertainment, and music distribution services;…",
+  "longBusinessSummary": "The Walt Disney Company operates as an entertainment company in Americas, Europe, and the Asia Pacific. It operates in three segments: Entertainment, Sports, and Experiences. It produces and distributes film and television content under the ABC Television Network, Disney, Freeform, FX, Fox, National Geographic, and Star brand television channels, as well as ABC television stations and A+E television networks; and produces original content under the Disney Branded Television, FX Productions, Lucasfilm, Marvel, National Geographic Studios, Pixar, Searchlight Pictures, Twentieth Century Studios, 20th Television, and Walt Disney Pictures banners. It provides consumer streaming services through Disney+, Disney+ Hotstar, and Hulu; sports-related video streaming content through ESPN, ESPN on ABC, ESPN+ DTC, and Star; sale/licensing of film and episodic content to television and video-on-demand services; theatrical, home entertainment, and music distribution services; DVD and Blu-ray discs,…",
   "longName": "The Walt Disney Company",
-  "marketCap": 223717720064,
+  "marketCap": 227287531520,
   "numberOfAnalystOpinions": 31,
   "operatingCashflow": 19270000640,
   "operatingMargins": 0.1657,
   "payoutRatio": 0.2664,
-  "priceToBook": 2.0363,
+  "priceToBook": 2.0688,
   "profitMargins": 0.0967,
   "quickRatio": 0.575,
   "quoteType": "EQUITY",
@@ -58,7 +52,7 @@
   "targetMeanPrice": 131.3435,
   "totalCash": 6679000064,
   "totalDebt": 47886000128,
-  "trailingPE": 23.2647
+  "trailingPE": 23.6359
  },
  "v": 3
 }

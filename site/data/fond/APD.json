@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-01",
+ "aggiornato": "2026-12-08",
  "dati": {
-  "beta": 0.669,
+  "beta": 0.66,
   "bilancio_annuale": {
-   "ricavi": {
-    "2023": 12600000000.0,
-    "2024": 12100600000.0,
-    "2025": 12037300000.0,
-    "2026": 12990900000.0
-   },
    "utile_netto": {
     "2023": 2300200000.0,
     "2024": 3828200000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 17126399232,
   "debito_netto_su_ebitda": 3.66,
   "debtToEquity": 107.656,
-  "dividendYield": 2.28,
+  "dividendYield": 2.31,
   "earningsGrowth": 130.054,
   "ebitda": 4682500096,
-  "enterpriseToEbitda": 19.404,
-  "fiftyTwoWeekHigh": 324.0,
+  "enterpriseToEbitda": 19.205,
+  "fiftyTwoWeekHigh": 325.29,
   "fiftyTwoWeekLow": 229.11,
   "financialCurrency": "USD",
-  "forwardPE": 20.2566,
+  "forwardPE": 19.985,
   "freeCashflow": -287087488,
   "grossMargins": 0.3158,
   "industry": "Specialty Chemicals",
   "longBusinessSummary": "Air Products and Chemicals, Inc., an industrial gases company, provides industrial gases, related equipment, and applications to the energy, environmental, and other markets in the Americas, Asia, Europe, the Middle East, India, and internationally. The company produces and sells atmospheric gases, including oxygen, nitrogen, and argon; process gases, such as hydrogen, helium, carbon dioxide, carbon monoxide, and syngas; and specialty gases through on-site gases supply mode or merchant gases supply mode. It also designs, manufactures, and sells equipment for air separation, hydrocarbon recovery and purification, and liquid helium and liquid hydrogen transport and storage; manufactures turboexpanders and other precision rotating equipment; and fabricates helium and hydrogen transport and storage containers. In addition, the company provides cryogenic nitrogen plant, on-site gas generation, cryogenic oxygen plant, PSA hydrogen purification, and membrane separators and systems; and…",
   "longName": "Air Products and Chemicals, Inc.",
-  "marketCap": 70097199104,
-  "numberOfAnalystOpinions": 21,
+  "marketCap": 69157437440,
+  "numberOfAnalystOpinions": 22,
   "operatingCashflow": 4680699904,
   "operatingMargins": 0.2433,
   "payoutRatio": 3.0209,
-  "priceToBook": 4.9084,
+  "priceToBook": 4.8426,
   "profitMargins": 0.041,
   "quickRatio": 0.757,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.0319,
   "revenueGrowth": 0.123,
   "sector": "Basic Materials",
-  "targetMeanPrice": 346.9524,
+  "targetMeanPrice": 345.9091,
   "totalCash": 1337400064,
   "totalDebt": 18463799296,
-  "trailingPE": 131.7029
+  "trailingPE": 129.9372
  },
  "v": 3
 }

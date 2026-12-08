@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-01",
+ "aggiornato": "2026-12-08",
  "dati": {
-  "beta": 0.47,
+  "beta": 0.472,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 4695281000.0,
-    "2023": 5653094000.0,
-    "2024": 6826522000.0,
-    "2025": 6639492000.0
-   },
    "utile_netto": {
     "2022": 685047000.0,
     "2023": 1264453000.0,
@@ -19,21 +13,21 @@
   "country": "Italy",
   "currency": "EUR",
   "debito_netto": 9828739072,
-  "dividendYield": 7.51,
+  "dividendYield": 7.71,
   "earningsGrowth": 0.003,
   "fiftyTwoWeekHigh": 17.45,
   "fiftyTwoWeekLow": 10.94,
   "financialCurrency": "EUR",
-  "forwardPE": 10.0968,
+  "forwardPE": 9.9554,
   "grossMargins": 0.0,
   "industry": "Banks - Regional",
   "longBusinessSummary": "Banco BPM S.p.A. provides banking and financial products and services to individual, business, and corporate customers in Italy. The company operates through six segments: Commercial; Corporate and Investment Banking; Asset Management and Insurance; Other Partnerships; Finance; and Corporate Centre. It offers current account and digital services; safety deposit boxes; home, personal, property, and car and vehicle insurances; credit, telepass family, debit, payment, and prepaid cards; T3 Trading, web, and T3 mobile platforms; home and surrogacy mortgagees; long term car rental; personal loans, including salary-backed loan; calculate mortgage payments; mutual funds, insurance investment, saving, and certificate products; and supplementary pension securities comprising true life secure retirement and anima arts and crafts pension funds. The company also provides business current accounts; green and sustainable, ordinary financing, dedicated, subsidized, and condominium credit financing…",
   "longName": "Banco BPM S.p.A.",
-  "marketCap": 21053075456,
+  "marketCap": 20684251136,
   "numberOfAnalystOpinions": 14,
   "operatingMargins": 0.4669,
   "payoutRatio": 0.7874,
-  "priceToBook": 1.3274,
+  "priceToBook": 1.3041,
   "profitMargins": 0.3454,
   "quoteType": "EQUITY",
   "recommendationKey": "hold",
@@ -41,10 +35,10 @@
   "returnOnEquity": 0.1236,
   "revenueGrowth": 0.024,
   "sector": "Financial Services",
-  "targetMeanPrice": 15.3786,
+  "targetMeanPrice": 15.3214,
   "totalCash": 24164646912,
   "totalDebt": 33993385984,
-  "trailingPE": 10.9258
+  "trailingPE": 10.7344
  },
  "v": 3
 }

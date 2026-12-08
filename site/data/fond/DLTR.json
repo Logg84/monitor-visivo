@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-01",
+ "aggiornato": "2026-12-08",
  "dati": {
-  "beta": 0.685,
+  "beta": 0.644,
   "bilancio_annuale": {
-   "ricavi": {
-    "2023": 15411500000.0,
-    "2024": 16781100000.0,
-    "2025": 17578500000.0,
-    "2026": 19411800000.0
-   },
    "utile_netto": {
     "2023": 1615400000.0,
     "2024": -998400000.0,
@@ -31,22 +25,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": 0.033,
   "ebitda": 2496699904,
-  "enterpriseToEbitda": 13.685,
+  "enterpriseToEbitda": 13.897,
   "fiftyTwoWeekHigh": 156.99,
   "fiftyTwoWeekLow": 85.88,
   "financialCurrency": "USD",
-  "forwardPE": 17.8427,
+  "forwardPE": 18.7388,
   "freeCashflow": 1155837440,
   "grossMargins": 0.371,
   "industry": "Discount Stores",
   "longBusinessSummary": "Dollar Tree, Inc. operates retail discount stores under the Dollar Tree and Dollar Tree Canada brands in the United States and Canada. The company offers consumable merchandise comprising everyday consumables, such as household paper and chemicals, food, candy, health, personal care products, and frozen and refrigerated food; variety merchandise consisting of toys, durable housewares, gifts, stationery, party goods, greeting cards, softlines, arts and crafts supplies, and other items; and seasonal goods, including Christmas, Easter, Halloween, and Valentine's Day merchandise. The company was founded in 1986 and is based in Chesapeake, Virginia.",
   "longName": "Dollar Tree, Inc.",
-  "marketCap": 26510264320,
+  "marketCap": 27869335552,
   "numberOfAnalystOpinions": 27,
   "operatingCashflow": 3172999936,
   "operatingMargins": 0.0876,
   "payoutRatio": 0.0,
-  "priceToBook": 7.6452,
+  "priceToBook": 8.0371,
   "profitMargins": 0.0784,
   "quickRatio": 0.269,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.4632,
   "revenueGrowth": 0.069,
   "sector": "Consumer Defensive",
-  "targetMeanPrice": 152.5556,
+  "targetMeanPrice": 153.8519,
   "totalCash": 966400000,
   "totalDebt": 7744699904,
-  "trailingPE": 17.2627
+  "trailingPE": 18.1477
  },
  "v": 3
 }

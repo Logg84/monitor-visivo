@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-01",
+ "aggiornato": "2026-12-08",
  "dati": {
-  "beta": 0.184,
+  "beta": 0.168,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 5019400000.0,
-    "2023": 5578900000.0,
-    "2024": 6130100000.0,
-    "2025": 6520600000.0
-   },
    "utile_netto": {
     "2022": 2691000000.0,
     "2023": 3226200000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 1523500032,
   "debito_netto_su_ebitda": 0.31,
   "debtToEquity": 14.507,
-  "dividendYield": 1.64,
+  "dividendYield": 1.62,
   "earningsGrowth": 0.161,
   "ebitda": 4940700160,
-  "enterpriseToEbitda": 23.286,
+  "enterpriseToEbitda": 23.507,
   "fiftyTwoWeekHigh": 329.16,
   "fiftyTwoWeekLow": 218.31,
   "financialCurrency": "USD",
-  "forwardPE": 24.0566,
+  "forwardPE": 24.3403,
   "freeCashflow": 3051225088,
   "grossMargins": 1.0,
   "industry": "Financial Data & Stock Exchanges",
   "longBusinessSummary": "CME Group Inc., together with its subsidiaries, operates contract markets for the trading of futures and options on futures contracts worldwide. It offers futures and options products based on interest rates, equity indexes, and foreign exchange; and agricultural, energy, and metals commodities, as well as fixed income and foreign currency trading services. The company provides clearing house services, including clearing, settling, and guaranteeing futures and options contracts, and cleared swaps products traded through its exchanges. In addition, the company offers a range of market data services, including real-time and historical data services. It serves professional traders, financial institutions, institutional and individual investors, corporations, manufacturers, producers, governments, and central banks. CME Group Inc. partners with FutureSports to futures on sports indexes. The company was formerly known as Chicago Mercantile Exchange Holdings Inc. and changed its name to CME…",
   "longName": "CME Group Inc.",
-  "marketCap": 114120056832,
+  "marketCap": 115465887744,
   "numberOfAnalystOpinions": 16,
   "operatingCashflow": 4426800128,
   "operatingMargins": 0.6623,
   "payoutRatio": 0.9262,
-  "priceToBook": 4.2905,
+  "priceToBook": 4.3411,
   "profitMargins": 0.6348,
   "quickRatio": 0.02,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.1613,
   "revenueGrowth": 0.13,
   "sector": "Financial Services",
-  "targetMeanPrice": 318.125,
+  "targetMeanPrice": 321.9375,
   "totalCash": 2329499904,
   "totalDebt": 3852999936,
-  "trailingPE": 26.1336
+  "trailingPE": 26.4418
  },
  "v": 3
 }

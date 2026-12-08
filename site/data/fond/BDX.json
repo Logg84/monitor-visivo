@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-01",
+ "aggiornato": "2026-12-08",
  "dati": {
-  "beta": 0.28,
+  "beta": 0.243,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 18870000000.0,
-    "2023": 19372000000.0,
-    "2024": 20178000000.0,
-    "2025": 21840000000.0
-   },
    "utile_netto": {
     "2022": 1779000000.0,
     "2023": 1484000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 16148999872,
   "debito_netto_su_ebitda": 2.96,
   "debtToEquity": 68.398,
-  "dividendYield": 1.96,
+  "dividendYield": 1.93,
   "earningsGrowth": 0.486,
   "ebitda": 5449999872,
-  "enterpriseToEbitda": 13.747,
+  "enterpriseToEbitda": 13.902,
   "fiftyTwoWeekHigh": 222.78,
   "fiftyTwoWeekLow": 140.11,
   "financialCurrency": "USD",
-  "forwardPE": 15.0028,
+  "forwardPE": 15.0834,
   "freeCashflow": 4437000192,
   "grossMargins": 0.4736,
   "industry": "Medical Instruments & Supplies",
   "longBusinessSummary": "Becton, Dickinson and Company develops, manufactures, and sells medical supplies, devices, laboratory equipment, and diagnostic products for healthcare institutions, physicians, clinical laboratories, reference laboratories, pharmaceutical industry, and the general public worldwide. It operates through Medical Essentials, Connected Care, BioPharma Systems, and Interventional segments. The company provides peripheral intravenous (IV) and advanced peripheral catheters, central lines, acute dialysis catheters, vascular access technology, vascular care and preparation products, needle-free IV connectors and extensions sets, closed-system drug transfer devices, hazardous drug detections, hypodermic syringes and needles, anesthesia needles and trays, enteral syringes, and sharps disposal systems; IV medication safety and infusion therapy delivery systems, medication compounding workflow system, automated medication dispensing and supply management systems, informatics and analytics and…",
   "longName": "Becton, Dickinson and Company",
-  "marketCap": 57861480448,
-  "numberOfAnalystOpinions": 14,
+  "marketCap": 58167824384,
+  "numberOfAnalystOpinions": 15,
   "operatingCashflow": 3440000000,
   "operatingMargins": 0.1651,
   "payoutRatio": 0.83,
-  "priceToBook": 2.3477,
+  "priceToBook": 2.3601,
   "profitMargins": 0.0588,
   "quickRatio": 0.367,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.0566,
   "revenueGrowth": 0.054,
   "sector": "Healthcare",
-  "targetMeanPrice": 226.1429,
+  "targetMeanPrice": 227.7333,
   "totalCash": 733000000,
   "totalDebt": 16881999872,
-  "trailingPE": 42.1798
+  "trailingPE": 42.4032
  },
  "v": 3
 }

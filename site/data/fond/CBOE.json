@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-01",
+ "aggiornato": "2026-12-08",
  "dati": {
-  "beta": 0.362,
+  "beta": 0.34,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 3958500000.0,
-    "2023": 3773500000.0,
-    "2024": 4094500000.0,
-    "2025": 4714200000.0
-   },
    "utile_netto": {
     "2022": 235000000.0,
     "2023": 761400000.0,
@@ -28,25 +22,25 @@
   "debito_netto": -1084999936,
   "debito_netto_su_ebitda": -0.53,
   "debtToEquity": 26.628,
-  "dividendYield": 0.96,
+  "dividendYield": 0.9,
   "earningsGrowth": 0.432,
   "ebitda": 2029600000,
-  "enterpriseToEbitda": 17.902,
-  "fiftyTwoWeekHigh": 379.76,
+  "enterpriseToEbitda": 19.18,
+  "fiftyTwoWeekHigh": 389.265,
   "fiftyTwoWeekLow": 227.15,
   "financialCurrency": "USD",
-  "forwardPE": 23.4127,
+  "forwardPE": 24.891,
   "freeCashflow": 848625024,
   "grossMargins": 0.5388,
   "industry": "Financial Data & Stock Exchanges",
   "longBusinessSummary": "Cboe Global Markets, Inc., through its subsidiaries, operates as a derivatives and securities exchange network that delivers trading, clearing, and investment solutions in the United States and internationally. It operates through five segments: Options, North American Equities, Europe and Asia Pacific, Futures, and Global FX. The Options segment includes options on market indices, stocks of individual corporations, and exchange-traded products (ETPs), such as exchange-traded funds (ETFs) and exchange-traded notes (ETNs). This segment also offers trading in listed options through a single system. The North American Equities segment comprises U.S. equities and ETP transaction services. This segment also includes listing services on Cboe Canada, ETP listings on BZX, the Cboe Global Markets, Inc. common stock listing, and applicable market data. The Europe and Asia Pacific segment provides pan-European derivatives transaction services; ETPs, including exchange-traded funds,…",
   "longName": "Cboe Global Markets, Inc.",
-  "marketCap": 37967859712,
+  "marketCap": 40557334528,
   "numberOfAnalystOpinions": 15,
   "operatingCashflow": 2625999872,
   "operatingMargins": 0.3643,
   "payoutRatio": 0.2149,
-  "priceToBook": 6.4092,
+  "priceToBook": 6.8463,
   "profitMargins": 0.2805,
   "quickRatio": 0.797,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.2739,
   "revenueGrowth": 0.19,
   "sector": "Financial Services",
-  "targetMeanPrice": 360.2667,
+  "targetMeanPrice": 369.3333,
   "totalCash": 2663099904,
   "totalDebt": 1578099968,
-  "trailingPE": 25.9018
+  "trailingPE": 27.6683
  },
  "v": 3
 }

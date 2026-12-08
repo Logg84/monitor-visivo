@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-01",
+ "aggiornato": "2026-12-08",
  "dati": {
-  "beta": 0.45,
+  "beta": 0.432,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 5375600000.0,
-    "2023": 5867900000.0,
-    "2024": 6107100000.0,
-    "2025": 6203200000.0
-   },
    "utile_netto": {
     "2022": 413900000.0,
     "2023": 755600000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 1927000032,
   "debito_netto_su_ebitda": 1.39,
   "debtToEquity": 52.942,
-  "dividendYield": 1.1,
+  "dividendYield": 1.08,
   "earningsGrowth": 0.187,
   "ebitda": 1391100032,
-  "enterpriseToEbitda": 20.29,
-  "fiftyTwoWeekHigh": 115.46,
-  "fiftyTwoWeekLow": 81.49,
+  "enterpriseToEbitda": 20.657,
+  "fiftyTwoWeekHigh": 115.5,
+  "fiftyTwoWeekLow": 81.57,
   "financialCurrency": "USD",
-  "forwardPE": 27.3609,
+  "forwardPE": 27.8345,
   "freeCashflow": 777249984,
   "grossMargins": 0.4573,
   "industry": "Household & Personal Products",
   "longBusinessSummary": "Church & Dwight Co., Inc. develops, manufactures, and markets household, personal care, and specialty products. It operates in three segments: Consumer Domestic, Consumer International, and Specialty Products Division. The company offers baking soda, cat litters, laundry detergents, carpet deodorizers, and other baking soda-based products under the ARM & HAMMER brand; stain removers, cleaning solutions, laundry detergents, and bleach alternatives under the OXICLEAN brand; dry shampoos under the BATISTE brand; water flossers under the WATERPIK brand; oral care products under the THERABREATH brand; acne treatment products under the HERO brand; hand sanitizers under the TOUCHLAND brand; and condoms, lubricants, and vibrators under the TROJAN brand. It also provides home pregnancy and ovulation test kits under the FIRST RESPONSE brand; depilatories under the NAIR; oral analgesics under the ORAJEL brand; laundry detergents under the XTRA brand; and cold shortening and relief products under…",
   "longName": "Church & Dwight Co., Inc.",
-  "marketCap": 26183034880,
+  "marketCap": 26631495680,
   "numberOfAnalystOpinions": 18,
   "operatingCashflow": 1204600064,
   "operatingMargins": 0.1858,
   "payoutRatio": 0.3735,
-  "priceToBook": 5.869,
+  "priceToBook": 5.9695,
   "profitMargins": 0.1241,
   "quickRatio": 0.584,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.178,
   "revenueGrowth": 0.01,
   "sector": "Consumer Defensive",
-  "targetMeanPrice": 111.8333,
+  "targetMeanPrice": 112.1667,
   "totalCash": 446900000,
   "totalDebt": 2373900032,
-  "trailingPE": 34.0276
+  "trailingPE": 34.6104
  },
  "v": 3
 }

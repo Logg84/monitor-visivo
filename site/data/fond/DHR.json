@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-01",
+ "aggiornato": "2026-12-08",
  "dati": {
-  "beta": 0.803,
+  "beta": 0.796,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 26643000000.0,
-    "2023": 23890000000.0,
-    "2024": 23875000000.0,
-    "2025": 24568000000.0
-   },
    "utile_netto": {
     "2022": 7209000000.0,
     "2023": 4764000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 22100000768,
   "debito_netto_su_ebitda": 2.68,
   "debtToEquity": 51.8,
-  "dividendYield": 0.7,
+  "dividendYield": 0.69,
   "earningsGrowth": 0.378,
   "ebitda": 8256000000,
-  "enterpriseToEbitda": 22.191,
+  "enterpriseToEbitda": 22.559,
   "fiftyTwoWeekHigh": 242.8,
   "fiftyTwoWeekLow": 160.93,
   "financialCurrency": "USD",
-  "forwardPE": 24.1224,
+  "forwardPE": 25.288,
   "freeCashflow": 4746250240,
   "grossMargins": 0.5936,
   "industry": "Diagnostics & Research",
   "longBusinessSummary": "Danaher Corporation designs, manufactures, and markets professional, medical, research, and industrial products and services in the United States, China, and internationally. The company operates through Biotechnology, Life Sciences, and Diagnostics segments. The Biotechnology segment provides technologies, consumables, services, and solutions that advance, accelerate, and integrate the development and manufacture of therapeutics; cell line and cell culture media development services; cell culture media, process liquids and buffers for manufacturing, chromatography resins, filtration technologies, and aseptic fill finish; single-use hardware, consumables, and services, such as the design and installation of full manufacturing suites; lab filtration, separation, and purification; lab-scale protein purification and analytical tools; reagents, membranes, and services for diagnostic and assay development; and healthcare filtration solutions. The Life Sciences segment provides mass…",
   "longName": "Danaher Corporation",
-  "marketCap": 158146691072,
+  "marketCap": 165765922816,
   "numberOfAnalystOpinions": 21,
   "operatingCashflow": 6858999808,
   "operatingMargins": 0.2197,
   "payoutRatio": 0.2517,
-  "priceToBook": 2.9488,
+  "priceToBook": 3.0909,
   "profitMargins": 0.1691,
   "quickRatio": 1.194,
   "quoteType": "EQUITY",
@@ -58,7 +52,7 @@
   "targetMeanPrice": 259.8571,
   "totalCash": 5681999872,
   "totalDebt": 27782000640,
-  "trailingPE": 37.2169
+  "trailingPE": 39.0099
  },
  "v": 3
 }

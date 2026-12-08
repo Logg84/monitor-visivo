@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-01",
+ "aggiornato": "2026-12-08",
  "dati": {
-  "beta": 0.484,
+  "beta": 0.464,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 6563000000.0,
-    "2023": 10013000000.0,
-    "2024": 11337000000.0,
-    "2025": 12631000000.0
-   },
    "utile_netto": {
     "2022": -487000000.0,
     "2023": 1843000000.0,
@@ -22,29 +16,29 @@
   "debito_netto": -505000000,
   "debito_netto_su_ebitda": -0.14,
   "debtToEquity": 5.407,
-  "dividendYield": 1.98,
+  "dividendYield": 2.01,
   "earningsGrowth": -0.584,
   "ebitda": 3508000000,
-  "enterpriseToEbitda": 8.166,
+  "enterpriseToEbitda": 8.04,
   "fiftyTwoWeekHigh": 195.72,
   "fiftyTwoWeekLow": 153.4,
   "financialCurrency": "USD",
-  "forwardPE": 20.3792,
+  "forwardPE": 20.2958,
   "freeCashflow": 2405374976,
   "grossMargins": 0.262,
   "industry": "Insurance - Property & Casualty",
   "longBusinessSummary": "Cincinnati Financial Corporation provides property casualty insurance products in the United States. The company operates through five segments: Commercial Lines Insurance, Personal Lines Insurance, Excess and Surplus Lines Insurance, Life Insurance, and Investments. The Commercial Lines Insurance segment offers coverage for commercial casualty and property, commercial auto, and workers' compensation. This segment also provides contract and commercial surety bonds, and fidelity bonds; management liability; and machinery and equipment insurance products. The Personal Lines Insurance segment offers personal auto; homeowner; and other personal lines insurance, such as dwelling fire, inland marine, personal umbrella liability, and watercraft coverages. The Excess and Surplus Lines Insurance segment offers commercial casualty insurance that covers businesses for third-party liability from accidents occurring on their premises or arising out of their operations, such as injuries sustained…",
   "longName": "Cincinnati Financial Corporation",
-  "marketCap": 28864544768,
+  "marketCap": 28746342400,
   "numberOfAnalystOpinions": 6,
   "operatingCashflow": 3094000128,
   "operatingMargins": 0.2521,
   "payoutRatio": 0.2165,
-  "priceToBook": 1.7836,
+  "priceToBook": 1.7763,
   "profitMargins": 0.2007,
   "quickRatio": 0.876,
   "quoteType": "EQUITY",
-  "recommendationKey": "buy",
+  "recommendationKey": "none",
   "returnOnAssets": 0.0503,
   "returnOnEquity": 0.1687,
   "revenueGrowth": -0.182,
@@ -52,7 +46,7 @@
   "targetMeanPrice": 192.8333,
   "totalCash": 1380000000,
   "totalDebt": 875000000,
-  "trailingPE": 10.9895
+  "trailingPE": 10.9894
  },
  "v": 3
 }

@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-01",
+ "aggiornato": "2026-12-08",
  "dati": {
-  "beta": 1.127,
+  "beta": 1.154,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 24440000000.0,
-    "2023": 24918000000.0,
-    "2024": 23568000000.0,
-    "2025": 25533000000.0
-   },
    "utile_netto": {
     "2022": -160000000.0,
     "2023": 1623000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 22784000832,
   "debito_netto_su_ebitda": 2.4,
   "debtToEquity": 70.786,
-  "dividendYield": 0.71,
+  "dividendYield": 0.7,
   "earningsGrowth": 0.745,
   "ebitda": 9477000192,
-  "enterpriseToEbitda": 11.332,
+  "enterpriseToEbitda": 11.463,
   "fiftyTwoWeekHigh": 380.78,
   "fiftyTwoWeekLow": 228.63,
   "financialCurrency": "USD",
-  "forwardPE": 18.9114,
+  "forwardPE": 17.9182,
   "freeCashflow": -5374000128,
   "grossMargins": 0.2524,
   "industry": "Utilities - Independent Power Producers",
   "longBusinessSummary": "Constellation Energy Corporation produces and sells energy products and services in the United States. The company operates through five segments: Mid-Atlantic, Midwest, New York, ERCOT, and Other Power Regions. It offers electricity, natural gas, energy-related products, and sustainable solutions. The company has approximately 31,676 megawatts of generating capacity consisting of nuclear, wind, solar, natural gas, and hydroelectric assets. It serves distribution utilities, municipalities, cooperatives, and commercial, industrial, public sector, and residential customers. The company was incorporated in 2021 and is headquartered in Baltimore, Maryland.",
   "longName": "Constellation Energy Corporation",
-  "marketCap": 89108144128,
+  "marketCap": 84428234752,
   "numberOfAnalystOpinions": 23,
   "operatingCashflow": 5784000000,
   "operatingMargins": 0.1794,
   "payoutRatio": 0.134,
-  "priceToBook": 2.724,
+  "priceToBook": 2.5809,
   "profitMargins": 0.1276,
   "quickRatio": 0.48,
   "quoteType": "EQUITY",
@@ -58,7 +52,7 @@
   "targetMeanPrice": 337.8626,
   "totalCash": 603000000,
   "totalDebt": 23387000832,
-  "trailingPE": 20.3722
+  "trailingPE": 19.3023
  },
  "v": 3
 }

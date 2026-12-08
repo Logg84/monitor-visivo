@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-01",
+ "aggiornato": "2026-12-08",
  "dati": {
-  "beta": 1.338,
+  "beta": 1.334,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 3976060000.0,
-    "2023": 4129409000.0,
-    "2024": 4049989000.0,
-    "2025": 4015382000.0
-   },
    "utile_netto": {
     "2022": 486226000.0,
     "2023": 474624000.0,
@@ -31,22 +25,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": 5.236,
   "ebitda": 909380992,
-  "enterpriseToEbitda": 21.234,
+  "enterpriseToEbitda": 21.095,
   "fiftyTwoWeekHigh": 379.63,
   "fiftyTwoWeekLow": 146.2,
   "financialCurrency": "USD",
-  "forwardPE": 26.5869,
+  "forwardPE": 26.3471,
   "freeCashflow": 443239616,
   "grossMargins": 0.351,
   "industry": "Diagnostics & Research",
   "longBusinessSummary": "Charles River Laboratories International, Inc. provides drug discovery, non-clinical development, and safety testing services in the United States, Europe, Canada, the Asia Pacific, and internationally. The Research Models and Services segment produces and sells rodents, and purpose-bred rats and mice for use by researchers. This segment also provides a range of services to assist its clients in supporting the use of research models in research and screening pre-clinical drug candidates, including genetically engineered models and services, insourcing solutions, and research animal diagnostic services; and engages in development and production of cell therapies. The Discovery and Safety Assessment segment offers in vitro and in vivo discovery services for the discovery, development, and safety testing of novel drugs, molecule compounds, oligonucleotides, and biotherapeutics, and antibodies through delivery of preclinical drug and therapeutic candidates ready for safety assessment;…",
   "longName": "Charles River Laboratories International, Inc.",
-  "marketCap": 16521942016,
+  "marketCap": 16372919296,
   "numberOfAnalystOpinions": 14,
   "operatingCashflow": 622406976,
   "operatingMargins": 0.1427,
   "payoutRatio": 0.0,
-  "priceToBook": 5.1154,
+  "priceToBook": 5.0693,
   "profitMargins": 0.0101,
   "quickRatio": 0.859,
   "quoteType": "EQUITY",
@@ -58,7 +52,7 @@
   "targetMeanPrice": 350.6429,
   "totalCash": 200380992,
   "totalDebt": 2851930112,
-  "trailingPE": 374.7826
+  "trailingPE": 371.4022
  },
  "v": 3
 }

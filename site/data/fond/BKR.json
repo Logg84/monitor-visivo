@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-01",
+ "aggiornato": "2026-12-08",
  "dati": {
-  "beta": 1.058,
+  "beta": 1.095,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 21156000000.0,
-    "2023": 25506000000.0,
-    "2024": 27829000000.0,
-    "2025": 27733000000.0
-   },
    "utile_netto": {
     "2022": -601000000.0,
     "2023": 1943000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 12886000640,
   "debito_netto_su_ebitda": 2.57,
   "debtToEquity": 88.828,
-  "dividendYield": 1.92,
+  "dividendYield": 1.93,
   "earningsGrowth": -0.328,
   "ebitda": 5020000256,
-  "enterpriseToEbitda": 12.126,
+  "enterpriseToEbitda": 12.084,
   "fiftyTwoWeekHigh": 70.41,
   "fiftyTwoWeekLow": 44.26,
   "financialCurrency": "USD",
-  "forwardPE": 17.763,
+  "forwardPE": 17.2752,
   "freeCashflow": 5079750144,
   "grossMargins": 0.237,
   "industry": "Oil & Gas Equipment & Services",
   "longBusinessSummary": "Baker Hughes Company provides a portfolio of technologies and services to energy and industrial value chain. Its Oilfield Services & Equipment segment designs and manufactures exploration, appraisal, development, production, rejuvenation, and decommissioning products and related services for onshore and offshore oilfield operations. This segment also provides drilling services, drill bits, and drilling and completions fluids; completions, intervention, measurements, pressure pumping, and wireline services; artificial lift systems, and oilfield and industrial chemicals; subsea projects and services, flexible pipe systems, and surface pressure control systems; and integrated well services and solutions. It serves oil and natural gas companies; the United States and international independent oil and natural gas companies; national or state-owned oil companies; engineering, procurement, and construction contractors; geothermal companies; and other oilfield service companies. The company's…",
   "longName": "Baker Hughes Company",
-  "marketCap": 49177247744,
+  "marketCap": 47826657280,
   "numberOfAnalystOpinions": 24,
   "operatingCashflow": 4512000000,
   "operatingMargins": 0.122,
   "payoutRatio": 0.3162,
-  "priceToBook": 2.4417,
+  "priceToBook": 2.3746,
   "profitMargins": 0.1008,
   "quickRatio": 0.758,
   "quoteType": "EQUITY",
@@ -58,7 +52,7 @@
   "targetMeanPrice": 69.2917,
   "totalCash": 5377999872,
   "totalDebt": 18264000512,
-  "trailingPE": 16.6174
+  "trailingPE": 16.5498
  },
  "v": 3
 }

@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-01",
+ "aggiornato": "2026-12-08",
  "dati": {
-  "beta": 0.856,
+  "beta": 0.776,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 371377000.0,
-    "2023": 343696000.0,
-    "2024": 480421000.0,
-    "2025": 583690000.0
-   },
    "utile_netto": {
     "2022": -434767.0,
     "2023": 6487372.0,
@@ -28,24 +22,24 @@
   "debito_netto": -535701367,
   "debito_netto_su_ebitda": -22.9,
   "debtToEquity": 1.372,
-  "dividendYield": 0.38,
+  "dividendYield": 0.37,
   "ebitda": 23395468,
-  "enterpriseToEbitda": 54.901,
+  "enterpriseToEbitda": 56.48,
   "fiftyTwoWeekHigh": 44.85,
-  "fiftyTwoWeekLow": 23.55,
+  "fiftyTwoWeekLow": 25.8,
   "financialCurrency": "EUR",
-  "forwardPE": 123.9918,
+  "forwardPE": 126.9018,
   "freeCashflow": 86951360,
   "grossMargins": 0.2545,
   "industry": "Aerospace & Defense",
   "longBusinessSummary": "Avio S.p.A. designs, develops, produces, and integrates space launchers in Italy and internationally. The company involved in the design, development, and production of solid and liquid propulsion systems for launchers; design, development, and production of solid propulsion systems for tactical missiles; development, integration, and supply of complete light space launchers; research and development of new environmentally friendly propulsion systems and attitude control engines for satellites; liquid propulsion systems for satellites; and ground infrastructure for launcher preparation and launch. Avio S.p.A. was founded in 1984 and is headquartered in Colleferro, Italy.",
   "longName": "Avio S.p.A.",
-  "marketCap": 1918339584,
+  "marketCap": 1963361664,
   "numberOfAnalystOpinions": 7,
   "operatingCashflow": 167527008,
   "operatingMargins": 0.0161,
   "payoutRatio": 0.3097,
-  "priceToBook": 2.58,
+  "priceToBook": 2.6405,
   "profitMargins": 0.0345,
   "quickRatio": 0.892,
   "quoteType": "EQUITY",
@@ -57,7 +51,7 @@
   "targetMeanPrice": 42.2857,
   "totalCash": 545467264,
   "totalDebt": 9765897,
-  "trailingPE": 81.6667
+  "trailingPE": 83.5833
  },
  "v": 3
 }

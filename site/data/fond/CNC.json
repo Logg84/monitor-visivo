@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-01",
+ "aggiornato": "2026-12-08",
  "dati": {
-  "beta": 1.079,
+  "beta": 1.077,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 144547000000.0,
-    "2023": 153999000000.0,
-    "2024": 163071000000.0,
-    "2025": 194777000000.0
-   },
    "utile_netto": {
     "2022": 1202000000.0,
     "2023": 2702000000.0,
@@ -30,22 +24,22 @@
   "debtToEquity": 69.673,
   "dividendYield": 0.0,
   "ebitda": 4691999744,
-  "enterpriseToEbitda": 5.329,
+  "enterpriseToEbitda": 4.917,
   "fiftyTwoWeekHigh": 78.08,
   "fiftyTwoWeekLow": 31.63,
   "financialCurrency": "USD",
-  "forwardPE": 11.458,
+  "forwardPE": 11.0451,
   "freeCashflow": 3082749952,
   "grossMargins": 0.1134,
   "industry": "Healthcare Plans",
   "longBusinessSummary": "Centene Corporation operates as a managed care company that provides programs and services to under-insured families, and commercial organizations in the United States. It operates through four segments: Medicaid, Medicare, Commercial, and Other. The Medicaid segment offers the temporary assistance for needy families; medicaid expansion; aged, blind, or disabled; and children's health insurance programs, as well as long-term services and supports; foster care; and medicare-medicaid plans. This segment also provides healthcare products and services. The Medicare segment offers special needs and medicare supplement, and prescription drug plans. The Commercial segment provides health insurance marketplace product for individual and commercial group. The Other segment operates clinical healthcare and pharmacies, as well as offers vision and dental, behavioral health, and centralized services. It provides services through primary and specialty care physicians, hospitals, behavioral health…",
   "longName": "Centene Corporation",
-  "marketCap": 31600191488,
+  "marketCap": 30461534208,
   "numberOfAnalystOpinions": 18,
   "operatingCashflow": 4723999744,
   "operatingMargins": 0.0192,
   "payoutRatio": 0.0,
-  "priceToBook": 1.4227,
+  "priceToBook": 1.3714,
   "profitMargins": 0.0081,
   "quickRatio": 1.123,
   "quoteType": "EQUITY",
@@ -57,7 +51,7 @@
   "targetMeanPrice": 76.1111,
   "totalCash": 23586000896,
   "totalDebt": 15541999616,
-  "trailingPE": 21.5642
+  "trailingPE": 21.1443
  },
  "v": 3
 }

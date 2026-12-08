@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-01",
+ "aggiornato": "2026-12-08",
  "dati": {
-  "beta": 1.279,
+  "beta": 1.241,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 39408900000.0,
-    "2023": 41421000000.0,
-    "2024": 20077000000.0,
-    "2025": 19676000000.0
-   },
    "utile_netto": {
     "2022": 66600000.0,
     "2023": 1156000000.0,
@@ -28,13 +22,13 @@
   "debito_netto": 5988000128,
   "debito_netto_su_ebitda": 1.72,
   "debtToEquity": 141.733,
-  "dividendYield": 3.82,
+  "dividendYield": 3.66,
   "ebitda": 3480999936,
-  "enterpriseToEbitda": 5.85,
+  "enterpriseToEbitda": 6.045,
   "fiftyTwoWeekHigh": 77.5,
   "fiftyTwoWeekLow": 55.76,
   "financialCurrency": "EUR",
-  "forwardPE": 10.6269,
+  "forwardPE": 11.1341,
   "freeCashflow": -223875008,
   "grossMargins": 0.2833,
   "industry": "Auto Parts",
@@ -44,7 +38,7 @@
   "operatingCashflow": 1778000000,
   "operatingMargins": 0.1397,
   "payoutRatio": 0.649,
-  "priceToBook": 3.0666,
+  "priceToBook": 3.2129,
   "profitMargins": 0.0457,
   "quickRatio": 0.569,
   "quoteType": "EQUITY",
@@ -53,10 +47,10 @@
   "returnOnEquity": 0.1872,
   "revenueGrowth": -0.114,
   "sector": "Consumer Cyclical",
-  "targetMeanPrice": 80.5833,
+  "targetMeanPrice": 80.9167,
   "totalCash": 818000000,
   "totalDebt": 6806000128,
-  "trailingPE": 18.2199
+  "trailingPE": 18.8962
  },
  "v": 3
 }

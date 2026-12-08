@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-01",
+ "aggiornato": "2026-12-08",
  "dati": {
-  "beta": 0.895,
+  "beta": 0.896,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 51282000000.0,
-    "2023": 60248000000.0,
-    "2024": 50518000000.0,
-    "2025": 44665000000.0
-   },
    "utile_netto": {
     "2022": 7131000000.0,
     "2023": 10166000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 55884001280,
   "debito_netto_su_ebitda": 6.24,
   "debtToEquity": 216.659,
-  "dividendYield": 0.98,
+  "dividendYield": 1.03,
   "earningsGrowth": -0.01,
   "ebitda": 8956999680,
-  "enterpriseToEbitda": 26.074,
+  "enterpriseToEbitda": 26.142,
   "fiftyTwoWeekHigh": 721.22,
   "fiftyTwoWeekLow": 455.91,
   "financialCurrency": "USD",
-  "forwardPE": 28.5081,
+  "forwardPE": 24.6643,
   "freeCashflow": 3985125120,
   "grossMargins": 0.2611,
   "industry": "Farm & Heavy Construction Machinery",
   "longBusinessSummary": "Deere & Company manufactures and distributes various equipment worldwide. It operates through four segments: Production and Precision Agriculture, Small Agriculture and Turf, Construction and Forestry, and Financial Services. The Production and Precision Agriculture segment provides track and row crop tractors, harvesters, cotton pickers and strippers, sugarcane harvesters and loaders, soil preparation, tillage, seeding, and crop care equipment; and application equipment, such as sprayers and nutrient management, soil preparation machinery, and related attachments and service parts. The Small Agriculture and Turf segment offers specialty, utility, and compact tractors; self-propelled forage harvesters and attachments; rotary mowers, hay and forage equipment, and utility vehicles; turf and utility equipment, including riding lawn, commercial mowing, and golf course equipment, and utility vehicles, as well as implements for mowing, tilling, snow and debris handling, aerating,…",
   "longName": "Deere & Company",
-  "marketCap": 176103145472,
+  "marketCap": 175981805568,
   "numberOfAnalystOpinions": 23,
   "operatingCashflow": 5977999872,
   "operatingMargins": 0.1383,
   "payoutRatio": 0.3602,
-  "priceToBook": 6.2916,
+  "priceToBook": 6.2293,
   "profitMargins": 0.1019,
   "quickRatio": 1.947,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.1789,
   "revenueGrowth": -0.018,
   "sector": "Industrials",
-  "targetMeanPrice": 701.36,
+  "targetMeanPrice": 703.3165,
   "totalCash": 5333000192,
   "totalDebt": 61217001472,
-  "trailingPE": 36.3057
+  "trailingPE": 36.3616
  },
  "v": 3
 }

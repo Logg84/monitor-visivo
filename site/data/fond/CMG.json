@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-01",
+ "aggiornato": "2026-12-08",
  "dati": {
-  "beta": 0.986,
+  "beta": 0.918,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 8634652000.0,
-    "2023": 9871649000.0,
-    "2024": 11313853000.0,
-    "2025": 11925601000.0
-   },
    "utile_netto": {
     "2022": 899101000.0,
     "2023": 1228737000.0,
@@ -31,22 +25,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": -0.062,
   "ebitda": 2261161984,
-  "enterpriseToEbitda": 22.899,
+  "enterpriseToEbitda": 23.593,
   "fiftyTwoWeekHigh": 41.42,
   "fiftyTwoWeekLow": 27.31,
   "financialCurrency": "USD",
-  "forwardPE": 28.9717,
+  "forwardPE": 28.8281,
   "freeCashflow": 1184089728,
   "grossMargins": 0.3931,
   "industry": "Restaurants",
   "longBusinessSummary": "Chipotle Mexican Grill, Inc., together with its subsidiaries, owns and operates Chipotle Mexican Grill restaurants. The company sells food and beverages, such as burritos, burrito bowls, quesadillas, tacos, and salads, as well as kids' meals, chips, and sides. It also offers Mexican-inspired meals using responsibly sourced meats, such as chicken, beef, and pork under the Responsibly Raised brand. In addition, the company provides digital ordering through its website, mobile app, and third-party delivery platforms. It operates in the United States, Canada, France, Germany, Mexico, the Middle East, South Korea, and the United Kingdom. Chipotle Mexican Grill, Inc. was founded in 1993 and is headquartered in Newport Beach, California.",
   "longName": "Chipotle Mexican Grill, Inc.",
-  "marketCap": 48499142656,
+  "marketCap": 48258797568,
   "numberOfAnalystOpinions": 31,
   "operatingCashflow": 2347982080,
   "operatingMargins": 0.1472,
   "payoutRatio": 0.0,
-  "priceToBook": 19.7527,
+  "priceToBook": 19.6548,
   "profitMargins": 0.1083,
   "quickRatio": 0.693,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.4852,
   "revenueGrowth": 0.096,
   "sector": "Consumer Cyclical",
-  "targetMeanPrice": 40.6452,
+  "targetMeanPrice": 40.9032,
   "totalCash": 902563968,
   "totalDebt": 5599030784,
-  "trailingPE": 35.1743
+  "trailingPE": 35.0
  },
  "v": 3
 }

@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-01",
+ "aggiornato": "2026-12-08",
  "dati": {
-  "beta": 1.077,
+  "beta": 1.072,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 52862000000.0,
-    "2023": 60515000000.0,
-    "2024": 65949000000.0,
-    "2025": 72230000000.0
-   },
    "utile_netto": {
     "2022": 7514000000.0,
     "2023": 8374000000.0,
@@ -21,22 +15,22 @@
   "currentRatio": 1.578,
   "debito_netto": 16523001856,
   "debtToEquity": 167.573,
-  "dividendYield": 1.2,
+  "dividendYield": 1.23,
   "earningsGrowth": 0.309,
   "fiftyTwoWeekHigh": 387.49,
   "fiftyTwoWeekLow": 290.97,
   "financialCurrency": "USD",
-  "forwardPE": 15.5571,
+  "forwardPE": 15.3281,
   "grossMargins": 0.6195,
   "industry": "Credit Services",
   "longBusinessSummary": "American Express Company, together with its subsidiaries, operates as an integrated payments company in the United States, Europe, the Middle East and Africa, the Asia Pacific, Australia, New Zealand, Latin America, Canada, the Caribbean, and internationally. It operates through four segments: U.S. Consumer Services, Commercial Services, International Card Services, and Global Merchant and Network Services. The company offers credit and charge cards and complementary products and services, including travel, dining, and lifestyle and expense management products and services; and banking and other payment and financing products and services, including deposits and non-card lending. It also provides merchant acquisition and processing, servicing and settlement, fraud prevention, and point-of-sale marketing and information products and services, as well as network services. The company offers its products and services to consumers, small businesses, mid-sized companies, and large…",
   "longName": "American Express Company",
-  "marketCap": 210895323136,
+  "marketCap": 207790653440,
   "numberOfAnalystOpinions": 24,
   "operatingCashflow": 17625999360,
   "operatingMargins": 0.1936,
   "payoutRatio": 0.1532,
-  "priceToBook": 5.8953,
+  "priceToBook": 5.8085,
   "profitMargins": 0.1682,
   "quickRatio": 1.577,
   "quoteType": "EQUITY",
@@ -45,10 +39,10 @@
   "returnOnEquity": 0.3593,
   "revenueGrowth": 0.113,
   "sector": "Financial Services",
-  "targetMeanPrice": 363.7067,
+  "targetMeanPrice": 364.3317,
   "totalCash": 43463000064,
   "totalDebt": 59986001920,
-  "trailingPE": 17.7189
+  "trailingPE": 17.458
  },
  "v": 3
 }

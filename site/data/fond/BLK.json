@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-01",
+ "aggiornato": "2026-12-08",
  "dati": {
-  "beta": 1.382,
+  "beta": 1.361,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 17873000000.0,
-    "2023": 17859000000.0,
-    "2024": 20407000000.0,
-    "2025": 24216000000.0
-   },
    "utile_netto": {
     "2022": 5178000000.0,
     "2023": 5502000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": -1194999808,
   "debito_netto_su_ebitda": -0.1,
   "debtToEquity": 22.11,
-  "dividendYield": 1.97,
+  "dividendYield": 2.02,
   "earningsGrowth": 0.254,
   "ebitda": 12001999872,
-  "enterpriseToEbitda": 15.678,
+  "enterpriseToEbitda": 15.295,
   "fiftyTwoWeekHigh": 1242.12,
   "fiftyTwoWeekLow": 917.39,
   "financialCurrency": "USD",
-  "forwardPE": 17.9592,
+  "forwardPE": 17.5258,
   "freeCashflow": 8455499776,
   "grossMargins": 0.4828,
   "industry": "Asset Management",
   "longBusinessSummary": "BlackRock, Inc. is a publicly owned investment manager. The firm primarily provides its services to institutional, intermediary, and individual investors including corporate, public, union, and industry pension plans, insurance companies, third-party mutual funds, endowments, public institutions, governments, foundations, charities, sovereign wealth funds, corporations, official institutions, and banks. It also provides global risk management and advisory services. The firm manages separate client-focused equity, fixed income, and balanced portfolios. It also launches and manages open-end and closed-end mutual funds, offshore funds, unit trusts, and alternative investment vehicles including structured funds. The firm launches equity, fixed income, balanced, and real estate mutual funds. It also launches equity, fixed income, balanced, currency, commodity, and multi-asset exchange traded funds. The firm also launches and manages hedge funds. It invests in the public equity, fixed…",
   "longName": "BlackRock, Inc.",
-  "marketCap": 180127203328,
+  "marketCap": 175282929664,
   "numberOfAnalystOpinions": 18,
   "operatingCashflow": 5230000128,
   "operatingMargins": 0.3673,
   "payoutRatio": 0.51,
-  "priceToBook": 3.1023,
+  "priceToBook": 3.0189,
   "profitMargins": 0.2422,
   "quickRatio": 2.055,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.1161,
   "revenueGrowth": 0.191,
   "sector": "Financial Services",
-  "targetMeanPrice": 1366.0,
+  "targetMeanPrice": 1373.3889,
   "totalCash": 16179999744,
   "totalDebt": 14984999936,
-  "trailingPE": 26.5585
+  "trailingPE": 25.8443
  },
  "v": 3
 }

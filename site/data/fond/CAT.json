@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-01",
+ "aggiornato": "2026-12-08",
  "dati": {
-  "beta": 1.64,
+  "beta": 1.654,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 59427000000.0,
-    "2023": 67060000000.0,
-    "2024": 64809000000.0,
-    "2025": 67589000000.0
-   },
    "utile_netto": {
     "2022": 6705000000.0,
     "2023": 10335000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 38098998272,
   "debito_netto_su_ebitda": 2.25,
   "debtToEquity": 210.413,
-  "dividendYield": 1.14,
+  "dividendYield": 1.16,
   "earningsGrowth": 0.461,
   "ebitda": 16949999616,
-  "enterpriseToEbitda": 17.697,
+  "enterpriseToEbitda": 17.465,
   "fiftyTwoWeekHigh": 1073.46,
   "fiftyTwoWeekLow": 508.11,
   "financialCurrency": "USD",
-  "forwardPE": 18.3458,
+  "forwardPE": 17.5183,
   "freeCashflow": 3973250048,
   "grossMargins": 0.2954,
   "industry": "Farm & Heavy Construction Machinery",
   "longBusinessSummary": "Caterpillar Inc. provides construction and mining equipment, off-highway diesel and natural gas engines, industrial gas turbines, and diesel-electric locomotives in the United States and internationally. The Construction Industries segment offers asphalt pavers, cold planers, compactors, forestry machines, material handlers, motor graders, pipelayers, road reclaimers, telehandlers, track-type tractors, and track and wheel excavators; backhoe, compact track, skid steer, track-type, and wheel loaders; and related parts and work tools. Its Resource Industries segment provides electric rope and hydraulic shovels, draglines, rotary drills, hard rock vehicles, mining trucks, wheel loaders, off-highway and articulated trucks, wide-body trucks, wheel tractor scrapers and dozers, and landfill and soil compactors; machinery components, and wear and maintenance components; and technology products and services for fleet management, equipment management analytics, autonomous machine capabilities,…",
   "longName": "Caterpillar Inc.",
-  "marketCap": 269985136640,
+  "marketCap": 257808564224,
   "numberOfAnalystOpinions": 26,
   "operatingCashflow": 14183999488,
   "operatingMargins": 0.1876,
   "payoutRatio": 0.2418,
-  "priceToBook": 12.5673,
+  "priceToBook": 12.0005,
   "profitMargins": 0.1521,
   "quickRatio": 0.804,
   "quoteType": "EQUITY",
@@ -58,7 +52,7 @@
   "targetMeanPrice": 807.2604,
   "totalCash": 7102000128,
   "totalDebt": 45200998400,
-  "trailingPE": 23.1558
+  "trailingPE": 22.1115
  },
  "v": 3
 }

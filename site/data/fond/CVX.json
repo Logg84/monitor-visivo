@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-01",
+ "aggiornato": "2026-12-08",
  "dati": {
-  "beta": 0.453,
+  "beta": 0.486,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 235717000000.0,
-    "2023": 196913000000.0,
-    "2024": 193414000000.0,
-    "2025": 184432000000.0
-   },
    "utile_netto": {
     "2022": 35465000000.0,
     "2023": 21369000000.0,
@@ -31,22 +25,22 @@
   "dividendYield": 3.36,
   "earningsGrowth": 1.78,
   "ebitda": 58090999808,
-  "enterpriseToEbitda": 7.575,
+  "enterpriseToEbitda": 7.576,
   "fiftyTwoWeekHigh": 236.48,
   "fiftyTwoWeekLow": 146.49,
   "financialCurrency": "USD",
-  "forwardPE": 12.9668,
+  "forwardPE": 12.8781,
   "freeCashflow": 26048374784,
   "grossMargins": 0.4438,
   "industry": "Oil & Gas Integrated",
   "longBusinessSummary": "Chevron Corporation, through its subsidiaries, engages in the integrated energy and chemicals operations. It operates through Upstream and Downstream segments. The Upstream segment engages in the exploration for, development, production, and transportation of crude oil and natural gas; processing, liquefaction, transportation, and regasification of liquefied natural gas; transportation of crude oil through pipelines; transportation, storage, and marketing of natural gas; carbon capture and storage; and operation of a gas-to-liquids plant. The Downstream segment refines crude oil into petroleum products; markets crude oil, refined products, and lubricants; manufactures and markets renewable fuels; transports crude oil and refined products through pipeline, marine vessel, motor equipment, and rail car; and manufactures and markets commodity petrochemicals, plastics for industrial uses, and fuel and lubricant additives. The company operates in North America, South America, Europe,…",
   "longName": "Chevron Corporation",
-  "marketCap": 416807288832,
+  "marketCap": 414543839232,
   "numberOfAnalystOpinions": 24,
   "operatingCashflow": 51949998080,
   "operatingMargins": 0.151,
   "payoutRatio": 0.5176,
-  "priceToBook": 2.1449,
+  "priceToBook": 2.1332,
   "profitMargins": 0.1192,
   "quickRatio": 0.93,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.1385,
   "revenueGrowth": 0.348,
   "sector": "Energy",
-  "targetMeanPrice": 242.2917,
+  "targetMeanPrice": 243.4583,
   "totalCash": 12803999744,
   "totalDebt": 33533999104,
-  "trailingPE": 15.6836
+  "trailingPE": 15.5984
  },
  "v": 3
 }

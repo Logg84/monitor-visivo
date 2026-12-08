@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-01",
+ "aggiornato": "2026-12-08",
  "dati": {
-  "beta": 1.235,
+  "beta": 1.269,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 28074000000.0,
-    "2023": 34065000000.0,
-    "2024": 34102000000.0,
-    "2025": 33670000000.0
-   },
    "utile_netto": {
     "2022": 2151000000.0,
     "2023": 735000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 3935000064,
   "debito_netto_su_ebitda": 0.73,
   "debtToEquity": 56.601,
-  "dividendYield": 2.02,
+  "dividendYield": 2.04,
   "earningsGrowth": 1.137,
   "ebitda": 5360000000,
-  "enterpriseToEbitda": 12.048,
+  "enterpriseToEbitda": 11.949,
   "fiftyTwoWeekHigh": 737.76,
   "fiftyTwoWeekLow": 400.51,
   "financialCurrency": "USD",
-  "forwardPE": 13.5249,
+  "forwardPE": 12.9233,
   "freeCashflow": 2342249984,
   "grossMargins": 0.2624,
   "industry": "Specialty Industrial Machinery",
   "longBusinessSummary": "Cummins Inc. offers various power solutions worldwide. The company operates through five segments: Engine, Distribution, Components, Power Systems, and Accelera. It offers diesel and natural gas-powered engines; and drivetrain systems, including axles, drivelines, brakes, and suspension systems; and on- and off-highway, and other products. The company also provides aftertreatment technology and solutions comprising custom engineering systems and integrated controls, oxidation catalysts, particulate filters, and selective catalytic reduction systems, as well as engineered components, including dosers; turbochargers, fuel systems, and valvetrain technologies; electronic control modules, sensors, and supporting software; and automated manual transmissions, and automatic transmissions for internal combustion engines. In addition, it sells and offers support services power generation systems, high-horsepower engines, and heavy-duty and medium-duty engines; offers application engineering…",
   "longName": "Cummins Inc.",
-  "marketCap": 62495293440,
-  "numberOfAnalystOpinions": 19,
+  "marketCap": 59868999680,
+  "numberOfAnalystOpinions": 20,
   "operatingCashflow": 4746999808,
   "operatingMargins": 0.1184,
   "payoutRatio": 0.3421,
-  "priceToBook": 4.6906,
+  "priceToBook": 4.4935,
   "profitMargins": 0.0926,
   "quickRatio": 0.972,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.2505,
   "revenueGrowth": 0.135,
   "sector": "Industrials",
-  "targetMeanPrice": 620.1631,
+  "targetMeanPrice": 612.255,
   "totalCash": 4184999936,
   "totalDebt": 8120000000,
-  "trailingPE": 19.0309
+  "trailingPE": 18.2311
  },
  "v": 3
 }

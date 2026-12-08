@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-01",
+ "aggiornato": "2026-12-08",
  "dati": {
-  "beta": 1.602,
+  "beta": 1.55,
   "bilancio_annuale": {
-   "ricavi": {
-    "2023": 7849400000.0,
-    "2024": 8478000000.0,
-    "2025": 8770700000.0,
-    "2026": 9415300000.0
-   },
    "utile_netto": {
     "2023": 882800000.0,
     "2024": 464800000.0,
@@ -28,37 +22,37 @@
   "debito_netto": 602999808,
   "debito_netto_su_ebitda": 0.32,
   "debtToEquity": 26.123,
-  "dividendYield": 3.81,
+  "dividendYield": 3.93,
   "earningsGrowth": 2.421,
   "ebitda": 1873200000,
-  "enterpriseToEbitda": 11.268,
+  "enterpriseToEbitda": 10.97,
   "fiftyTwoWeekHigh": 36.79,
-  "fiftyTwoWeekLow": 22.38,
+  "fiftyTwoWeekLow": 22.58,
   "financialCurrency": "USD",
-  "forwardPE": 9.6337,
+  "forwardPE": 9.2266,
   "freeCashflow": -3664987392,
   "grossMargins": 0.3832,
   "industry": "Asset Management",
   "longBusinessSummary": "Franklin Templeton Inc. is a publicly owned asset investment manager. Through its subsidiaries, the firm provides its services to individuals, institutions, pension plans, trusts, and partnerships. It launches equity, fixed income, balanced, and multi-asset mutual funds through its subsidiaries. The firm invests in the public equity, fixed income, and alternative markets. Franklin Resources, Inc. was founded in 1947 and is based in San Mateo, California with an additional office in Calgary, Alberta; Dubai, United Arab Emirates; Edinburgh, Midlothian; Fort Lauderdale, Florida; Hyderabad, India; London, Greater London; Rancho Cordova, California; Shanghai, Shanghai Province; Singapore; Stamford, Connecticut; and Vienna.",
   "longName": "Franklin Templeton Inc.",
-  "marketCap": 17947750400,
+  "marketCap": 17189251072,
   "numberOfAnalystOpinions": 14,
   "operatingCashflow": 836700032,
   "operatingMargins": 0.1662,
   "payoutRatio": 0.6701,
-  "priceToBook": 1.509,
+  "priceToBook": 1.4453,
   "profitMargins": 0.1142,
   "quickRatio": 1.196,
   "quoteType": "EQUITY",
-  "recommendationKey": "none",
+  "recommendationKey": "hold",
   "returnOnAssets": 0.0276,
   "returnOnEquity": 0.1042,
   "revenueGrowth": 0.039,
   "sector": "Financial Services",
-  "targetMeanPrice": 37.0714,
+  "targetMeanPrice": 37.5,
   "totalCash": 3227800064,
   "totalDebt": 3830799872,
-  "trailingPE": 17.7767
+  "trailingPE": 17.0254
  },
  "v": 3
 }

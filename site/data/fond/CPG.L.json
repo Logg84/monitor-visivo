@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-01",
+ "aggiornato": "2026-12-08",
  "dati": {
-  "beta": 0.612,
+  "beta": 0.589,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 28489112227.805695,
-    "2023": 37907000000.0,
-    "2024": 42002000000.0,
-    "2025": 46070000000.0
-   },
    "utile_netto": {
     "2022": 1242881072.026801,
     "2023": 1607000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 7900999744,
   "debito_netto_su_ebitda": 1.93,
   "debtToEquity": 93.824,
-  "dividendYield": 1.92,
+  "dividendYield": 1.85,
   "earningsGrowth": 0.236,
   "ebitda": 4103000064,
-  "enterpriseToEbitda": 16.646,
-  "fiftyTwoWeekHigh": 36.55,
+  "enterpriseToEbitda": 17.185,
+  "fiftyTwoWeekHigh": 37.31,
   "fiftyTwoWeekLow": 26.0,
   "financialCurrency": "USD",
-  "forwardPE": 19.8403,
-  "freeCashflow": 1734499968,
+  "forwardPE": 20.5694,
+  "freeCashflow": 1725124992,
   "grossMargins": 0.7344,
   "industry": "Restaurants",
   "longBusinessSummary": "Compass Group PLC provides food and support services in North America and internationally. The company offers support services, such as cleaning in hospitals; reception services at corporate headquarters; managing remote camps; grounds and facilities services at schools and universities; insurance brokerage services; and others. It serves business and industry; healthcare and senior living; education; sports and leisure; and defense, offshore, and remote sectors. The company was founded in 1941 and is based in Chertsey, the United Kingdom.",
   "longName": "Compass Group PLC",
-  "marketCap": 60242362368,
-  "numberOfAnalystOpinions": 20,
+  "marketCap": 62544744448,
+  "numberOfAnalystOpinions": 19,
   "operatingCashflow": 3816000000,
   "operatingMargins": 0.0669,
   "payoutRatio": 0.5439,
-  "priceToBook": 6.8823,
+  "priceToBook": 7.1348,
   "profitMargins": 0.0442,
   "quickRatio": 0.663,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.2723,
   "revenueGrowth": 0.101,
   "sector": "Consumer Cyclical",
-  "targetMeanPrice": 39.585,
+  "targetMeanPrice": 40.0368,
   "totalCash": 439000000,
   "totalDebt": 8339999744,
-  "trailingPE": 26.8409
+  "trailingPE": 27.8258
  },
  "v": 3
 }

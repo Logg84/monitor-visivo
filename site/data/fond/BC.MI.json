@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-01",
+ "aggiornato": "2026-12-08",
  "dati": {
-  "beta": 0.922,
+  "beta": 0.912,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 919708000.0,
-    "2023": 1139420000.0,
-    "2024": 1278540000.0,
-    "2025": 1407951000.0
-   },
    "utile_netto": {
     "2022": 80599000.0,
     "2023": 114617000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 1045977952,
   "debito_netto_su_ebitda": 3.43,
   "debtToEquity": 217.133,
-  "dividendYield": 1.17,
+  "dividendYield": 1.21,
   "earningsGrowth": 0.038,
   "ebitda": 304871008,
-  "enterpriseToEbitda": 22.67,
+  "enterpriseToEbitda": 22.398,
   "fiftyTwoWeekHigh": 102.4,
   "fiftyTwoWeekLow": 69.02,
   "financialCurrency": "EUR",
-  "forwardPE": 32.4734,
+  "forwardPE": 31.6578,
   "freeCashflow": 169665248,
   "grossMargins": 0.5458,
   "industry": "Luxury Goods",
   "longBusinessSummary": "Brunello Cucinelli S.p.A., together with its subsidiaries, engages in the production and sale of clothing, accessories, and lifestyle products in Italy, Europe, the United States, and Asia. The company offers women's collection, including coats and jackets, blazers, knitwear, jumpsuits, dresses, t-shirts and tops, shirts, skirts, pants, denim, beach and travel wear, and matching sets; sneakers, heels, boots, loafers, sandals, and flat shoes; hats, belts, eyewear, jewelry, scarves, leather goods, and other accessories; mini bags and clutches; crossbody bags and backpacks; and handbags and shoppers. It also provides men's collection, such as coats and jackets, knitwear, blazers, suits, tuxedos, t-shirts and polos, shirts, pants, denim, travel and beach wear, and ready-to-wear products; sneakers, lace-ups, loafers, slides and flip-flops, espadrilles, leisure products, and other shoes; leather goods, bags, hats, belts, scarves; other accessories; and kids, fragrance, and gift products. In…",
   "longName": "Brunello Cucinelli S.p.A.",
-  "marketCap": 5848000000,
+  "marketCap": 5701120000,
   "numberOfAnalystOpinions": 22,
   "operatingCashflow": 290843008,
   "operatingMargins": 0.1686,
   "payoutRatio": 0.5129,
-  "priceToBook": 10.6726,
+  "priceToBook": 10.4046,
   "profitMargins": 0.0936,
   "quickRatio": 0.593,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.2679,
   "revenueGrowth": 0.095,
   "sector": "Consumer Cyclical",
-  "targetMeanPrice": 99.5182,
+  "targetMeanPrice": 99.7727,
   "totalCash": 181460000,
   "totalDebt": 1227437952,
-  "trailingPE": 42.3645
+  "trailingPE": 41.3005
  },
  "v": 3
 }

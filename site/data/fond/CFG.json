@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-01",
+ "aggiornato": "2026-12-08",
  "dati": {
-  "beta": 1.095,
+  "beta": 1.092,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 8021000000.0,
-    "2023": 8224000000.0,
-    "2024": 7809000000.0,
-    "2025": 8247000000.0
-   },
    "utile_netto": {
     "2022": 2073000000.0,
     "2023": 1608000000.0,
@@ -19,22 +13,22 @@
   "country": "United States",
   "currency": "USD",
   "debito_netto": 4273999872,
-  "dividendYield": 3.35,
+  "dividendYield": 3.56,
   "earningsGrowth": 0.343,
   "fiftyTwoWeekHigh": 75.33,
-  "fiftyTwoWeekLow": 54.27,
+  "fiftyTwoWeekLow": 55.09,
   "financialCurrency": "USD",
-  "forwardPE": 9.4424,
+  "forwardPE": 9.0069,
   "grossMargins": 0.0,
   "industry": "Banks - Regional",
   "longBusinessSummary": "Citizens Financial Group, Inc. operates as the bank holding company that provides retail and commercial banking products and services to individuals, small businesses, middle-market companies, large corporations, and institutions in the United States. The company operates through two segments, Consumer Banking and Commercial Banking. The Consumer Banking segment offers deposit products, mortgage and home equity lending products, credit cards, business loans, and wealth management services; and education and point-of-sale finance loans, as well as digital deposit products. This segment serves its customers through telephone service centers, as well as through its online and mobile platforms. The Commercial Banking segment provides various financial products and solutions, including lending and leasing, deposit and treasury management services, foreign exchange, and interest rate and commodity risk management solutions, as well as syndicated loans, corporate finance, mergers and…",
   "longName": "Citizens Financial Group, Inc.",
-  "marketCap": 25721808896,
+  "marketCap": 24535484416,
   "numberOfAnalystOpinions": 19,
   "operatingCashflow": 1258000000,
   "operatingMargins": 0.3407,
   "payoutRatio": 0.3717,
-  "priceToBook": 1.1261,
+  "priceToBook": 1.0742,
   "profitMargins": 0.2702,
   "quoteType": "EQUITY",
   "recommendationKey": "strong_buy",
@@ -45,7 +39,7 @@
   "targetMeanPrice": 76.5,
   "totalCash": 13557999616,
   "totalDebt": 17831999488,
-  "trailingPE": 12.2475
+  "trailingPE": 11.8242
  },
  "v": 3
 }

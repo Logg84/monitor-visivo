@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-01",
+ "aggiornato": "2026-12-08",
  "dati": {
-  "beta": 1.002,
+  "beta": 1.021,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 4691834000.0,
-    "2023": 5477061000.0,
-    "2024": 5554968000.0,
-    "2025": 6112692000.0
-   },
    "utile_netto": {
     "2022": 377684000.0,
     "2023": 948838000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 20054689152,
   "debito_netto_su_ebitda": 5.95,
   "debtToEquity": 69.085,
-  "dividendYield": 2.97,
+  "dividendYield": 2.93,
   "earningsGrowth": 2.205,
   "ebitda": 3367802112,
-  "enterpriseToEbitda": 25.236,
+  "enterpriseToEbitda": 25.497,
   "fiftyTwoWeekHigh": 208.14,
   "fiftyTwoWeekLow": 146.23,
   "financialCurrency": "USD",
-  "forwardPE": 58.7467,
+  "forwardPE": 57.5989,
   "freeCashflow": 3930522112,
   "grossMargins": 0.5703,
   "industry": "REIT - Specialty",
   "longBusinessSummary": "Digital Realty Trust, Inc. brings companies and data together by delivering the full spectrum of data center, colocation and interconnection solutions. Platform DIGITAL, the company's global data center platform, provides customers with a secure data meeting place and a proven Pervasive Datacenter Architecture (PDx) solution methodology for powering innovation, from cloud and digital transformation to emerging technologies like artificial intelligence (AI), and efficiently managing Data Gravity challenges. Digital Realty gives its customers access to the connected data communities that matter to them with a global data center footprint of 300+ facilities in 55+ metros across 30+ countries on six continents. Digital Realty Trust, Inc. was founded in 2004 and is based in Austin, Texas.",
   "longName": "Digital Realty Trust, Inc.",
-  "marketCap": 65421496320,
+  "marketCap": 64143331328,
   "numberOfAnalystOpinions": 33,
   "operatingCashflow": 2696439040,
   "operatingMargins": 0.1885,
   "payoutRatio": 2.0591,
-  "priceToBook": 2.3266,
+  "priceToBook": 2.2812,
   "profitMargins": 0.1309,
   "quickRatio": 0.574,
   "quoteType": "EQUITY",
@@ -58,7 +52,7 @@
   "targetMeanPrice": 223.697,
   "totalCash": 837094016,
   "totalDebt": 20891783168,
-  "trailingPE": 71.3992
+  "trailingPE": 70.2996
  },
  "v": 3
 }

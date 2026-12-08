@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-01",
+ "aggiornato": "2026-12-08",
  "dati": {
-  "beta": 0.857,
+  "beta": 0.841,
   "bilancio_annuale": {
-   "ricavi": {
-    "2023": 8815769000.0,
-    "2024": 9596615000.0,
-    "2025": 10340181000.0,
-    "2026": 11264761000.0
-   },
    "utile_netto": {
     "2023": 1348010000.0,
     "2024": 1571592000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 2346795072,
   "debito_netto_su_ebitda": 0.76,
   "debtToEquity": 52.096,
-  "dividendYield": 0.92,
+  "dividendYield": 0.94,
   "earningsGrowth": 0.133,
   "ebitda": 3104722944,
-  "enterpriseToEbitda": 29.634,
+  "enterpriseToEbitda": 28.91,
   "fiftyTwoWeekHigh": 233.46,
   "fiftyTwoWeekLow": 161.16,
   "financialCurrency": "USD",
-  "forwardPE": 36.3823,
+  "forwardPE": 35.9928,
   "freeCashflow": 1743985280,
   "grossMargins": 0.5099,
   "industry": "Specialty Business Services",
   "longBusinessSummary": "Cintas Corporation provides corporate identity uniforms and other garments in the United States, Canada, and Latin America. It operates through Uniform Rental and Facility Services, First Aid and Safety Services, and All Other segments. The company offers rental and servicing of uniforms and other garments, including flame resistant clothing, mats, mops and shop towels, and other ancillary items. It also provides restroom cleaning services and supplies; and sells uniforms from catalogs. In addition, the company offers first aid and safety products and services; workplace water services; and fire protection products and services. Further, it provides automated external defibrillators; eye-wash stations; safety training; fire extinguishers; sprinkler systems; and alarm services. The company sells its products and services through its distribution network and local delivery routes, or local representatives to small service and manufacturing companies, as well as major corporations. It…",
   "longName": "Cintas Corporation",
-  "marketCap": 89004384256,
+  "marketCap": 88051400704,
   "numberOfAnalystOpinions": 16,
   "operatingCashflow": 2434129920,
   "operatingMargins": 0.2361,
   "payoutRatio": 0.3688,
-  "priceToBook": 17.2066,
+  "priceToBook": 17.0223,
   "profitMargins": 0.1782,
   "quickRatio": 0.722,
   "quoteType": "EQUITY",
@@ -58,7 +52,7 @@
   "targetMeanPrice": 218.4375,
   "totalCash": 364579008,
   "totalDebt": 2711374080,
-  "trailingPE": 44.211
+  "trailingPE": 43.7377
  },
  "v": 3
 }

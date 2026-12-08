@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-01",
+ "aggiornato": "2026-12-08",
  "dati": {
-  "beta": 0.853,
+  "beta": 0.843,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 3291836000.0,
-    "2023": 3937559000.0,
-    "2024": 4200436000.0,
-    "2025": 5001743000.0
-   },
    "utile_netto": {
     "2022": -178361000.0,
     "2023": 2051781000.0,
@@ -19,21 +13,21 @@
   "country": "Italy",
   "currency": "EUR",
   "debito_netto": 36124499968,
-  "dividendYield": 7.97,
+  "dividendYield": 7.95,
   "earningsGrowth": -0.496,
   "fiftyTwoWeekHigh": 12.084,
   "fiftyTwoWeekLow": 6.848,
   "financialCurrency": "EUR",
-  "forwardPE": 12.0326,
+  "forwardPE": 11.9379,
   "grossMargins": 0.0,
   "industry": "Banks - Regional",
   "longBusinessSummary": "Banca Monte dei Paschi di Siena S.p.A., together with its subsidiaries, provides various banking products and services in Italy and internationally. It operates through four segments: Retail Banking, Wealth Management, Corporate Banking, and Large Corporate and Investment Banking. The company offers savings and deposit accounts, cards, advanced payment systems, insurance products, pensions, mortgages, and loans, as well as financial advisory, electronic payment, self-service customer operations, and consultancy services. It also provides asset management, financial planning, consultancy on non-financial services, and fiduciary and trust services; and credit intermediation, collaboration with trade associations, factoring offers, and third-party custody and storage services for dairy products. In addition, the company offers corporate and structured finance, medium and long-term credit, and specialized support, as well as leasing and bancassurance. It serves private customers,…",
   "longName": "Banca Monte dei Paschi di Siena S.p.A.",
-  "marketCap": 33270677504,
+  "marketCap": 32918220800,
   "numberOfAnalystOpinions": 6,
   "operatingMargins": 0.4557,
   "payoutRatio": 0.8106,
-  "priceToBook": 1.2404,
+  "priceToBook": 1.2272,
   "profitMargins": 0.7193,
   "quoteType": "EQUITY",
   "recommendationKey": "buy",
@@ -44,7 +38,7 @@
   "targetMeanPrice": 11.9,
   "totalCash": 52812300288,
   "totalDebt": 88936800256,
-  "trailingPE": 11.0606
+  "trailingPE": 10.9434
  },
  "v": 3
 }

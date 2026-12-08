@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-01",
+ "aggiornato": "2026-12-08",
  "dati": {
-  "beta": 1.045,
+  "beta": 1.033,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 26656000000.0,
-    "2023": 28875000000.0,
-    "2024": 30047000000.0,
-    "2025": 32099000000.0
-   },
    "utile_netto": {
     "2022": 5525000000.0,
     "2023": 4772000000.0,
@@ -19,21 +13,21 @@
   "country": "Germany",
   "currency": "EUR",
   "debito_netto": -95553978368,
-  "dividendYield": 3.29,
+  "dividendYield": 3.32,
   "earningsGrowth": 0.056,
   "fiftyTwoWeekHigh": 35.845,
   "fiftyTwoWeekLow": 23.815,
   "financialCurrency": "EUR",
-  "forwardPE": 7.844,
+  "forwardPE": 7.6545,
   "grossMargins": 0.0,
   "industry": "Banks - Regional",
   "longBusinessSummary": "Deutsche Bank Aktiengesellschaft, a stock corporation, provides corporate and investment banking, private clients, and asset management products and services in Germany, the United Kingdom, the rest of Europe, the Americas, the Asia-Pacific, the Middle East, and Africa. It operates through Corporate Bank, Investment Bank, Private Bank, and Asset Management segments. The Corporate Bank segment offers cash management services, such as integrated payments and FX solutions; trade finance and lending offerings, including documentary and guarantee business, and structured trade finance and lending; and depository receipts, corporate trust, document custody, and securities services. The Investment Bank segment provides financing solutions in industries and asset classes; institutional sales, trading, and structuring in foreign exchange, rates, emerging markets, and credit trading; liquidity, market making services, and specialized risk management solutions for fixed income and currencies…",
   "longName": "Deutsche Bank Aktiengesellschaft",
-  "marketCap": 57643966464,
+  "marketCap": 55187255296,
   "numberOfAnalystOpinions": 18,
   "operatingMargins": 0.3228,
   "payoutRatio": 0.3004,
-  "priceToBook": 0.7259,
+  "priceToBook": 0.7087,
   "profitMargins": 0.2267,
   "quoteType": "EQUITY",
   "recommendationKey": "buy",
@@ -44,7 +38,7 @@
   "targetMeanPrice": 35.5831,
   "totalCash": 657327980544,
   "totalDebt": 561774002176,
-  "trailingPE": 9.3363
+  "trailingPE": 8.9265
  },
  "v": 3
 }

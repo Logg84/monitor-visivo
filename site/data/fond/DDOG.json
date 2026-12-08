@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-01",
+ "aggiornato": "2026-12-08",
  "dati": {
-  "beta": 1.509,
+  "beta": 1.587,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 1675100000.0,
-    "2023": 2128359000.0,
-    "2024": 2684275000.0,
-    "2025": 3427158000.0
-   },
    "utile_netto": {
     "2022": -50160000.0,
     "2023": 48568000.0,
@@ -31,22 +25,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": 2.316,
   "ebitda": 170272992,
-  "enterpriseToEbitda": 339.228,
+  "enterpriseToEbitda": 347.243,
   "fiftyTwoWeekHigh": 300.68,
   "fiftyTwoWeekLow": 98.01,
   "financialCurrency": "USD",
-  "forwardPE": 58.0823,
+  "forwardPE": 59.3421,
   "freeCashflow": 1066487872,
   "grossMargins": 0.7961,
   "industry": "Software - Application",
   "longBusinessSummary": "Datadog, Inc. operates an observability and security platform for cloud applications in the United States and internationally. The company's products comprise infrastructure and application performance monitoring, log management, observability pipelines, synthetics, real user monitoring, product analytics, continuous profiler, database monitoring, data observability, LLM observability, error tracking, network monitoring, incident response, workflow automation and App builder, event management, bits AI SRE, cloud cost management, cloud security, code security, cloud SIEM, threat management, sensitive data scanner, and CI visibility. Datadog, Inc. was incorporated in 2010 and is headquartered in New York, New York.",
   "longName": "Datadog, Inc.",
-  "marketCap": 66745937920,
+  "marketCap": 68193722368,
   "numberOfAnalystOpinions": 48,
   "operatingCashflow": 1267515008,
   "operatingMargins": 0.0236,
   "payoutRatio": 0.0,
-  "priceToBook": 14.1533,
+  "priceToBook": 14.4603,
   "profitMargins": 0.0612,
   "quickRatio": 3.393,
   "quoteType": "EQUITY",
@@ -58,7 +52,7 @@
   "targetMeanPrice": 268.2364,
   "totalCash": 5233587200,
   "totalDebt": 1307234048,
-  "trailingPE": 256.7639
+  "trailingPE": 262.3333
  },
  "v": 3
 }

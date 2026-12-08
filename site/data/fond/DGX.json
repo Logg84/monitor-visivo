@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-01",
+ "aggiornato": "2026-12-08",
  "dati": {
-  "beta": 0.545,
+  "beta": 0.526,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 9883000000.0,
-    "2023": 9252000000.0,
-    "2024": 9872000000.0,
-    "2025": 11035000000.0
-   },
    "utile_netto": {
     "2022": 946000000.0,
     "2023": 854000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 5600000192,
   "debito_netto_su_ebitda": 2.38,
   "debtToEquity": 79.654,
-  "dividendYield": 1.31,
+  "dividendYield": 1.27,
   "earningsGrowth": 0.287,
   "ebitda": 2352000000,
-  "enterpriseToEbitda": 14.852,
-  "fiftyTwoWeekHigh": 268.37,
+  "enterpriseToEbitda": 15.21,
+  "fiftyTwoWeekHigh": 274.88,
   "fiftyTwoWeekLow": 171.18,
   "financialCurrency": "USD",
-  "forwardPE": 22.0167,
+  "forwardPE": 22.665,
   "freeCashflow": 872499968,
   "grossMargins": 0.3318,
   "industry": "Diagnostics & Research",
   "longBusinessSummary": "Quest Diagnostics Incorporated provides diagnostic testing and services in the United States. The company develops and delivers diagnostic information services, such as routine, non-routine and advanced clinical testing, anatomic pathology testing, and other diagnostic information services. It also provides services under the Quest Diagnostics brand, as well as under the AmeriPath, Dermpath Diagnostics, ExamOne, and Quanum brands to physicians, hospitals, patients and consumers, health plans, government agencies, employers, retailers, pharmaceutical companies and insurers commercial clinical laboratories, and accountable care organizations through a network of laboratories, patient service centers, phlebotomists in physician offices, call centers and mobile phlebotomists, nurses, and other health and wellness professionals. In addition, the company offers risk assessment services for the life insurance industry; healthcare IT healthcare providers and payers; testing and medical…",
   "longName": "Quest Diagnostics Incorporated",
-  "marketCap": 29028532224,
+  "marketCap": 29883379712,
   "numberOfAnalystOpinions": 15,
   "operatingCashflow": 1951000064,
   "operatingMargins": 0.1492,
   "payoutRatio": 0.251,
-  "priceToBook": 3.8029,
+  "priceToBook": 3.9148,
   "profitMargins": 0.0954,
   "quickRatio": 1.368,
   "quoteType": "EQUITY",
@@ -58,7 +52,7 @@
   "targetMeanPrice": 257.5333,
   "totalCash": 797000000,
   "totalDebt": 6397000192,
-  "trailingPE": 26.2799
+  "trailingPE": 27.0538
  },
  "v": 3
 }

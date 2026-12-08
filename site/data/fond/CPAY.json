@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-01",
+ "aggiornato": "2026-12-08",
  "dati": {
-  "beta": 0.922,
+  "beta": 0.871,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 3427129000.0,
-    "2023": 3757719000.0,
-    "2024": 3974589000.0,
-    "2025": 4528403000.0
-   },
    "utile_netto": {
     "2022": 954327000.0,
     "2023": 981890000.0,
@@ -31,22 +25,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": 0.448,
   "ebitda": 2966083072,
-  "enterpriseToEbitda": 12.679,
+  "enterpriseToEbitda": 12.928,
   "fiftyTwoWeekHigh": 479.53,
   "fiftyTwoWeekLow": 281.16,
   "financialCurrency": "USD",
-  "forwardPE": 14.1047,
+  "forwardPE": 14.5225,
   "freeCashflow": 1995098624,
   "grossMargins": 0.8083,
   "industry": "Software - Infrastructure",
   "longBusinessSummary": "Corpay, Inc. operates as a payments company that helps businesses and consumers to manage and pay their expenses. It operates through Corporate Payments, Vehicle Payments, Lodging Payments, and Other segments. The company offers vehicle payment solutions for fuel, tolls and parking, vehicle compliance, auto insurance and road assistance, fleet maintenance, and long-haul transportation services, as well as prepaid food and transportation vouchers and cards. It also provides corporate payment solutions, such as cross-border payments, spend management solutions, AP modernization, virtual cards, and purchasing and T&E cards. Additionally, it offers lodging payments solutions for employees who travel overnight for work purposes; traveling crews and stranded passengers from airlines and cruise lines; workforce lodging solutions for business travel programs; airline logistics, crew management, insurance, and other payments solutions. Further, the company offers gifts and payroll cards. It…",
   "longName": "Corpay, Inc.",
-  "marketCap": 28725909504,
-  "numberOfAnalystOpinions": 15,
+  "marketCap": 29576734720,
+  "numberOfAnalystOpinions": 16,
   "operatingCashflow": 1529021056,
   "operatingMargins": 0.4979,
   "payoutRatio": 0.0,
-  "priceToBook": 8.7732,
+  "priceToBook": 9.0331,
   "profitMargins": 0.2373,
   "quickRatio": 0.493,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.3221,
   "revenueGrowth": 0.179,
   "sector": "Technology",
-  "targetMeanPrice": 496.6667,
+  "targetMeanPrice": 499.9375,
   "totalCash": 3123687936,
   "totalDebt": 11378806784,
-  "trailingPE": 24.6861
+  "trailingPE": 25.4173
  },
  "v": 3
 }

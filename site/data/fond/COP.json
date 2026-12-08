@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-01",
+ "aggiornato": "2026-12-08",
  "dati": {
-  "beta": 0.162,
+  "beta": 0.2,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 78494000000.0,
-    "2023": 56141000000.0,
-    "2024": 54745000000.0,
-    "2025": 58944000000.0
-   },
    "utile_netto": {
     "2022": 18680000000.0,
     "2023": 10957000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 13332999168,
   "debito_netto_su_ebitda": 0.45,
   "debtToEquity": 35.25,
-  "dividendYield": 2.69,
+  "dividendYield": 2.74,
   "earningsGrowth": 1.419,
   "ebitda": 29834000384,
-  "enterpriseToEbitda": 5.935,
+  "enterpriseToEbitda": 5.837,
   "fiftyTwoWeekHigh": 154.28,
-  "fiftyTwoWeekLow": 88.58,
+  "fiftyTwoWeekLow": 90.75,
   "financialCurrency": "USD",
-  "forwardPE": 12.1809,
+  "forwardPE": 11.8981,
   "freeCashflow": 11464625152,
   "grossMargins": 0.4901,
   "industry": "Oil & Gas E&P",
   "longBusinessSummary": "ConocoPhillips explores for, produces, transports, and markets crude oil, bitumen, natural gas, liquefied natural gas (LNG), and natural gas liquids. It operates in five segments: Alaska; Lower 48; Canada; Europe, Middle East and North Africa; and Asia Pacific. The company's portfolio includes unconventional plays in North America; conventional assets in North America, Europe, Asia, and Australia; global LNG developments; oil sands assets in Canada; and an inventory of global exploration prospects. It serves in the United States, Canada, China, Equatorial Guinea, Libya, Malaysia, Norway, Singapore, the United Kingdom, and internationally. ConocoPhillips was founded in 1917 and is headquartered in Houston, Texas.",
   "longName": "ConocoPhillips",
-  "marketCap": 165526913024,
+  "marketCap": 161684324352,
   "numberOfAnalystOpinions": 27,
   "operatingCashflow": 23242000384,
   "operatingMargins": 0.2588,
   "payoutRatio": 0.3541,
-  "priceToBook": 2.5083,
+  "priceToBook": 2.4501,
   "profitMargins": 0.1676,
   "quickRatio": 1.298,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.1766,
   "revenueGrowth": 0.293,
   "sector": "Energy",
-  "targetMeanPrice": 152.7037,
+  "targetMeanPrice": 153.4444,
   "totalCash": 9928999936,
   "totalDebt": 23261999104,
-  "trailingPE": 14.7524
+  "trailingPE": 14.4099
  },
  "v": 3
 }

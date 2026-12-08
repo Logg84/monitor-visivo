@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-01",
+ "aggiornato": "2026-12-08",
  "dati": {
-  "beta": 1.219,
+  "beta": 1.186,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 32723000000.0,
-    "2023": 34949000000.0,
-    "2024": 35572000000.0,
-    "2025": 37447000000.0
-   },
    "utile_netto": {
     "2022": 3862000000.0,
     "2023": 3154000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 16473000960,
   "debito_netto_su_ebitda": 2.12,
   "debtToEquity": 81.669,
-  "dividendYield": 1.62,
+  "dividendYield": 1.67,
   "earningsGrowth": -0.158,
   "ebitda": 7766000128,
-  "enterpriseToEbitda": 10.569,
+  "enterpriseToEbitda": 10.327,
   "fiftyTwoWeekHigh": 131.55,
   "fiftyTwoWeekLow": 78.62,
   "financialCurrency": "USD",
-  "forwardPE": 16.1915,
+  "forwardPE": 15.6658,
   "freeCashflow": 2278125056,
   "grossMargins": 0.3623,
   "industry": "Building Materials",
   "longBusinessSummary": "CRH plc, together with its subsidiaries, provides building materials solutions in Ireland, the United States, the United Kingdom, rest of Europe, and internationally. It operates through three segments: Americas Materials Solutions, Americas Building Solutions, and International Solutions. The company offers building materials for the construction and maintenance of public infrastructure, and commercial and residential buildings, as well as construction and renovation of transportation infrastructure, critical utility networks, commercial and residential buildings, and outdoor living spaces; paving and construction services; and produces and sells aggregates, cementitious materials, ready mixed concrete and mortars, and asphalt. It also manufactures, supplies, and delivers building products for the built environment in communities in North America; and provides building and infrastructure solutions for complex critical utility infrastructure, such as water, energy, transportation, and…",
   "longName": "CRH plc",
-  "marketCap": 63722450944,
+  "marketCap": 61653581824,
   "numberOfAnalystOpinions": 24,
   "operatingCashflow": 5185999872,
   "operatingMargins": 0.1411,
   "payoutRatio": 0.29,
-  "priceToBook": 2.5487,
+  "priceToBook": 2.4659,
   "profitMargins": 0.0919,
   "quickRatio": 1.001,
   "quoteType": "EQUITY",
@@ -58,7 +52,7 @@
   "targetMeanPrice": 120.7917,
   "totalCash": 5107999744,
   "totalDebt": 21581000704,
-  "trailingPE": 17.9047
+  "trailingPE": 17.3234
  },
  "v": 3
 }

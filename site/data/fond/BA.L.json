@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-01",
+ "aggiornato": "2026-12-08",
  "dati": {
-  "beta": -0.056,
+  "beta": -0.023,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 21258000000.0,
-    "2023": 23078000000.0,
-    "2024": 26312000000.0,
-    "2025": 28336000000.0
-   },
    "utile_netto": {
     "2022": 1591000000.0,
     "2023": 1857000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 4953000448,
   "debito_netto_su_ebitda": 1.32,
   "debtToEquity": 72.95,
-  "dividendYield": 1.96,
+  "dividendYield": 1.82,
   "earningsGrowth": 0.056,
   "ebitda": 3752999936,
-  "enterpriseToEbitda": 16.917,
+  "enterpriseToEbitda": 18.137,
   "fiftyTwoWeekHigh": 2360.0,
   "fiftyTwoWeekLow": 1529.0,
   "financialCurrency": "GBP",
-  "forwardPE": 20.3475,
+  "forwardPE": 21.9035,
   "freeCashflow": 2938374912,
   "grossMargins": 0.1331,
   "industry": "Aerospace & Defense",
   "longBusinessSummary": "BAE Systems plc provides defense, aerospace, and security solutions in the United States, the United Kingdom, the Middle East, Australia, Kingdom of Saudi Arabia, Europe, and internationally. The company operates through five segments: Electronic Systems, Platforms & Services, Air, Maritime, and Cyber & Intelligence. The Electronic Systems segment offers electronic warfare systems, navigation systems, electro-optical sensors, military and commercial avionics, and precision guided solutions and communications systems, as well as space electronics, spacecraft, and ground and tactical systems. The Platforms & Services segment manufactures and sells combat vehicles, weapons, and munitions; and offers naval ship repair services, as well as operates and manages two government-owned and contractor-operated ammunition plants. The Air segment develops future combat air systems and falconworks alongside edgewing, and eurofighter and MBDA. The Maritime segment provides maritime and land…",
   "longName": "BAE Systems plc",
-  "marketCap": 56973586432,
+  "marketCap": 61436674048,
   "numberOfAnalystOpinions": 20,
   "operatingCashflow": 5600999936,
   "operatingMargins": 0.0991,
   "payoutRatio": 0.5201,
-  "priceToBook": 4.7158,
+  "priceToBook": 5.0859,
   "profitMargins": 0.0719,
   "quickRatio": 0.897,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.1863,
   "revenueGrowth": 0.077,
   "sector": "Industrials",
-  "targetMeanPrice": 2289.4,
+  "targetMeanPrice": 2296.65,
   "totalCash": 4200000000,
   "totalDebt": 9153000448,
-  "trailingPE": 27.8571
+  "trailingPE": 30.0429
  },
  "v": 3
 }

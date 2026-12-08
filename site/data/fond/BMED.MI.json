@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-01",
+ "aggiornato": "2026-12-08",
  "dati": {
-  "beta": 0.782,
+  "beta": 0.789,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 1410849000.0,
-    "2023": 1918460000.0,
-    "2024": 2419351000.0,
-    "2025": 2440482000.0
-   },
    "utile_netto": {
     "2022": 506829000.0,
     "2023": 821870000.0,
@@ -19,21 +13,21 @@
   "country": "Italy",
   "currency": "EUR",
   "debito_netto": -201000064,
-  "dividendYield": 5.15,
+  "dividendYield": 5.16,
   "earningsGrowth": 0.163,
   "fiftyTwoWeekHigh": 24.81,
   "fiftyTwoWeekLow": 15.99,
   "financialCurrency": "EUR",
-  "forwardPE": 13.3742,
+  "forwardPE": 13.0245,
   "grossMargins": 0.0,
   "industry": "Banks - Regional",
   "longBusinessSummary": "Banca Mediolanum S.p.A. engages in the provision of various banking products and services in Italy. It offers current accounts; deposits products; and mortgage and personal loans. The company also provides credit cards, debit cards, and prepaid cards; investment products, such as mutual funds, unit linked policies, investment strategies, trading services, asset management services, social security, and bond issues and certificates; and insurance policies, including health and personal, life, serious illness, and autonomy protection, as well as protection assistance, and home and family protection. In addition, it offers SelfyCare Pet for reimbursement of veterinary expenses; SelfyCare Travel for assistance and coverage for risks arising during trips; and SelfyCare LifeProject for a specific life project. Banca Mediolanum S.p.A. founded in 1982 and is headquartered in Basiglio, Italy.",
   "longName": "Banca Mediolanum S.p.A.",
-  "marketCap": 16150833152,
+  "marketCap": 15728540672,
   "numberOfAnalystOpinions": 12,
   "operatingMargins": 0.6418,
   "payoutRatio": 0.7073,
-  "priceToBook": 3.3151,
+  "priceToBook": 3.2284,
   "profitMargins": 0.5278,
   "quoteType": "EQUITY",
   "recommendationKey": "buy",
@@ -44,7 +38,7 @@
   "targetMeanPrice": 26.1417,
   "totalCash": 1807000064,
   "totalDebt": 1606000000,
-  "trailingPE": 12.3164
+  "trailingPE": 11.9944
  },
  "v": 3
 }

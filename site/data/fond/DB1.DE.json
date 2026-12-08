@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-01",
+ "aggiornato": "2026-12-08",
  "dati": {
-  "beta": 0.272,
+  "beta": 0.276,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 5225300000.0,
-    "2023": 6096100000.0,
-    "2024": 7023000000.0,
-    "2025": 7381000000.0
-   },
    "utile_netto": {
     "2022": 1494400000.0,
     "2023": 1724000000.0,
@@ -26,22 +20,22 @@
   "currency": "EUR",
   "currentRatio": 1.013,
   "debtToEquity": 72.225,
-  "dividendYield": 1.31,
+  "dividendYield": 1.32,
   "earningsGrowth": 0.198,
   "ebitda": 3476999936,
   "fiftyTwoWeekHigh": 333.0,
   "fiftyTwoWeekLow": 200.1,
   "financialCurrency": "EUR",
-  "forwardPE": 23.1422,
+  "forwardPE": 23.0257,
   "grossMargins": 0.8,
   "industry": "Financial Data & Stock Exchanges",
   "longBusinessSummary": "Deutsche Börse AG operates as an international exchange organization in Germany, rest of Europe, the United States, and the Asia-Pacific. The company operates through four segments: Investment Management Solutions, Trading & Clearing, Fund Services, and Securities Services. The Investment Management Solutions segment offers financial data, analytics, and software-as-a-service solutions including research, data collection, data analysis, and the provision of indices, analytics and investment management software to institutional investors, banks, and corporate clients. The Trading & Clearing segment engages in the development and operation of markets and trading systems for securities, derivatives, commodities, currencies, digital assets, and other asset classes. This segment handles settlement of transactions through clearing houses. Its Fund Services segment provides infrastructure and services for fund processing, including order routing, settlement, custody, data and distribution…",
   "longName": "Deutsche Börse AG",
-  "marketCap": 56984412160,
+  "marketCap": 56699318272,
   "numberOfAnalystOpinions": 14,
   "operatingMargins": 0.4103,
   "payoutRatio": 0.3468,
-  "priceToBook": 5.2337,
+  "priceToBook": 5.2075,
   "profitMargins": 0.2739,
   "quoteType": "EQUITY",
   "recommendationKey": "buy",
@@ -51,7 +45,7 @@
   "sector": "Financial Services",
   "targetMeanPrice": 321.3571,
   "totalDebt": 8242999808,
-  "trailingPE": 26.4079
+  "trailingPE": 26.2758
  },
  "v": 3
 }

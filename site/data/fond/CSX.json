@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-01",
+ "aggiornato": "2026-12-08",
  "dati": {
-  "beta": 1.108,
+  "beta": 1.102,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 14853000000.0,
-    "2023": 14657000000.0,
-    "2024": 14540000000.0,
-    "2025": 14092000000.0
-   },
    "utile_netto": {
     "2022": 4114000000.0,
     "2023": 3668000000.0,
@@ -28,29 +22,29 @@
   "debito_netto": 17835001088,
   "debito_netto_su_ebitda": 2.5,
   "debtToEquity": 135.169,
-  "dividendYield": 1.09,
+  "dividendYield": 1.08,
   "earningsGrowth": 0.538,
   "ebitda": 7138999808,
-  "enterpriseToEbitda": 15.726,
+  "enterpriseToEbitda": 15.834,
   "fiftyTwoWeekHigh": 53.6,
-  "fiftyTwoWeekLow": 34.33,
+  "fiftyTwoWeekLow": 34.79,
   "financialCurrency": "USD",
-  "forwardPE": 22.2049,
+  "forwardPE": 21.6672,
   "freeCashflow": 2421499904,
   "grossMargins": 0.4778,
   "industry": "Railroads",
   "longBusinessSummary": "CSX Corporation, together with its subsidiaries, provides rail-based freight transportation services in the United States and Canada. It operates through two segments: rail and trucking. The company offers rail services; and transportation of intermodal containers and trailers, as well as other transportation services, such as rail-to-truck transfers and bulk commodity operations. It also transports chemicals, agricultural and food products, minerals, automotive, forest products, fertilizers, and metals and equipment; and coal, coke, and iron ore to electricity-generating power plants, steel manufacturers, and industrial plants, as well as exports coal to deep-water port facilities. In addition, the company provides intermodal services through a network of approximately 30 terminals transporting manufactured consumer goods in containers; and drayage services, including the pickup and delivery of intermodal shipments. It serves the automotive industry with distribution centers and…",
   "longName": "CSX Corporation",
-  "marketCap": 95930449920,
+  "marketCap": 93607763968,
   "numberOfAnalystOpinions": 23,
   "operatingCashflow": 5601999872,
   "operatingMargins": 0.3678,
   "payoutRatio": 0.2865,
-  "priceToBook": 6.6684,
+  "priceToBook": 6.5069,
   "profitMargins": 0.2397,
   "quickRatio": 0.717,
   "quoteType": "EQUITY",
-  "recommendationKey": "buy",
+  "recommendationKey": "none",
   "returnOnAssets": 0.0777,
   "returnOnEquity": 0.2639,
   "revenueGrowth": 0.12,
@@ -58,7 +52,7 @@
   "targetMeanPrice": 53.8074,
   "totalCash": 1604999936,
   "totalDebt": 19440001024,
-  "trailingPE": 26.9637
+  "trailingPE": 26.041
  },
  "v": 3
 }

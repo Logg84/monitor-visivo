@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-01",
+ "aggiornato": "2026-12-08",
  "dati": {
-  "beta": 0.286,
+  "beta": 0.275,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 42975000000.0,
-    "2023": 50133000000.0,
-    "2024": 56150000000.0,
-    "2025": 60071000000.0
-   },
    "utile_netto": {
     "2022": 5246000000.0,
     "2023": 9028000000.0,
@@ -25,22 +19,22 @@
   "dividendYield": 1.08,
   "earningsGrowth": 0.044,
   "ebitda": 14062999552,
-  "enterpriseToEbitda": 11.892,
+  "enterpriseToEbitda": 11.925,
   "fiftyTwoWeekHigh": 384.26,
-  "fiftyTwoWeekLow": 291.03,
+  "fiftyTwoWeekLow": 295.1,
   "financialCurrency": "USD",
-  "forwardPE": 12.6791,
+  "forwardPE": 12.8576,
   "freeCashflow": 11234750464,
   "grossMargins": 0.298,
   "industry": "Insurance - Property & Casualty",
   "longBusinessSummary": "Chubb Limited provides insurance and reinsurance products worldwide. It operates in six segments: North America Commercial Property and Casualty (P&C) Insurance, North America Personal P&C Insurance, North America Agricultural Insurance, Overseas General Insurance, Global Reinsurance, and Life Insurance. The company offers property and general liability, workers' compensation, and umbrella; professional and management liability; environmental, health, and international coverages; and claims and risk management products and services, loss control, and engineering and complex claims management. It also provides homeowners, automobile and collector cars, valuable articles, and personal and excess liability insurance. In addition, the company offers multiple peril crop insurance and crop-hail insurance for farm, ranch, specialty (P&C), and commercial agriculture products; product and employer liability, business interruption, and specialty risk; property insurance products, including…",
   "longName": "Chubb Limited",
-  "marketCap": 142771552256,
+  "marketCap": 144781279232,
   "numberOfAnalystOpinions": 23,
   "operatingCashflow": 17807998976,
   "operatingMargins": 0.2222,
   "payoutRatio": 0.1395,
-  "priceToBook": 1.952,
+  "priceToBook": 1.9795,
   "profitMargins": 0.1813,
   "quickRatio": 0.193,
   "quoteType": "EQUITY",
@@ -52,7 +46,7 @@
   "targetMeanPrice": 375.6087,
   "totalCash": 8053000192,
   "totalDebt": 25866000384,
-  "trailingPE": 13.0974
+  "trailingPE": 13.2818
  },
  "v": 3
 }

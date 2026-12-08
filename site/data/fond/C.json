@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-01",
+ "aggiornato": "2026-12-08",
  "dati": {
-  "beta": 1.154,
+  "beta": 1.159,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 74480000000.0,
-    "2023": 78090000000.0,
-    "2024": 80672000000.0,
-    "2025": 85213000000.0
-   },
    "utile_netto": {
     "2022": 14845000000.0,
     "2023": 9228000000.0,
@@ -19,22 +13,22 @@
   "country": "United States",
   "currency": "USD",
   "debito_netto": -283943043072,
-  "dividendYield": 2.29,
+  "dividendYield": 2.33,
   "earningsGrowth": 0.534,
   "fiftyTwoWeekHigh": 147.96,
   "fiftyTwoWeekLow": 102.01,
   "financialCurrency": "USD",
-  "forwardPE": 9.1168,
+  "forwardPE": 8.617,
   "grossMargins": 0.0,
   "industry": "Banks - Diversified",
   "longBusinessSummary": "Citigroup Inc., a diversified financial service holding company, provides various financial products and services to consumers, corporations, governments, and institutions. It operates through five segments: Services, Markets, Banking, U.S. Personal Banking, and Wealth. The Services segment includes treasury and trade solutions, which provides cash management, trade, and working capital solutions to multinational corporations, financial institutions, and public sector organizations; and securities services, such as cross-border support for clients, local market expertise, post-trade technologies, data solutions, and various securities services solutions. The Markets segment offers sales and trading services for equities, foreign exchange, rates, spread products, and commodities to corporate, institutional, and public sector clients; and market-making services, including asset classes, risk management solutions, financing, and prime brokerage. The Banking segment includes investment…",
   "longName": "Citigroup Inc.",
-  "marketCap": 197118296064,
-  "numberOfAnalystOpinions": 22,
+  "marketCap": 187633975296,
+  "numberOfAnalystOpinions": 23,
   "operatingCashflow": 4380000256,
   "operatingMargins": 0.3199,
   "payoutRatio": 0.2407,
-  "priceToBook": 1.0301,
+  "priceToBook": 0.9805,
   "profitMargins": 0.2321,
   "quoteType": "EQUITY",
   "recommendationKey": "buy",
@@ -42,10 +36,10 @@
   "returnOnEquity": 0.0935,
   "revenueGrowth": 0.08,
   "sector": "Financial Services",
-  "targetMeanPrice": 150.5682,
+  "targetMeanPrice": 148.8478,
   "totalCash": 1172846018560,
   "totalDebt": 888902975488,
-  "trailingPE": 11.3853
+  "trailingPE": 11.0487
  },
  "v": 3
 }

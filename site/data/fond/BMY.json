@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-01",
+ "aggiornato": "2026-12-08",
  "dati": {
   "beta": 0.186,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 46159000000.0,
-    "2023": 45006000000.0,
-    "2024": 48300000000.0,
-    "2025": 48195000000.0
-   },
    "utile_netto": {
     "2022": 6327000000.0,
     "2023": 8025000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 32228998144,
   "debito_netto_su_ebitda": 1.77,
   "debtToEquity": 191.463,
-  "dividendYield": 4.05,
+  "dividendYield": 3.9,
   "earningsGrowth": -0.028,
   "ebitda": 18242000896,
-  "enterpriseToEbitda": 8.731,
+  "enterpriseToEbitda": 9.016,
   "fiftyTwoWeekHigh": 68.64,
-  "fiftyTwoWeekLow": 48.22,
+  "fiftyTwoWeekLow": 50.33,
   "financialCurrency": "USD",
-  "forwardPE": 9.2202,
+  "forwardPE": 9.2815,
   "freeCashflow": 6364624896,
   "grossMargins": 0.705,
   "industry": "Drug Manufacturers - General",
   "longBusinessSummary": "Bristol-Myers Squibb Company discovers, develops, licenses, manufactures, markets, distributes, and sells biopharmaceutical products worldwide. The company offers products for oncology, hematology, immunology, cardiovascular, and neuroscience indications. Its products include Opdivo for anti-cancer indications; Opdivo Qvantig, a subcutaneous PD-1 inhibitor for solid tumors; Orencia for active rheumatoid arthritis and psoriatic arthritis; Yervoy for the treatment of unresectable or metastatic melanoma; Reblozyl to treat anemia; Breyanzi for the treatment of relapsed or refractory large B-cell lymphoma; Opdualag to treat unresectable or metastatic melanoma; and Camzyos for the treatment of symptomatic obstructive HCM. The company also offers Zeposia to treat relapsing forms of multiple sclerosis; Abecma for the treatment of patients with relapsed or refractory multiple myeloma; Sotyktu to treat moderate-to-severe plaque psoriasis; Krazati for the treatment of KRASG12C-mutated locally…",
   "longName": "Bristol-Myers Squibb Company",
-  "marketCap": 126058774528,
+  "marketCap": 126896857088,
   "numberOfAnalystOpinions": 24,
   "operatingCashflow": 10652000256,
   "operatingMargins": 0.3236,
   "payoutRatio": 0.5588,
-  "priceToBook": 5.386,
+  "priceToBook": 5.4218,
   "profitMargins": 0.1847,
   "quickRatio": 1.356,
   "quoteType": "EQUITY",
@@ -58,7 +52,7 @@
   "targetMeanPrice": 65.375,
   "totalCash": 12581000192,
   "totalDebt": 44809998336,
-  "trailingPE": 13.6741
+  "trailingPE": 13.765
  },
  "v": 3
 }
