@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-09",
  "dati": {
-  "beta": 1.067,
+  "beta": 1.059,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 2049000000.0,
-    "2023": 2196000000.0,
-    "2024": 2210000000.0,
-    "2025": 2304000000.0
-   },
    "utile_netto": {
     "2022": 226300000.0,
     "2023": 237300000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 675200000,
   "debito_netto_su_ebitda": 1.2,
   "debtToEquity": 80.298,
-  "dividendYield": 1.24,
+  "dividendYield": 1.2,
   "earningsGrowth": 0.26,
   "ebitda": 560899968,
-  "enterpriseToEbitda": 13.757,
+  "enterpriseToEbitda": 14.138,
   "fiftyTwoWeekHigh": 3202.0,
   "fiftyTwoWeekLow": 2421.05,
   "financialCurrency": "GBP",
-  "forwardPE": 18.76,
+  "forwardPE": 19.3182,
   "freeCashflow": 315249984,
   "grossMargins": 0.4833,
   "industry": "Specialty Industrial Machinery",
   "longBusinessSummary": "IMI plc designs and manufactures fluid and motion control solutions in the United Kingdom, Germany, rest of Europe, the United States, rest of the Americas, China, rest of the Asia Pacific, the Middle East, and Africa. It operates through Automation and Life Technology segments. The company provides engineer advanced fluid control automation solutions; creates fluid and motion control solutions; pneumatic and electric motion systems for creating smart, safe, and sustainable factories, production lines, and operations; valves, actuators, and digitally connected products. It also develops solutions that reduce emissions from commercial vehicles; and develops new products to support zero emission technologies. In addition, the company offers heating and cooling systems; syringe pumps; and detection technologies. It serves process automation, industrial automation, climate control, life science and fluid control, and transportation sectors. The company was formerly known as Imperial Metal…",
   "longName": "IMI plc",
-  "marketCap": 6681573888,
+  "marketCap": 6837740544,
   "numberOfAnalystOpinions": 17,
   "operatingCashflow": 509200000,
   "operatingMargins": 0.207,
   "payoutRatio": 0.252,
-  "priceToBook": 7.4172,
+  "priceToBook": 7.6108,
   "profitMargins": 0.1409,
   "quickRatio": 0.746,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.3578,
   "revenueGrowth": 0.062,
   "sector": "Industrials",
-  "targetMeanPrice": 3262.941,
+  "targetMeanPrice": 3245.2942,
   "totalCash": 90200000,
   "totalDebt": 765400000,
-  "trailingPE": 22.0606
+  "trailingPE": 21.9706
  },
  "v": 3
 }

@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-09",
  "dati": {
-  "beta": 0.873,
+  "beta": 0.865,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 6712100000.0,
-    "2023": 6514600000.0,
-    "2024": 6951000000.0,
-    "2025": 7296100000.0
-   },
    "utile_netto": {
     "2022": 610200000.0,
     "2023": 310200000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 3853800128,
   "debito_netto_su_ebitda": 2.51,
   "debtToEquity": 96.122,
-  "dividendYield": 0.83,
+  "dividendYield": 0.78,
   "earningsGrowth": 0.284,
   "ebitda": 1537100032,
-  "enterpriseToEbitda": 12.55,
-  "fiftyTwoWeekHigh": 89.28,
-  "fiftyTwoWeekLow": 56.34,
+  "enterpriseToEbitda": 13.036,
+  "fiftyTwoWeekHigh": 93.8,
+  "fiftyTwoWeekLow": 56.74,
   "financialCurrency": "EUR",
-  "forwardPE": 18.6305,
+  "forwardPE": 19.3785,
   "freeCashflow": 339562496,
   "grossMargins": 0.2313,
   "industry": "Diagnostics & Research",
   "longBusinessSummary": "Eurofins Scientific SE, together with its subsidiaries, provides various analytical testing and laboratory services worldwide. It provides services, such as agroscience, including biological assessment, consumer and human, environmental safety, product chemistry, regulatory consultancy, and seed services; agro testing; assurance, including sustainability, audit, certification, quality inspection, QA-QC programme, and food and dietary supplement labelling services; biopharma, and clinical diagnostics. The company also offers consumer product testing, which include sustainability, testing, certifications and approvals, expert services and regulatory, inspections, audits, consumer research and sensory evaluation, and training courses; cosmetics and personal care; and electrical and electronics laboratories services. In addition, it provides environment testing, including maritime, water, air, soil, building material, pollution, waste, fuel/oil, microplastics, and radioactivity testing;…",
   "longName": "Eurofins Scientific SE",
-  "marketCap": 15109756928,
+  "marketCap": 15793765376,
   "numberOfAnalystOpinions": 14,
   "operatingCashflow": 1486800000,
   "operatingMargins": 0.1408,
   "payoutRatio": 0.25,
-  "priceToBook": 4.2371,
+  "priceToBook": 4.4289,
   "profitMargins": 0.0717,
   "quickRatio": 0.874,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.1133,
   "revenueGrowth": 0.025,
   "sector": "Healthcare",
-  "targetMeanPrice": 76.0286,
+  "targetMeanPrice": 76.8857,
   "totalCash": 617800000,
   "totalDebt": 4471600128,
-  "trailingPE": 30.6806
+  "trailingPE": 32.0694
  },
  "v": 3
 }

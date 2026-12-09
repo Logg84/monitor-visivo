@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-09",
  "dati": {
-  "beta": 0.427,
+  "beta": 0.434,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 13764237000.0,
-    "2023": 12147412000.0,
-    "2024": 11879653000.0,
-    "2025": 12946686000.0
-   },
    "utile_netto": {
     "2022": 1097138000.0,
     "2023": 2362310000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 30601482496,
   "debito_netto_su_ebitda": 5.17,
   "debtToEquity": 173.099,
-  "dividendYield": 2.49,
+  "dividendYield": 2.53,
   "earningsGrowth": 0.294,
   "ebitda": 5917136896,
-  "enterpriseToEbitda": 14.029,
+  "enterpriseToEbitda": 13.809,
   "fiftyTwoWeekHigh": 118.45,
   "fiftyTwoWeekLow": 90.87,
   "financialCurrency": "USD",
-  "forwardPE": 21.3214,
+  "forwardPE": 20.9284,
   "freeCashflow": -5097647616,
   "grossMargins": 0.4793,
   "industry": "Utilities - Regulated Electric",
   "longBusinessSummary": "Entergy Corporation, together with its subsidiaries, engages in the production and retail distribution of electricity in the United States. It generates, transmits, distributes, and sells electric power in portions of Arkansas, Louisiana, Mississippi, and Texas, including the City of New Orleans. It also engages in the ownership of interests in non-nuclear power plants that sell electric power to wholesale customers, as well as provides decommissioning services to other nuclear power plant owners. It generates electricity through gas, nuclear, coal, hydro, and solar power sources. The company sells energy to retail power providers, utilities, electric power co-operatives, power trading organizations, and other power generation companies. The company's power plants have approximately 25,000 megawatts of electric generating capacity. It delivers electricity to 3.1 million utility customers in Arkansas, Louisiana, Mississippi, and Texas. Entergy Corporation was founded in 1913 and is…",
   "longName": "Entergy Corporation",
-  "marketCap": 52097490944,
+  "marketCap": 51137056768,
   "numberOfAnalystOpinions": 21,
   "operatingCashflow": 6174752768,
   "operatingMargins": 0.2501,
   "payoutRatio": 0.5858,
-  "priceToBook": 2.631,
+  "priceToBook": 2.5825,
   "profitMargins": 0.1456,
   "quickRatio": 0.833,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.1102,
   "revenueGrowth": 0.145,
   "sector": "Utilities",
-  "targetMeanPrice": 121.0952,
+  "targetMeanPrice": 121.6667,
   "totalCash": 4211040000,
   "totalDebt": 34812522496,
-  "trailingPE": 24.6674
+  "trailingPE": 24.7159
  },
  "v": 3
 }

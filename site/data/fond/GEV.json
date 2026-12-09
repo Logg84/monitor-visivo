@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-09",
  "dati": {
-  "beta": 1.058,
+  "beta": 1.189,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 29654000000.0,
-    "2023": 33239000000.0,
-    "2024": 34935000000.0,
-    "2025": 38068000000.0
-   },
    "utile_netto": {
     "2022": -2736000000.0,
     "2023": -438000000.0,
@@ -28,37 +22,37 @@
   "debito_netto": -12616000256,
   "debito_netto_su_ebitda": -2.5,
   "debtToEquity": 29.893,
-  "dividendYield": 0.25,
+  "dividendYield": 0.27,
   "earningsGrowth": 1.933,
   "ebitda": 5047000064,
-  "enterpriseToEbitda": 39.826,
+  "enterpriseToEbitda": 36.513,
   "fiftyTwoWeekHigh": 1195.94,
-  "fiftyTwoWeekLow": 575.38,
+  "fiftyTwoWeekLow": 613.09,
   "financialCurrency": "USD",
-  "forwardPE": 30.9934,
+  "forwardPE": 28.149,
   "freeCashflow": 22098874368,
   "grossMargins": 0.2179,
   "industry": "Specialty Industrial Machinery",
   "longBusinessSummary": "GE Vernova Inc., an energy company, engages in the provision of various products and services that generate, transfer, orchestrate, convert, and store electricity in the United States, Europe, Asia, the Middle East, and Africa. The company operates through three segments: Power, Wind, and Electrification. The Power segment designs, manufactures, and services gas, nuclear, hydro, and steam technologies. It serves industrial, government, and other customers. The Wind segment offers wind generation technologies, including onshore and offshore wind turbines and blades. The Electrification segment provides grid solutions; power conversion; electrification software; and solar and storage solutions technologies required for the transmission, distribution, conversion, storage, and orchestration of electricity from point of generation to point of consumption. The company was incorporated in 2023 and is headquartered in Cambridge, Massachusetts.",
   "longName": "GE Vernova Inc.",
-  "marketCap": 212461568000,
+  "marketCap": 196255399936,
   "numberOfAnalystOpinions": 33,
   "operatingCashflow": 19215998976,
   "operatingMargins": 0.0822,
   "payoutRatio": 0.0459,
-  "priceToBook": 18.6666,
+  "priceToBook": 17.2428,
   "profitMargins": 0.2354,
   "quickRatio": 0.565,
   "quoteType": "EQUITY",
-  "recommendationKey": "strong_buy",
+  "recommendationKey": "buy",
   "returnOnAssets": 0.0322,
   "returnOnEquity": 0.9304,
   "revenueGrowth": 0.268,
   "sector": "Industrials",
-  "targetMeanPrice": 1148.464,
+  "targetMeanPrice": 1121.4943,
   "totalCash": 16364000256,
   "totalDebt": 3748000000,
-  "trailingPE": 21.0743
+  "trailingPE": 19.2545
  },
  "v": 3
 }

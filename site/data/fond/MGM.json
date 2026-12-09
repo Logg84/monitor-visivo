@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-09",
  "dati": {
-  "beta": 1.324,
+  "beta": 1.253,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 13127485000.0,
-    "2023": 16164249000.0,
-    "2024": 17240545000.0,
-    "2025": 17537683000.0
-   },
    "utile_netto": {
     "2022": 1473093000.0,
     "2023": 1142180000.0,
@@ -30,22 +24,22 @@
   "debtToEquity": 880.331,
   "dividendYield": 0.0,
   "ebitda": 2128648960,
-  "enterpriseToEbitda": 17.233,
+  "enterpriseToEbitda": 17.158,
   "fiftyTwoWeekHigh": 51.59,
   "fiftyTwoWeekLow": 26.71,
   "financialCurrency": "USD",
-  "forwardPE": 23.7775,
+  "forwardPE": 23.6921,
   "freeCashflow": 889266624,
   "grossMargins": 0.4362,
   "industry": "Resorts & Casinos",
   "longBusinessSummary": "MGM Resorts International, through its subsidiaries, operates as a gaming and entertainment company in the United States, China, and internationally. It operates through four segments: Las Vegas Strip Resorts, Regional Operations, MGM China, and MGM Digital. The company operates casino resorts that offer gaming, hotel, convention, dining, entertainment, retail, and other resort amenities, as well as online/digital games through its online platforms. Its casino operations include slots and table games, as well as live dealer, online sports betting, and iGaming through BetMGM. The company's customers include premium gaming customers; leisure and wholesale travel customers; business travelers; and group customers, including conventions, trade associations, and small meetings. The company was formerly known as MGM MIRAGE and changed its name to MGM Resorts International in June 2010. MGM Resorts International was incorporated in 1986 and is based in Las Vegas, Nevada.",
   "longName": "MGM Resorts International",
-  "marketCap": 8455611904,
+  "marketCap": 8425250816,
   "numberOfAnalystOpinions": 19,
   "operatingCashflow": 2314061056,
   "operatingMargins": 0.058,
   "payoutRatio": 0.0,
-  "priceToBook": 3.3574,
+  "priceToBook": 3.3454,
   "profitMargins": 0.0392,
   "quickRatio": 1.098,
   "quoteType": "EQUITY",
@@ -57,7 +51,7 @@
   "targetMeanPrice": 37.8421,
   "totalCash": 2609344000,
   "totalDebt": 29731098624,
-  "trailingPE": 13.0039
+  "trailingPE": 12.4719
  },
  "v": 3
 }

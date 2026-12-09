@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-09",
  "dati": {
-  "beta": 0.57,
+  "beta": 0.541,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 93864000000.0,
-    "2023": 82566000000.0,
-    "2024": 73812000000.0,
-    "2025": 71944000000.0
-   },
    "utile_netto": {
     "2022": 216000000.0,
     "2023": 2208000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 55989000192,
   "debito_netto_su_ebitda": 4.16,
   "debtToEquity": 143.77,
-  "dividendYield": 5.34,
+  "dividendYield": 5.09,
   "earningsGrowth": 0.143,
   "ebitda": 13463000064,
-  "enterpriseToEbitda": 9.53,
+  "enterpriseToEbitda": 9.658,
   "fiftyTwoWeekHigh": 29.89,
   "fiftyTwoWeekLow": 21.28,
   "financialCurrency": "EUR",
-  "forwardPE": 11.9969,
+  "forwardPE": 12.1332,
   "freeCashflow": -92625000,
   "grossMargins": 0.3213,
   "industry": "Utilities - Diversified",
   "longBusinessSummary": "Engie SA engages in renewables and decentralized and low-carbon energy networks in France, Europe, North America, Asia, the Middle East, Oceania, South America, Africa, and internationally. The Renewables & Flex Power segment comprises renewable energy generation activities, including financing, construction, operation, and maintenance of renewable energy, such as hydroelectric, onshore wind, photovoltaic solar, biomass, offshore wind, geothermal, and battery storage. It also offers flexible thermal generation and electricity, pumping, and battery storage facilities; solutions for decarbonizing industry with low-carbon hydrogen; and operation of desalination plants. The Networks segment comprises the gas and power infrastructure activities, including the management and development of gas and electricity transportation networks and natural gas distribution networks in and outside of Europe, natural gas underground storage, and regasification infrastructure. The Local Energy…",
   "longName": "Engie SA",
-  "marketCap": 65598496768,
+  "marketCap": 66640146432,
   "numberOfAnalystOpinions": 18,
   "operatingCashflow": 9132000256,
   "operatingMargins": 0.1269,
   "payoutRatio": 0.8282,
-  "priceToBook": 1.9247,
+  "priceToBook": 1.9553,
   "profitMargins": 0.0599,
   "quickRatio": 0.644,
   "quoteType": "EQUITY",
@@ -58,7 +52,7 @@
   "targetMeanPrice": 30.1333,
   "totalCash": 14168000512,
   "totalDebt": 70157000704,
-  "trailingPE": 15.6485
+  "trailingPE": 16.2919
  },
  "v": 3
 }

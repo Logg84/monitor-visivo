@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-09",
  "dati": {
-  "beta": 2.528,
+  "beta": 2.571,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 1358000000.0,
-    "2023": 1865000000.0,
-    "2024": 2951000000.0,
-    "2025": 4473000000.0
-   },
    "utile_netto": {
     "2022": -1028000000.0,
     "2023": -541000000.0,
@@ -29,20 +23,20 @@
   "debtToEquity": 223.775,
   "dividendYield": 0.0,
   "earningsGrowth": -0.164,
-  "fiftyTwoWeekHigh": 139.75,
+  "fiftyTwoWeekHigh": 137.46,
   "fiftyTwoWeekLow": 61.26,
   "financialCurrency": "USD",
-  "forwardPE": 21.6117,
+  "forwardPE": 21.7339,
   "grossMargins": 0.9099,
   "industry": "Capital Markets",
   "longBusinessSummary": "Robinhood Markets, Inc. operates financial services platform in the United States. The company's platform allows users to invest in stocks, exchange-traded funds (ETFs), and American depository receipts. It offers fractional trading, recurring investments, access to investing on margin, fully-paid securities lending, cash sweep, instant withdrawals, retirement program, around-the-clock trading, joint investing accounts, event contracts, future contract services, and short selling. The company also provides various learning and education solutions comprise Snacks, an accessible digest of business news stories for a new generation of investors; Learn, which is an online collection of guides, feature tutorials, and financial dictionary; Newsfeeds that offer access to free, premium news from sites from various sites, such as Barron's, Reuters, and Dow Jones. In addition, the company offers In-App Education, a resource that covers investing fundamentals, including why people invest, a…",
   "longName": "Robinhood Markets, Inc.",
-  "marketCap": 66483269632,
+  "marketCap": 66951524352,
   "numberOfAnalystOpinions": 31,
   "operatingCashflow": 3046000128,
   "operatingMargins": 0.4565,
   "payoutRatio": 0.0,
-  "priceToBook": 6.6514,
+  "priceToBook": 6.6982,
   "profitMargins": 0.3904,
   "quickRatio": 1.089,
   "quoteType": "EQUITY",
@@ -51,10 +45,10 @@
   "returnOnEquity": 0.2145,
   "revenueGrowth": 0.118,
   "sector": "Financial Services",
-  "targetMeanPrice": 123.5507,
+  "targetMeanPrice": 121.0023,
   "totalCash": 24828999680,
   "totalDebt": 22552000512,
-  "trailingPE": 31.961
+  "trailingPE": 34.1055
  },
  "v": 3
 }

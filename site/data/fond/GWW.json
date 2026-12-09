@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-09",
  "dati": {
-  "beta": 0.955,
+  "beta": 0.931,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 15228000000.0,
-    "2023": 16478000000.0,
-    "2024": 17168000000.0,
-    "2025": 17942000000.0
-   },
    "utile_netto": {
     "2022": 1547000000.0,
     "2023": 1829000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 2300000000,
   "debito_netto_su_ebitda": 0.69,
   "debtToEquity": 64.753,
-  "dividendYield": 0.69,
+  "dividendYield": 0.68,
   "earningsGrowth": 1.029,
   "ebitda": 3347000064,
-  "enterpriseToEbitda": 20.942,
+  "enterpriseToEbitda": 21.232,
   "fiftyTwoWeekHigh": 1521.41,
-  "fiftyTwoWeekLow": 941.51,
+  "fiftyTwoWeekLow": 959.14,
   "financialCurrency": "USD",
-  "forwardPE": 27.6122,
+  "forwardPE": 28.0467,
   "freeCashflow": 1331750016,
   "grossMargins": 0.3943,
   "industry": "Industrial Distribution",
   "longBusinessSummary": "W.W. Grainger, Inc., together with its subsidiaries, distributes maintenance, repair, and operating products and services primarily in North America, Japan, and the United Kingdom. The company operates through two segments, High-Touch Solutions North America and Endless Assortment. It provides safety, security, material handling and storage equipment, pumps and plumbing equipment, cleaning and maintenance, and metalworking and hand tools. The company also offers technical support and inventory management services. It serves smaller businesses to large corporations, government entities, and other institutions, as well as commercial, healthcare, and manufacturing industries through sales and service representatives, and electronic and ecommerce channels. W.W. Grainger, Inc. was founded in 1927 and is headquartered in Lake Forest, Illinois.",
   "longName": "W.W. Grainger, Inc.",
-  "marketCap": 67396456448,
+  "marketCap": 68453519360,
   "numberOfAnalystOpinions": 14,
   "operatingCashflow": 2239000064,
   "operatingMargins": 0.1594,
   "payoutRatio": 0.2087,
-  "priceToBook": 15.5496,
+  "priceToBook": 15.7935,
   "profitMargins": 0.1117,
   "quickRatio": 1.534,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.5233,
   "revenueGrowth": 0.113,
   "sector": "Industrials",
-  "targetMeanPrice": 1452.0,
+  "targetMeanPrice": 1473.4286,
   "totalCash": 768000000,
   "totalDebt": 3068000000,
-  "trailingPE": 31.6339
+  "trailingPE": 32.1301
  },
  "v": 3
 }

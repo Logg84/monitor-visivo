@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-09",
  "dati": {
-  "beta": 0.467,
+  "beta": 0.477,
   "bilancio_annuale": {
-   "ricavi": {
-    "2023": 1881609000.0,
-    "2024": 1990462000.0,
-    "2025": 2114727000.0,
-    "2026": 2190510000.0
-   },
    "utile_netto": {
     "2023": 804865000.0,
     "2024": 941040000.0,
@@ -19,22 +13,22 @@
   "country": "South Africa",
   "currency": "GBp",
   "debito_netto": -5502048768,
-  "dividendYield": 6.76,
+  "dividendYield": 6.64,
   "earningsGrowth": 0.049,
   "fiftyTwoWeekHigh": 690.0,
   "fiftyTwoWeekLow": 499.364,
   "financialCurrency": "GBP",
-  "forwardPE": 6.0979,
+  "forwardPE": 6.1363,
   "grossMargins": 0.0,
   "industry": "Capital Markets",
   "longBusinessSummary": "Investec Group provides various financial products and services in South Africa, the United Kingdom, and internationally. It operates through four segments: Wealth & Investment, Private Banking, Corporate and Investment Banking and Other, and Group Investments. The Wealth & Investment segment offers wealth management and investment services to high-net-worth individuals, families, charities, and trusts. The Private Banking segment provides lending solutions, transactional banking, savings, bespoke foreign exchange, property finance, leverage finance, travel, insurance, legacy services, investments, trading, and offshore banking. The Corporate and Investment Banking segment delivers lending, advisory, and risk management services to corporate clients, private companies, private equity, listed companies, state-owned enterprises, public sector bodies, institutions, and intermediaries, including central treasury, and liability management. The Group Investments segment manages assets…",
   "longName": "Investec Group",
-  "marketCap": 3633437952,
+  "marketCap": 3656309504,
   "numberOfAnalystOpinions": 4,
   "operatingCashflow": -1933303040,
   "operatingMargins": 0.4289,
   "payoutRatio": 0.4808,
-  "priceToBook": 0.8857,
+  "priceToBook": 0.8912,
   "profitMargins": 0.3336,
   "quoteType": "EQUITY",
   "recommendationKey": "strong_buy",
@@ -45,7 +39,7 @@
   "targetMeanPrice": 721.675,
   "totalCash": 12632399872,
   "totalDebt": 7130351104,
-  "trailingPE": 7.3399
+  "trailingPE": 7.4808
  },
  "v": 3
 }

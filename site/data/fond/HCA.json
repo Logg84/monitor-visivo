@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-09",
  "dati": {
-  "beta": 1.101,
+  "beta": 1.08,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 60233000000.0,
-    "2023": 64968000000.0,
-    "2024": 70603000000.0,
-    "2025": 75600000000.0
-   },
    "utile_netto": {
     "2022": 5643000000.0,
     "2023": 5242000000.0,
@@ -27,25 +21,25 @@
   "currentRatio": 0.82,
   "debito_netto": 51406998336,
   "debito_netto_su_ebitda": 3.26,
-  "dividendYield": 0.67,
+  "dividendYield": 0.66,
   "earningsGrowth": 0.045,
   "ebitda": 15790999552,
-  "enterpriseToEbitda": 9.643,
+  "enterpriseToEbitda": 9.651,
   "fiftyTwoWeekHigh": 556.52,
   "fiftyTwoWeekLow": 353.99,
   "financialCurrency": "USD",
-  "forwardPE": 14.9219,
+  "forwardPE": 15.2362,
   "freeCashflow": 3943249920,
   "grossMargins": 0.4276,
   "industry": "Medical Care Facilities",
   "longBusinessSummary": "HCA Healthcare, Inc., through its subsidiaries, provides health care services in the United States. The company owns, manages, and operates hospitals, ASCs, freestanding emergency care facilities, urgent care facilities, walk-in clinics, diagnostic and imaging centers, radiation and oncology therapy centers, as well as rehabilitation and physical therapy centers, physician practices, home health agencies, hospices, outpatient physical therapy providers, home and community-based services providers, and various other facilities. Its general and acute care hospitals offer medical and surgical services, including inpatient care, intensive care, cardiac care, diagnostic services, and emergency services; and outpatient services, such as outpatient surgery, laboratory, radiology, respiratory therapy, cardiology, and physical therapy. The company was formerly known as HCA Holdings, Inc. HCA Healthcare, Inc. was founded in 1968 and is headquartered in Nashville, Tennessee.",
   "longName": "HCA Healthcare, Inc.",
-  "marketCap": 97391951872,
+  "marketCap": 99443269632,
   "numberOfAnalystOpinions": 22,
   "operatingCashflow": 11169000448,
   "operatingMargins": 0.1531,
   "payoutRatio": 0.1015,
-  "priceToBook": -12.1728,
+  "priceToBook": -12.4292,
   "profitMargins": 0.0861,
   "quickRatio": 0.633,
   "quoteType": "EQUITY",
@@ -53,10 +47,10 @@
   "returnOnAssets": 0.1223,
   "revenueGrowth": 0.036,
   "sector": "Healthcare",
-  "targetMeanPrice": 485.6818,
+  "targetMeanPrice": 487.5,
   "totalCash": 1019000000,
   "totalDebt": 52425998336,
-  "trailingPE": 16.2733
+  "trailingPE": 16.0719
  },
  "v": 3
 }

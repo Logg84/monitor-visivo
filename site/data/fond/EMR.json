@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-09",
  "dati": {
-  "beta": 1.209,
+  "beta": 1.202,
   "bilancio_annuale": {
-   "ricavi": {
-    "2023": 15165000000.0,
-    "2024": 17492000000.0,
-    "2025": 18016000000.0,
-    "2026": 18982000000.0
-   },
    "utile_netto": {
     "2023": 13219000000.0,
     "2024": 1974000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 11063000192,
   "debito_netto_su_ebitda": 1.82,
   "debtToEquity": 62.001,
-  "dividendYield": 1.4,
+  "dividendYield": 1.46,
   "earningsGrowth": 0.238,
   "ebitda": 6086000128,
-  "enterpriseToEbitda": 17.162,
-  "fiftyTwoWeekHigh": 172.0,
+  "enterpriseToEbitda": 16.421,
+  "fiftyTwoWeekHigh": 172.29,
   "fiftyTwoWeekLow": 122.64,
   "financialCurrency": "USD",
-  "forwardPE": 21.1678,
+  "forwardPE": 20.0808,
   "freeCashflow": 3711624960,
   "grossMargins": 0.5272,
   "industry": "Specialty Industrial Machinery",
-  "longBusinessSummary": "Emerson Electric Co., a technology and software company, provides various solutions in the Americas, Asia, the Middle East, Africa, and Europe. It operates through Final Control, Measurement & Analytical, Discrete Automation, Safety & Productivity, Control Systems & Software, and Test & Measurement segments. The Final Control segment provides control valves, isolation valves, shutoff valves, pressure relief valves, pressure safety valves, actuators, and regulators for process and hybrid industries under Anderson Greenwood, Bettis, Crosby, Fisher, Keystone, KTM, and Vanessa brands. The Measurement & Analytical segment supplies intelligent instrumentation measuring the physical properties of liquids or gases, such as pressure, temperature, level, flow, acoustics, corrosion, pH, conductivity, water quality, toxic gases, and flame under the Flexim, Micro Motion, and Rosemount brands. The Discrete Automation segment includes solenoid valves, pneumatic valves, valve position indicators,…",
+  "longBusinessSummary": "Emerson Electric Co., an automation company, provides various solutions in the Americas, Asia, the Middle East, Africa, and Europe. It operates through five segments: Control Systems & Software; Test & Measurement; Sensors; Final Control; and Safety & Productivity. The Control Systems & Software segment provides automation systems, intelligent software, and industrial AI solutions for industrial organizations under the DeltaV and Ovation brands, as well as Aspentech's asset optimization software; and programmable automation controllers. The Test & Measurement segment offers intelligent test platforms, modular hardware, and software which enables customers to connect data and automation, optimize testing processes, and assist in reliable performance. The Sensors segment delivers sensing and measurement solutions that provide real-time data to monitor critical parameters, optimize operations, and support performance. This segment's portfolio includes secure, wireless, and non-intrusive…",
   "longName": "Emerson Electric Co.",
-  "marketCap": 93371719680,
-  "numberOfAnalystOpinions": 28,
+  "marketCap": 88576958464,
+  "numberOfAnalystOpinions": 27,
   "operatingCashflow": 3977999872,
   "operatingMargins": 0.2482,
   "payoutRatio": 0.4635,
-  "priceToBook": 4.5734,
+  "priceToBook": 4.3386,
   "profitMargins": 0.1418,
   "quickRatio": 0.658,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.1312,
   "revenueGrowth": 0.071,
   "sector": "Industrials",
-  "targetMeanPrice": 183.1068,
+  "targetMeanPrice": 182.9626,
   "totalCash": 1806000000,
   "totalDebt": 12869000192,
-  "trailingPE": 35.5324
+  "trailingPE": 33.7077
  },
  "v": 3
 }

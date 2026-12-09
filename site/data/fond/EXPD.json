@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-09",
  "dati": {
-  "beta": 1.068,
+  "beta": 1.057,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 17071284000.0,
-    "2023": 9300110000.0,
-    "2024": 10600515000.0,
-    "2025": 11069009000.0
-   },
    "utile_netto": {
     "2022": 1357399000.0,
     "2023": 752883000.0,
@@ -28,25 +22,25 @@
   "debito_netto": -516628992,
   "debito_netto_su_ebitda": -0.36,
   "debtToEquity": 24.569,
-  "dividendYield": 0.8,
+  "dividendYield": 0.78,
   "earningsGrowth": 0.616,
   "ebitda": 1421017984,
-  "enterpriseToEbitda": 18.123,
-  "fiftyTwoWeekHigh": 207.93,
+  "enterpriseToEbitda": 18.328,
+  "fiftyTwoWeekHigh": 209.38,
   "fiftyTwoWeekLow": 129.59,
   "financialCurrency": "USD",
-  "forwardPE": 22.2977,
+  "forwardPE": 22.347,
   "freeCashflow": 788741760,
   "grossMargins": 0.1351,
   "industry": "Integrated Freight & Logistics",
   "longBusinessSummary": "Expeditors International of Washington, Inc., together with its subsidiaries, provides logistics services in the Americas, North Asia, South Asia, Europe, and Middle East, Africa, and India. The company offers airfreight services, such as air freight consolidation and forwarding; ocean freight and ocean services, including ocean freight consolidation, direct ocean forwarding, and order management; customs brokerage and other services, import, intra-continental ground transportation and delivery, and warehousing and distribution services; and customs clearance, purchase order management, vendor consolidation, time-definite transportation services, temperature-controlled transit, cargo insurance, specialized cargo monitoring and tracking, and other logistics solutions. It also provides optimization, trade compliance consulting, cargo insurance, cargo security, and solutions. In addition, it acts as a freight consolidator or as an agent for the airline that carries the shipment. Further,…",
   "longName": "Expeditors International of Washington, Inc.",
-  "marketCap": 26267566080,
+  "marketCap": 26325665792,
   "numberOfAnalystOpinions": 16,
   "operatingCashflow": 983736000,
   "operatingMargins": 0.1031,
   "payoutRatio": 0.2008,
-  "priceToBook": 11.2571,
+  "priceToBook": 11.282,
   "profitMargins": 0.0786,
   "quickRatio": 1.403,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.4508,
   "revenueGrowth": 0.419,
   "sector": "Industrials",
-  "targetMeanPrice": 204.8125,
+  "targetMeanPrice": 205.5,
   "totalCash": 1092464000,
   "totalDebt": 575835008,
-  "trailingPE": 25.8513
+  "trailingPE": 25.9085
  },
  "v": 3
 }

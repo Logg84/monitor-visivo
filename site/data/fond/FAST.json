@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-09",
  "dati": {
-  "beta": 0.661,
+  "beta": 0.65,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 6980600000.0,
-    "2023": 7346700000.0,
-    "2024": 7546000000.0,
-    "2025": 8200500000.0
-   },
    "utile_netto": {
     "2022": 1086900000.0,
     "2023": 1155000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 239800000,
   "debito_netto_su_ebitda": 0.12,
   "debtToEquity": 10.886,
-  "dividendYield": 1.94,
+  "dividendYield": 1.96,
   "earningsGrowth": 0.207,
   "ebitda": 2044099968,
-  "enterpriseToEbitda": 30.14,
+  "enterpriseToEbitda": 29.803,
   "fiftyTwoWeekHigh": 56.27,
-  "fiftyTwoWeekLow": 39.81,
+  "fiftyTwoWeekLow": 39.86,
   "financialCurrency": "USD",
-  "forwardPE": 37.797,
+  "forwardPE": 37.7175,
   "freeCashflow": 916437504,
   "grossMargins": 0.4461,
   "industry": "Industrial Distribution",
   "longBusinessSummary": "Fastenal Company, together with its subsidiaries, engages in the wholesale distribution of industrial and construction supplies in the United States, Canada, Mexico, and internationally. It offers fasteners, and related industrial and construction supplies under the Fastenal name. The company's fastener products include threaded fasteners, bolts, nuts, screws, studs, and related washers that are used in manufactured products and construction projects, as well as in the maintenance and repair of machines. It offers miscellaneous supplies and hardware, including pins, machinery keys, concrete anchors, metal framing systems, wire ropes, strut products, rivets, and related accessories. The company serves the manufacturing market comprising original equipment manufacturers; maintenance, repair, and operations customers; non-residential construction market; farmers, truckers, railroads, mining companies, schools, and retail trades; and oil exploration, production, and refinement companies,…",
   "longName": "Fastenal Company",
-  "marketCap": 61369159680,
+  "marketCap": 61311791104,
   "numberOfAnalystOpinions": 13,
   "operatingCashflow": 1433799936,
   "operatingMargins": 0.2054,
   "payoutRatio": 0.7805,
-  "priceToBook": 14.7885,
+  "priceToBook": 14.7747,
   "profitMargins": 0.1562,
   "quickRatio": 1.875,
   "quoteType": "EQUITY",
@@ -58,7 +52,7 @@
   "targetMeanPrice": 50.7615,
   "totalCash": 211900000,
   "totalDebt": 451700000,
-  "trailingPE": 43.1371
+  "trailingPE": 43.4472
  },
  "v": 3
 }

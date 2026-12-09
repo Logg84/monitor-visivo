@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-09",
  "dati": {
-  "beta": 1.26,
+  "beta": 1.228,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 14813999000.0,
-    "2023": 12829665000.0,
-    "2024": 12087204000.0,
-    "2025": 11999096000.0
-   },
    "utile_netto": {
     "2022": 969351000.0,
     "2023": 728287000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 1441986960,
   "debito_netto_su_ebitda": 0.86,
   "debtToEquity": 39.787,
-  "dividendYield": 0.75,
+  "dividendYield": 0.78,
   "earningsGrowth": 0.034,
   "ebitda": 1682820992,
-  "enterpriseToEbitda": 14.149,
+  "enterpriseToEbitda": 13.734,
   "fiftyTwoWeekHigh": 299.76,
-  "fiftyTwoWeekLow": 178.35,
+  "fiftyTwoWeekLow": 189.5,
   "financialCurrency": "USD",
-  "forwardPE": 24.3733,
+  "forwardPE": 23.6756,
   "freeCashflow": 841743488,
   "grossMargins": 0.1788,
   "industry": "Integrated Freight & Logistics",
   "longBusinessSummary": "J.B. Hunt Transport Services, Inc. provides surface transportation, delivery, and logistic services in the United States. It operates through five segments: Intermodal, Dedicated Contract Services, Integrated Capacity Solutions, Final Mile Services, and Truckload. The JBI segment offers intermodal freight solutions. It operates 124,838 pieces of company-owned trailing equipment; owns and maintains its chassis fleet of 104,474 units; and manages a fleet of 5,880 company-owned tractors, 308 independent contractor trucks, and 8,704 company drivers. The DCS segment designs, develops, and executes supply chain solutions that support various transportation networks. As of December 31, 2025, it operated 11,878 company-owned trucks, 761 customer-owned trucks, and a contractor trucks. It operates 26,767 owned pieces of trailing equipment and 5,218 customer-owned trailers. The ICS segment provides freight brokerage and transportation logistics solutions; flatbed, refrigerated, expedited, and…",
   "longName": "J.B. Hunt Transport Services, Inc.",
-  "marketCap": 22368763904,
+  "marketCap": 21723688960,
   "numberOfAnalystOpinions": 23,
   "operatingCashflow": 1494025984,
   "operatingMargins": 0.0721,
   "payoutRatio": 0.2525,
-  "priceToBook": 6.156,
+  "priceToBook": 5.9785,
   "profitMargins": 0.0507,
   "quickRatio": 1.024,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.1877,
   "revenueGrowth": 0.204,
   "sector": "Industrials",
-  "targetMeanPrice": 279.5217,
+  "targetMeanPrice": 278.0435,
   "totalCash": 3750000,
   "totalDebt": 1445736960,
-  "trailingPE": 33.3278
+  "trailingPE": 32.8688
  },
  "v": 3
 }

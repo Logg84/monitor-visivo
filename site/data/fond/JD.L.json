@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-09",
  "dati": {
-  "beta": 1.652,
+  "beta": 1.654,
   "bilancio_annuale": {
-   "ricavi": {
-    "2023": 10125000000.0,
-    "2024": 10542000000.0,
-    "2025": 11458000000.0,
-    "2026": 12662000000.0
-   },
    "utile_netto": {
     "2023": 188300000.0,
     "2024": 539000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 2936000064,
   "debito_netto_su_ebitda": 2.32,
   "debtToEquity": 104.269,
-  "dividendYield": 1.5,
+  "dividendYield": 1.51,
   "earningsGrowth": 3.277,
   "ebitda": 1267000064,
-  "enterpriseToEbitda": 5.904,
+  "enterpriseToEbitda": 5.787,
   "fiftyTwoWeekHigh": 100.1,
   "fiftyTwoWeekLow": 63.98,
   "financialCurrency": "GBP",
-  "forwardPE": 7.7127,
+  "forwardPE": 7.4448,
   "freeCashflow": 1151250048,
   "grossMargins": 0.4691,
   "industry": "Apparel Retail",
   "longBusinessSummary": "JD Sports Fashion Plc engages in the retail of branded sports fashion and outdoor clothing, footwear, accessories, and equipment for women and men in the United Kingdom, Europe, North America, and the Asia Pacific. It operates through JD, Complementary Athleisure, and Sporting Goods and Outdoors segments. The company also engages in the business of fitness and leisure clubs; and sells gift cards. It offers products under the JD, Finish Line, JD Gyms, Size?, Footpatrol, Livestock, Hibbett, DTLR, Shoe Palace, Sizeer, Courir, Sprinter, Sport Zone, Go Outdoors, Blacks, Tiso, Ultimate Outdoors, Fishing Republic, Millets, and Naylors brand names. The company sells its products through retail stores and websites. JD Sports Fashion Plc was founded in 1981 and is headquartered in Bury, the United Kingdom. The company operates as a subsidiary of Pentland Group Limited.",
   "longName": "JD Sports Fashion Plc",
-  "marketCap": 3959334400,
+  "marketCap": 3792262144,
   "numberOfAnalystOpinions": 18,
   "operatingCashflow": 1391000064,
   "operatingMargins": 0.0704,
   "payoutRatio": 0.1075,
-  "priceToBook": 1.3553,
+  "priceToBook": 1.2981,
   "profitMargins": 0.0445,
   "quickRatio": 0.503,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.1743,
   "revenueGrowth": -0.007,
   "sector": "Consumer Cyclical",
-  "targetMeanPrice": 104.594,
+  "targetMeanPrice": 101.817,
   "totalCash": 703000000,
   "totalDebt": 3639000064,
-  "trailingPE": 7.7127
+  "trailingPE": 7.3873
  },
  "v": 3
 }

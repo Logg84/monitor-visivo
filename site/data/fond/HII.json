@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-09",
  "dati": {
-  "beta": 0.147,
+  "beta": 0.163,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 10676000000.0,
-    "2023": 11454000000.0,
-    "2024": 11535000000.0,
-    "2025": 12484000000.0
-   },
    "utile_netto": {
     "2022": 579000000.0,
     "2023": 681000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 2541999936,
   "debito_netto_su_ebitda": 2.05,
   "debtToEquity": 53.332,
-  "dividendYield": 1.86,
+  "dividendYield": 1.84,
   "earningsGrowth": 0.489,
   "ebitda": 1240999936,
-  "enterpriseToEbitda": 11.657,
+  "enterpriseToEbitda": 11.781,
   "fiftyTwoWeekHigh": 460.0,
   "fiftyTwoWeekLow": 255.36,
   "financialCurrency": "USD",
-  "forwardPE": 14.7422,
+  "forwardPE": 15.0048,
   "freeCashflow": 193375008,
   "grossMargins": 0.1272,
   "industry": "Aerospace & Defense",
   "longBusinessSummary": "Huntington Ingalls Industries, Inc. designs, builds, overhauls, and repairs military ships in the United States. It operates through three segments: Ingalls, Newport News, and Mission Technologies. The company is involved in the design and construction of non-nuclear ships comprising amphibious assault ships, surface combatants, and national security cutters for the U.S. Navy and U.S. Coast Guard. It also provides nuclear-powered ships, such as aircraft carriers and submarines, as well as refueling and overhaul, and inactivation services of nuclear-powered aircraft carriers. In addition, the company offers naval nuclear support services, including fleet services comprising design, construction, maintenance, and disposal activities for in-service the U.S. Navy nuclear ships; and maintenance services on nuclear reactor prototypes. Further, the company provides C5ISR systems and operations; application of artificial intelligence and machine learning to battlefield decisions; defensive…",
   "longName": "Huntington Ingalls Industries, Inc.",
-  "marketCap": 11923879936,
+  "marketCap": 12136279040,
   "numberOfAnalystOpinions": 12,
   "operatingCashflow": 749000000,
   "operatingMargins": 0.0683,
   "payoutRatio": 0.2973,
-  "priceToBook": 2.1711,
+  "priceToBook": 2.2098,
   "profitMargins": 0.0542,
   "quickRatio": 1.141,
   "quoteType": "EQUITY",
@@ -58,7 +52,7 @@
   "targetMeanPrice": 357.6667,
   "totalCash": 387000000,
   "totalDebt": 2928999936,
-  "trailingPE": 16.3917
+  "trailingPE": 16.5848
  },
  "v": 3
 }

@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-09",
  "dati": {
-  "beta": 0.989,
+  "beta": 0.995,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 8102000000.0,
-    "2023": 8429000000.0,
-    "2024": 8274000000.0,
-    "2025": 8821000000.0
-   },
    "utile_netto": {
     "2022": 2446000000.0,
     "2023": 2349000000.0,
@@ -19,22 +13,22 @@
   "country": "United States",
   "currency": "USD",
   "debito_netto": 12666999808,
-  "dividendYield": 3.32,
+  "dividendYield": 3.4,
   "earningsGrowth": -0.011,
   "fiftyTwoWeekHigh": 59.5,
   "fiftyTwoWeekLow": 42.94,
   "financialCurrency": "USD",
-  "forwardPE": 10.2018,
+  "forwardPE": 9.8707,
   "grossMargins": 0.0,
   "industry": "Banks - Regional",
   "longBusinessSummary": "Fifth Third Bancorp operates as the bank holding company for Fifth Third Bank, National Association that provides a range of financial products and services in the United States. It operates through three segments: Commercial Banking, Consumer and Small Business Banking, and Wealth and Asset Management. The Commercial Banking segment offers credit intermediation, cash management, and financial services; lending and depository products; and cash management, foreign exchange and international trade finance, derivatives and capital markets services, asset-based lending, real estate finance, public finance, commercial leasing, and syndicated finance for business, government, and professional customers. Its Consumer and Small Banking segment engages in the provision of a range of deposit and loan products to individuals and small businesses; residential mortgage activities, including the origination, retention and servicing of residential mortgage loans, sales and securitizations of loans,…",
   "longName": "Fifth Third Bancorp",
-  "marketCap": 45778694144,
+  "marketCap": 44152131584,
   "numberOfAnalystOpinions": 21,
   "operatingCashflow": 3454000128,
   "operatingMargins": 0.3888,
   "payoutRatio": 0.5436,
-  "priceToBook": 1.4774,
+  "priceToBook": 1.4249,
   "profitMargins": 0.2297,
   "quoteType": "EQUITY",
   "recommendationKey": "strong_buy",
@@ -42,10 +36,10 @@
   "returnOnEquity": 0.0942,
   "revenueGrowth": 0.505,
   "sector": "Financial Services",
-  "targetMeanPrice": 61.5357,
+  "targetMeanPrice": 61.3452,
   "totalCash": 9505999872,
   "totalDebt": 22172999680,
-  "trailingPE": 17.2313
+  "trailingPE": 16.4512
  },
  "v": 3
 }

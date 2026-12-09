@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-09",
  "dati": {
-  "beta": 1.014,
+  "beta": 1.005,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 14357000000.0,
-    "2023": 15978000000.0,
-    "2024": 14417000000.0,
-    "2025": 13428000000.0
-   },
    "utile_netto": {
     "2022": 147000000.0,
     "2023": 218000000.0,
@@ -30,22 +24,22 @@
   "debtToEquity": 224.152,
   "dividendYield": 0.0,
   "ebitda": 243000000,
-  "enterpriseToEbitda": 32.408,
+  "enterpriseToEbitda": 32.446,
   "fiftyTwoWeekHigh": 19.71,
   "fiftyTwoWeekLow": 13.725,
   "financialCurrency": "EUR",
-  "forwardPE": 7.9622,
+  "forwardPE": 6.6577,
   "freeCashflow": 192375008,
   "grossMargins": 0.1235,
   "industry": "Farm & Heavy Construction Machinery",
   "longBusinessSummary": "Iveco Group N.V. engages in the design, production, marketing, sale, servicing, and financing of trucks, commercial vehicles, buses, specialty vehicles, combustion engines, alternative propulsion systems, transmissions, axles, and engines in Europe, South America, North America, and internationally. It operates in four segments: Truck, Bus, Powertrain, and Financial Services. The company offers light, medium, and heavy vehicles for the transportation and distribution of goods under the IVECO brand; and minibuses, city buses, intercity buses, and coaches for tour and intercity bus service operators, and transport authorities under the IVECO BUS and HEULIEZ brands. It also designs, manufactures, and distributes combustion engines, alternative propulsion systems, transmission systems, and axles for on- and off-road applications, agricultural and construction equipment, and marine and power generation applications under the FPT Industrial brand. In addition, the company offers financial…",
   "longName": "Iveco Group N.V.",
-  "marketCap": 3827403520,
-  "numberOfAnalystOpinions": 4,
+  "marketCap": 3834062336,
+  "numberOfAnalystOpinions": 3,
   "operatingCashflow": 229000000,
   "operatingMargins": 0.0155,
   "payoutRatio": 0.0,
-  "priceToBook": 1.5875,
+  "priceToBook": 1.5903,
   "profitMargins": 0.0928,
   "quickRatio": 1.49,
   "quoteType": "EQUITY",
@@ -54,7 +48,7 @@
   "returnOnEquity": 0.0008,
   "revenueGrowth": 0.014,
   "sector": "Industrials",
-  "targetMeanPrice": 17.2,
+  "targetMeanPrice": 18.1333,
   "totalCash": 1562000000,
   "totalDebt": 5550000128
  },

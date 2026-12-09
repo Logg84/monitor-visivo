@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-09",
  "dati": {
-  "beta": 0.293,
+  "beta": 0.233,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 10858000000.0,
-    "2023": 11302000000.0,
-    "2024": 11233000000.0,
-    "2025": 11030000000.0
-   },
    "utile_netto": {
     "2022": 1060000000.0,
     "2023": 1049000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 7426000256,
   "debito_netto_su_ebitda": 2.61,
   "debtToEquity": 50.195,
-  "dividendYield": 2.04,
+  "dividendYield": 1.95,
   "earningsGrowth": -0.045,
   "ebitda": 2848000000,
-  "enterpriseToEbitda": 13.775,
+  "enterpriseToEbitda": 13.909,
   "fiftyTwoWeekHigh": 433.6,
   "fiftyTwoWeekLow": 310.5,
   "financialCurrency": "GBP",
-  "forwardPE": 16.1096,
+  "forwardPE": 16.267,
   "freeCashflow": 1801750016,
   "grossMargins": 0.6557,
   "industry": "Drug Manufacturers - Specialty & Generic",
   "longBusinessSummary": "Haleon plc, together with its subsidiaries, engages in the research, development, manufacture, and sale of various consumer healthcare products in North America, Europe, the Middle East, Africa, Latin America, and the Asia Pacific. The company offers oral health products, such as toothpastes, mouth washes, and denture care products under the Sensodyne, Polident, Parodontax, and Biotene brands; and vitamins, minerals, and supplements under Centrum, Emergen-C, Caltrate brands. It also provides various over-the-counter products comprising nasal drops, and cold, flu, and allergy relief products under Theraflu, and Flonase brands for respiratory issues; and pain relief products under Voltaren, Panadol, and Advil brands; and antacids and antihistamine products under TUMS, ENO, and Fenistil brands for digestive health and other issues. Haleon plc has a collaboration agreement with Microsoft to scale digital, data and AI capabilities across the business and accelerate delivery of its global…",
   "longName": "Haleon plc",
-  "marketCap": 31331805184,
+  "marketCap": 31612833792,
   "numberOfAnalystOpinions": 17,
   "operatingCashflow": 2651000064,
   "operatingMargins": 0.2348,
   "payoutRatio": 0.3923,
-  "priceToBook": 1.942,
+  "priceToBook": 1.961,
   "profitMargins": 0.1455,
   "quickRatio": 0.508,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.1009,
   "revenueGrowth": 0.022,
   "sector": "Healthcare",
-  "targetMeanPrice": 378.0,
+  "targetMeanPrice": 376.529,
   "totalCash": 826000000,
   "totalDebt": 8252000256,
-  "trailingPE": 19.8944
+  "trailingPE": 20.0889
  },
  "v": 3
 }

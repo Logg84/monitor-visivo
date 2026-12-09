@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-09",
  "dati": {
-  "beta": 1.226,
+  "beta": 1.197,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 282836000000.0,
-    "2023": 307394000000.0,
-    "2024": 350018000000.0,
-    "2025": 402836000000.0
-   },
    "utile_netto": {
     "2022": 59972000000.0,
     "2023": 73795000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": -114767003648,
   "debito_netto_su_ebitda": -0.62,
   "debtToEquity": 22.187,
-  "dividendYield": 0.29,
-  "earningsGrowth": -0.253,
+  "dividendYield": 0.31,
+  "earningsGrowth": -0.262,
   "ebitda": 185515999232,
-  "enterpriseToEbitda": 19.358,
+  "enterpriseToEbitda": 18.335,
   "fiftyTwoWeekHigh": 408.61,
   "fiftyTwoWeekLow": 262.73,
   "financialCurrency": "USD",
-  "forwardPE": 19.4698,
+  "forwardPE": 18.3382,
   "freeCashflow": -1162499968,
   "grossMargins": 0.6086,
   "industry": "Internet Content & Information",
   "longBusinessSummary": "Alphabet Inc. offers various products and platforms in the United States, Europe, the Middle East, Africa, the Asia-Pacific, Canada, and Latin America. It operates through Google Services, Google Cloud, and Other Bets segments. The Google Services segment provides products and services, including ads, Android, Chrome, devices, Gmail, Google Drive, Google Maps, Google Photos, Google Play, Search, and YouTube. It is also involved in the sale of apps and in-app purchases and digital content in Google Play and YouTube; and devices, as well as the provision of YouTube consumer subscription services, such as YouTube TV, YouTube Music and Premium, NFL Sunday Ticket, and Google One. The Google Cloud segment offers consumption-based fees and subscriptions for AI solutions, including AI infrastructure, Vertex AI platform, and Gemini enterprise. It also provides cybersecurity, and data and analytics services; Google Workspace that include cloud-based communication and collaboration tools for…",
   "longName": "Alphabet Inc.",
-  "marketCap": 3687892647936,
-  "numberOfAnalystOpinions": 54,
+  "marketCap": 3473546674176,
+  "numberOfAnalystOpinions": 55,
   "operatingCashflow": 179550994432,
   "operatingMargins": 0.3332,
   "payoutRatio": 0.0449,
-  "priceToBook": 5.5917,
+  "priceToBook": 5.2667,
   "profitMargins": 0.5003,
   "quickRatio": 2.512,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.4429,
   "revenueGrowth": 0.247,
   "sector": "Communication Services",
-  "targetMeanPrice": 394.3318,
+  "targetMeanPrice": 392.6713,
   "totalCash": 265098002432,
   "totalDebt": 150330998784,
-  "trailingPE": 15.5589
+  "trailingPE": 14.9176
  },
  "v": 3
 }

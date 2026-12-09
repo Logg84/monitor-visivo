@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-09",
  "dati": {
-  "beta": 0.966,
+  "beta": 0.965,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 7263000000.0,
-    "2023": 8188000000.0,
-    "2024": 8748000000.0,
-    "2025": 9217000000.0
-   },
    "utile_netto": {
     "2022": 705000000.0,
     "2023": 969000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 24048999936,
   "debito_netto_su_ebitda": 5.13,
   "debtToEquity": 181.481,
-  "dividendYield": 2.04,
+  "dividendYield": 2.05,
   "earningsGrowth": 0.294,
   "ebitda": 4689999872,
-  "enterpriseToEbitda": 26.447,
+  "enterpriseToEbitda": 26.101,
   "fiftyTwoWeekHigh": 1128.68,
-  "fiftyTwoWeekLow": 720.62,
+  "fiftyTwoWeekLow": 726.95,
   "financialCurrency": "USD",
-  "forwardPE": 48.8002,
+  "forwardPE": 49.8607,
   "freeCashflow": 3177874944,
   "grossMargins": 0.52,
   "industry": "REIT - Specialty",
   "longBusinessSummary": "Equinix, Inc. has its digital infrastructure, data center footprint and interconnected ecosystems empower innovations that enhance work, life and planet. The firm connects economies, countries, organizations and communities, delivering seamless digital experiences and cutting-edge AI quickly, efficiently and everywhere. Equinix, Inc. was established on June 22, 1998 and incorporated in Delaware. Equinix, Inc. is based in Redwood City, United States.",
   "longName": "Equinix, Inc.",
-  "marketCap": 99970285568,
+  "marketCap": 100530561024,
   "numberOfAnalystOpinions": 32,
   "operatingCashflow": 4171000064,
   "operatingMargins": 0.2454,
   "payoutRatio": 1.2114,
-  "priceToBook": 6.8769,
+  "priceToBook": 6.9155,
   "profitMargins": 0.1624,
   "quickRatio": 0.816,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.1145,
   "revenueGrowth": 0.104,
   "sector": "Real Estate",
-  "targetMeanPrice": 1234.875,
+  "targetMeanPrice": 1231.9688,
   "totalCash": 2361999872,
   "totalDebt": 26410999808,
-  "trailingPE": 60.6559
+  "trailingPE": 61.8879
  },
  "v": 3
 }

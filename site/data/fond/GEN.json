@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-09",
  "dati": {
-  "beta": 1.237,
+  "beta": 1.213,
   "bilancio_annuale": {
-   "ricavi": {
-    "2023": 3317000000.0,
-    "2024": 3800000000.0,
-    "2025": 3935000000.0,
-    "2026": 5000000000.0
-   },
    "utile_netto": {
     "2023": 1334000000.0,
     "2024": 607000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 7532999744,
   "debito_netto_su_ebitda": 3.02,
   "debtToEquity": 296.096,
-  "dividendYield": 1.64,
+  "dividendYield": 1.58,
   "earningsGrowth": 1.286,
   "ebitda": 2496999936,
-  "enterpriseToEbitda": 10.252,
-  "fiftyTwoWeekHigh": 31.65,
+  "enterpriseToEbitda": 10.812,
+  "fiftyTwoWeekHigh": 33.07,
   "fiftyTwoWeekLow": 17.78,
   "financialCurrency": "USD",
-  "forwardPE": 9.124,
+  "forwardPE": 9.7862,
   "freeCashflow": 1811250048,
   "grossMargins": 0.7741,
   "industry": "Software - Infrastructure",
   "longBusinessSummary": "Gen Digital Inc. engages in the provision of cyber safety and trust-based solutions for individuals, families, and small businesses. The company offers security and performance management, identity protection, and online privacy, as well as technology platforms. It also provides restoration support services, digital reputation, and secure financial wellness. The company offers its products under the Norton, Avast, LifeLock, MoneyLion, Avira, AVG, ReputationDefender, and CCleaner brands. The company was formerly known as NortonLifeLock Inc. and changed its name to Gen Digital Inc. in November 2022. Gen Digital Inc. was founded in 1982 and is headquartered in Tempe, Arizona.",
   "longName": "Gen Digital Inc.",
-  "marketCap": 18065258496,
+  "marketCap": 19376396288,
   "numberOfAnalystOpinions": 10,
   "operatingCashflow": 1780000000,
   "operatingMargins": 0.4323,
   "payoutRatio": 0.2538,
-  "priceToBook": 6.5881,
+  "priceToBook": 7.0662,
   "profitMargins": 0.2307,
   "quickRatio": 0.238,
   "quoteType": "EQUITY",
@@ -58,7 +52,7 @@
   "targetMeanPrice": 32.275,
   "totalCash": 583000000,
   "totalDebt": 8115999744,
-  "trailingPE": 15.225
+  "trailingPE": 15.9317
  },
  "v": 3
 }

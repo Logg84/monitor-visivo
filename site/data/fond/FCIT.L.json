@@ -1,13 +1,7 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-09",
  "dati": {
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": -474830000.0,
-    "2023": 552824000.0,
-    "2024": 1019494000.0,
-    "2025": 683357000.0
-   },
    "utile_netto": {
     "2022": -491377000.0,
     "2023": 532844000.0,
@@ -20,11 +14,11 @@
   "fiftyTwoWeekLow": 292.71,
   "financialCurrency": "GBP",
   "longName": "F&C Investment Trust Ord",
-  "marketCap": 6179808768,
-  "priceToBook": 0.9176,
+  "marketCap": 6161317376,
+  "priceToBook": 0.9149,
   "quoteType": "EQUITY",
   "recommendationKey": "none",
-  "trailingPE": 4.3974
+  "trailingPE": 4.3842
  },
  "v": 3
 }

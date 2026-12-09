@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-09",
  "dati": {
-  "beta": 0.7,
+  "beta": 0.687,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 2182712000.0,
-    "2023": 2564193000.0,
-    "2024": 2478644000.0,
-    "2025": 3508303000.0
-   },
    "utile_netto": {
     "2022": 407288000.0,
     "2023": 439568000.0,
@@ -28,24 +22,24 @@
   "debito_netto": 11043999872,
   "debito_netto_su_ebitda": 5.4,
   "debtToEquity": 271.667,
-  "dividendYield": 4.74,
+  "dividendYield": 4.64,
   "ebitda": 2046007040,
-  "enterpriseToEbitda": 10.11,
+  "enterpriseToEbitda": 10.168,
   "fiftyTwoWeekHigh": 11.3,
   "fiftyTwoWeekLow": 8.048,
   "financialCurrency": "EUR",
-  "forwardPE": 11.7626,
+  "forwardPE": 11.7296,
   "freeCashflow": 765798016,
   "grossMargins": 0.7296,
   "industry": "Utilities - Regulated Gas",
   "longBusinessSummary": "Italgas S.p.A., together with its subsidiaries, engages in the distribution of natural gas in Italy, Greece, and Other European Union countries. It operates through Gas distribution, Water Service, and Energy Efficiency segments. The company involved in metering activities and the transportation of gas to households, enterprises, etc. It also engages in collection, adduction, and distribution of water for civil use, drains, and the purification of wastewater. The company operated a distribution network of 156,655 kilometers and water distribution network of 6,300 kilometers. Italgas S.p.A. was founded in 1837 and is based in Milan, Italy.",
   "longName": "Italgas S.p.A.",
-  "marketCap": 9430294528,
+  "marketCap": 9403822080,
   "numberOfAnalystOpinions": 15,
   "operatingCashflow": 1793063040,
   "operatingMargins": 0.3513,
   "payoutRatio": 0.6324,
-  "priceToBook": 2.3761,
+  "priceToBook": 2.3694,
   "profitMargins": 0.1954,
   "quickRatio": 0.836,
   "quoteType": "EQUITY",
@@ -54,10 +48,10 @@
   "returnOnEquity": 0.1813,
   "revenueGrowth": 1.916,
   "sector": "Utilities",
-  "targetMeanPrice": 10.4533,
+  "targetMeanPrice": 10.48,
   "totalCash": 682499968,
   "totalDebt": 11726499840,
-  "trailingPE": 13.6206
+  "trailingPE": 13.5824
  },
  "v": 3
 }

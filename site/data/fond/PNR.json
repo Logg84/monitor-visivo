@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-09",
  "dati": {
-  "beta": 1.01,
+  "beta": 0.97,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 4121800000.0,
-    "2023": 4104500000.0,
-    "2024": 4082800000.0,
-    "2025": 4176000000.0
-   },
    "utile_netto": {
     "2022": 480900000.0,
     "2023": 622700000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 1565100032,
   "debito_netto_su_ebitda": 1.61,
   "debtToEquity": 42.466,
-  "dividendYield": 1.53,
+  "dividendYield": 1.54,
   "earningsGrowth": -0.188,
   "ebitda": 971000000,
-  "enterpriseToEbitda": 13.21,
+  "enterpriseToEbitda": 13.01,
   "fiftyTwoWeekHigh": 109.09,
   "fiftyTwoWeekLow": 51.13,
   "financialCurrency": "USD",
-  "forwardPE": 13.2296,
+  "forwardPE": 13.3008,
   "freeCashflow": 519024992,
   "grossMargins": 0.4017,
   "industry": "Specialty Industrial Machinery",
   "longBusinessSummary": "Pentair plc provides various water solutions in the United States, Western Europe, China, Latin America, the Middle East, Southeast Asia, Australia, and Canada. It operates through three segments: Flow, Water Solutions, and Pool. The Flow segment designs, manufactures, and sells fluid treatment and pump products and systems, including pressure vessels, gas recovery solutions, membrane bioreactors, wastewater reuse systems and advanced membrane filtration, separation systems, specialty insertion valves, water disposal pumps, water supply pumps, fluid transfer pumps, turbine pumps, solid handling pumps, and agricultural spray nozzles. This segment provides products under Pentair Flow, Aurora, Berkeley, Codeline, Fairbanks-Nijhuis, Haffmans, Hydromatic, Hypro, Jung Pumpen, Myers, Sta-Rite, Shurflo, Südmo, and X-Flow brand names. The Water Solutions segment offers commercial and residential water treatment products and systems, such as pressure tanks, control valves, activated carbon…",
   "longName": "Pentair plc",
-  "marketCap": 11202969600,
+  "marketCap": 11260444672,
   "numberOfAnalystOpinions": 15,
   "operatingCashflow": 724499968,
   "operatingMargins": 0.2141,
   "payoutRatio": 0.2888,
-  "priceToBook": 2.9025,
+  "priceToBook": 2.9174,
   "profitMargins": 0.1543,
   "quickRatio": 0.683,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.156,
   "revenueGrowth": -0.045,
   "sector": "Industrials",
-  "targetMeanPrice": 73.7333,
+  "targetMeanPrice": 74.8,
   "totalCash": 74000000,
   "totalDebt": 1639100032,
-  "trailingPE": 19.4377
+  "trailingPE": 19.4297
  },
  "v": 3
 }

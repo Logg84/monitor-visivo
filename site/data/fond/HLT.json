@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-09",
  "dati": {
-  "beta": 1.071,
+  "beta": 1.052,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 8773000000.0,
-    "2023": 10235000000.0,
-    "2024": 11174000000.0,
-    "2025": 12039000000.0
-   },
    "utile_netto": {
     "2022": 1255000000.0,
     "2023": 1141000000.0,
@@ -30,22 +24,22 @@
   "dividendYield": 0.16,
   "earningsGrowth": 0.331,
   "ebitda": 3227000064,
-  "enterpriseToEbitda": 29.802,
+  "enterpriseToEbitda": 29.968,
   "fiftyTwoWeekHigh": 381.34,
   "fiftyTwoWeekLow": 267.19,
   "financialCurrency": "USD",
-  "forwardPE": 35.6703,
+  "forwardPE": 35.5992,
   "freeCashflow": 1472375040,
   "grossMargins": 0.7945,
   "industry": "Lodging",
   "longBusinessSummary": "Hilton Worldwide Holdings Inc., a hospitality company, engages in managing, franchising, and leasing hotels and resorts. It operates in two segments, Management and Franchise, and Ownership. The company engages in the hotel management and licensing of its brand names, trademarks, and service marks. It operates a brand portfolio of luxury, lifestyle, full service, focused service, all-suites hotel, and timeshare under the Waldorf Astoria Hotels & Resorts, LXR Hotels & Resorts, Conrad Hotels & Resorts, Signia by Hilton, NoMad, Canopy by Hilton, Graduate by Hilton, Tempo by Hilton, Motto by Hilton, Hilton Hotels & Resorts, DoubleTree by Hilton, Curio Collection by Hilton, Tapestry Collection by Hilton, Outset Collection by Hilton, Embassy Suites by Hilton, Homewood Suites by Hilton, Home2 Suites by Hilton, LivSmart Studios by Hilton, Hilton Garden Inn, Hampton by Hilton, Tru by Hilton, Spark by Hilton, Hilton Grand Vacations, Small Luxury Hotels of the World, AutoCamp, and Hilton Honors…",
   "longName": "Hilton Worldwide Holdings Inc.",
-  "marketCap": 82938494976,
+  "marketCap": 82764947456,
   "numberOfAnalystOpinions": 27,
   "operatingCashflow": 2014000000,
   "operatingMargins": 0.5849,
   "payoutRatio": 0.081,
-  "priceToBook": -12.6129,
+  "priceToBook": -12.5865,
   "profitMargins": 0.3283,
   "quickRatio": 0.488,
   "quoteType": "EQUITY",
@@ -56,7 +50,7 @@
   "targetMeanPrice": 375.5185,
   "totalCash": 774000000,
   "totalDebt": 13971999744,
-  "trailingPE": 50.3036
+  "trailingPE": 50.1984
  },
  "v": 3
 }

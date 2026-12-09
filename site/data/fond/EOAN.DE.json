@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-09",
  "dati": {
-  "beta": 0.804,
+  "beta": 0.796,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 115660000000.0,
-    "2023": 93686000000.0,
-    "2024": 80119000000.0,
-    "2025": 78704000000.0
-   },
    "utile_netto": {
     "2022": 1831000000.0,
     "2023": 517000000.0,
@@ -28,24 +22,24 @@
   "debito_netto": 40052000512,
   "debito_netto_su_ebitda": 3.65,
   "debtToEquity": 150.21,
-  "dividendYield": 3.01,
+  "dividendYield": 2.92,
   "ebitda": 10965999616,
-  "enterpriseToEbitda": 8.793,
+  "enterpriseToEbitda": 8.939,
   "fiftyTwoWeekHigh": 20.39,
   "fiftyTwoWeekLow": 14.98,
   "financialCurrency": "EUR",
-  "forwardPE": 15.1975,
+  "forwardPE": 15.671,
   "freeCashflow": -4284400128,
   "grossMargins": 0.2159,
   "industry": "Utilities - Diversified",
   "longBusinessSummary": "E.ON SE operates as an energy company in Germany, the United Kingdom, Sweden, the Netherlands, rest of Europe, and internationally. The company operates through Energy Networks, Energy Infrastructure Solutions, and Energy Retail segments. The Energy Networks segment operates power and gas distribution networks; and offers maintenance, repair, and related services for its power and gas networks. Its Energy Infrastructure Solutions provides integrated and sustainable energy solutions for cities, municipalities, and industrial and commercial customers comprising district heating and cooling; heat, steam, and electricity services; embedded solutions; products and services that enhance energy efficiency. This segment also installs smart energy meters, block-type thermal power stations, photovoltaic systems, air-conditioning systems, and heat pumps. Its Energy Retail segment supplies power and gas; installs customer connections and connects renewable energy generating stations to the grid;…",
   "longName": "E.ON SE",
-  "marketCap": 49514549248,
+  "marketCap": 51109261312,
   "numberOfAnalystOpinions": 18,
   "operatingCashflow": 6858999808,
   "operatingMargins": 0.1065,
   "payoutRatio": 0.3393,
-  "priceToBook": 2.2026,
+  "priceToBook": 2.2735,
   "profitMargins": 0.0577,
   "quickRatio": 0.871,
   "quoteType": "EQUITY",
@@ -54,10 +48,10 @@
   "returnOnEquity": 0.1907,
   "revenueGrowth": 0.062,
   "sector": "Utilities",
-  "targetMeanPrice": 20.9266,
+  "targetMeanPrice": 20.9932,
   "totalCash": 4036000000,
   "totalDebt": 44088000512,
-  "trailingPE": 11.2738
+  "trailingPE": 11.7066
  },
  "v": 3
 }

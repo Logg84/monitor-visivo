@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-09",
  "dati": {
-  "beta": 1.089,
+  "beta": 1.055,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 1924170000.0,
-    "2023": 2560244000.0,
-    "2024": 3256902000.0,
-    "2025": 3377542000.0
-   },
    "utile_netto": {
     "2022": 860688000.0,
     "2023": 803198000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 14055699464,
   "debito_netto_su_ebitda": 6.07,
   "debtToEquity": 102.976,
-  "dividendYield": 4.12,
+  "dividendYield": 4.02,
   "earningsGrowth": 0.503,
   "ebitda": 2314341888,
-  "enterpriseToEbitda": 20.666,
-  "fiftyTwoWeekHigh": 163.18,
-  "fiftyTwoWeekLow": 125.71,
+  "enterpriseToEbitda": 20.988,
+  "fiftyTwoWeekHigh": 163.74,
+  "fiftyTwoWeekLow": 126.82,
   "financialCurrency": "USD",
-  "forwardPE": 32.1067,
+  "forwardPE": 32.5839,
   "freeCashflow": 1597774208,
   "grossMargins": 0.7485,
   "industry": "REIT - Industrial",
-  "longBusinessSummary": "Extra Space Storage Inc., headquartered in Salt Lake City, Utah, is a self-administered and self-managed REIT and a member of the S&P 500. As of June 30, 2026, the Company owned and/or operated 4,410 self-storage stores in 42 states and Washington, D.C. The Company's stores comprise approximately 3.0 million units and approximately 341.0 million square feet of rentable space operating under the Extra Space brand. The Company offers customers a wide selection of conveniently located and secure storage units across the country, including boat storage, RV storage, and business storage. It is the largest operator of self-storage properties in the United States. Extra Space Storage Inc. was incorporated in 1977 in Maryland, USA.",
+  "longBusinessSummary": "Extra Space Storage Inc. is a self-administered and self-managed REIT. As of September 30, 2026, the Company owned and/or operated 4,411 self-storage properties, which comprise approximately 3.0 million units and approximately 342.2 million square feet of rentable storage space operating under the Extra Space brand. The Company offers customers a wide selection of conveniently located and secure storage units across the country, including boat storage, RV storage and business storage. It is the largest operator of self-storage properties in the United States. Extra Space Storage Inc. was incorporated in 1977 and is based in Maryland, USA.",
   "longName": "Extra Space Storage Inc.",
-  "marketCap": 34341615616,
+  "marketCap": 34852093952,
   "numberOfAnalystOpinions": 20,
   "operatingCashflow": 1911190016,
   "operatingMargins": 0.4481,
   "payoutRatio": 1.3171,
-  "priceToBook": 2.5597,
+  "priceToBook": 2.5978,
   "profitMargins": 0.2953,
   "quickRatio": 0.119,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.077,
   "revenueGrowth": 0.011,
   "sector": "Real Estate",
-  "targetMeanPrice": 163.1,
+  "targetMeanPrice": 165.05,
   "totalCash": 115883000,
   "totalDebt": 14171582464,
-  "trailingPE": 32.4577
+  "trailingPE": 32.5377
  },
  "v": 3
 }

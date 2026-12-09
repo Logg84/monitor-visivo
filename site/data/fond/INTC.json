@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-09",
  "dati": {
-  "beta": 2.426,
+  "beta": 2.437,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 63054000000.0,
-    "2023": 54228000000.0,
-    "2024": 53101000000.0,
-    "2025": 52853000000.0
-   },
    "utile_netto": {
     "2022": 8014000000.0,
     "2023": 1689000000.0,
@@ -31,22 +25,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": -0.327,
   "ebitda": 19135000576,
-  "enterpriseToEbitda": 18.039,
+  "enterpriseToEbitda": 16.042,
   "fiftyTwoWeekHigh": 142.35,
   "fiftyTwoWeekLow": 34.95,
   "financialCurrency": "USD",
-  "forwardPE": 34.972,
+  "forwardPE": 32.1816,
   "freeCashflow": 806499968,
   "grossMargins": 0.4015,
   "industry": "Semiconductors",
   "longBusinessSummary": "Intel Corporation designs, develops, manufactures, markets, sells, and services computing and related end products and services in the United States, Ireland, Israel, and internationally. It operates through three segments: CCG, DCAI, and Intel Foundry. The company offers client computing group products, including client and commercial CPUs, discrete client GPUs, edge computing, and connectivity products; data center and AI products, such as server CPUs, discrete GPUs, and networking products; and semiconductors comprising wafer fabrication, substrates, and other related products and services. It also provides driving assistance and self-driving solutions; and develops and manufactures multi-beam mask writing tools. The company sells its products through sales organizations, distributors, resellers, retailers, and OEM partners. It serves original equipment manufacturers, original design manufacturers, cloud service providers, and other manufacturers and service providers. Intel…",
   "longName": "Intel Corporation",
-  "marketCap": 332400099328,
+  "marketCap": 305878237184,
   "numberOfAnalystOpinions": 43,
   "operatingCashflow": 17472000000,
   "operatingMargins": 0.1032,
   "payoutRatio": 0.0,
-  "priceToBook": 2.8899,
+  "priceToBook": 2.6593,
   "profitMargins": -0.2009,
   "quickRatio": 1.751,
   "quoteType": "EQUITY",

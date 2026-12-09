@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-09",
  "dati": {
-  "beta": 0.37,
+  "beta": 0.383,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 11443000000.0,
-    "2023": 7775000000.0,
-    "2024": 4221000000.0,
-    "2025": 12189000000.0
-   },
    "utile_netto": {
     "2022": 4936000000.0,
     "2023": 2419000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 4552000128,
   "debito_netto_su_ebitda": 0.68,
   "debtToEquity": 23.949,
-  "dividendYield": 2.62,
+  "dividendYield": 2.75,
   "earningsGrowth": -0.018,
   "ebitda": 6688999936,
-  "enterpriseToEbitda": 3.711,
-  "fiftyTwoWeekHigh": 126.621,
+  "enterpriseToEbitda": 3.575,
+  "fiftyTwoWeekHigh": 117.97,
   "fiftyTwoWeekLow": 80.46,
   "financialCurrency": "USD",
-  "forwardPE": 11.3936,
+  "forwardPE": 11.0055,
   "freeCashflow": 1366749952,
   "grossMargins": 0.4586,
   "industry": "Oil & Gas E&P",
   "longBusinessSummary": "Expand Energy Corporation operates as an independent natural gas production company in the United States. The company engages in acquisition, exploration, and development of properties to produce oil, natural gas, and natural gas liquids. It holds interests in the Marcellus Shale in the northern Appalachian Basin in Pennsylvania; the Marcellus and Utica Shales in Ohio and West Virginia; and the Haynesville and Bossier Shales in Louisiana and Texas. Expand Energy Corporation was formerly known as Chesapeake Energy Corporation and changed its name to Expand Energy Corporation in October 2024. The company was founded in 1989 and is based in Spring, Texas.",
   "longName": "Expand Energy Corporation",
-  "marketCap": 20273434624,
+  "marketCap": 19582873600,
   "numberOfAnalystOpinions": 28,
   "operatingCashflow": 5631000064,
   "operatingMargins": 0.2893,
   "payoutRatio": 0.1984,
-  "priceToBook": 1.0396,
+  "priceToBook": 1.0042,
   "profitMargins": 0.2126,
   "quickRatio": 0.502,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.1462,
   "revenueGrowth": 0.116,
   "sector": "Energy",
-  "targetMeanPrice": 119.6429,
+  "targetMeanPrice": 119.25,
   "totalCash": 118000000,
   "totalDebt": 4670000128,
-  "trailingPE": 7.5154
+  "trailingPE": 7.2594
  },
  "v": 3
 }

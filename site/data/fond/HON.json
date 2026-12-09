@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-09",
  "dati": {
-  "beta": 0.878,
+  "beta": 0.849,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 35466000000.0,
-    "2023": 33009000000.0,
-    "2024": 34717000000.0,
-    "2025": 37442000000.0
-   },
    "utile_netto": {
     "2022": 4966000000.0,
     "2023": 5658000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 11054000640,
   "debito_netto_su_ebitda": 1.23,
   "debtToEquity": 76.101,
-  "dividendYield": 1.2,
+  "dividendYield": 1.22,
   "earningsGrowth": -0.636,
   "ebitda": 9018000384,
-  "enterpriseToEbitda": 9.482,
+  "enterpriseToEbitda": 9.406,
   "fiftyTwoWeekHigh": 260.2832,
   "fiftyTwoWeekLow": 196.98,
   "financialCurrency": "USD",
-  "forwardPE": 23.6804,
+  "forwardPE": 23.8809,
   "freeCashflow": 7022000128,
   "grossMargins": 0.3721,
   "industry": "Conglomerates",
   "longBusinessSummary": "Honeywell International Inc. engages in the industrial automation, building automation, and energy and sustainability solutions businesses in the United States, Europe, and internationally. The Industrial Automation segment provides automation control and instrumentation products and services; smart energy products; sensing technologies, including custom-engineered sensors and related services; gas detection technologies and personal protective equipment; and system design automation equipment, as well as software and analytics for manufacturing, distribution, and fulfillment operations. The Building Automation segment provides software applications for building control and optimization; sensors, switches, control systems, and instruments for energy management; access control; video surveillance; fire products; and installation, maintenance, and system upgrade services. The Energy and Sustainability Solutions segment, through its UOP business, delivers licensed process technology,…",
   "longName": "Honeywell International Inc.",
-  "marketCap": 74217463808,
+  "marketCap": 74842660864,
   "numberOfAnalystOpinions": 23,
   "operatingCashflow": 1947000064,
   "operatingMargins": 0.2026,
   "payoutRatio": 0.3887,
-  "priceToBook": 3.3108,
+  "priceToBook": 3.3387,
   "profitMargins": 0.1868,
   "quickRatio": 0.756,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.4439,
   "revenueGrowth": 0.013,
   "sector": "Industrials",
-  "targetMeanPrice": 253.8696,
+  "targetMeanPrice": 255.8261,
   "totalCash": 6185999872,
   "totalDebt": 17240000512,
-  "trailingPE": 11.4245
+  "trailingPE": 11.6172
  },
  "v": 3
 }

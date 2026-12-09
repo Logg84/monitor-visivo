@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-09",
  "dati": {
-  "beta": 0.786,
+  "beta": 0.769,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 5164714000.0,
-    "2023": 5373491000.0,
-    "2024": 5422129000.0,
-    "2025": 5495356000.0
-   },
    "utile_netto": {
     "2022": 401430000.0,
     "2023": 392765000.0,
@@ -28,25 +22,25 @@
   "debito_netto": -114780992,
   "debito_netto_su_ebitda": -0.15,
   "debtToEquity": 10.692,
-  "dividendYield": 1.87,
+  "dividendYield": 1.81,
   "earningsGrowth": 0.066,
   "ebitda": 761281024,
-  "enterpriseToEbitda": 14.833,
+  "enterpriseToEbitda": 15.239,
   "fiftyTwoWeekHigh": 74.45,
   "fiftyTwoWeekLow": 53.45,
   "financialCurrency": "EUR",
-  "forwardPE": 18.2139,
+  "forwardPE": 18.7817,
   "freeCashflow": 451557888,
   "grossMargins": 0.375,
   "industry": "Specialty Industrial Machinery",
   "longBusinessSummary": "GEA Group Aktiengesellschaft produces and supplies systems and components to the food, beverage, and pharmaceutical industries worldwide. The company operates through Separation & Flow Technologies; Liquid & Power Technologies; Food & Health Technologies; Farm Technologies; and Heating & Refrigeration Technologies segments. It manufactures process-related components and machinery, notably separators, decanters, homogenizers, valves, and pumps; and process solutions, including brewing systems, liquid processing and filling, concentration, fermentation, crystallization, purification, drying, powder handling, and packaging, as well as systems for carbon capture and emission control for dairy, new-food, beverage, food, chemical, and other industries. The company also prepares, marinates, and processes meat, poultry, seafood, vegan products, and snack and pasta, as well as slicing, packaging lines, freeze drying, granulators, and tablet presses for pharmaceutical industry. In addition, it…",
   "longName": "GEA Group Aktiengesellschaft",
-  "marketCap": 11324808192,
-  "numberOfAnalystOpinions": 18,
+  "marketCap": 11715319808,
+  "numberOfAnalystOpinions": 17,
   "operatingCashflow": 784524992,
   "operatingMargins": 0.1127,
   "payoutRatio": 0.4779,
-  "priceToBook": 4.4037,
+  "priceToBook": 4.5555,
   "profitMargins": 0.077,
   "quickRatio": 0.656,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.18,
   "revenueGrowth": 0.07,
   "sector": "Industrials",
-  "targetMeanPrice": 73.5833,
+  "targetMeanPrice": 74.4118,
   "totalCash": 389780992,
   "totalDebt": 275000000,
-  "trailingPE": 25.1264
+  "trailingPE": 26.4706
  },
  "v": 3
 }

@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-09",
  "dati": {
-  "beta": 0.947,
+  "beta": 0.907,
   "bilancio_annuale": {
-   "ricavi": {
-    "2023": 157403000000.0,
-    "2024": 152669000000.0,
-    "2025": 159514000000.0,
-    "2026": 164683000000.0
-   },
    "utile_netto": {
     "2023": 17105000000.0,
     "2024": 15143000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 60003001344,
   "debito_netto_su_ebitda": 2.42,
   "debtToEquity": 341.739,
-  "dividendYield": 2.62,
+  "dividendYield": 2.65,
   "earningsGrowth": 0.028,
   "ebitda": 24768999424,
-  "enterpriseToEbitda": 16.735,
+  "enterpriseToEbitda": 16.459,
   "fiftyTwoWeekHigh": 397.63,
   "fiftyTwoWeekLow": 277.15,
   "financialCurrency": "USD",
-  "forwardPE": 22.6616,
+  "forwardPE": 22.3644,
   "freeCashflow": 11576625152,
   "grossMargins": 0.3261,
   "industry": "Home Improvement Retail",
   "longBusinessSummary": "The Home Depot, Inc. operates as a home improvement retailer in the United States and internationally. It sells various building materials, home improvement products, lawn and garden products, and décor products, as well as facilities maintenance, repair, and operations products. The company also offers installation services for flooring, water heaters, baths, garage doors, cabinets, cabinet makeovers, countertops, sheds, furnaces and central air systems, windows, and window coverings. In addition, it provides tool and equipment rental services. The company serves consumers, such as do-it-yourself homeowners and do-it-for-me customers; and professional renovators/remodelers, general contractors, homebuilders, maintenance professionals, handymen, property managers, building service contractors and specialty tradespeople, such as electricians, landscapers, insulation installers, plumbers, painters, pool contractors, roofers, and wallboard and ceiling installers. It sells its products…",
   "longName": "The Home Depot, Inc.",
-  "marketCap": 354516926464,
+  "marketCap": 349866950656,
   "numberOfAnalystOpinions": 32,
   "operatingCashflow": 18843000832,
   "operatingMargins": 0.1192,
   "payoutRatio": 0.6451,
-  "priceToBook": 19.5531,
+  "priceToBook": 19.2966,
   "profitMargins": 0.0838,
   "quickRatio": 0.252,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.948,
   "revenueGrowth": 0.049,
   "sector": "Consumer Cyclical",
-  "targetMeanPrice": 375.3438,
+  "targetMeanPrice": 375.6562,
   "totalCash": 1968000000,
   "totalDebt": 61971001344,
-  "trailingPE": 24.6722
+  "trailingPE": 24.6049
  },
  "v": 3
 }

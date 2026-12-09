@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-09",
  "dati": {
-  "beta": 0.986,
+  "beta": 0.961,
   "bilancio_annuale": {
-   "ricavi": {
-    "2023": 1852800000.0,
-    "2024": 2034100000.0,
-    "2025": 2248100000.0,
-    "2026": 2582300000.0
-   },
    "utile_netto": {
     "2023": 234500000.0,
     "2024": 268800000.0,
@@ -31,22 +25,22 @@
   "dividendYield": 0.69,
   "earningsGrowth": 0.177,
   "ebitda": 689900032,
-  "enterpriseToEbitda": 20.937,
+  "enterpriseToEbitda": 21.232,
   "fiftyTwoWeekHigh": 4902.0,
   "fiftyTwoWeekLow": 3198.0,
   "financialCurrency": "GBP",
-  "forwardPE": 23.6678,
+  "forwardPE": 24.1179,
   "freeCashflow": 350812512,
   "grossMargins": 0.5349,
   "industry": "Conglomerates",
   "longBusinessSummary": "Halma plc, together with its subsidiaries, provides technology solutions in the safety, health, and environmental markets in the United States, Mainland Europe, the United Kingdom, the Asia Pacific, Africa, the Middle East, and internationally. The company operates in three segments: Safety, Environmental & Analysis, and Healthcare. Its Safety segment provides products that protect people, assets, and infrastructure used in public and commercial spaces and in industrial and logistics operations. This segment serves fire safety, public safety, worker safety, and infrastructure and asset safety markets. The Environmental & Analysis segment offers technologies that monitor the environment used in optical solutions, water analysis and treatment system, and environmental monitoring technologies. Its Healthcare segment provides technologies and digital solutions for healthcare enablement, discovery, prevention, and diagnostics, and therapeutic solutions. The company also designs and…",
   "longName": "Halma plc",
-  "marketCap": 13410521088,
+  "marketCap": 13679507456,
   "numberOfAnalystOpinions": 19,
   "operatingCashflow": 546300032,
   "operatingMargins": 0.21,
   "payoutRatio": 0.2314,
-  "priceToBook": 5.8584,
+  "priceToBook": 5.9759,
   "profitMargins": 0.1459,
   "quickRatio": 1.583,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.1896,
   "revenueGrowth": 0.158,
   "sector": "Industrials",
-  "targetMeanPrice": 4343.684,
+  "targetMeanPrice": 4357.895,
   "totalCash": 223400000,
   "totalDebt": 1189500032,
-  "trailingPE": 33.4979
+  "trailingPE": 33.8505
  },
  "v": 3
 }

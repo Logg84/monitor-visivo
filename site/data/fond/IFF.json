@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-09",
  "dati": {
-  "beta": 0.876,
+  "beta": 0.894,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 12440000000.0,
-    "2023": 11479000000.0,
-    "2024": 11484000000.0,
-    "2025": 10890000000.0
-   },
    "utile_netto": {
     "2022": -1868000000.0,
     "2023": -2591000000.0,
@@ -28,24 +22,24 @@
   "debito_netto": 6556000256,
   "debito_netto_su_ebitda": 3.51,
   "debtToEquity": 51.377,
-  "dividendYield": 1.91,
+  "dividendYield": 1.88,
   "ebitda": 1867000064,
-  "enterpriseToEbitda": 14.752,
+  "enterpriseToEbitda": 14.584,
   "fiftyTwoWeekHigh": 95.27,
   "fiftyTwoWeekLow": 62.06,
   "financialCurrency": "USD",
-  "forwardPE": 21.6955,
+  "forwardPE": 21.5001,
   "freeCashflow": -2204375040,
   "grossMargins": 0.3627,
   "industry": "Specialty Chemicals",
   "longBusinessSummary": "International Flavors & Fragrances Inc., together with its subsidiaries, manufactures and markets food, beverage, health and biosciences, scent, and complementary adjacent products in the United States, and internationally. It operates in through Taste, Food Ingredients, Health & Biosciences, and Scent segments. The Taste segment offers savory products such as soups, sauces, meat, fish, poultry, snacks; beverages consists of juice drinks, carbonated or flavored beverages, spirits; sweets comprising, bakery products, candy, cereal, chewing gum; and dairy products, such as yogurt, ice cream, cheese, and other products, as well as spices and seasoning ingredients for meat, food service, convenience, alternative protein and culinary products. The Food Ingredients segment provides natural, artificial, and plant-based specialty food ingredients; natural antioxidants and anti-microbials used for natural food preservation and shelf-life extension for beverages, cosmetic and healthcare…",
   "longName": "International Flavors & Fragrances Inc.",
-  "marketCap": 20955248640,
-  "numberOfAnalystOpinions": 17,
+  "marketCap": 20764950528,
+  "numberOfAnalystOpinions": 16,
   "operatingCashflow": 1138000000,
   "operatingMargins": 0.0813,
   "payoutRatio": 0.6226,
-  "priceToBook": 1.5805,
+  "priceToBook": 1.5662,
   "profitMargins": 0.0168,
   "quickRatio": 0.374,
   "quoteType": "EQUITY",
@@ -54,10 +48,10 @@
   "returnOnEquity": -0.0736,
   "revenueGrowth": 0.039,
   "sector": "Basic Materials",
-  "targetMeanPrice": 98.7059,
+  "targetMeanPrice": 98.625,
   "totalCash": 272000000,
   "totalDebt": 6828000256,
-  "trailingPE": 239.1143
+  "trailingPE": 236.9429
  },
  "v": 3
 }

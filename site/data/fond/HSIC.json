@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-09",
  "dati": {
-  "beta": 0.856,
+  "beta": 0.844,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 12647000000.0,
-    "2023": 12339000000.0,
-    "2024": 12673000000.0,
-    "2025": 13184000000.0
-   },
    "utile_netto": {
     "2022": 538000000.0,
     "2023": 416000000.0,
@@ -31,22 +25,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": 0.262,
   "ebitda": 1096999936,
-  "enterpriseToEbitda": 13.297,
+  "enterpriseToEbitda": 13.476,
   "fiftyTwoWeekHigh": 92.18,
   "fiftyTwoWeekLow": 68.7,
   "financialCurrency": "USD",
-  "forwardPE": 14.0358,
+  "forwardPE": 14.3659,
   "freeCashflow": 465375008,
   "grossMargins": 0.3159,
   "industry": "Medical Distribution",
   "longBusinessSummary": "Henry Schein, Inc. provides health care products and services to office-based dental and medical practitioners worldwide. It operates through Global Distribution and Value-Added Services; Global Specialty Products; and Global Technology segments. The Global Distribution and Value-Added Services segment distributes infection-control products, handpieces, preventatives, impression materials, composites, anesthetics, teeth, gypsum, acrylics, articulators, abrasives, PPE products, branded and generic pharmaceuticals, vaccines, surgical products, diagnostic tests, dental chairs, delivery units and lights, digital dental laboratories, X-ray supplies and equipment, and high-tech and digital restoration equipment, as well as provides equipment repair services, financial services on a non-recourse basis, continuing education services for practitioners, consulting, and other services. It also markets and sells a portfolio of consumable merchandise under its own corporate brand. The Global…",
   "longName": "Henry Schein, Inc.",
-  "marketCap": 9307344896,
+  "marketCap": 9526211584,
   "numberOfAnalystOpinions": 15,
   "operatingCashflow": 687000000,
   "operatingMargins": 0.0578,
   "payoutRatio": 0.0,
-  "priceToBook": 2.9463,
+  "priceToBook": 3.0156,
   "profitMargins": 0.0307,
   "quickRatio": 0.572,
   "quoteType": "EQUITY",
@@ -58,7 +52,7 @@
   "targetMeanPrice": 96.8667,
   "totalCash": 184000000,
   "totalDebt": 3891000064,
-  "trailingPE": 23.0685
+  "trailingPE": 23.4823
  },
  "v": 3
 }

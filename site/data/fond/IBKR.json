@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-09",
  "dati": {
-  "beta": 1.381,
+  "beta": 1.363,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 4192000000.0,
-    "2023": 7787000000.0,
-    "2024": 9316000000.0,
-    "2025": 10222000000.0
-   },
    "utile_netto": {
     "2022": 380000000.0,
     "2023": 600000000.0,
@@ -25,24 +19,24 @@
   "country": "United States",
   "currency": "USD",
   "currentRatio": 1.099,
-  "debito_netto": -94107000832,
-  "debtToEquity": 154.342,
+  "debito_netto": -94115000320,
+  "debtToEquity": 154.307,
   "dividendYield": 0.79,
   "earningsGrowth": 0.169,
   "fiftyTwoWeekHigh": 98.75,
   "fiftyTwoWeekLow": 62.1,
   "financialCurrency": "USD",
-  "forwardPE": 22.9096,
+  "forwardPE": 24.1265,
   "grossMargins": 0.9266,
   "industry": "Capital Markets",
   "longBusinessSummary": "Interactive Brokers Group, Inc. operates as an automated electronic broker in the United States and internationally. The company engages in the execution, clearance, and settlement of trades in stocks, options, futures, foreign exchange instruments, bonds, precious metals, and cryptocurrencies; and the company provides custody, prime brokerage, securities, and margin lending services. It also offers custody and service accounts for hedge and mutual funds, ETFs, registered investment advisors, proprietary trading groups, introducing brokers, and individual investors. In addition, the company provides trading platforms, including IBKR Trader Workstation, IBKR Desktop, IBKR Mobile, and IBKR Client Portal platform, as well as IBKR GlobalTrader mobile application, and IBKR APIs, builds custom trading applications and automates any part of the trading process. Further, it offers IBKR Pro, IBKR Lite, IBKR Universal Account, insured bank deposit sweep program, investors' marketplace, mutual…",
   "longName": "Interactive Brokers Group, Inc.",
-  "marketCap": 129491927040,
+  "marketCap": 135847264256,
   "numberOfAnalystOpinions": 16,
   "operatingCashflow": 12293999616,
   "operatingMargins": 0.7759,
   "payoutRatio": 0.1279,
-  "priceToBook": 5.5406,
+  "priceToBook": 5.8125,
   "profitMargins": 0.1668,
   "quickRatio": 1.099,
   "quoteType": "EQUITY",
@@ -51,10 +45,10 @@
   "returnOnEquity": 0.2367,
   "revenueGrowth": 0.135,
   "sector": "Financial Services",
-  "targetMeanPrice": 104.0375,
+  "targetMeanPrice": 103.225,
   "totalCash": 129992998912,
-  "totalDebt": 35885998080,
-  "trailingPE": 27.7372
+  "totalDebt": 35877998592,
+  "trailingPE": 29.5296
  },
  "v": 3
 }

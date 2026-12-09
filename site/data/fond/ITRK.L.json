@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-09",
  "dati": {
-  "beta": 1.013,
+  "beta": 1.002,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 3192900000.0,
-    "2023": 3328700000.0,
-    "2024": 3393200000.0,
-    "2025": 3431600000.0
-   },
    "utile_netto": {
     "2022": 288800000.0,
     "2023": 297400000.0,
@@ -35,18 +29,18 @@
   "fiftyTwoWeekHigh": 5965.0,
   "fiftyTwoWeekLow": 3519.416,
   "financialCurrency": "GBP",
-  "forwardPE": 20.3752,
+  "forwardPE": 20.3579,
   "freeCashflow": 457449984,
   "grossMargins": 0.5627,
   "industry": "Specialty Business Services",
   "longBusinessSummary": "Intertek Group plc provides quality assurance solutions to various industries in the United Kingdom, the United States, China, Australia, and internationally. It operates through five segments: Consumer Products, Corporate Assurance, Health and Safety, Industry and Infrastructure, and World of Energy. The company offers quality assurance, testing, inspection, and certification services, including laboratory safety, quality and performance testing, accredited third-party management systems auditing and certification, technical inspection, second-party supplier auditing and supply chain solutions, sustainability data verification, process performance analysis and training, food safety testing, hygiene and safety audits, advisory and consulting, and validation services, as well as hardware, software, and cyber security solutions. It also provides asset performance management, analytical testing, non-destructive and materials testing, engineering, cargo and inventory inspection,…",
   "longName": "Intertek Group plc",
-  "marketCap": 9071626240,
+  "marketCap": 9063951360,
   "numberOfAnalystOpinions": 11,
   "operatingCashflow": 596700032,
   "operatingMargins": 0.1759,
   "payoutRatio": 0.8045,
-  "priceToBook": 8.5442,
+  "priceToBook": 8.5369,
   "profitMargins": 0.0907,
   "quickRatio": 1.079,
   "quoteType": "EQUITY",
@@ -58,7 +52,7 @@
   "targetMeanPrice": 5937.909,
   "totalCash": 438600000,
   "totalDebt": 1903399936,
-  "trailingPE": 28.8293
+  "trailingPE": 28.8049
  },
  "v": 3
 }

@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-09",
  "dati": {
-  "beta": 0.979,
+  "beta": 0.986,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 7254000000.0,
-    "2023": 7360000000.0,
-    "2024": 7377000000.0,
-    "2025": 8131000000.0
-   },
    "utile_netto": {
     "2022": 2238000000.0,
     "2023": 1951000000.0,
@@ -19,22 +13,22 @@
   "country": "United States",
   "currency": "USD",
   "debito_netto": 6506999808,
-  "dividendYield": 4.22,
+  "dividendYield": 4.41,
   "earningsGrowth": -0.195,
   "fiftyTwoWeekHigh": 19.46,
-  "fiftyTwoWeekLow": 14.23,
+  "fiftyTwoWeekLow": 13.78,
   "financialCurrency": "USD",
-  "forwardPE": 8.4078,
+  "forwardPE": 8.0189,
   "grossMargins": 0.0,
   "industry": "Banks - Regional",
   "longBusinessSummary": "Huntington Bancshares Incorporated operates as the bank holding company for The Huntington National Bank that provides commercial, consumer, and mortgage banking services. It offers financial products and services to consumer and business customers, including deposits, lending, payments, mortgage banking, dealer financing, investment management, trust, brokerage, insurance, and other financial products and services. The company also provides 24-Hour Grace, Asterisk-Free Checking, Money Scout, $50 Safety Zone, Standby Cash, Early Pay, Instant Access, Savings Goal Getter, And Huntington Heads Up; digitally powered consumer and business financial solutions to consumer finance, regional banking, branch banking, and wealth management customers; direct and indirect consumer loans; dealer finance loans and deposits; and private banking, wealth management and legacy planning through investment and portfolio management, fiduciary administration and trust, institutional custody, and…",
   "longName": "Huntington Bancshares Incorporated",
-  "marketCap": 29626191872,
+  "marketCap": 28255729664,
   "numberOfAnalystOpinions": 19,
   "operatingCashflow": 3348000000,
   "operatingMargins": 0.4046,
   "payoutRatio": 0.5082,
-  "priceToBook": 1.0112,
+  "priceToBook": 0.9644,
   "profitMargins": 0.2537,
   "quoteType": "EQUITY",
   "recommendationKey": "buy",
@@ -42,10 +36,10 @@
   "returnOnEquity": 0.0919,
   "revenueGrowth": 0.322,
   "sector": "Financial Services",
-  "targetMeanPrice": 18.8158,
+  "targetMeanPrice": 18.5263,
   "totalCash": 18239000576,
   "totalDebt": 24746000384,
-  "trailingPE": 11.9512
+  "trailingPE": 11.4918
  },
  "v": 3
 }

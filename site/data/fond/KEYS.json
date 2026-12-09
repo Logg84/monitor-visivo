@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-09",
  "dati": {
-  "beta": 1.209,
+  "beta": 1.219,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 5420000000.0,
-    "2023": 5464000000.0,
-    "2024": 4979000000.0,
-    "2025": 5375000000.0
-   },
    "utile_netto": {
     "2022": 1124000000.0,
     "2023": 1057000000.0,
@@ -31,22 +25,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": 1.121,
   "ebitda": 2122000000,
-  "enterpriseToEbitda": 23.955,
+  "enterpriseToEbitda": 23.545,
   "fiftyTwoWeekHigh": 389.93,
   "fiftyTwoWeekLow": 196.39,
   "financialCurrency": "USD",
-  "forwardPE": 17.381,
+  "forwardPE": 17.3896,
   "freeCashflow": 1309874944,
   "grossMargins": 0.6581,
   "industry": "Scientific & Technical Instruments",
   "longBusinessSummary": "Keysight Technologies, Inc. provides electronic design and test solutions worldwide. The company operates through Communications Solutions Group and Electronic Industrial Solutions Group segments. It offers electronic design and test software, instrumentation, systems, and related services used in the design, simulation, validation, manufacturing, installation, and optimization of communication systems in wireless, data center ecosystem, enterprise, and aerospace, defense, and government end markets. The company also develops and deploys communications products and services; and operates communications networks. In addition, it provides electronic design, test and simulation software, instrumentation, systems, computer-aided engineering solutions, and related services used in the design, simulation, validation, manufacturing, installation, and optimization of electronic equipment in the automotive and energy, semiconductor solutions, and general electronics industries. Further, the…",
   "longName": "Keysight Technologies, Inc.",
-  "marketCap": 51019272192,
+  "marketCap": 51083833344,
   "numberOfAnalystOpinions": 12,
   "operatingCashflow": 1886000000,
   "operatingMargins": 0.2378,
   "payoutRatio": 0.0,
-  "priceToBook": 7.3388,
+  "priceToBook": 7.3481,
   "profitMargins": 0.2114,
   "quickRatio": 1.457,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.2359,
   "revenueGrowth": 0.405,
   "sector": "Technology",
-  "targetMeanPrice": 391.0833,
+  "targetMeanPrice": 388.1667,
   "totalCash": 2916000000,
   "totalDebt": 2728999936,
-  "trailingPE": 34.3189
+  "trailingPE": 33.8211
  },
  "v": 3
 }

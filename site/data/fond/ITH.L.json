@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-09",
  "dati": {
-  "beta": 0.312,
+  "beta": 0.447,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 2598482000.0,
-    "2023": 2319811000.0,
-    "2024": 1981800000.0,
-    "2025": 2946500000.0
-   },
    "utile_netto": {
     "2022": 1031532000.0,
     "2023": 292554000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 1153400000,
   "debito_netto_su_ebitda": 0.54,
   "debtToEquity": 83.248,
-  "dividendYield": 8.48,
+  "dividendYield": 8.59,
   "earningsGrowth": 0.407,
   "ebitda": 2154299904,
-  "enterpriseToEbitda": 2.419,
+  "enterpriseToEbitda": 2.416,
   "fiftyTwoWeekHigh": 316.4,
   "fiftyTwoWeekLow": 149.8,
   "financialCurrency": "USD",
-  "forwardPE": 12.9101,
+  "forwardPE": 12.8749,
   "freeCashflow": 2165949952,
   "grossMargins": 0.4243,
   "industry": "Oil & Gas E&P",
   "longBusinessSummary": "Ithaca Energy plc, together with its subsidiaries, engages in the development and production of oil and gas in the North Sea. It owns a portfolio of assets located in the Northern, Central, and Southern North Sea, as well as West of Shetland and the Moray Firth areas of the UK Continental Shelf. The company was formerly known as Delek North Sea Limited and changed its name to Ithaca Energy plc in October 2022. The company was incorporated in 2004 and is based in London, the United Kingdom. Ithaca Energy plc operates as a subsidiary of DKL Energy Limited.",
   "longName": "Ithaca Energy plc",
-  "marketCap": 4106692864,
+  "marketCap": 4047270912,
   "numberOfAnalystOpinions": 9,
   "operatingCashflow": 1961200000,
   "operatingMargins": 0.3539,
   "payoutRatio": 1.9167,
-  "priceToBook": 2.6178,
+  "priceToBook": 2.5799,
   "profitMargins": 0.0888,
   "quickRatio": 0.477,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.1263,
   "revenueGrowth": 0.265,
   "sector": "Energy",
-  "targetMeanPrice": 305.3676,
+  "targetMeanPrice": 303.2774,
   "totalCash": 597800000,
   "totalDebt": 1751200000,
-  "trailingPE": 20.7333
+  "trailingPE": 20.4333
  },
  "v": 3
 }

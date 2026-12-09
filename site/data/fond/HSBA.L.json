@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-09",
  "dati": {
-  "beta": 0.566,
+  "beta": 0.571,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 53719000000.0,
-    "2023": 64528000000.0,
-    "2024": 67396000000.0,
-    "2025": 71020000000.0
-   },
    "utile_netto": {
     "2022": 15559000000.0,
     "2023": 23533000000.0,
@@ -19,21 +13,21 @@
   "country": "United Kingdom",
   "currency": "GBp",
   "debito_netto": -336293003264,
-  "dividendYield": 2.43,
+  "dividendYield": 2.44,
   "earningsGrowth": 0.464,
   "fiftyTwoWeekHigh": 1610.0,
-  "fiftyTwoWeekLow": 1049.2,
+  "fiftyTwoWeekLow": 1068.0,
   "financialCurrency": "USD",
-  "forwardPE": 9.2429,
+  "forwardPE": 8.9917,
   "grossMargins": 0.0,
   "industry": "Banks - Diversified",
   "longBusinessSummary": "HSBC Holdings plc engages in the provision of banking and financial products and services worldwide. It operates through four segments: Hong Kong, UK, Corporate and Institutional Banking, and International Wealth and Premier Banking. The Hong Kong segment is involved in the retail banking and wealth and commercial banking of HSBC Hong Kong and Hang Seng Bank. The UK segment engages in UK retail banking and wealth, as well as first direct and M&S Bank, UK Commercial Banking, and HSBC Innovation Bank. The Corporate and Institutional Banking segment is involved in transaction banking and capital markets. The International Wealth and Premier Banking segment is involved in the business comprising premier banking outside of Hong Kong and the UK, its private bank, asset management, and insurance businesses. The company was founded in 1865 and is headquartered in London, the United Kingdom.",
   "longName": "HSBC Holdings plc",
-  "marketCap": 220352724992,
+  "marketCap": 214006415360,
   "numberOfAnalystOpinions": 17,
   "operatingMargins": 0.4904,
   "payoutRatio": 0.5334,
-  "priceToBook": 1.7043,
+  "priceToBook": 1.656,
   "profitMargins": 0.4116,
   "quoteType": "EQUITY",
   "recommendationKey": "buy",
@@ -41,10 +35,10 @@
   "returnOnEquity": 0.1422,
   "revenueGrowth": 0.06,
   "sector": "Financial Services",
-  "targetMeanPrice": 1515.7427,
+  "targetMeanPrice": 1509.4393,
   "totalCash": 1188199006208,
   "totalDebt": 851906002944,
-  "trailingPE": 11.1207
+  "trailingPE": 11.092
  },
  "v": 3
 }

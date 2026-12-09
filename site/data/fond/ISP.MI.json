@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-09",
  "dati": {
-  "beta": 0.825,
+  "beta": 0.832,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 21565000000.0,
-    "2023": 25416000000.0,
-    "2024": 27686000000.0,
-    "2025": 28529000000.0
-   },
    "utile_netto": {
     "2022": 4379000000.0,
     "2023": 7724000000.0,
@@ -24,16 +18,16 @@
   "fiftyTwoWeekHigh": 6.937,
   "fiftyTwoWeekLow": 4.8135,
   "financialCurrency": "EUR",
-  "forwardPE": 8.8689,
+  "forwardPE": 8.8842,
   "grossMargins": 0.0,
   "industry": "Banks - Regional",
   "longBusinessSummary": "Intesa Sanpaolo S.p.A. engages in the provision of various financial products and services in Italy, Central/Eastern Europe, the Middle East, and North Africa. It operates through six segments: Banca dei Territori, IMI Corporate & Investment Banking, International Banks, Asset Management, Private Banking, and Insurance. The company offers lending and deposit products; private and commercial banking, corporate and transaction banking, structured finance, investment banking, public finance, and capital market services; life and non-life insurance and pension products; asset and wealth management services; private investments; and bancassurance products. It also provides industrial loans, leases, and factoring services, as well as digital banking services. The company serves individuals, small and medium-sized businesses, non-profit customers, corporates and financial institutions, public administration, private clients and high net worth individuals, and other customers. Intesa Sanpaolo…",
   "longName": "Intesa Sanpaolo S.p.A.",
-  "marketCap": 100225671168,
+  "marketCap": 100398678016,
   "numberOfAnalystOpinions": 13,
   "operatingMargins": 0.6018,
   "payoutRatio": 0.6596,
-  "priceToBook": 1.4748,
+  "priceToBook": 1.4773,
   "profitMargins": 0.3752,
   "quoteType": "EQUITY",
   "recommendationKey": "buy",
@@ -44,7 +38,7 @@
   "targetMeanPrice": 7.4977,
   "totalCash": 129829003264,
   "totalDebt": 105694003200,
-  "trailingPE": 9.9879
+  "trailingPE": 10.1807
  },
  "v": 3
 }

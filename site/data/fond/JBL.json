@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-09",
  "dati": {
-  "beta": 1.34,
+  "beta": 1.366,
   "bilancio_annuale": {
-   "ricavi": {
-    "2023": 34702000000.0,
-    "2024": 28883000000.0,
-    "2025": 29802000000.0,
-    "2026": 35954000000.0
-   },
    "utile_netto": {
     "2023": 818000000.0,
     "2024": 1388000000.0,
@@ -28,29 +22,29 @@
   "debito_netto": 2599999744,
   "debito_netto_su_ebitda": 1.03,
   "debtToEquity": 268.336,
-  "dividendYield": 0.12,
+  "dividendYield": 0.14,
   "earningsGrowth": 0.888,
   "ebitda": 2512999936,
-  "enterpriseToEbitda": 11.63,
+  "enterpriseToEbitda": 10.703,
   "fiftyTwoWeekHigh": 428.93,
   "fiftyTwoWeekLow": 206.76,
   "financialCurrency": "USD",
-  "forwardPE": 11.6627,
+  "forwardPE": 10.8349,
   "freeCashflow": 1282875008,
   "grossMargins": 0.0923,
   "industry": "Electronic Components",
   "longBusinessSummary": "Jabil Inc. provides engineering, manufacturing, and supply chain solutions worldwide. It operates in three segments: Regulated Industries, Intelligent Infrastructure, and Connected Living and Digital Commerce. The company offers electronic hardware, and embedded software design services for analog, digital, radio frequency, power, sensor, and optical component applications; creates, develops, and connects concepts and specifications that optimize the function, value, and appearance of products for both consumers and manufacturing partners; design of plastic and metal components, enclosures, sub-assemblies, and systems, with advanced modeling and analysis of electronic, electro-mechanical, and optical assemblies; detail design, environmental applications, thermal and tooling management; develop solutions for virtual and/or augmented reality, light detection and ranging, 3D sensing, projection, and imaging; delivering PCBA design with CAD tools; and electrical and mechanical assemblies.…",
   "longName": "Jabil Inc.",
-  "marketCap": 26623021056,
+  "marketCap": 24733437952,
   "numberOfAnalystOpinions": 9,
   "operatingCashflow": 2002000000,
   "operatingMargins": 0.051,
   "payoutRatio": 0.0328,
-  "priceToBook": 16.7459,
+  "priceToBook": 15.5574,
   "profitMargins": 0.029,
   "quickRatio": 0.441,
   "quoteType": "EQUITY",
-  "recommendationKey": "strong_buy",
+  "recommendationKey": "none",
   "returnOnAssets": 0.0498,
   "returnOnEquity": 0.6637,
   "revenueGrowth": 0.286,
@@ -58,7 +52,7 @@
   "targetMeanPrice": 406.1111,
   "totalCash": 1739000064,
   "totalDebt": 4338999808,
-  "trailingPE": 25.2234
+  "trailingPE": 24.6855
  },
  "v": 3
 }

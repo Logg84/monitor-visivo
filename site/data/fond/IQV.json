@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-09",
  "dati": {
-  "beta": 1.165,
+  "beta": 1.167,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 14410000000.0,
-    "2023": 14984000000.0,
-    "2024": 15405000000.0,
-    "2025": 16310000000.0
-   },
    "utile_netto": {
     "2022": 1091000000.0,
     "2023": 1358000000.0,
@@ -31,22 +25,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": 0.088,
   "ebitda": 3118000128,
-  "enterpriseToEbitda": 17.837,
+  "enterpriseToEbitda": 18.56,
   "fiftyTwoWeekHigh": 284.5,
   "fiftyTwoWeekLow": 154.5,
   "financialCurrency": "USD",
-  "forwardPE": 17.7606,
+  "forwardPE": 18.4638,
   "freeCashflow": 2115874944,
   "grossMargins": 0.3307,
   "industry": "Diagnostics & Research",
   "longBusinessSummary": "IQVIA Holdings Inc. provides clinical research services, commercial insights, and healthcare intelligence to the life sciences and healthcare industries in the Americas, Europe, Africa, and the Asia-Pacific. It operates through three segments: Technology & Analytics Solutions, Research & Development Solutions, and Contract Sales & Medical Solutions. The Technology & Analytics Solutions segment offers a range of cloud-based applications and associated implementation services; real world solutions that enable life sciences and provider customers to generate and disseminate evidence, which informs health care decision making and improves patients' outcomes; and strategic and implementation consulting services, such as advanced analytics and commercial processes outsourcing services. This segment also provides country level performance metrics related to sales of pharmaceutical products, prescribing trends, medical treatment, and promotional activity across various channels, including…",
   "longName": "IQVIA Holdings Inc.",
-  "marketCap": 41593872384,
-  "numberOfAnalystOpinions": 18,
+  "marketCap": 42961711104,
+  "numberOfAnalystOpinions": 19,
   "operatingCashflow": 2736000000,
   "operatingMargins": 0.1389,
   "payoutRatio": 0.0,
-  "priceToBook": 6.2453,
+  "priceToBook": 6.4506,
   "profitMargins": 0.0805,
   "quickRatio": 0.74,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.2139,
   "revenueGrowth": 0.08,
   "sector": "Healthcare",
-  "targetMeanPrice": 312.2778,
+  "targetMeanPrice": 311.0,
   "totalCash": 2422000128,
   "totalDebt": 16314000384,
-  "trailingPE": 30.9681
+  "trailingPE": 31.4463
  },
  "v": 3
 }
