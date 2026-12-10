@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-10",
  "dati": {
   "beta": 1.031,
   "bilancio_annuale": {
-   "ricavi": {
-    "2023": 51217000000.0,
-    "2024": 51362000000.0,
-    "2025": 46309000000.0,
-    "2026": 46398000000.0
-   },
    "utile_netto": {
     "2023": 5070000000.0,
     "2024": 5700000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 2757000192,
   "debito_netto_su_ebitda": 0.56,
   "debtToEquity": 73.095,
-  "dividendYield": 4.64,
+  "dividendYield": 4.77,
   "earningsGrowth": -0.021,
   "ebitda": 4893000192,
-  "enterpriseToEbitda": 11.297,
+  "enterpriseToEbitda": 11.264,
   "fiftyTwoWeekHigh": 69.14,
   "fiftyTwoWeekLow": 31.97,
   "financialCurrency": "USD",
-  "forwardPE": 25.8811,
+  "forwardPE": 24.8812,
   "freeCashflow": 1766875008,
   "grossMargins": 0.4341,
   "industry": "Footwear & Accessories",
   "longBusinessSummary": "NIKE, Inc., together with its subsidiaries, designs, develops, markets, and sells athletic footwear, apparel, equipment, accessories, and services for men, women, and kids in North America, Europe, the Middle East, Africa, Greater China, the Asia Pacific, and Latin America. The company offers its products under the NIKE, Jordan, Converse, Jumpman, Chuck Taylor, All Star, One Star, Star Chevron, and Jack Purcell trademarks. It also provides a line of performance equipment and accessories, including bags, socks, sport balls, eyewear, timepieces, digital devices, bats, gloves, protective equipment, and other equipment for sports activities; and sports apparel, as well as sells products to wholesale customers and directly to consumers through NIKE Direct operations; distributes and licenses casual sneakers, apparel, and accessories; and markets apparel with licensed college and professional team and league logos. In addition, the company offers consumer services and experiences, including…",
   "longName": "NIKE, Inc.",
-  "marketCap": 52669046784,
+  "marketCap": 50634178560,
   "numberOfAnalystOpinions": 38,
   "operatingCashflow": 2780999936,
   "operatingMargins": 0.0903,
   "payoutRatio": 0.7885,
-  "priceToBook": 3.4551,
+  "priceToBook": 3.3216,
   "profitMargins": 0.0674,
   "quickRatio": 1.193,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.2156,
   "revenueGrowth": -0.043,
   "sector": "Consumer Cyclical",
-  "targetMeanPrice": 36.5,
+  "targetMeanPrice": 36.4211,
   "totalCash": 8368000000,
   "totalDebt": 11125000192,
-  "trailingPE": 17.0481
+  "trailingPE": 16.3894
  },
  "v": 3
 }

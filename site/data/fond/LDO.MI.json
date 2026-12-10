@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-10",
  "dati": {
-  "beta": 0.379,
+  "beta": 0.385,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 14713000000.0,
-    "2023": 15291000000.0,
-    "2024": 17763000000.0,
-    "2025": 19503000000.0
-   },
    "utile_netto": {
     "2022": 927000000.0,
     "2023": 658000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 3370999808,
   "debito_netto_su_ebitda": 1.23,
   "debtToEquity": 39.85,
-  "dividendYield": 1.21,
+  "dividendYield": 1.13,
   "earningsGrowth": 0.809,
   "ebitda": 2729999872,
-  "enterpriseToEbitda": 12.793,
+  "enterpriseToEbitda": 13.57,
   "fiftyTwoWeekHigh": 66.26,
   "fiftyTwoWeekLow": 44.25,
   "financialCurrency": "EUR",
-  "forwardPE": 18.4725,
+  "forwardPE": 19.7656,
   "freeCashflow": 1629250048,
   "grossMargins": 0.3821,
   "industry": "Aerospace & Defense",
   "longBusinessSummary": "Leonardo S.p.a., an industrial and technological company, engages in the helicopters, defense electronics and security, cyber security and solutions, aircraft, aerostructures, and space sectors in Italy, the United Kingdom, rest of Europe, the United States of America, and internationally. It offers a range of helicopters for battlefield/personnel recovery, combat, maritime, training, VIP/executive transport, medical and rescue, energy, security, and utility services, as well as provides support and training services. The company also provides trainers, fighters, multi-mission transport, and multi-mission surveillance aircraft; command and controls, radars and sensors, optronics, communication systems, electronic warfare, avionics, defense system, and air traffic management; defense systems comprising turrets and canons, munitions, and torpedoes; and cyber security and resilience, critical communications, digitalization, and global monitoring solutions. In addition, it offers…",
   "longName": "Leonardo S.p.a.",
-  "marketCap": 30899036160,
+  "marketCap": 33062025216,
   "numberOfAnalystOpinions": 19,
   "operatingCashflow": 2380999936,
   "operatingMargins": 0.1016,
   "payoutRatio": 0.2892,
-  "priceToBook": 3.1068,
+  "priceToBook": 3.3242,
   "profitMargins": 0.0587,
   "quickRatio": 0.595,
   "quoteType": "EQUITY",
@@ -58,7 +52,7 @@
   "targetMeanPrice": 66.7526,
   "totalCash": 1080999936,
   "totalDebt": 4451999744,
-  "trailingPE": 24.5734
+  "trailingPE": 26.0545
  },
  "v": 3
 }

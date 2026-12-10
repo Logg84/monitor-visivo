@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-10",
  "dati": {
-  "beta": 1.279,
+  "beta": 1.258,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 116609000000.0,
-    "2023": 134902000000.0,
-    "2024": 164501000000.0,
-    "2025": 200966000000.0
-   },
    "utile_netto": {
     "2022": 23200000000.0,
     "2023": 39098000000.0,
@@ -31,22 +25,22 @@
   "dividendYield": 0.32,
   "earningsGrowth": 2.648,
   "ebitda": 116190003200,
-  "enterpriseToEbitda": 14.534,
+  "enterpriseToEbitda": 14.605,
   "fiftyTwoWeekHigh": 779.82,
   "fiftyTwoWeekLow": 520.26,
   "financialCurrency": "USD",
-  "forwardPE": 18.1759,
+  "forwardPE": 18.2614,
   "freeCashflow": 16848499712,
   "grossMargins": 0.8103,
   "industry": "Internet Content & Information",
   "longBusinessSummary": "Meta Platforms, Inc. engages in the development of products that enable people to connect and share with friends and family through mobile devices, personal computers, virtual reality (VR) headsets, and AI glasses in the United States, Canada, Europe, Asia-Pacific, and internationally. It operates through two segments, Family of Apps (FoA) and Reality Labs (RL). The FoA segment offers Facebook, which enables people to build community through feed, reels, stories, groups, marketplace, and other; Instagram that brings people closer through Instagram feed, stories, reels, live, and messaging; Messenger, a messaging application for people to connect with friends, family, communities, and businesses across platforms and devices through text, audio, and video calls; Meta AI, an assistant that's available across apps, as a stand-alone app, on AI glasses, and on the web; Threads, an application for text-based updates and public conversations; and WhatsApp, a messaging application that is used…",
   "longName": "Meta Platforms, Inc.",
-  "marketCap": 1652098596864,
-  "numberOfAnalystOpinions": 58,
+  "marketCap": 1659869724672,
+  "numberOfAnalystOpinions": 59,
   "operatingCashflow": 133087002624,
   "operatingMargins": 0.3778,
   "payoutRatio": 0.0716,
-  "priceToBook": 6.0647,
+  "priceToBook": 6.0933,
   "profitMargins": 0.3115,
   "quickRatio": 1.669,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.3226,
   "revenueGrowth": 0.261,
   "sector": "Communication Services",
-  "targetMeanPrice": 844.2607,
+  "targetMeanPrice": 842.9173,
   "totalCash": 82448998400,
   "totalDebt": 114842001408,
-  "trailingPE": 21.323
+  "trailingPE": 21.4233
  },
  "v": 3
 }

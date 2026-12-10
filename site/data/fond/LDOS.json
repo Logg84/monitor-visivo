@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-10",
  "dati": {
-  "beta": 0.544,
+  "beta": 0.571,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 14396000000.0,
-    "2023": 15438000000.0,
-    "2024": 16662000000.0,
-    "2025": 17174000000.0
-   },
    "utile_netto": {
     "2022": 685000000.0,
     "2023": 199000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 5933999744,
   "debito_netto_su_ebitda": 2.46,
   "debtToEquity": 125.627,
-  "dividendYield": 1.39,
+  "dividendYield": 1.26,
   "earningsGrowth": 0.163,
   "ebitda": 2411000064,
-  "enterpriseToEbitda": 9.048,
+  "enterpriseToEbitda": 9.688,
   "fiftyTwoWeekHigh": 205.0,
   "fiftyTwoWeekLow": 98.86,
   "financialCurrency": "USD",
-  "forwardPE": 11.1655,
+  "forwardPE": 12.1232,
   "freeCashflow": 1037500032,
   "grossMargins": 0.1763,
   "industry": "Information Technology Services",
   "longBusinessSummary": "Leidos Holdings, Inc., together with its subsidiaries, provides services and solutions for government and commercial customers in the United States and internationally. The National Security & Digital segment provides national security software; services by using artificial intelligence and machine learning to coordinate sea, ground, air, and space to help warfighters; offensive, defensive, and physical cyber operation solutions; intelligence analysis, operational support, logistics operations, security, linguistics, force production, biometrics, chemical, biological, radiological, nuclear, and explosives, energetics, training, and other services; and Digital Modernization and transformation services. The Health & Civil segment offers air traffic control systems; health mission software; managed health services; infrastructure management and operation; logistical operations and information technology support; and life science research and development support services. The Commercial &…",
   "longName": "Leidos Holdings, Inc.",
-  "marketCap": 16100859904,
-  "numberOfAnalystOpinions": 15,
+  "marketCap": 17481840640,
+  "numberOfAnalystOpinions": 16,
   "operatingCashflow": 2112000000,
   "operatingMargins": 0.1184,
   "payoutRatio": 0.1537,
-  "priceToBook": 3.1131,
+  "priceToBook": 3.3801,
   "profitMargins": 0.0797,
   "quickRatio": 1.125,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.2827,
   "revenueGrowth": 0.036,
   "sector": "Technology",
-  "targetMeanPrice": 153.7333,
+  "targetMeanPrice": 154.125,
   "totalCash": 630000000,
   "totalDebt": 6563999744,
-  "trailingPE": 11.7945
+  "trailingPE": 12.8061
  },
  "v": 3
 }

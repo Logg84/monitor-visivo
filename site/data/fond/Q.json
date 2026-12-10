@@ -1,13 +1,7 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-10",
  "dati": {
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 4755000000.0,
-    "2023": 4035000000.0,
-    "2024": 4335000000.0,
-    "2025": 4754000000.0
-   },
    "utile_netto": {
     "2022": 774000000.0,
     "2023": 507000000.0,
@@ -27,25 +21,25 @@
   "debito_netto": 3409000192,
   "debito_netto_su_ebitda": 2.07,
   "debtToEquity": 57.46,
-  "dividendYield": 0.27,
+  "dividendYield": 0.29,
   "earningsGrowth": -0.137,
   "ebitda": 1647000064,
-  "enterpriseToEbitda": 17.455,
+  "enterpriseToEbitda": 16.347,
   "fiftyTwoWeekHigh": 177.28,
   "fiftyTwoWeekLow": 75.655,
   "financialCurrency": "USD",
-  "forwardPE": 19.5671,
+  "forwardPE": 17.1383,
   "freeCashflow": 696124992,
   "grossMargins": 0.4692,
   "industry": "Semiconductor Equipment & Materials",
   "longBusinessSummary": "Qnity Electronics, Inc. provides materials and solutions to the semiconductor and electronics industries in the United States, rest of Americas, Europe, the Middle East, Africa, Asia Pacific, China, South Korea, Taiwan, and internationally. The company operates in two segments, Semiconductor Technologies and Interconnect Solutions. Its Semiconductor Technologies segment offers chemical mechanical planarization (CMP) pads and slurries, photoresists, functional sub-layers, advanced overcoats, post-CMP cleaners, post-etch residue removers, and emerging cleans. The Interconnect Solutions segment provides copper pillar plating, copper redistribution layer, solder bump plating, under bump metallization, photoresists, packaging dielectrics, gap fillers, phase change, specialty thermal interface materials, thermally conductive insulators, copper plating solutions, dry film photoresists, and laminates and polyimide films. The company was formerly known as Novus SpinCo 1, Inc. and changed its…",
   "longName": "Qnity Electronics, Inc.",
-  "marketCap": 24489428992,
+  "marketCap": 21610901504,
   "numberOfAnalystOpinions": 10,
   "operatingCashflow": 1138000000,
   "operatingMargins": 0.2291,
   "payoutRatio": 0.1128,
-  "priceToBook": 3.2289,
+  "priceToBook": 2.8493,
   "profitMargins": 0.1016,
   "quickRatio": 1.272,
   "quoteType": "EQUITY",
@@ -57,7 +51,7 @@
   "targetMeanPrice": 173.3,
   "totalCash": 1124000000,
   "totalDebt": 4533000192,
-  "trailingPE": 44.0414
+  "trailingPE": 39.0113
  },
  "v": 3
 }

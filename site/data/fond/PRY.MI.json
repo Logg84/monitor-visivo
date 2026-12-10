@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-10",
  "dati": {
-  "beta": 0.931,
+  "beta": 0.942,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 16067000000.0,
-    "2023": 15354000000.0,
-    "2024": 17026000000.0,
-    "2025": 19650000000.0
-   },
    "utile_netto": {
     "2022": 504000000.0,
     "2023": 529000000.0,
@@ -28,24 +22,24 @@
   "debito_netto": 2952000000,
   "debito_netto_su_ebitda": 1.44,
   "debtToEquity": 67.051,
-  "dividendYield": 0.85,
+  "dividendYield": 0.87,
   "ebitda": 2052999936,
-  "enterpriseToEbitda": 17.219,
+  "enterpriseToEbitda": 16.453,
   "fiftyTwoWeekHigh": 157.25,
-  "fiftyTwoWeekLow": 81.38,
+  "fiftyTwoWeekLow": 81.56,
   "financialCurrency": "EUR",
-  "forwardPE": 16.4714,
+  "forwardPE": 15.7334,
   "freeCashflow": 125750000,
   "grossMargins": 0.3542,
   "industry": "Electrical Equipment & Parts",
   "longBusinessSummary": "Prysmian S.p.A., together with its subsidiaries, produces, distributes, and sells power and telecom cables and systems, and related accessories under the Prysmian, Draka, and General Cable brands worldwide. It operates through four segments: Transmission, Power Grid, Electrification, and Digital Solutions. The company offers high voltage direct current (HVDC), network component high voltage, submarine power, submarine telecom, offshore specialties, and EOSS high voltage units. It also provides power distribution, overhead lines, high voltage alternate current (HVAC), network component medium voltage/low voltage, EOSS medium voltage/low voltage units. In addition, it offers electrification products; and fiber optics, optical cables, connectivity components and accessories, optical ground wire cables, and copper cables. Further, it manufactures and sells thermoplastic and metal enclosures. Prysmian S.p.A. was founded in 1879 and is headquartered in Milan, Italy.",
   "longName": "Prysmian S.p.A.",
-  "marketCap": 32163514368,
+  "marketCap": 30696775680,
   "numberOfAnalystOpinions": 21,
   "operatingCashflow": 2536999936,
   "operatingMargins": 0.0674,
   "payoutRatio": 0.2233,
-  "priceToBook": 3.8079,
+  "priceToBook": 3.6342,
   "profitMargins": 0.0549,
   "quickRatio": 0.999,
   "quoteType": "EQUITY",
@@ -53,10 +47,10 @@
   "returnOnAssets": 0.0435,
   "returnOnEquity": 0.1682,
   "sector": "Industrials",
-  "targetMeanPrice": 150.8095,
+  "targetMeanPrice": 150.4762,
   "totalCash": 2862000128,
   "totalDebt": 5814000128,
-  "trailingPE": 26.7289
+  "trailingPE": 25.5099
  },
  "v": 3
 }

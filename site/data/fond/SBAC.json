@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-03",
+ "aggiornato": "2026-12-10",
  "dati": {
-  "beta": 0.968,
+  "beta": 0.97,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 2633454000.0,
-    "2023": 2711584000.0,
-    "2024": 2679634000.0,
-    "2025": 2815139000.0
-   },
    "utile_netto": {
     "2022": 461429000.0,
     "2023": 501812000.0,
@@ -27,25 +21,25 @@
   "currentRatio": 0.19,
   "debito_netto": 14840840096,
   "debito_netto_su_ebitda": 8.14,
-  "dividendYield": 2.82,
+  "dividendYield": 2.79,
   "earningsGrowth": -0.005,
   "ebitda": 1822147968,
-  "enterpriseToEbitda": 18.356,
+  "enterpriseToEbitda": 18.82,
   "fiftyTwoWeekHigh": 224.46,
   "fiftyTwoWeekLow": 156.6,
   "financialCurrency": "USD",
-  "forwardPE": 21.9372,
+  "forwardPE": 22.7439,
   "freeCashflow": 684667648,
   "grossMargins": 0.7455,
   "industry": "REIT - Specialty",
   "longBusinessSummary": "SBA Communications Corporation is a leading independent owner and operator of wireless communications infrastructure, including tower structures, rooftops and other structures that support antennas used for wireless communications. In our site leasing business, we lease space to wireless service providers and other customers on assets we own or operate, and manage rooftop and tower sites for property owners under various contractual arrangements. As of December 31, 2025, we owned 46,328 towers, a substantial portion of which were built by us or by other tower owners or operators who, like us, build towers to lease space to multiple wireless service providers. As of December 31, 2025, each of our towers had an average of 1.8 tenants. SBA Communications Corporation was established in 1989 and was incorporated in Florida.",
   "longName": "SBA Communications Corporation",
-  "marketCap": 18144364544,
+  "marketCap": 18811658240,
   "numberOfAnalystOpinions": 21,
   "operatingCashflow": 1298131968,
   "operatingMargins": 0.524,
   "payoutRatio": 0.5248,
-  "priceToBook": -3.7529,
+  "priceToBook": -3.8909,
   "profitMargins": 0.3454,
   "quickRatio": 0.137,
   "quoteType": "EQUITY",
@@ -56,7 +50,7 @@
   "targetMeanPrice": 222.1905,
   "totalCash": 417532000,
   "totalDebt": 15258372096,
-  "trailingPE": 18.7635
+  "trailingPE": 18.8431
  },
  "v": 3
 }

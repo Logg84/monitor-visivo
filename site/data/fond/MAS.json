@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-10",
  "dati": {
-  "beta": 1.21,
+  "beta": 1.173,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 8680000000.0,
-    "2023": 7967000000.0,
-    "2024": 7828000000.0,
-    "2025": 7562000000.0
-   },
    "utile_netto": {
     "2022": 846000000.0,
     "2023": 908000000.0,
@@ -27,36 +21,36 @@
   "currentRatio": 1.834,
   "debito_netto": 2874999936,
   "debito_netto_su_ebitda": 1.98,
-  "dividendYield": 1.49,
+  "dividendYield": 1.5,
   "earningsGrowth": 0.3,
   "ebitda": 1450000000,
-  "enterpriseToEbitda": 13.608,
-  "fiftyTwoWeekHigh": 87.86,
+  "enterpriseToEbitda": 13.507,
+  "fiftyTwoWeekHigh": 88.6,
   "fiftyTwoWeekLow": 58.16,
   "financialCurrency": "USD",
-  "forwardPE": 18.3605,
+  "forwardPE": 17.559,
   "freeCashflow": 815625024,
   "grossMargins": 0.3661,
   "industry": "Building Products & Equipment",
   "longBusinessSummary": "Masco Corporation provides home improvement and building products in North America, Europe, and internationally. The company's Plumbing Products segment offers faucets, showerheads, handheld showers, valves, bath hardware and accessories, bathing units, shower bases and enclosures, shower drains, steam shower systems, water filtration systems, and sinks and kitchen accessories; acrylic tubs, bath and shower enclosures, and shower bases and trays; spas, exercise pools, and aquatic fitness systems and saunas; brass, copper, and composite plumbing system component and other non-decorative plumbing products; water products; and thermoplastic products, extruded plastic profiles, and specialized fabrication products, as well as PEX tubing products. This segment provides its products under the DELTA, BRIZO, PEERLESS, HANSGROHE, AXOR, KRAUS, NEWPORT BRASS, GINGER, WALTEC, BRISTAN, HERITAGE, MIROLIN, HOT SPRING, CALDERA, FREEFLOW SPAS, FANTASY SPAS, AQUATERRA, LIFESMART, ENDLESS POOLS, TYLO,…",
   "longName": "Masco Corporation",
-  "marketCap": 16649467904,
+  "marketCap": 15922727936,
   "numberOfAnalystOpinions": 19,
   "operatingCashflow": 1206000000,
   "operatingMargins": 0.1694,
   "payoutRatio": 0.2755,
-  "priceToBook": -37.1644,
+  "priceToBook": -35.5422,
   "profitMargins": 0.1208,
   "quickRatio": 1.125,
   "quoteType": "EQUITY",
-  "recommendationKey": "buy",
+  "recommendationKey": "hold",
   "returnOnAssets": 0.1525,
   "revenueGrowth": 0.026,
   "sector": "Industrials",
-  "targetMeanPrice": 82.7368,
+  "targetMeanPrice": 82.2105,
   "totalCash": 610000000,
   "totalDebt": 3484999936,
-  "trailingPE": 18.7354
+  "trailingPE": 17.9956
  },
  "v": 3
 }

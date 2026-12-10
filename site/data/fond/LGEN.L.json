@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-10",
  "dati": {
-  "beta": 0.806,
+  "beta": 0.801,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": -94939000000.0,
-    "2023": 32689000000.0,
-    "2024": 20613000000.0,
-    "2025": 42039000000.0
-   },
    "utile_netto": {
     "2022": 783000000.0,
     "2023": 457000000.0,
@@ -22,25 +16,25 @@
   "debito_netto": 12046999552,
   "debito_netto_su_ebitda": 9.49,
   "debtToEquity": 993.418,
-  "dividendYield": 7.31,
+  "dividendYield": 7.19,
   "earningsGrowth": 5.071,
   "ebitda": 1268999936,
-  "enterpriseToEbitda": 22.83,
+  "enterpriseToEbitda": 22.65,
   "fiftyTwoWeekHigh": 318.1,
   "fiftyTwoWeekLow": 217.2,
   "financialCurrency": "GBP",
-  "forwardPE": 11.9908,
+  "forwardPE": 11.8285,
   "freeCashflow": 7687000064,
   "grossMargins": 0.2587,
   "industry": "Asset Management",
   "longBusinessSummary": "Legal & General Group Plc provides various insurance products and services in the United Kingdom, the United States, and internationally. It operates through Institutional Retirement, Asset Management, Insurance, and Retail Retirement segments. The Institutional Retirement segment offers annuity contracts with guaranteed income for a specified time; longevity insurance products; and writes assured payment policies (APP). The Asset Management segment provides unit linked institutional pensions, segregated investment management mandates, and collective investment schemes; index fund management; pooled and segregated active fixed income funds; active equity management; solutions for cash management requirements for institutional investors; solutions and liability driven investment; multi-asset funds; private markets strategies for physical real estate, private corporate debts, infrastructure debts, and real estate loans; and direct investment services. The Retail Retirement segment…",
   "longName": "Legal & General Group Plc",
-  "marketCap": 16002888704,
+  "marketCap": 15786275840,
   "numberOfAnalystOpinions": 15,
   "operatingCashflow": 2224999936,
   "operatingMargins": 0.1054,
   "payoutRatio": 1.8997,
-  "priceToBook": 7.8472,
+  "priceToBook": 7.7409,
   "profitMargins": 0.1803,
   "quickRatio": 0.293,
   "quoteType": "EQUITY",
@@ -49,10 +43,10 @@
   "returnOnEquity": 0.2701,
   "revenueGrowth": 0.153,
   "sector": "Financial Services",
-  "targetMeanPrice": 273.641,
+  "targetMeanPrice": 277.307,
   "totalCash": 14517000192,
   "totalDebt": 26563999744,
-  "trailingPE": 27.5364
+  "trailingPE": 27.1636
  },
  "v": 3
 }

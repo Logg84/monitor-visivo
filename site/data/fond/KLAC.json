@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-10",
  "dati": {
-  "beta": 1.497,
+  "beta": 1.513,
   "bilancio_annuale": {
-   "ricavi": {
-    "2023": 10496056000.0,
-    "2024": 9812247000.0,
-    "2025": 12156162000.0,
-    "2026": 13579476000.0
-   },
    "utile_netto": {
     "2023": 3387277000.0,
     "2024": 2761896000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 1251452928,
   "debito_netto_su_ebitda": 0.19,
   "debtToEquity": 91.864,
-  "dividendYield": 0.6,
+  "dividendYield": 0.66,
   "earningsGrowth": 0.388,
   "ebitda": 6579658752,
-  "enterpriseToEbitda": 30.421,
+  "enterpriseToEbitda": 28.627,
   "fiftyTwoWeekHigh": 307.37,
-  "fiftyTwoWeekLow": 116.37,
+  "fiftyTwoWeekLow": 116.939,
   "financialCurrency": "USD",
-  "forwardPE": 21.5339,
+  "forwardPE": 19.1627,
   "freeCashflow": 2816840192,
   "grossMargins": 0.6147,
   "industry": "Semiconductor Equipment & Materials",
   "longBusinessSummary": "KLA Corporation, together with its subsidiaries, provides process control and process-enabling solutions for manufacturing wafers, reticles/masks, chemicals/materials, integrated circuits (ICs), packaged ICs, and printed circuit boards. It operates through three segments: Semiconductor Process Control; Specialty Semiconductor Process; and PCB and Component Inspection. The company offers inspection and review tools to identify, locate, characterize, review, and analyze defects on various surfaces of patterned and unpatterned wafers; chemical process control equipment; wired and wireless sensor wafers and reticles; wafer defect inspection, review, and metrology systems; reticle inspection and metrology systems; wafer inspection and metrology systems; semiconductor software solutions; KLA Pro systems; and specialty semiconductor manufacturing, benchtop metrology, surface characterization, material strength characterization, and electrical property measurement products. It also provides…",
   "longName": "KLA Corporation",
-  "marketCap": 198910246912,
+  "marketCap": 177528635392,
   "numberOfAnalystOpinions": 26,
   "operatingCashflow": 4512427008,
   "operatingMargins": 0.4264,
   "payoutRatio": 0.2103,
-  "priceToBook": 30.5015,
+  "priceToBook": 27.2228,
   "profitMargins": 0.3625,
   "quickRatio": 1.744,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.9138,
   "revenueGrowth": 0.289,
   "sector": "Technology",
-  "targetMeanPrice": 216.1539,
+  "targetMeanPrice": 214.6154,
   "totalCash": 4741191168,
   "totalDebt": 5992644096,
-  "trailingPE": 38.2606
+  "trailingPE": 34.2337
  },
  "v": 3
 }

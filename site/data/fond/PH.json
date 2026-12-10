@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-10",
  "dati": {
-  "beta": 1.145,
+  "beta": 1.126,
   "bilancio_annuale": {
-   "ricavi": {
-    "2023": 19065000000.0,
-    "2024": 19930000000.0,
-    "2025": 19850000000.0,
-    "2026": 21499000000.0
-   },
    "utile_netto": {
     "2023": 2083000000.0,
     "2024": 2844000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 16767000640,
   "debito_netto_su_ebitda": 2.81,
   "debtToEquity": 108.762,
-  "dividendYield": 0.83,
+  "dividendYield": 0.85,
   "earningsGrowth": 0.1,
   "ebitda": 5964000256,
-  "enterpriseToEbitda": 23.1,
+  "enterpriseToEbitda": 23.25,
   "fiftyTwoWeekHigh": 1099.94,
   "fiftyTwoWeekLow": 815.01,
   "financialCurrency": "USD",
-  "forwardPE": 23.1842,
+  "forwardPE": 22.3651,
   "freeCashflow": 2830374912,
   "grossMargins": 0.377,
   "industry": "Specialty Industrial Machinery",
   "longBusinessSummary": "Parker-Hannifin Corporation engages in the manufacture and sale of motion and control technologies and systems for aerospace and defense, in-plant and industrial equipment, transportation, off-highway, energy, and HVAC and refrigeration markets in North America, EMEA, Asia Pacific, and Latin America. It operates through two segments: Diversified Industrial and Aerospace Systems. The company offers various motion-control systems and components, such as active and passive vibration control, high purity sealing, coatings, high temperature sealing, cryogenic valves and fittings, HVAC/R controls and monitoring, elastomeric, fabric reinforced, metal, precision cut seals, hydrogen and natural gas filters, electric and hydraulic pumps and motors, industrial air, gas filtration, electric and hydraulic valves, miniature pumps and valves, electromagnetic interface shielding, pneumatic actuators, regulators and valves, electromechanical and hydraulic actuators, power take offs, electronics,…",
   "longName": "Parker-Hannifin Corporation",
-  "marketCap": 120443871232,
-  "numberOfAnalystOpinions": 24,
+  "marketCap": 116541169664,
+  "numberOfAnalystOpinions": 25,
   "operatingCashflow": 4334000128,
   "operatingMargins": 0.2219,
   "payoutRatio": 0.2611,
-  "priceToBook": 7.5428,
+  "priceToBook": 7.2984,
   "profitMargins": 0.1662,
   "quickRatio": 0.509,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.2495,
   "revenueGrowth": 0.179,
   "sector": "Industrials",
-  "targetMeanPrice": 1141.7621,
+  "targetMeanPrice": 1142.9316,
   "totalCash": 711000000,
   "totalDebt": 17478000640,
-  "trailingPE": 31.8602
+  "trailingPE": 31.0871
  },
  "v": 3
 }

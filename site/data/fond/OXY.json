@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-10",
  "dati": {
-  "beta": 0.149,
+  "beta": 0.201,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 36634000000.0,
-    "2023": 23156000000.0,
-    "2024": 22019000000.0,
-    "2025": 21593000000.0
-   },
    "utile_netto": {
     "2022": 13304000000.0,
     "2023": 4696000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 8732999936,
   "debito_netto_su_ebitda": 0.59,
   "debtToEquity": 28.803,
-  "dividendYield": 2.01,
+  "dividendYield": 2.06,
   "earningsGrowth": 1.494,
   "ebitda": 14704000000,
-  "enterpriseToEbitda": 5.0,
+  "enterpriseToEbitda": 4.9,
   "fiftyTwoWeekHigh": 67.45,
   "fiftyTwoWeekLow": 38.8,
   "financialCurrency": "USD",
-  "forwardPE": 10.6455,
+  "forwardPE": 9.9591,
   "freeCashflow": 4909374976,
   "grossMargins": 0.7449,
   "industry": "Oil & Gas E&P",
   "longBusinessSummary": "Occidental Petroleum Corporation, together with its subsidiaries, engages in the acquisition, exploration, and development of oil and gas properties in the United States and internationally. It operates through Oil and Gas and Midstream and Marketing. The Oil and Gas segment explores for, develops, and produces oil and condensate, natural gas liquids (NGLs), and natural gas. This segment also optimizes its transportation and storage capacity and invests in entities. The Midstream and Marketing segment purchases, markets, gathers, processes, transports and stores oil, condensate, NGLs, natural gas, carbon dioxide, and power. Occidental Petroleum Corporation was founded in 1920 and is headquartered in Houston, Texas.",
   "longName": "Occidental Petroleum Corporation",
-  "marketCap": 56074096640,
-  "numberOfAnalystOpinions": 27,
+  "marketCap": 52574466048,
+  "numberOfAnalystOpinions": 28,
   "operatingCashflow": 11857999872,
   "operatingMargins": 0.2931,
   "payoutRatio": 0.2316,
-  "priceToBook": 1.6075,
+  "priceToBook": 1.5072,
   "profitMargins": 0.3295,
   "quickRatio": 1.043,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.1318,
   "revenueGrowth": 0.19,
   "sector": "Energy",
-  "targetMeanPrice": 70.5556,
+  "targetMeanPrice": 70.3929,
   "totalCash": 3884000000,
   "totalDebt": 12616999936,
-  "trailingPE": 12.49
+  "trailingPE": 11.7105
  },
  "v": 3
 }

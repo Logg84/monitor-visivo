@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-10",
  "dati": {
-  "beta": 0.834,
+  "beta": 0.816,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 11863900000.0,
-    "2023": 12161600000.0,
-    "2024": 13008900000.0,
-    "2025": 13951700000.0
-   },
    "utile_netto": {
     "2022": 1279100000.0,
     "2023": 418000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 6585999808,
   "debito_netto_su_ebitda": 2.81,
   "debtToEquity": 77.255,
-  "dividendYield": 0.77,
+  "dividendYield": 0.75,
   "earningsGrowth": 0.032,
   "ebitda": 2344800000,
-  "enterpriseToEbitda": 15.692,
-  "fiftyTwoWeekHigh": 382.84,
+  "enterpriseToEbitda": 16.196,
+  "fiftyTwoWeekHigh": 388.81,
   "fiftyTwoWeekLow": 245.0,
   "financialCurrency": "USD",
-  "forwardPE": 19.4407,
+  "forwardPE": 19.2912,
   "freeCashflow": 1057137472,
   "grossMargins": 0.2896,
   "industry": "Diagnostics & Research",
   "longBusinessSummary": "Labcorp Holdings Inc. provides laboratory services. It operates in Diagnostics Laboratories and Biopharma Laboratory Services segments. The company offers various tests, such as blood chemistry analyses, urinalyses, blood cell counts, thyroid tests, PAP tests, hemoglobin A1C, PSA, tests for sexually transmitted diseases, vitamin D testing, microbiology cultures and procedures, and alcohol and other substance abuse tests. It also provides specialty testing services comprising gene-based and esoteric testing; advanced tests target specific diseases; services related to anatomic pathology/oncology, cardiovascular disease, coagulation, diagnostic genetics, endocrinology, infectious disease, women's health, pharmacogenetics, parentage and donor testing, occupational testing service, medical drug monitoring services, chronic disease programs, and kidney stone prevention tests; and health and wellness services to employers and managed care organizations. In addition, it offers digital…",
   "longName": "Labcorp Holdings Inc.",
-  "marketCap": 30938013696,
-  "numberOfAnalystOpinions": 16,
+  "marketCap": 30700095488,
+  "numberOfAnalystOpinions": 17,
   "operatingCashflow": 1815000064,
   "operatingMargins": 0.1118,
   "payoutRatio": 0.2361,
-  "priceToBook": 3.4967,
+  "priceToBook": 3.4698,
   "profitMargins": 0.0688,
   "quickRatio": 1.0,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.1144,
   "revenueGrowth": 0.069,
   "sector": "Healthcare",
-  "targetMeanPrice": 391.0,
+  "targetMeanPrice": 394.4706,
   "totalCash": 261800000,
   "totalDebt": 6847799808,
-  "trailingPE": 31.1029
+  "trailingPE": 30.9902
  },
  "v": 3
 }

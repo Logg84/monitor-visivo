@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-10",
  "dati": {
-  "beta": 0.389,
+  "beta": 0.402,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 28541400000.0,
-    "2023": 34124000000.0,
-    "2024": 45043000000.0,
-    "2025": 65179000000.0
-   },
    "utile_netto": {
     "2022": 6244800000.0,
     "2023": 5240000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 44617998336,
   "debito_netto_su_ebitda": 0.96,
   "debtToEquity": 122.925,
-  "dividendYield": 0.5,
+  "dividendYield": 0.49,
   "earningsGrowth": 0.163,
   "ebitda": 46489001984,
-  "enterpriseToEbitda": 27.342,
+  "enterpriseToEbitda": 27.932,
   "fiftyTwoWeekHigh": 1475.25,
   "fiftyTwoWeekLow": 850.51,
   "financialCurrency": "USD",
-  "forwardPE": 27.6158,
+  "forwardPE": 26.8891,
   "freeCashflow": 9343699968,
   "grossMargins": 0.8363,
   "industry": "Drug Manufacturers - General",
   "longBusinessSummary": "Eli Lilly and Company discovers, develops, manufactures, and markets human pharmaceutical products in the United States, Europe, China, Japan, and internationally. The company offers cardiometabolic health products, including Basaglar, Humalog, Humalog Mix 75/25, Humalog U-100, Humalog U-200, Humalog Mix 50/50, insulin lispro, insulin lispro protamine, insulin lispro mix 75/25, Humulin, Humulin 70/30, Humulin N, Humulin R, Humulin U-500 for diabetes; Jardiance, Mounjaro, and Trulicity for type 2 diabetes; and Zepbound for obesity. It also provides oncology products, such as Cyramza for the second-line treatment of gastric cancer or gastro-esophageal junction adenocarcinoma; Erbitux for colorectal cancers and head and neck cancers; Inluriyo for breast cancer; Jaypirca for chronic lymphocytic leukemia or small lymphocytic lymphoma; Retevmo for the treatment of metastatic NSCLC; TYVYT for classic hodgkin's lymphoma; and Verzenio for breast cancer. In addition, the company offers…",
   "longName": "Eli Lilly and Company",
-  "marketCap": 1256440463360,
-  "numberOfAnalystOpinions": 29,
+  "marketCap": 1220302864384,
+  "numberOfAnalystOpinions": 30,
   "operatingCashflow": 30645000192,
   "operatingMargins": 0.5125,
   "payoutRatio": 0.2171,
-  "priceToBook": 31.2158,
+  "priceToBook": 30.318,
   "profitMargins": 0.319,
   "quickRatio": 0.641,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.8602,
   "revenueGrowth": 0.386,
   "sector": "Healthcare",
-  "targetMeanPrice": 1482.6472,
+  "targetMeanPrice": 1509.5923,
   "totalCash": 4885000192,
   "totalDebt": 49502998528,
-  "trailingPE": 46.3539
+  "trailingPE": 44.9764
  },
  "v": 3
 }

@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-10",
  "dati": {
-  "beta": 0.886,
+  "beta": 0.882,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 17536100000.0,
-    "2023": 13665800000.0,
-    "2024": 16127700000.0,
-    "2025": 15625500000.0
-   },
    "utile_netto": {
     "2022": 4756900000.0,
     "2023": 623200000.0,
@@ -22,29 +16,29 @@
   "debito_netto": -771699712,
   "debito_netto_su_ebitda": -0.28,
   "debtToEquity": 39.482,
-  "dividendYield": 3.09,
+  "dividendYield": 3.14,
   "earningsGrowth": 2.063,
   "ebitda": 2747899904,
-  "enterpriseToEbitda": 8.381,
+  "enterpriseToEbitda": 8.193,
   "fiftyTwoWeekHigh": 121.18,
-  "fiftyTwoWeekLow": 83.5,
+  "fiftyTwoWeekLow": 84.95,
   "financialCurrency": "USD",
-  "forwardPE": 10.8684,
+  "forwardPE": 9.7799,
   "freeCashflow": 1737449984,
   "grossMargins": 0.484,
   "industry": "Asset Management",
   "longBusinessSummary": "Principal Financial Group, Inc. provides retirement, asset management, and insurance products and services to businesses, individuals, and institutional clients worldwide. The company operates through Retirement and Income Solutions, Principal Asset Management, and Benefits and Protection segments. The Retirement and Income Solutions segment provides retirement, and related financial products and services. This segment offers products and services for defined contribution plans, including 401(k) and 403(b) plans, defined benefit plans, nonqualified executive benefit plans, employee stock ownership plans, equity compensation, and pension risk transfer services; individual retirement accounts; investment only products; and mutual funds, individual variable annuities, registered index-linked annuities, and bank products, as well as trust and custody services. The Principal Asset Management segment provides equity, fixed income, real estate, and other alternative investments, as well as…",
   "longName": "Principal Financial Group, Inc.",
-  "marketCap": 23155404800,
+  "marketCap": 20836255744,
   "numberOfAnalystOpinions": 13,
   "operatingCashflow": 5534900224,
   "operatingMargins": 0.1501,
   "payoutRatio": 0.3619,
-  "priceToBook": 1.9632,
+  "priceToBook": 1.7666,
   "profitMargins": 0.1189,
   "quickRatio": 0.318,
   "quoteType": "EQUITY",
-  "recommendationKey": "hold",
+  "recommendationKey": "none",
   "returnOnAssets": 0.0046,
   "returnOnEquity": 0.1611,
   "revenueGrowth": 0.254,
@@ -52,7 +46,7 @@
   "targetMeanPrice": 109.6154,
   "totalCash": 5618899968,
   "totalDebt": 4847200256,
-  "trailingPE": 12.155
+  "trailingPE": 10.9254
  },
  "v": 3
 }

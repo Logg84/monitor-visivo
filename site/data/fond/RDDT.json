@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-10",
  "dati": {
-  "beta": 2.275,
+  "beta": 2.165,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 666701000.0,
-    "2023": 804029000.0,
-    "2024": 1300205000.0,
-    "2025": 2202506000.0
-   },
    "utile_netto": {
     "2022": -158550000.0,
     "2023": -90824000.0,
@@ -31,22 +25,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": 0.749,
   "ebitda": 924921024,
-  "enterpriseToEbitda": 17.381,
+  "enterpriseToEbitda": 16.857,
   "fiftyTwoWeekHigh": 263.5,
   "fiftyTwoWeekLow": 84.595,
   "financialCurrency": "USD",
-  "forwardPE": 10.6787,
+  "forwardPE": 10.2765,
   "freeCashflow": 811615232,
   "grossMargins": 0.9155,
   "industry": "Internet Content & Information",
   "longBusinessSummary": "Reddit, Inc. operates a digital community in the United States and internationally. The company's platform enables user to engage in conversations, explore passions, research new hobbies, exchange goods and services, create new communities and experiences, share laughs, and find belonging. It also organizes communities based on specific interests that enable users to engage in conversations by sharing experiences, submitting links, uploading images and videos, and replying to one another. Reddit, Inc. was founded in 2005 and is headquartered in San Francisco, California.",
   "longName": "Reddit, Inc.",
-  "marketCap": 18764849152,
-  "numberOfAnalystOpinions": 29,
+  "marketCap": 18058125312,
+  "numberOfAnalystOpinions": 30,
   "operatingCashflow": 1204733056,
   "operatingMargins": 0.294,
   "payoutRatio": 0.0,
-  "priceToBook": 5.2397,
+  "priceToBook": 5.0423,
   "profitMargins": 0.3211,
   "quickRatio": 10.536,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.3203,
   "revenueGrowth": 0.53,
   "sector": "Communication Services",
-  "targetMeanPrice": 146.7379,
+  "targetMeanPrice": 143.4553,
   "totalCash": 3033432064,
   "totalDebt": 31409000,
-  "trailingPE": 19.8327
+  "trailingPE": 19.0857
  },
  "v": 3
 }

@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-03",
+ "aggiornato": "2026-12-10",
  "dati": {
-  "beta": 1.49,
+  "beta": 1.539,
   "bilancio_annuale": {
-   "ricavi": {
-    "2023": 8674417000.0,
-    "2024": 7750652000.0,
-    "2025": 7711541000.0,
-    "2026": 7806816000.0
-   },
    "utile_netto": {
     "2023": 1127904000.0,
     "2024": 949762000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 551208000,
   "debito_netto_su_ebitda": 0.33,
   "debtToEquity": 70.061,
-  "dividendYield": 1.58,
+  "dividendYield": 1.62,
   "earningsGrowth": 0.214,
   "ebitda": 1686430976,
-  "enterpriseToEbitda": 13.656,
+  "enterpriseToEbitda": 13.474,
   "fiftyTwoWeekHigh": 274.45,
   "fiftyTwoWeekLow": 165.51,
   "financialCurrency": "USD",
-  "forwardPE": 18.5137,
+  "forwardPE": 17.5666,
   "freeCashflow": 1005239744,
   "grossMargins": 0.4572,
   "industry": "Specialty Retail",
   "longBusinessSummary": "Williams-Sonoma, Inc. operates as an omni-channel specialty retailer of various products for home the United States and internationally. The company provides cooking, dining, and entertaining products, such as cookware, tools, electrics, cutlery, tabletop and bar, outdoor, furniture, and a library of cookbooks. It offers home furnishings, home decor products and accessories, bedding, lighting, rugs, table essentials, kids accessories, made-to-order lighting, hardware, personalized products, custom gifts, and vintage-inspired heirloom products. It offers its products under the Williams Sonoma, Pottery Barn, Pottery Barn Kids, Pottery Barn Teen, West Elm, Williams Sonoma Home, Rejuvenation, Mark and Graham, and GreenRow brand names. The company markets its products through e-commerce websites, direct-mail catalogs, and retail stores. Williams-Sonoma, Inc. was founded in 1956 and is headquartered in San Francisco, California.",
   "longName": "Williams-Sonoma, Inc.",
-  "marketCap": 22588116992,
+  "marketCap": 21442029568,
   "numberOfAnalystOpinions": 21,
   "operatingCashflow": 1572397952,
   "operatingMargins": 0.1795,
   "payoutRatio": 0.2891,
-  "priceToBook": 10.2573,
+  "priceToBook": 9.7369,
   "profitMargins": 0.1504,
   "quickRatio": 0.574,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.5717,
   "revenueGrowth": 0.058,
   "sector": "Consumer Cyclical",
-  "targetMeanPrice": 247.9524,
+  "targetMeanPrice": 245.6667,
   "totalCash": 991633984,
   "totalDebt": 1542841984,
-  "trailingPE": 18.9725
+  "trailingPE": 17.8519
  },
  "v": 3
 }

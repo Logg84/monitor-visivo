@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-10",
  "dati": {
-  "beta": 0.987,
+  "beta": 0.96,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 15614000000.0,
-    "2023": 16242000000.0,
-    "2024": 15845000000.0,
-    "2025": 15875000000.0
-   },
    "utile_netto": {
     "2022": 1026000000.0,
     "2023": 1270000000.0,
@@ -28,29 +22,29 @@
   "debito_netto": 5831999872,
   "debito_netto_su_ebitda": 2.11,
   "debtToEquity": 86.615,
-  "dividendYield": 2.38,
+  "dividendYield": 2.41,
   "earningsGrowth": 0.011,
   "ebitda": 2758000128,
-  "enterpriseToEbitda": 12.117,
+  "enterpriseToEbitda": 12.029,
   "fiftyTwoWeekHigh": 133.43,
   "fiftyTwoWeekLow": 96.06,
   "financialCurrency": "USD",
-  "forwardPE": 14.2691,
+  "forwardPE": 13.6279,
   "freeCashflow": 1097374976,
   "grossMargins": 0.4118,
   "industry": "Specialty Chemicals",
   "longBusinessSummary": "PPG Industries, Inc. manufactures and distributes paints, coatings, and specialty materials in the United States, Canada, the Asia Pacific, Latin America, Europe, the Middle East, and Africa. It operates through three segments: Global Architectural Coatings, Performance Coatings, and Industrial Coatings. The Global Architectural Coatings segment supplies a variety of decorative coatings, adhesives, sealants, and finishes, as well as paint strippers, stains, and related chemicals. Its Performance Coatings segment offers aerospace coatings, automotive refinishing coatings, protective and marine coatings, and traffic solutions comprising paints, thermoplastics, raised pavement markers, and other technologies for pavement marking. The Industrial Coatings segment provides automotive OEM coatings, industrial coatings, and packaging coatings, as well as specialty products, such as optical monomers and coatings, low-friction coatings, and other specialty products. The company delivers its…",
   "longName": "PPG Industries, Inc.",
-  "marketCap": 27325329408,
+  "marketCap": 26097125376,
   "numberOfAnalystOpinions": 22,
   "operatingCashflow": 2044999936,
   "operatingMargins": 0.1332,
   "payoutRatio": 0.4031,
-  "priceToBook": 3.22,
+  "priceToBook": 3.0753,
   "profitMargins": 0.0941,
   "quickRatio": 1.053,
   "quoteType": "EQUITY",
-  "recommendationKey": "buy",
+  "recommendationKey": "none",
   "returnOnAssets": 0.0622,
   "returnOnEquity": 0.1949,
   "revenueGrowth": 0.066,
@@ -58,7 +52,7 @@
   "targetMeanPrice": 130.1363,
   "totalCash": 1642000000,
   "totalDebt": 7473999872,
-  "trailingPE": 17.3736
+  "trailingPE": 16.454
  },
  "v": 3
 }

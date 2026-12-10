@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-10",
  "dati": {
-  "beta": 1.064,
+  "beta": 1.021,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 26161000000.0,
-    "2023": 24610000000.0,
-    "2024": 24575000000.0,
-    "2025": 24948000000.0
-   },
    "utile_netto": {
     "2022": 5777000000.0,
     "2023": -6995000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 8200999936,
   "debito_netto_su_ebitda": 1.26,
   "debtToEquity": 303.502,
-  "dividendYield": 1.64,
+  "dividendYield": 1.63,
   "earningsGrowth": 0.697,
   "ebitda": 6497999872,
-  "enterpriseToEbitda": 16.591,
+  "enterpriseToEbitda": 16.744,
   "fiftyTwoWeekHigh": 196.9,
   "fiftyTwoWeekLow": 139.34,
   "financialCurrency": "USD",
-  "forwardPE": 19.3452,
+  "forwardPE": 18.6015,
   "freeCashflow": 6371999744,
   "grossMargins": 0.3953,
   "industry": "Conglomerates",
   "longBusinessSummary": "3M Company provides diversified technology services in the America, the Asia Pacific, Europe, the Middle East, Africa, and internationally. It operates through three segments: Safety and Industrial, Transportation and Electronics, and Consumer. The Safety and Industrial segment provides industrial abrasives and finishing for metalworking applications; autobody repair solutions; industrial specialty products, such as personal hygiene products, masking, and packaging materials; electrical products and materials for construction and maintenance, power distribution, and electrical original equipment manufacturers; structural adhesives and tapes; respiratory, hearing, eye, and fall protection solutions; and natural and color-coated mineral granules for shingles. The Transportation and Electronics segment provides ceramic solutions; attachment and bonding, films, sound, and temperature management for transportation vehicles; format graphic films for advertising and fleet signage; reflective…",
   "longName": "3M Company",
-  "marketCap": 99170738176,
+  "marketCap": 95315943424,
   "numberOfAnalystOpinions": 17,
   "operatingCashflow": 3628999936,
   "operatingMargins": 0.2009,
   "payoutRatio": 0.4582,
-  "priceToBook": 24.029,
+  "priceToBook": 23.095,
   "profitMargins": 0.1401,
   "quickRatio": 0.97,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.7297,
   "revenueGrowth": 0.01,
   "sector": "Industrials",
-  "targetMeanPrice": 194.0141,
+  "targetMeanPrice": 193.8965,
   "totalCash": 7399000064,
   "totalDebt": 15600000000,
-  "trailingPE": 28.5171
+  "trailingPE": 27.368
  },
  "v": 3
 }

@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-10",
  "dati": {
-  "beta": 0.573,
+  "beta": 0.575,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 11915000000.0,
-    "2023": 11812000000.0,
-    "2024": 18682000000.0,
-    "2025": 22669000000.0
-   },
    "utile_netto": {
     "2022": -429000000.0,
     "2023": -2494000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": -3242999808,
   "debito_netto_su_ebitda": -0.18,
   "debtToEquity": 15.576,
-  "dividendYield": 0.98,
+  "dividendYield": 0.93,
   "earningsGrowth": 0.407,
   "ebitda": 17613000704,
-  "enterpriseToEbitda": 6.084,
+  "enterpriseToEbitda": 6.586,
   "fiftyTwoWeekHigh": 135.29,
-  "fiftyTwoWeekLow": 88.65,
+  "fiftyTwoWeekLow": 88.75,
   "financialCurrency": "USD",
-  "forwardPE": 10.8937,
+  "forwardPE": 10.8203,
   "freeCashflow": 9154124800,
   "grossMargins": 0.6804,
   "industry": "Gold",
   "longBusinessSummary": "Newmont Corporation operates as a gold producer. It also explores for copper, silver, lead, zinc, and other metals. It has operations and/or assets in the United States, Papua New Guinea, Australia, Ghana, Suriname, Argentina, Dominican Republic, Chile, Peru, Ecuador, Mexico, and Canada. The company was founded in 1916 and is headquartered in Denver, Colorado.",
   "longName": "Newmont Corporation",
-  "marketCap": 112503062528,
+  "marketCap": 111744442368,
   "numberOfAnalystOpinions": 15,
   "operatingCashflow": 13098000384,
   "operatingMargins": 0.5556,
   "payoutRatio": 0.1195,
-  "priceToBook": 3.1651,
+  "priceToBook": 3.1438,
   "profitMargins": 0.3473,
   "quickRatio": 1.864,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.2726,
   "revenueGrowth": 0.152,
   "sector": "Basic Materials",
-  "targetMeanPrice": 133.3867,
+  "targetMeanPrice": 132.52,
   "totalCash": 8826999808,
   "totalDebt": 5584000000,
-  "trailingPE": 12.5592
+  "trailingPE": 12.4745
  },
  "v": 3
 }

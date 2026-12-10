@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-10",
  "dati": {
-  "beta": 0.853,
+  "beta": 0.835,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 38260600000.0,
-    "2023": 41182500000.0,
-    "2024": 43486800000.0,
-    "2025": 44052000000.0
-   },
    "utile_netto": {
     "2022": 5706600000.0,
     "2023": 6184000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 12663799552,
   "debito_netto_su_ebitda": 1.22,
   "debtToEquity": 49.316,
-  "dividendYield": 1.61,
+  "dividendYield": 1.55,
   "earningsGrowth": 0.054,
   "ebitda": 10349500416,
-  "enterpriseToEbitda": 24.359,
-  "fiftyTwoWeekHigh": 457.2,
+  "enterpriseToEbitda": 25.12,
+  "fiftyTwoWeekHigh": 469.55,
   "fiftyTwoWeekLow": 338.85,
   "financialCurrency": "EUR",
-  "forwardPE": 29.8304,
+  "forwardPE": 29.8558,
   "freeCashflow": 6398387712,
   "grossMargins": 0.7438,
   "industry": "Household & Personal Products",
   "longBusinessSummary": "L'Oréal S.A., through its subsidiaries, manufactures and sells cosmetic products for women and men in Europe, North America, North Asia, South Asia Pacific, the Middle East, North Africa, Sub-Saharan Africa, and Latin America. It operates through four divisions: Professional Products, Consumer Products, Luxe, and Dermatological Beauty. The company offers skincare, make-up, hair colourant, haircare, perfume, and hygiene products. It provides its products under the L'Oréal Paris, Garnier, Maybelline New York, NYX Professional Makeup, Stylenanda, Essie, Dark & Lovely, Mixa, Niely, L'Oréal Professionnel, Kérastase, Redken, Matrix, Pureology, Lancôme, Yves Saint Laurent Beauté, Armani Beauty, Kiehl's, Helena Rubinstein, Aesop, Biotherm, Valentino, Prada, Shu Uemura, IT Cosmetics, Mugler, Ralph Lauren, Urban Decay, Azzaro, Maison Margiela, Viktor&Rolf, Takami, La RochePosay, CeraVe, Vichy, SkinCeuticals, Skinbetter Science, and other brand names. The company sells its products through…",
   "longName": "L'Oréal S.A.",
-  "marketCap": 243404947456,
+  "marketCap": 244124925952,
   "numberOfAnalystOpinions": 24,
   "operatingCashflow": 8988399616,
   "operatingMargins": 0.203,
   "payoutRatio": 0.6112,
-  "priceToBook": 7.1803,
+  "priceToBook": 7.2015,
   "profitMargins": 0.139,
   "quickRatio": 0.582,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.1941,
   "revenueGrowth": 0.058,
   "sector": "Consumer Defensive",
-  "targetMeanPrice": 451.5833,
+  "targetMeanPrice": 456.5833,
   "totalCash": 4048800000,
   "totalDebt": 16712599552,
-  "trailingPE": 38.6125
+  "trailingPE": 38.8582
  },
  "v": 3
 }

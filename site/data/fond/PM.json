@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-10",
  "dati": {
-  "beta": 0.35,
+  "beta": 0.392,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 31762000000.0,
-    "2023": 35174000000.0,
-    "2024": 37878000000.0,
-    "2025": 40648000000.0
-   },
    "utile_netto": {
     "2022": 9048000000.0,
     "2023": 7813000000.0,
@@ -27,25 +21,25 @@
   "currentRatio": 1.024,
   "debito_netto": 41037999104,
   "debito_netto_su_ebitda": 2.04,
-  "dividendYield": 3.56,
+  "dividendYield": 3.39,
   "earningsGrowth": -0.048,
   "ebitda": 20117999616,
-  "enterpriseToEbitda": 16.064,
+  "enterpriseToEbitda": 16.663,
   "fiftyTwoWeekHigh": 214.35,
-  "fiftyTwoWeekLow": 146.35,
+  "fiftyTwoWeekLow": 149.51,
   "financialCurrency": "USD",
-  "forwardPE": 20.5609,
+  "forwardPE": 20.1943,
   "freeCashflow": 11525125120,
   "grossMargins": 0.677,
   "industry": "Tobacco",
   "longBusinessSummary": "Philip Morris International Inc. operates as a tobacco company. The company offers cigarettes and smoke-free products, including heat-not-burn, e-vapor, and oral nicotine products under the IQOS, VEEV, and ZYN brands; and consumer accessories, such as lighters and matches. It also offers wellness products. The company was incorporated in 1987 and is headquartered in Stamford, Connecticut.",
   "longName": "Philip Morris International Inc.",
-  "marketCap": 289208565760,
+  "marketCap": 283535048704,
   "numberOfAnalystOpinions": 16,
   "operatingCashflow": 15153999872,
   "operatingMargins": 0.4187,
   "payoutRatio": 0.8774,
-  "priceToBook": -36.4395,
+  "priceToBook": -35.7247,
   "profitMargins": 0.2483,
   "quickRatio": 0.525,
   "quoteType": "EQUITY",
@@ -53,10 +47,10 @@
   "returnOnAssets": 0.1688,
   "revenueGrowth": 0.055,
   "sector": "Consumer Defensive",
-  "targetMeanPrice": 212.6875,
+  "targetMeanPrice": 212.0625,
   "totalCash": 6693000192,
   "totalDebt": 47730999296,
-  "trailingPE": 27.5706
+  "trailingPE": 26.7122
  },
  "v": 3
 }

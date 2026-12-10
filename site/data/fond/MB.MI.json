@@ -1,13 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-10",
  "dati": {
-  "beta": 0.743,
+  "beta": 0.736,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 2513784000.0,
-    "2023": 2908216000.0,
-    "2024": 3249642000.0
-   },
    "utile_netto": {
     "2022": 906977000.0,
     "2023": 1025986000.0,
@@ -18,21 +13,21 @@
   "country": "Italy",
   "currency": "EUR",
   "debito_netto": 35579801600,
-  "dividendYield": 4.89,
+  "dividendYield": 4.84,
   "earningsGrowth": 0.302,
   "fiftyTwoWeekHigh": 29.22,
   "fiftyTwoWeekLow": 14.98,
   "financialCurrency": "EUR",
-  "forwardPE": 14.0054,
+  "forwardPE": 13.7885,
   "grossMargins": 0.0,
   "industry": "Banks - Regional",
   "longBusinessSummary": "Mediobanca Banca di Credito Finanziario S.p.A., together with its subsidiaries, provides various banking products and services in Italy, Other European countries, the United States, Asia, and internationally. It operates through Wealth Management, Consumer Finance, Corporate and Investment Banking, Insurance - Principal Investing, and Holding Functions segments. The Wealth Management segment offers portfolio management, asset management, and management services to private banking and premier customers. Its Consumer Finance segment provides a range of consumer credit products, including personal and special-purpose loans, salary-or pension-backed finances, and credit cards, as well as Pagolight, a buy-now-pay-later solution. The Corporate and Investment Banking segment offers lending, capital market, advisory, and trading services; and specialty finance services, such as factoring and credit management services. Its Insurance - Principal Investing segment engages in equity investment…",
   "longName": "Mediobanca Banca di Credito Finanziario S.p.A.",
-  "marketCap": 21358094336,
+  "marketCap": 21027274752,
   "numberOfAnalystOpinions": 3,
   "operatingMargins": 0.5986,
   "payoutRatio": 0.8079,
-  "priceToBook": 1.8052,
+  "priceToBook": 1.7773,
   "profitMargins": 0.4178,
   "quoteType": "EQUITY",
   "recommendationKey": "hold",
@@ -41,7 +36,7 @@
   "targetMeanPrice": 26.4,
   "totalCash": 21510799360,
   "totalDebt": 57090600960,
-  "trailingPE": 16.441
+  "trailingPE": 16.1863
  },
  "v": 3
 }

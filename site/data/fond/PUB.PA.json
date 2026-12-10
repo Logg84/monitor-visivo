@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-10",
  "dati": {
-  "beta": 0.637,
+  "beta": 0.628,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 14196000000.0,
-    "2023": 14802000000.0,
-    "2024": 16030000000.0,
-    "2025": 17399000000.0
-   },
    "utile_netto": {
     "2022": 1222000000.0,
     "2023": 1312000000.0,
@@ -28,14 +22,14 @@
   "debito_netto": 3321999872,
   "debito_netto_su_ebitda": 1.14,
   "debtToEquity": 51.925,
-  "dividendYield": 3.7,
+  "dividendYield": 3.5,
   "earningsGrowth": -0.031,
   "ebitda": 2926000128,
-  "enterpriseToEbitda": 9.82,
-  "fiftyTwoWeekHigh": 106.45,
+  "enterpriseToEbitda": 10.422,
+  "fiftyTwoWeekHigh": 109.55,
   "fiftyTwoWeekLow": 68.14,
   "financialCurrency": "EUR",
-  "forwardPE": 12.0846,
+  "forwardPE": 12.2121,
   "freeCashflow": 2018625024,
   "grossMargins": 0.4667,
   "industry": "Advertising Agencies",
@@ -45,7 +39,7 @@
   "operatingCashflow": 2696999936,
   "operatingMargins": 0.1486,
   "payoutRatio": 0.5841,
-  "priceToBook": 2.4761,
+  "priceToBook": 2.5022,
   "profitMargins": 0.0919,
   "quickRatio": 0.903,
   "quoteType": "EQUITY",
@@ -54,10 +48,10 @@
   "returnOnEquity": 0.1618,
   "revenueGrowth": 0.03,
   "sector": "Communication Services",
-  "targetMeanPrice": 116.3125,
+  "targetMeanPrice": 116.9375,
   "totalCash": 2128000000,
   "totalDebt": 5449999872,
-  "trailingPE": 16.2208
+  "trailingPE": 16.4174
  },
  "v": 3
 }

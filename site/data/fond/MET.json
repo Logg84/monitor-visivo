@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-10",
  "dati": {
-  "beta": 0.773,
+  "beta": 0.764,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 67409000000.0,
-    "2023": 67934000000.0,
-    "2024": 70131000000.0,
-    "2025": 75654000000.0
-   },
    "utile_netto": {
     "2022": 5284000000.0,
     "2023": 1578000000.0,
@@ -22,25 +16,25 @@
   "debito_netto": 23163000832,
   "debito_netto_su_ebitda": 2.97,
   "debtToEquity": 223.774,
-  "dividendYield": 2.35,
+  "dividendYield": 2.38,
   "earningsGrowth": 2.008,
   "ebitda": 7794999808,
-  "enterpriseToEbitda": 11.17,
+  "enterpriseToEbitda": 11.02,
   "fiftyTwoWeekHigh": 106.72,
   "fiftyTwoWeekLow": 67.33,
   "financialCurrency": "USD",
-  "forwardPE": 9.0229,
+  "forwardPE": 8.1861,
   "freeCashflow": -3535249920,
   "grossMargins": 0.256,
   "industry": "Insurance - Life",
   "longBusinessSummary": "MetLife, Inc., a financial services company, provides insurance, annuities, employee benefits, and asset management services worldwide. It operates in six segments: Group Benefits; Retirement and Income Solutions; Asia; Latin America; Europe, the Middle East and Africa; and MetLife Holdings. The company offers life, dental, group short-and long-term disability, paid family and medical leave, individual disability, accidental death and dismemberment, accident and health, vision, and pet insurance, as well as prepaid legal plans; administrative services-only arrangements to employers; and general and separate account, and synthetic guaranteed interest contracts, as well as private floating rate funding agreements. It also provides pension risk transfers, institutional income annuities, structured settlements, and capital markets investment products; and other products and services, such as life insurance products and funding agreements for funding postretirement benefits, as well as…",
   "longName": "MetLife, Inc.",
-  "marketCap": 63422377984,
+  "marketCap": 57540157440,
   "numberOfAnalystOpinions": 17,
   "operatingCashflow": 13991000064,
   "operatingMargins": 0.0851,
   "payoutRatio": 0.3033,
-  "priceToBook": 2.8656,
+  "priceToBook": 2.5998,
   "profitMargins": 0.0621,
   "quickRatio": 1.586,
   "quoteType": "EQUITY",
@@ -52,7 +46,7 @@
   "targetMeanPrice": 111.7059,
   "totalCash": 27665000448,
   "totalDebt": 50828001280,
-  "trailingPE": 13.1922
+  "trailingPE": 11.9686
  },
  "v": 3
 }

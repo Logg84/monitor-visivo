@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-10",
  "dati": {
-  "beta": 1.138,
+  "beta": 1.111,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 20773000000.0,
-    "2023": 23713000000.0,
-    "2024": 25100000000.0,
-    "2025": 26186000000.0
-   },
    "utile_netto": {
     "2022": 2358000000.0,
     "2023": 3083000000.0,
@@ -30,22 +24,22 @@
   "dividendYield": 0.68,
   "earningsGrowth": 0.139,
   "ebitda": 4940000256,
-  "enterpriseToEbitda": 25.778,
-  "fiftyTwoWeekHigh": 433.3,
-  "fiftyTwoWeekLow": 282.03,
+  "enterpriseToEbitda": 25.71,
+  "fiftyTwoWeekHigh": 435.5,
+  "fiftyTwoWeekLow": 285.07,
   "financialCurrency": "USD",
-  "forwardPE": 31.6747,
+  "forwardPE": 31.12,
   "freeCashflow": 2646874880,
   "grossMargins": 0.7883,
   "industry": "Lodging",
   "longBusinessSummary": "Marriott International, Inc. engages in the operation, franchising, and licensing of hotel, residential, timeshare, and other lodging properties in the United States, Canada, Europe, the Middle East, Africa, Greater China, the Asia-Pacific, and internationally. The company operates properties under the JW Marriott, The Ritz-Carlton, The Luxury Collection, W Hotels, St. Regis, EDITION, Bvlgari, Marriott Hotels, Sheraton, Westin, Autograph Collection, Renaissance Hotels, Le Méridien, Delta Hotels by Marriott, MGM Collection with Marriott Bonvoy, Tribute Portfolio, Gaylord Hotels, Design Hotels, Marriott Executive Apartments, Apartments by Marriott Bonvoy, Courtyard by Marriott, Fairfield by Marriott, Residence Inn by Marriott, SpringHill Suites by Marriott, Four Points by Sheraton, TownePlace Suites by Marriott, Aloft Hotels, AC Hotels by Marriott, Moxy Hotels, Element Hotels, Protea Hotels by Marriott, citizenM, City Express by Marriott, and Four Points Flex by Sheraton brands. It also…",
   "longName": "Marriott International, Inc.",
-  "marketCap": 109995581440,
+  "marketCap": 108484034560,
   "numberOfAnalystOpinions": 26,
   "operatingCashflow": 4068000000,
   "operatingMargins": 0.5858,
   "payoutRatio": 0.2792,
-  "priceToBook": -21.7108,
+  "priceToBook": -21.4125,
   "profitMargins": 0.3499,
   "quickRatio": 0.456,
   "quoteType": "EQUITY",
@@ -53,10 +47,10 @@
   "returnOnAssets": 0.0994,
   "revenueGrowth": 0.113,
   "sector": "Consumer Cyclical",
-  "targetMeanPrice": 424.9231,
+  "targetMeanPrice": 425.2308,
   "totalCash": 453000000,
   "totalDebt": 17678000128,
-  "trailingPE": 42.5882
+  "trailingPE": 42.003
  },
  "v": 3
 }

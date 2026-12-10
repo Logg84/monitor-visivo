@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-10",
  "dati": {
-  "beta": 0.984,
+  "beta": 1.019,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 7245000000.0,
-    "2023": 8971000000.0,
-    "2024": 10984000000.0,
-    "2025": 13278000000.0
-   },
    "utile_netto": {
     "2022": 325000000.0,
     "2023": 1731000000.0,
@@ -31,22 +25,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": -0.442,
   "ebitda": 3235000064,
-  "enterpriseToEbitda": 30.239,
+  "enterpriseToEbitda": 28.121,
   "fiftyTwoWeekHigh": 175.0,
-  "fiftyTwoWeekLow": 81.24,
+  "fiftyTwoWeekLow": 79.79,
   "financialCurrency": "USD",
-  "forwardPE": 18.7381,
+  "forwardPE": 16.6383,
   "freeCashflow": 5754250240,
   "grossMargins": 0.7308,
   "industry": "Software - Application",
   "longBusinessSummary": "ServiceNow, Inc. provides cloud-based solution for digital workflows in the North America, Brazil, Europe, the Middle East and Africa, Asia Pacific, and internationally. The company provides asset management, integrated risk management, IT service management, Operational Technology management, Security Operations, strategic portfolio management, IT operations management products; customer service management product; field service management applications; and sales and order management services. It also offers human resources delivery; legal and contract operations; workplace service delivery products; app engine product; automation engine; platform privacy and security product; and source-to-pay operations. In addition, the company provides RaptorDB, a database built to manage workloads at scale; ServiceNow Impact that provides customers with software tools, guided plans, and AI-driven recommendations; customer support; and workflow data fabric. It serves government, financial…",
   "longName": "ServiceNow, Inc.",
-  "marketCap": 93454049280,
+  "marketCap": 82981462016,
   "numberOfAnalystOpinions": 46,
   "operatingCashflow": 5334000128,
   "operatingMargins": 0.1275,
   "payoutRatio": 0.0,
-  "priceToBook": 7.1358,
+  "priceToBook": 6.3362,
   "profitMargins": 0.0936,
   "quickRatio": 0.579,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.1185,
   "revenueGrowth": 0.205,
   "sector": "Technology",
-  "targetMeanPrice": 154.8839,
+  "targetMeanPrice": 152.6065,
   "totalCash": 4607000064,
   "totalDebt": 8415000064,
-  "trailingPE": 64.777
+  "trailingPE": 57.518
  },
  "v": 3
 }

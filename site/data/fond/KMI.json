@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-10",
  "dati": {
-  "beta": 0.573,
+  "beta": 0.589,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 19200000000.0,
-    "2023": 15334000000.0,
-    "2024": 15100000000.0,
-    "2025": 16937000000.0
-   },
    "utile_netto": {
     "2022": 2548000000.0,
     "2023": 2391000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 32477000192,
   "debito_netto_su_ebitda": 4.23,
   "debtToEquity": 101.736,
-  "dividendYield": 3.63,
+  "dividendYield": 3.58,
   "earningsGrowth": 0.216,
   "ebitda": 7680000000,
-  "enterpriseToEbitda": 13.909,
+  "enterpriseToEbitda": 13.935,
   "fiftyTwoWeekHigh": 34.81,
   "fiftyTwoWeekLow": 26.24,
   "financialCurrency": "USD",
-  "forwardPE": 21.3244,
+  "forwardPE": 21.3354,
   "freeCashflow": 1578499968,
   "grossMargins": 0.4865,
   "industry": "Oil & Gas Midstream",
   "longBusinessSummary": "Kinder Morgan, Inc. operates as an energy infrastructure company primarily in North America. It operates through Natural Gas Pipelines, Products Pipelines, Terminals, and CO2 segments. The Natural Gas Pipelines segment owns and operates interstate and intrastate natural gas pipeline, and storage systems; natural gas gathering systems and natural gas processing and treating facilities; natural gas liquids fractionation facilities and transportation systems; and liquefied natural gas gasification, liquefaction, and storage facilities. The Products Pipelines segment owns and operates refined petroleum products, and crude oil and condensate pipelines; and associated product terminals and petroleum pipeline transmix facilities. The Terminals segment owns and/or operates liquids and bulk terminals that stores and handles various commodities, including gasoline, diesel fuel, renewable fuel and feedstocks, chemicals, ethanol, metals, and petroleum coke; and owns tankers. The CO2 segment…",
   "longName": "Kinder Morgan, Inc.",
-  "marketCap": 73113616384,
+  "marketCap": 71353720832,
   "numberOfAnalystOpinions": 22,
   "operatingCashflow": 6733000192,
   "operatingMargins": 0.2858,
   "payoutRatio": 0.7284,
-  "priceToBook": 2.314,
+  "priceToBook": 2.2583,
   "profitMargins": 0.1964,
   "quickRatio": 0.486,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.1143,
   "revenueGrowth": 0.093,
   "sector": "Energy",
-  "targetMeanPrice": 37.3636,
+  "targetMeanPrice": 37.5,
   "totalCash": 920000000,
   "totalDebt": 33397000192,
-  "trailingPE": 19.7711
+  "trailingPE": 20.0188
  },
  "v": 3
 }

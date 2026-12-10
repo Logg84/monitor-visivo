@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-10",
  "dati": {
-  "beta": 0.204,
+  "beta": 0.206,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 49587000000.0,
-    "2023": 62083000000.0,
-    "2024": 75343000000.0,
-    "2025": 87637000000.0
-   },
    "utile_netto": {
     "2022": 722000000.0,
     "2023": 3903000000.0,
@@ -22,25 +16,25 @@
   "debito_netto": 6123000320,
   "debito_netto_su_ebitda": 0.4,
   "debtToEquity": 24.327,
-  "dividendYield": 0.18,
+  "dividendYield": 4.43,
   "earningsGrowth": -0.018,
   "ebitda": 15344000000,
-  "enterpriseToEbitda": 8.954,
+  "enterpriseToEbitda": 9.116,
   "fiftyTwoWeekHigh": 241.02,
   "fiftyTwoWeekLow": 189.2,
   "financialCurrency": "USD",
-  "forwardPE": 14.3309,
+  "forwardPE": 14.255,
   "freeCashflow": 13018125312,
   "grossMargins": 0.1728,
   "industry": "Insurance - Property & Casualty",
   "longBusinessSummary": "The Progressive Corporation operates as an insurance company in the United States. It writes insurance for personal autos and special lines products, including motorcycles, RVs, and watercraft; and personal residential property insurance for homeowners and renters. The company also writes auto-related liability and physical damage insurance for comprising dump trucks, log trucks, garbage trucks, tractors, trailers, straight trucks, tow trucks and wreckers, vans, pick-up trucks, and autos; business-related general liability and commercial property insurance for small businesses; and workers' compensation insurance for the transportation industry. In addition, it offers other specialty property-casualty insurance and provides related services; personal property reinsurance products; and involved in investment activities. It sells its products through independent insurance agencies, as well as online and over the phone. The Progressive Corporation was founded in 1937 and is headquartered…",
   "longName": "The Progressive Corporation",
-  "marketCap": 132507041792,
+  "marketCap": 131328532480,
   "numberOfAnalystOpinions": 21,
   "operatingCashflow": 15662000128,
   "operatingMargins": 0.1637,
   "payoutRatio": 0.7003,
-  "priceToBook": 3.8511,
+  "priceToBook": 3.8168,
   "profitMargins": 0.1267,
   "quickRatio": 0.233,
   "quoteType": "EQUITY",
@@ -49,10 +43,10 @@
   "returnOnEquity": 0.3324,
   "revenueGrowth": 0.03,
   "sector": "Financial Services",
-  "targetMeanPrice": 233.9524,
+  "targetMeanPrice": 234.2857,
   "totalCash": 2265999872,
   "totalDebt": 8389000192,
-  "trailingPE": 11.8171
+  "trailingPE": 11.4871
  },
  "v": 3
 }

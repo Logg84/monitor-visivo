@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-10",
  "dati": {
-  "beta": 0.77,
+  "beta": 0.752,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 22237000000.0,
-    "2023": 25098000000.0,
-    "2024": 28167000000.0,
-    "2025": 32791000000.0
-   },
    "utile_netto": {
     "2022": 9930000000.0,
     "2023": 11195000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 13474000896,
   "debito_netto_su_ebitda": 0.59,
   "debtToEquity": 355.163,
-  "dividendYield": 0.53,
+  "dividendYield": 0.59,
   "earningsGrowth": 0.217,
   "ebitda": 23029000192,
-  "enterpriseToEbitda": 25.606,
-  "fiftyTwoWeekHigh": 681.99,
+  "enterpriseToEbitda": 26.184,
+  "fiftyTwoWeekHigh": 682.16,
   "fiftyTwoWeekLow": 464.52,
   "financialCurrency": "USD",
-  "forwardPE": 29.0226,
+  "forwardPE": 28.6405,
   "freeCashflow": 16629250048,
   "grossMargins": 1.0,
   "industry": "Credit Services",
   "longBusinessSummary": "Mastercard Incorporated, a technology company, provides transaction processing and other payment-related products and services in the United States and internationally. The company offers products and services for account holders, merchants, financial institutions, digital partners, businesses, governments, and other organizations, such as programs that enable issuers to provide consumers with credits to defer payments; payment products and solutions that allow its customers to access funds in deposit and other accounts; prepaid programs services; consumer bill payment services; and commercial credit, debit, and prepaid payment products and solutions. It also provides solutions that enable businesses or governments to make payments to businesses, including Virtual Card Number, which is generated dynamically from an existing account and leverages the credit limit of the funding account; and a platform to optimize supplier payment enablement campaigns for financial institutions. In…",
   "longName": "Mastercard Incorporated",
-  "marketCap": 585595879424,
+  "marketCap": 577886027776,
   "numberOfAnalystOpinions": 40,
   "operatingCashflow": 16860999680,
   "operatingMargins": 0.6007,
   "payoutRatio": 0.1763,
-  "priceToBook": 86.8126,
+  "priceToBook": 85.6696,
   "profitMargins": 0.4673,
   "quickRatio": 0.65,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 2.3137,
   "revenueGrowth": 0.14,
   "sector": "Financial Services",
-  "targetMeanPrice": 724.5353,
+  "targetMeanPrice": 731.5837,
   "totalCash": 10464000000,
   "totalDebt": 23938000896,
-  "trailingPE": 35.1748
+  "trailingPE": 34.7117
  },
  "v": 3
 }

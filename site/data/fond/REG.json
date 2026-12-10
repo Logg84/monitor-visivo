@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-10",
  "dati": {
-  "beta": 0.817,
+  "beta": 0.81,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 1224022000.0,
-    "2023": 1322466000.0,
-    "2024": 1453904000.0,
-    "2025": 1553524000.0
-   },
    "utile_netto": {
     "2022": 482865000.0,
     "2023": 364557000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 4982302128,
   "debito_netto_su_ebitda": 4.55,
   "debtToEquity": 72.246,
-  "dividendYield": 4.34,
+  "dividendYield": 4.24,
   "earningsGrowth": -0.293,
   "ebitda": 1093933056,
-  "enterpriseToEbitda": 17.335,
+  "enterpriseToEbitda": 17.586,
   "fiftyTwoWeekHigh": 83.66,
   "fiftyTwoWeekLow": 66.86,
   "financialCurrency": "USD",
-  "forwardPE": 29.2438,
+  "forwardPE": 29.1992,
   "freeCashflow": 751929472,
   "grossMargins": 0.715,
   "industry": "REIT - Retail",
   "longBusinessSummary": "Regency Centers Corporation is a pre-eminent national owner, operator, and developer of shopping centers located in suburban trade areas with compelling demographics. Our portfolio includes thriving properties merchandised with highly productive grocers, restaurants, service providers, and best-in-class retailers that connect to their neighborhoods, communities, and customers. Operating as a fully integrated real estate company, Regency Centers is a qualified real estate investment trust (REIT) that is self-administered, self-managed, and an S&P 500 Index member. Regency Centers Corporation was incorporated in 1963 and is based in Jacksonville, Florida.",
   "longName": "Regency Centers Corporation",
-  "marketCap": 13975503872,
+  "marketCap": 13926893568,
   "numberOfAnalystOpinions": 18,
   "operatingCashflow": 858144000,
   "operatingMargins": 0.3996,
   "payoutRatio": 1.0824,
-  "priceToBook": 2.0698,
+  "priceToBook": 2.0626,
   "profitMargins": 0.3062,
   "quickRatio": 1.041,
   "quoteType": "EQUITY",
@@ -58,7 +52,7 @@
   "targetMeanPrice": 84.0556,
   "totalCash": 144082000,
   "totalDebt": 5126384128,
-  "trailingPE": 26.7921
+  "trailingPE": 26.6989
  },
  "v": 3
 }

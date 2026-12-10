@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-10",
  "dati": {
-  "beta": 0.269,
+  "beta": 0.248,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 39128000000.0,
-    "2023": 39677000000.0,
-    "2024": 40259000000.0,
-    "2025": 40397000000.0
-   },
    "utile_netto": {
     "2022": 2146000000.0,
     "2023": 2440000000.0,
@@ -28,24 +22,24 @@
   "debito_netto": 45291001856,
   "debito_netto_su_ebitda": 3.74,
   "debtToEquity": 161.477,
-  "dividendYield": 4.89,
+  "dividendYield": 4.85,
   "ebitda": 12103000064,
-  "enterpriseToEbitda": 7.326,
+  "enterpriseToEbitda": 7.419,
   "fiftyTwoWeekHigh": 18.805,
-  "fiftyTwoWeekLow": 13.49,
+  "fiftyTwoWeekLow": 13.505,
   "financialCurrency": "EUR",
-  "forwardPE": 13.7556,
+  "forwardPE": 14.2374,
   "freeCashflow": 6392249856,
   "grossMargins": 0.4112,
   "industry": "Telecom Services",
   "longBusinessSummary": "Orange S.A. operates as a telecommunications operator in France and internationally. The company offers mobile services, such as voice, SMS, and data; and fixed broadband and narrowband services, as well as B2B fixed solutions and network services, including voice and data services. It also sells handsets, broadband equipment, connected devices, and accessories. In addition, it provides IT and integration services comprising unified communication and collaboration services, such as LAN and telephony, consultancy, integration, and project management; hosting and infrastructure services, including cloud computing; customer relations management and other applications services; security services; and video conferencing, as well as sells related equipment. Further, the company offers national and international roaming services; online advertising services; and mobile virtual network operator, network sharing, and mobile financial services, as well as sells equipment to external…",
   "longName": "Orange S.A.",
-  "marketCap": 40394403840,
+  "marketCap": 41295888384,
   "numberOfAnalystOpinions": 17,
   "operatingCashflow": 12344999936,
   "operatingMargins": 0.1429,
   "payoutRatio": 0.1849,
-  "priceToBook": 1.2723,
+  "priceToBook": 1.3007,
   "profitMargins": 0.0998,
   "quickRatio": 0.652,
   "quoteType": "EQUITY",
@@ -54,10 +48,10 @@
   "returnOnEquity": 0.1416,
   "revenueGrowth": 0.055,
   "sector": "Communication Services",
-  "targetMeanPrice": 18.8059,
+  "targetMeanPrice": 18.7471,
   "totalCash": 11459999744,
   "totalDebt": 56751001600,
-  "trailingPE": 3.7525
+  "trailingPE": 3.8174
  },
  "v": 3
 }

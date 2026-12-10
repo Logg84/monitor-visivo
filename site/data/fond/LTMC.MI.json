@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-10",
  "dati": {
-  "beta": -0.032,
+  "beta": -0.045,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 1394862000.0,
-    "2023": 1632488000.0,
-    "2024": 2004725000.0,
-    "2025": 2247116000.0
-   },
    "utile_netto": {
     "2022": 72119000.0,
     "2023": 67943000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 2260721888,
   "debito_netto_su_ebitda": 3.32,
   "debtToEquity": 1070.702,
-  "dividendYield": 1.61,
+  "dividendYield": 1.53,
   "earningsGrowth": 0.383,
   "ebitda": 680249024,
-  "enterpriseToEbitda": 12.562,
-  "fiftyTwoWeekHigh": 28.89,
+  "enterpriseToEbitda": 13.326,
+  "fiftyTwoWeekHigh": 29.37,
   "fiftyTwoWeekLow": 19.82,
   "financialCurrency": "EUR",
-  "forwardPE": 12.1612,
+  "forwardPE": 13.1029,
   "freeCashflow": 180196752,
   "grossMargins": 0.3774,
   "industry": "Gambling",
   "longBusinessSummary": "Lottomatica Group S.p.A., together with its subsidiaries, operates in the gaming market in Italy. The company operates through Online, Sports Franchise, and Gaming Franchise segments. The Online segment provides a range of online games, such as sports betting, virtual betting, horse betting, online casino games, bingo, poker, betting exchange, and skill games through the GoldBet.it, Better.it, Lottomatica.it, Betflag.it, Totosì.it, and Planetwin365.it websites. The Sports Franchise segment offers various retail offerings, such as sports betting, virtual betting, and horserace betting under the GoldBet, Intralot, Better, and Planetwin365 brands. The Gaming Franchise segment engages in the management of gaming halls and concession activities for video lottery terminals and amusement with prize machines. Lottomatica Group S.p.A. was incorporated in 2019 and is based in Rome, Italy.",
   "longName": "Lottomatica Group S.p.A.",
-  "marketCap": 6179914240,
+  "marketCap": 6658462720,
   "numberOfAnalystOpinions": 17,
   "operatingCashflow": 649736000,
   "operatingMargins": 0.2224,
   "payoutRatio": 0.4632,
-  "priceToBook": 34.6026,
+  "priceToBook": 37.282,
   "profitMargins": 0.0997,
   "quickRatio": 0.579,
   "quoteType": "EQUITY",
@@ -58,7 +52,7 @@
   "targetMeanPrice": 33.9206,
   "totalCash": 279647008,
   "totalDebt": 2540368896,
-  "trailingPE": 28.4105
+  "trailingPE": 30.6105
  },
  "v": 3
 }

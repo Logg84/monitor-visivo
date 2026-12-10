@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-10",
  "dati": {
-  "beta": 0.367,
+  "beta": 0.327,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 7743000000.0,
-    "2023": 8379000000.0,
-    "2024": 8858000000.0,
-    "2025": 9346000000.0
-   },
    "utile_netto": {
     "2022": 1303000000.0,
     "2023": 761000000.0,
@@ -28,37 +22,37 @@
   "debito_netto": 9304999936,
   "debito_netto_su_ebitda": 2.96,
   "debtToEquity": 64.292,
-  "dividendYield": 1.5,
+  "dividendYield": 1.48,
   "earningsGrowth": 0.337,
   "ebitda": 3144000000,
-  "enterpriseToEbitda": 20.565,
-  "fiftyTwoWeekHigh": 10665.0,
+  "enterpriseToEbitda": 20.493,
+  "fiftyTwoWeekHigh": 10775.0,
   "fiftyTwoWeekLow": 6684.0,
   "financialCurrency": "GBP",
-  "forwardPE": 19.3983,
+  "forwardPE": 19.0093,
   "freeCashflow": 1719250048,
   "grossMargins": 0.8875,
   "industry": "Financial Data & Stock Exchanges",
   "longBusinessSummary": "London Stock Exchange Group plc provides financial markets infrastructure and data products in the United Kingdom, the United States, Europe, Asia, and internationally. The company operates through four segments: Data & Analytics, FTSE Russell, Risk Intelligence, and Markets. It offers data, analytics, and AI tools through an open and interoperable architecture; real-time data and news, text, reference, and legal entity information; and cross-asset models and analytics solutions, such as Yield Book fixed income, Lipper fund performance, private credit analytics, and StarMine sentiment analysis. The company also provides index and benchmark solutions; risk intelligence solutions to meet Know Your Customer and Know Your Third Party obligations, perform due diligence, and mitigate identity and payment fraud risks; World-Check Verify, a cloud-native screening API; and World-Check On Demand for continuously updated sanctions, politically exposed persons, adverse media, and enforcement…",
   "longName": "London Stock Exchange Group plc",
-  "marketCap": 50837471232,
+  "marketCap": 49786339328,
   "numberOfAnalystOpinions": 16,
   "operatingCashflow": 3924999936,
   "operatingMargins": 0.2699,
   "payoutRatio": 0.5394,
-  "priceToBook": 2.833,
+  "priceToBook": 2.7772,
   "profitMargins": 0.1464,
   "quickRatio": 0.008,
   "quoteType": "EQUITY",
-  "recommendationKey": "strong_buy",
+  "recommendationKey": "buy",
   "returnOnAssets": 0.0019,
   "returnOnEquity": 0.0769,
   "revenueGrowth": 0.067,
   "sector": "Financial Services",
-  "targetMeanPrice": 11877.5,
+  "targetMeanPrice": 11940.0,
   "totalCash": 4241999872,
   "totalDebt": 13546999808,
-  "trailingPE": 38.3453
+  "trailingPE": 37.8623
  },
  "v": 3
 }

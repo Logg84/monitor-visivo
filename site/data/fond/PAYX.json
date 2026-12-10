@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-10",
  "dati": {
-  "beta": 0.796,
+  "beta": 0.777,
   "bilancio_annuale": {
-   "ricavi": {
-    "2023": 5007100000.0,
-    "2024": 5278300000.0,
-    "2025": 5571700000.0,
-    "2026": 6512000000.0
-   },
    "utile_netto": {
     "2023": 1557300000.0,
     "2024": 1690400000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 3686699840,
   "debito_netto_su_ebitda": 1.2,
   "debtToEquity": 124.704,
-  "dividendYield": 4.16,
+  "dividendYield": 4.11,
   "earningsGrowth": 0.139,
   "ebitda": 3078000128,
-  "enterpriseToEbitda": 14.418,
+  "enterpriseToEbitda": 14.545,
   "fiftyTwoWeekHigh": 127.98,
   "fiftyTwoWeekLow": 85.45,
   "financialCurrency": "USD",
-  "forwardPE": 18.1533,
+  "forwardPE": 17.646,
   "freeCashflow": 1887112448,
   "grossMargins": 0.7439,
   "industry": "Software - Application",
   "longBusinessSummary": "Paychex, Inc., together with its subsidiaries, provides human capital management solutions (HCM) for human resources, payroll processing, employee benefits, and insurance services for small to medium-sized businesses in the United States, Europe, Canada, India, and Israel. It offers technology and advisory solutions; and payroll tax administration services. The company also provides retirement solutions, such as plan implementation, ongoing compliance with government regulations, employee and employer reporting, participant and employer online access, electronic funds transfer, and other administrative services; HCM solutions from recruiting and hiring to retirement; and talent management and talent acquisition services. In addition, it offers payroll solutions, including calculation, preparation, and delivery of employee payroll checks; production of internal accounting records and management reports; preparation of federal, state, and local payroll tax returns; and collection and…",
   "longName": "Paychex, Inc.",
-  "marketCap": 41300852736,
+  "marketCap": 40111882240,
   "numberOfAnalystOpinions": 16,
   "operatingCashflow": 2251800064,
   "operatingMargins": 0.3991,
   "payoutRatio": 0.9008,
-  "priceToBook": 11.1461,
+  "priceToBook": 10.8252,
   "profitMargins": 0.2735,
   "quickRatio": 0.516,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.4706,
   "revenueGrowth": 0.059,
   "sector": "Technology",
-  "targetMeanPrice": 116.125,
+  "targetMeanPrice": 117.5,
   "totalCash": 934200000,
   "totalDebt": 4620899840,
-  "trailingPE": 23.204
+  "trailingPE": 22.4462
  },
  "v": 3
 }

@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-10",
  "dati": {
-  "beta": 0.536,
+  "beta": 0.529,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 5850600000.0,
-    "2023": 5505400000.0,
-    "2024": 5455100000.0,
-    "2025": 6642200000.0
-   },
    "utile_netto": {
     "2022": 804100000.0,
     "2023": 714300000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 18245099168,
   "debito_netto_su_ebitda": 5.87,
   "debtToEquity": 153.103,
-  "dividendYield": 2.67,
+  "dividendYield": 2.68,
   "earningsGrowth": 0.346,
   "ebitda": 3105700096,
-  "enterpriseToEbitda": 13.588,
+  "enterpriseToEbitda": 13.532,
   "fiftyTwoWeekHigh": 49.21,
   "fiftyTwoWeekLow": 38.42,
   "financialCurrency": "USD",
-  "forwardPE": 19.9579,
+  "forwardPE": 19.4266,
   "freeCashflow": -2224987392,
   "grossMargins": 0.5092,
   "industry": "Utilities - Regulated Gas",
   "longBusinessSummary": "NiSource Inc., an energy holding company, operates as a regulated natural gas and electric utility company in the United States. It operates in two segments, Columbia Operations and NIPSCO Operations. The company provides natural gas to residential, commercial, and industrial customers through approximately 37,300 miles of distribution main pipeline and the associated individual customer service lines; and 310 miles of transmission main pipeline in Ohio, Pennsylvania, Virginia, Kentucky, and Maryland. It also generates, transmits, and distributes electricity to approximately 0.5 million customers in various counties in the northern part of Indiana, as well as engages in wholesale electric and transmission transactions. It owns and operates steam coal generating stations in Wheatfield and Michigan City; combined cycle gas turbine in West Terre Haute; natural gas generating units in Wheatfield; hydro generating plants in Carroll County and White County; wind generating units in White…",
   "longName": "NiSource Inc.",
-  "marketCap": 21623463936,
+  "marketCap": 21047861248,
   "numberOfAnalystOpinions": 16,
   "operatingCashflow": 2382099968,
   "operatingMargins": 0.2738,
   "payoutRatio": 0.6051,
-  "priceToBook": 2.2589,
+  "priceToBook": 2.1987,
   "profitMargins": 0.1351,
   "quickRatio": 0.196,
   "quoteType": "EQUITY",
@@ -58,7 +52,7 @@
   "targetMeanPrice": 48.4062,
   "totalCash": 57500000,
   "totalDebt": 18302599168,
-  "trailingPE": 23.1179
+  "trailingPE": 22.5026
  },
  "v": 3
 }

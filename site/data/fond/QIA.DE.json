@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-10",
  "dati": {
-  "beta": 0.557,
+  "beta": 0.555,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 2141518000.0,
-    "2023": 1965311000.0,
-    "2024": 1978214000.0,
-    "2025": 2089999000.0
-   },
    "utile_netto": {
     "2022": 423211000.0,
     "2023": 341303000.0,
@@ -31,34 +25,34 @@
   "dividendYield": 0.68,
   "earningsGrowth": -0.192,
   "ebitda": 751241984,
-  "enterpriseToEbitda": 13.524,
+  "enterpriseToEbitda": 13.548,
   "fiftyTwoWeekHigh": 47.595,
   "fiftyTwoWeekLow": 27.56,
   "financialCurrency": "USD",
-  "forwardPE": 19.5591,
+  "forwardPE": 19.3698,
   "freeCashflow": 372880256,
   "grossMargins": 0.6695,
   "industry": "Diagnostics & Research",
   "longBusinessSummary": "Qiagen N.V. provides sample to insight solutions that transform biological samples into molecular insights worldwide. The company offers sample technology consumables, such as nucleic acid stabilization and purification kits for sample materials, manual and automated processing for genotyping, gene expression, and viral and bacterial analysis, as well as silica membranes and magnetic bead technologies; secondary sample technology consumables, including kits and components for purification of nucleic acids; and instruments for nucleic acid purification, quality control, and accessories. It also provides Immune response consumables, such as interferon-gamma release assay for TB testing, and assays for post-transplant testing and viral load monitoring; oncology and sexual and reproductive health consumables, inclsuing assays for prenatal testing and detection of sexually transmitted diseases and HPV; assays for analysis of genomic variants; and sample to insight instruments, including…",
   "longName": "Qiagen N.V.",
-  "marketCap": 9343968256,
+  "marketCap": 9330545664,
   "numberOfAnalystOpinions": 5,
   "operatingCashflow": 635075968,
   "operatingMargins": 0.2671,
   "payoutRatio": 0.1896,
-  "priceToBook": 3.0208,
+  "priceToBook": 3.0165,
   "profitMargins": 0.182,
   "quickRatio": 1.892,
   "quoteType": "EQUITY",
-  "recommendationKey": "none",
+  "recommendationKey": "hold",
   "returnOnAssets": 0.0565,
   "returnOnEquity": 0.1081,
   "revenueGrowth": 0.029,
   "sector": "Healthcare",
-  "targetMeanPrice": 43.1,
+  "targetMeanPrice": 44.0,
   "totalCash": 832856000,
   "totalDebt": 1648333952,
-  "trailingPE": 28.4591
+  "trailingPE": 28.4182
  },
  "v": 3
 }

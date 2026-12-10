@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-10",
  "dati": {
-  "beta": 0.095,
+  "beta": 0.082,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 12172900000.0,
-    "2023": 13117200000.0,
-    "2024": 14202000000.0,
-    "2025": 14342900000.0
-   },
    "utile_netto": {
     "2022": 4338400000.0,
     "2023": 3953600000.0,
@@ -28,25 +22,25 @@
   "debito_netto": -6594099456,
   "debito_netto_su_ebitda": -1.17,
   "debtToEquity": 8.081,
-  "dividendYield": 0.38,
+  "dividendYield": 0.35,
   "earningsGrowth": 0.355,
   "ebitda": 5646499840,
-  "enterpriseToEbitda": 16.21,
-  "fiftyTwoWeekHigh": 1013.6995,
+  "enterpriseToEbitda": 17.528,
+  "fiftyTwoWeekHigh": 1068.0,
   "fiftyTwoWeekLow": 591.52,
   "financialCurrency": "USD",
-  "forwardPE": 13.8325,
+  "forwardPE": 14.3408,
   "freeCashflow": 2579912448,
   "grossMargins": 0.4673,
   "industry": "Biotechnology",
   "longBusinessSummary": "Regeneron Pharmaceuticals, Inc. discovers, invents, develops, manufactures, and commercializes medicines to treat various diseases worldwide. The company develops product candidates to treat eye, allergic and inflammatory, cardiovascular, metabolic, neurological, infectious, and rare diseases; and cancer, hematologic conditions. It also offers EYLEA injections for wet age-related macular degeneration and diabetic macular edema; myopic choroidal neovascularization; diabetic retinopathy; neovascular glaucoma; retinopathy of prematurity; Dupixent injection to treat atopic dermatitis and asthma; Libtayo injection for metastatic or locally advanced cutaneous squamous cell carcinoma; Praluent injection to treat heterozygous familial hypercholesterolemia (HoFH); and Kevzara solution for rheumatoid arthritis. It has license and collaboration agreement with Bayer for the development and commercialization of EYLEA 8 mg and EYLEA; Alnylam Pharmaceuticals, Inc. to discover, develop, and…",
   "longName": "Regeneron Pharmaceuticals, Inc.",
-  "marketCap": 103304060928,
-  "numberOfAnalystOpinions": 27,
+  "marketCap": 107130593280,
+  "numberOfAnalystOpinions": 28,
   "operatingCashflow": 4846000128,
   "operatingMargins": 0.3038,
   "payoutRatio": 0.0818,
-  "priceToBook": 2.9905,
+  "priceToBook": 3.1013,
   "profitMargins": 0.2851,
   "quickRatio": 2.722,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.1495,
   "revenueGrowth": 0.363,
   "sector": "Healthcare",
-  "targetMeanPrice": 996.9629,
+  "targetMeanPrice": 1007.1232,
   "totalCash": 9301099520,
   "totalDebt": 2707000064,
-  "trailingPE": 22.0736
+  "trailingPE": 22.3479
  },
  "v": 3
 }

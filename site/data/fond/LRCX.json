@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-10",
  "dati": {
-  "beta": 2.01,
+  "beta": 2.052,
   "bilancio_annuale": {
-   "ricavi": {
-    "2023": 17428516000.0,
-    "2024": 14905386000.0,
-    "2025": 18435591000.0,
-    "2026": 23232690000.0
-   },
    "utile_netto": {
     "2023": 4510931000.0,
     "2024": 3827772000.0,
@@ -28,25 +22,25 @@
   "debito_netto": -3701940224,
   "debito_netto_su_ebitda": -0.37,
   "debtToEquity": 26.857,
-  "dividendYield": 0.64,
+  "dividendYield": 0.7,
   "earningsGrowth": 0.766,
   "ebitda": 10116395008,
-  "enterpriseToEbitda": 25.212,
+  "enterpriseToEbitda": 23.308,
   "fiftyTwoWeekHigh": 438.5,
-  "fiftyTwoWeekLow": 153.15,
+  "fiftyTwoWeekLow": 153.6,
   "financialCurrency": "USD",
-  "forwardPE": 16.2242,
+  "forwardPE": 14.5187,
   "freeCashflow": 4548759552,
   "grossMargins": 0.5105,
   "industry": "Semiconductor Equipment & Materials",
   "longBusinessSummary": "Lam Research Corporation designs, manufactures, markets, refurbishes, and services semiconductor processing equipment used in the fabrication of integrated circuits in the United States, China, Korea, Taiwan, Japan, Southeast Asia, and Europe. The company offers ALTUS systems to deposit conformal or selective films for tungsten or molybdenum metallization applications; SABRE electrochemical deposition products for copper interconnect transition, which support copper damascene manufacturing; Striker single-wafer atomic layer deposition products for dielectric film solutions; and VECTOR plasma-enhanced chemical vapor deposition (CVD) products. It also provides Akara, a conductor etch system designed to enhance etch precision, selectivity, and defect control; Argos, Prevos, and Selis, which are selective etch systems used in the fabrication of advanced logic and memory devices that require precise control at nanoscale dimensions; Flex for dielectric etch applications; Vantex, a…",
   "longName": "Lam Research Corporation",
-  "marketCap": 248722423808,
+  "marketCap": 222190026752,
   "numberOfAnalystOpinions": 30,
   "operatingCashflow": 7576345088,
   "operatingMargins": 0.3695,
   "payoutRatio": 0.1654,
-  "priceToBook": 17.8831,
+  "priceToBook": 15.9754,
   "profitMargins": 0.3234,
   "quickRatio": 1.791,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.7012,
   "revenueGrowth": 0.544,
   "sector": "Technology",
-  "targetMeanPrice": 360.4333,
+  "targetMeanPrice": 355.4,
   "totalCash": 7437384192,
   "totalDebt": 3735443968,
-  "trailingPE": 29.6736
+  "trailingPE": 26.5082
  },
  "v": 3
 }

@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-10",
  "dati": {
-  "beta": 1.177,
+  "beta": 1.18,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 12745000000.0,
-    "2023": 12156000000.0,
-    "2024": 12123000000.0,
-    "2025": 12180000000.0
-   },
    "utile_netto": {
     "2022": 3270000000.0,
     "2023": 1827000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 15548999808,
   "debito_netto_su_ebitda": 2.68,
   "debtToEquity": 102.493,
-  "dividendYield": 1.63,
+  "dividendYield": 1.64,
   "earningsGrowth": 0.067,
   "ebitda": 5792000000,
-  "enterpriseToEbitda": 15.521,
+  "enterpriseToEbitda": 15.473,
   "fiftyTwoWeekHigh": 358.6,
   "fiftyTwoWeekLow": 277.8,
   "financialCurrency": "USD",
-  "forwardPE": 23.2296,
+  "forwardPE": 22.0655,
   "freeCashflow": 1619000064,
   "grossMargins": 0.4468,
   "industry": "Railroads",
   "longBusinessSummary": "Norfolk Southern Corporation, together with its subsidiaries, engages in the rail transportation of raw materials, intermediate products, and finished goods in the United States. The company transports agriculture, forest, and consumer products comprising soybeans, wheat, corn, fertilizers, livestock and poultry feed, food products, food oils, flour, sweeteners, ethanol, lumber and wood products, pulp board and paper products, wood fibers, wood pulp, beverages, and canned goods; chemicals, including sulfur and related chemicals, petroleum products comprising crude oil, chlorine and bleaching compounds, plastics, rubber, industrial chemicals, chemical wastes, sand, and natural gas liquids; metals and construction materials, such as steel, aluminum products, machinery, scrap metals, cement, aggregates, minerals, clay, transportation equipment, and military-related products; and automotive, including finished motor vehicles and automotive parts, as well as coal. It also transports…",
   "longName": "Norfolk Southern Corporation",
-  "marketCap": 75978842112,
+  "marketCap": 72171585536,
   "numberOfAnalystOpinions": 18,
   "operatingCashflow": 3783000064,
   "operatingMargins": 0.3368,
   "payoutRatio": 0.4526,
-  "priceToBook": 4.5415,
+  "priceToBook": 4.3139,
   "profitMargins": 0.2071,
   "quickRatio": 0.768,
   "quoteType": "EQUITY",
@@ -58,7 +52,7 @@
   "targetMeanPrice": 355.7222,
   "totalCash": 1598000000,
   "totalDebt": 17146999808,
-  "trailingPE": 28.3537
+  "trailingPE": 26.9329
  },
  "v": 3
 }

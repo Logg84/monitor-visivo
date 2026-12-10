@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-10",
  "dati": {
-  "beta": 0.52,
+  "beta": 0.501,
   "bilancio_annuale": {
-   "ricavi": {
-    "2023": 12137000000.0,
-    "2024": 11598000000.0,
-    "2025": 10959000000.0,
-    "2026": 9403000000.0
-   },
    "utile_netto": {
     "2023": 2262000000.0,
     "2024": 1476000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 10684000256,
   "debito_netto_su_ebitda": 4.07,
   "debtToEquity": 76.644,
-  "dividendYield": 6.82,
+  "dividendYield": 6.52,
   "earningsGrowth": -0.478,
   "ebitda": 2624000000,
-  "enterpriseToEbitda": 11.077,
+  "enterpriseToEbitda": 11.389,
   "fiftyTwoWeekHigh": 87.66,
   "fiftyTwoWeekLow": 57.86,
   "financialCurrency": "EUR",
-  "forwardPE": 11.9234,
+  "forwardPE": 12.1105,
   "freeCashflow": 1152875008,
   "grossMargins": 0.5843,
   "industry": "Beverages - Wineries & Distilleries",
   "longBusinessSummary": "Pernod Ricard SA produces and sells wines and spirits worldwide. The company offers whiskey, vodka, gin, rum, liqueur and bitters, champagne, tequila and mezcal, and aperitif under the brands Ricard, Mumm, Perrier-Jouët, Martell, Malibu, Ballantine's, Chivas, Beefeater, Jameson, Havana Club, Royal Salute, The Glenlivet, Absolut, KI NO BI, The Chuan, Midleton Very Rare, Rabbit Hole, Royal Salute, Secret Speyside, Avion, Elyx Vodka, L'Orbe, Italicus, Lillet, Pernod, Suze, Augier, Malfy, Jefferson's, Lot No. 40, Powers, Redbreast, Smooth Ambler, TX, Method & Madness, Monkey 47, Plymouth Gin, Ceder's, Green Spot, Aberlour, Scapa, Altos, Del Maguey, Ostoya, Pastis 51, ARARAT, Seagram's Gin, Kahlúa, J.P. Wiser's, Ramazzotti, 100 Pipers, Blenders Pride, Imperial Blue, Royal Stag, Imperial, Longitude 77, Long John, Passport Scotch, Something Special, Olmeca, and Wyborowa. It also provides non-alcoholic beverages under the Seagram's, Beefeater, Cinzano Spritz, Suze Tonic, Ramazzotti Arancia,…",
   "longName": "Pernod Ricard SA",
-  "marketCap": 17793527808,
+  "marketCap": 17989947392,
   "numberOfAnalystOpinions": 19,
   "operatingCashflow": 1579000064,
   "operatingMargins": 0.257,
   "payoutRatio": 0.9853,
-  "priceToBook": 1.1473,
+  "priceToBook": 1.16,
   "profitMargins": 0.1279,
   "quickRatio": 0.748,
   "quoteType": "EQUITY",
@@ -58,7 +52,7 @@
   "targetMeanPrice": 80.079,
   "totalCash": 1992999936,
   "totalDebt": 12677000192,
-  "trailingPE": 14.8134
+  "trailingPE": 14.9769
  },
  "v": 3
 }

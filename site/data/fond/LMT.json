@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-10",
  "dati": {
-  "beta": 0.081,
+  "beta": 0.099,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 65984000000.0,
-    "2023": 67571000000.0,
-    "2024": 71043000000.0,
-    "2025": 75048000000.0
-   },
    "utile_netto": {
     "2022": 5732000000.0,
     "2023": 6920000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 14537999872,
   "debito_netto_su_ebitda": 1.47,
   "debtToEquity": 203.697,
-  "dividendYield": 2.4,
+  "dividendYield": 2.31,
   "earningsGrowth": 0.147,
   "ebitda": 9857999872,
-  "enterpriseToEbitda": 15.517,
+  "enterpriseToEbitda": 16.046,
   "fiftyTwoWeekHigh": 692.0,
-  "fiftyTwoWeekLow": 439.05,
+  "fiftyTwoWeekLow": 462.25,
   "financialCurrency": "USD",
-  "forwardPE": 18.1992,
+  "forwardPE": 18.5502,
   "freeCashflow": 5645499904,
   "grossMargins": 0.1173,
   "industry": "Aerospace & Defense",
   "longBusinessSummary": "Lockheed Martin Corporation, an aerospace and defense company, engages in the research, design, development, manufacture, integration, and sustainment of technology systems, products, and services in the United States, Europe, Asia, the Middle East, and internationally. The company operates through four segments: Aeronautics; Missiles and Fire Control (MFC); Rotary and Mission Systems (RMS); and Space. The Aeronautics segment offers combat and air mobility aircraft, unmanned air vehicles, and related technologies. The MFC segment provides air and missile defense systems; tactical missiles and precision strike weapon systems; logistics; fire control systems; mission operations support, readiness, engineering support, and integration services; and ground vehicles. The RMS segment offers military and commercial helicopters, surface ships, sea- and land-based missile defense systems, radar and laser systems, sea- and air-based mission and combat systems, command and control mission…",
   "longName": "Lockheed Martin Corporation",
-  "marketCap": 140138971136,
-  "numberOfAnalystOpinions": 22,
+  "marketCap": 142841708544,
+  "numberOfAnalystOpinions": 24,
   "operatingCashflow": 10112000000,
   "operatingMargins": 0.1083,
   "payoutRatio": 0.4901,
-  "priceToBook": 13.8657,
+  "priceToBook": 14.1331,
   "profitMargins": 0.0823,
   "quickRatio": 1.058,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.8019,
   "revenueGrowth": 0.113,
   "sector": "Industrials",
-  "targetMeanPrice": 660.8637,
+  "targetMeanPrice": 665.9167,
   "totalCash": 5960000000,
   "totalDebt": 20497999872,
-  "trailingPE": 21.9562
+  "trailingPE": 21.9975
  },
  "v": 3
 }

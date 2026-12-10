@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-03",
+ "aggiornato": "2026-12-10",
  "dati": {
-  "beta": 0.378,
+  "beta": 0.349,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 79571000000.0,
-    "2023": 78558000000.0,
-    "2024": 81400000000.0,
-    "2025": 88309000000.0
-   },
    "utile_netto": {
     "2022": 2590000000.0,
     "2023": 8317000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 113367997440,
   "debito_netto_su_ebitda": 3.21,
   "debtToEquity": 211.32,
-  "dividendYield": 2.7,
+  "dividendYield": 2.83,
   "earningsGrowth": 0.336,
   "ebitda": 35362000896,
-  "enterpriseToEbitda": 8.407,
+  "enterpriseToEbitda": 8.093,
   "fiftyTwoWeekHigh": 224.75,
   "fiftyTwoWeekLow": 143.75,
   "financialCurrency": "USD",
-  "forwardPE": 11.8353,
+  "forwardPE": 11.2311,
   "freeCashflow": 16360999936,
   "grossMargins": 0.6298,
   "industry": "Telecom Services",
   "longBusinessSummary": "T-Mobile US, Inc., together with its subsidiaries, provides wireless communications services in the United States, Puerto Rico, and the United States Virgin Islands. The company offers voice, messaging, and data services to postpaid, prepaid, and wholesale and other services customers. It also provides wireless devices, including smartphones, wearables, tablets, home broadband gateways, headsets, and other mobile communication devices, as well as accessories; financing through equipment installment plans; reinsurance for device insurance policies and extended warranty contracts. The company offers services under the T-Mobile, Metro by T-Mobile, and Mint Mobile brands through its owned and operated retail stores, customer care channels, national retailers, and its websites, as well as through T-Mobile, Metro by T-Mobile, and Mint Mobile apps. It also sells devices to dealers and other third-party distributors for resale through independent third-party retail outlets and various…",
   "longName": "T-Mobile US, Inc.",
-  "marketCap": 178720473088,
+  "marketCap": 170998366208,
   "numberOfAnalystOpinions": 25,
   "operatingCashflow": 28717000704,
   "operatingMargins": 0.2273,
   "payoutRatio": 0.3934,
-  "priceToBook": 3.1847,
+  "priceToBook": 3.0471,
   "profitMargins": 0.1205,
   "quickRatio": 0.678,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.1935,
   "revenueGrowth": 0.074,
   "sector": "Communication Services",
-  "targetMeanPrice": 224.72,
+  "targetMeanPrice": 221.2,
   "totalCash": 5619999744,
   "totalDebt": 118987997184,
-  "trailingPE": 16.27
+  "trailingPE": 15.9044
  },
  "v": 3
 }

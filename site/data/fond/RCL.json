@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-10",
  "dati": {
-  "beta": 1.864,
+  "beta": 1.837,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 8840000000.0,
-    "2023": 13900000000.0,
-    "2024": 16485000000.0,
-    "2025": 17934000000.0
-   },
    "utile_netto": {
     "2022": -2156000000.0,
     "2023": 1697000000.0,
@@ -28,29 +22,29 @@
   "debito_netto": 22319000896,
   "debito_netto_su_ebitda": 3.12,
   "debtToEquity": 194.493,
-  "dividendYield": 1.81,
+  "dividendYield": 1.82,
   "earningsGrowth": 0.124,
   "ebitda": 7155999744,
-  "enterpriseToEbitda": 15.526,
+  "enterpriseToEbitda": 15.718,
   "fiftyTwoWeekHigh": 356.39,
   "fiftyTwoWeekLow": 222.22,
   "financialCurrency": "USD",
-  "forwardPE": 16.1189,
+  "forwardPE": 15.9151,
   "freeCashflow": -50000000,
   "grossMargins": 0.5025,
   "industry": "Travel Services",
   "longBusinessSummary": "Royal Caribbean Cruises Ltd. operates as a cruise company worldwide. The company operates cruises under the Royal Caribbean International, Celebrity Cruises, and Silversea Cruises brands, which comprise a range of itineraries. As of December 31, 2025, it operated 69 ships. Royal Caribbean Cruises Ltd. was founded in 1968 and is headquartered in Miami, Florida.",
   "longName": "Royal Caribbean Cruises Ltd.",
-  "marketCap": 88439259136,
+  "marketCap": 87321231360,
   "numberOfAnalystOpinions": 27,
   "operatingCashflow": 6896999936,
   "operatingMargins": 0.2763,
   "payoutRatio": 0.3254,
-  "priceToBook": 7.5505,
+  "priceToBook": 7.455,
   "profitMargins": 0.2379,
   "quickRatio": 0.11,
   "quoteType": "EQUITY",
-  "recommendationKey": "strong_buy",
+  "recommendationKey": "buy",
   "returnOnAssets": 0.0778,
   "returnOnEquity": 0.4129,
   "revenueGrowth": 0.088,
@@ -58,7 +52,7 @@
   "targetMeanPrice": 358.3704,
   "totalCash": 851000000,
   "totalDebt": 23170000896,
-  "trailingPE": 19.5651
+  "trailingPE": 19.3178
  },
  "v": 3
 }

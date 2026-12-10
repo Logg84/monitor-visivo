@@ -1,13 +1,7 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-10",
  "dati": {
   "bilancio_annuale": {
-   "ricavi": {
-    "2023": -101774000.0,
-    "2024": 1118772000.0,
-    "2025": 122389000.0,
-    "2026": 3757398000.0
-   },
    "utile_netto": {
     "2023": -105182000.0,
     "2024": 1115437000.0,
@@ -20,11 +14,11 @@
   "fiftyTwoWeekLow": 442.958,
   "financialCurrency": "GBP",
   "longName": "Polar Capital Technology Ord",
-  "marketCap": 6237422080,
-  "priceToBook": 0.8632,
+  "marketCap": 6056070144,
+  "priceToBook": 0.8382,
   "quoteType": "EQUITY",
   "recommendationKey": "none",
-  "trailingPE": 1.7197
+  "trailingPE": 1.6697
  },
  "v": 3
 }

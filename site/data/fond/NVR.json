@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-10",
  "dati": {
-  "beta": 0.937,
+  "beta": 0.931,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 10538287000.0,
-    "2023": 9534889000.0,
-    "2024": 10543571000.0,
-    "2025": 10341845000.0
-   },
    "utile_netto": {
     "2022": 1725575000.0,
     "2023": 1591611000.0,
@@ -31,22 +25,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": -0.204,
   "ebitda": 1427618048,
-  "enterpriseToEbitda": 10.648,
+  "enterpriseToEbitda": 10.324,
   "fiftyTwoWeekHigh": 8200.0,
-  "fiftyTwoWeekLow": 5380.03,
+  "fiftyTwoWeekLow": 5280.01,
   "financialCurrency": "USD",
-  "forwardPE": 16.4977,
+  "forwardPE": 15.4572,
   "freeCashflow": 706486656,
   "grossMargins": 0.211,
   "industry": "Residential Construction",
   "longBusinessSummary": "NVR, Inc. operates as a homebuilder in the United States. The company operates through Homebuilding and Mortgage Banking segments. It engages in the construction and sale of single-family detached homes, townhomes, and condominium buildings under the Ryan Homes, NVHomes, and Heartland Homes names. The company markets its Ryan Homes products to first-time and first-time move-up buyers; and NVHomes and Heartland Homes products to move-up and luxury buyers. It also provides various mortgage related services to its homebuilding customers, as well as brokers title insurance; performs title searches; and sells mortgage loans to investors in the secondary markets on a servicing released basis. The company primarily serves Maryland, Virginia, West Virginia, Delaware, Washington, D.C., New Jersey, Eastern Pennsylvania, New York, Ohio, Western Pennsylvania, Indiana, Illinois, North Carolina, South Carolina, Tennessee, Florida, Georgia, and Kentucky. NVR, Inc. was founded in 1948 and is…",
   "longName": "NVR, Inc.",
-  "marketCap": 15118799872,
+  "marketCap": 14165258240,
   "numberOfAnalystOpinions": 6,
   "operatingCashflow": 851824000,
   "operatingMargins": 0.1488,
   "payoutRatio": 0.0,
-  "priceToBook": 4.3989,
+  "priceToBook": 4.1215,
   "profitMargins": 0.1112,
   "quickRatio": 1.625,
   "quoteType": "EQUITY",
@@ -58,7 +52,7 @@
   "targetMeanPrice": 6229.6665,
   "totalCash": 1091314944,
   "totalDebt": 1105132032,
-  "trailingPE": 16.1211
+  "trailingPE": 14.4998
  },
  "v": 3
 }

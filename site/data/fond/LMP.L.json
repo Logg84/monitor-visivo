@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-10",
  "dati": {
-  "beta": 1.026,
+  "beta": 1.008,
   "bilancio_annuale": {
-   "ricavi": {
-    "2023": 146700000.0,
-    "2024": 178100000.0,
-    "2025": 396700000.0,
-    "2026": 464600000.0
-   },
    "utile_netto": {
     "2023": -506300000.0,
     "2024": 118700000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 3111299904,
   "debito_netto_su_ebitda": 6.89,
   "debtToEquity": 65.973,
-  "dividendYield": 6.78,
+  "dividendYield": 6.74,
   "earningsGrowth": -0.034,
   "ebitda": 451500000,
   "enterpriseToEbitda": 17.017,
   "fiftyTwoWeekHigh": 216.2,
   "fiftyTwoWeekLow": 170.2,
   "financialCurrency": "GBP",
-  "forwardPE": 12.7984,
+  "forwardPE": 12.8104,
   "freeCashflow": 187300000,
   "grossMargins": 0.9842,
   "industry": "REIT - Industrial",
   "longBusinessSummary": "LondonMetric Property Plc is the UK's leading triple net lease REIT with a 8 billion pounds portfolio. It is aligned to structurally supported sectors of logistics, healthcare, convenience, entertainment and leisure. It owns and manages desirable real estate that meets occupiers' demands, delivers reliable, repetitive and growing income-led returns and outperforms over the long term. LondonMetric Property Plc was established on October 01, 2007 and incorporated in 2007 in United Kingdom.",
   "longName": "LondonMetric Property Plc",
-  "marketCap": 4551215104,
-  "numberOfAnalystOpinions": 13,
+  "marketCap": 4529263616,
+  "numberOfAnalystOpinions": 15,
   "operatingCashflow": 385000000,
   "operatingMargins": 0.9214,
   "payoutRatio": 0.9805,
-  "priceToBook": 0.9242,
+  "priceToBook": 0.9276,
   "profitMargins": 0.6153,
   "quickRatio": 0.578,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.0625,
   "revenueGrowth": 0.085,
   "sector": "Real Estate",
-  "targetMeanPrice": 216.0,
+  "targetMeanPrice": 216.2,
   "totalCash": 123800000,
   "totalDebt": 3235099904,
-  "trailingPE": 14.3538
+  "trailingPE": 14.2846
  },
  "v": 3
 }

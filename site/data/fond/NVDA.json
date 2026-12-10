@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-10",
  "dati": {
-  "beta": 2.247,
+  "beta": 2.318,
   "bilancio_annuale": {
-   "ricavi": {
-    "2023": 26974000000.0,
-    "2024": 60922000000.0,
-    "2025": 130497000000.0,
-    "2026": 215938000000.0
-   },
    "utile_netto": {
     "2023": 4368000000.0,
     "2024": 29760000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": -59583000576,
   "debito_netto_su_ebitda": -0.24,
   "debtToEquity": 14.306,
-  "dividendYield": 0.64,
+  "dividendYield": 0.77,
   "earningsGrowth": 1.077,
   "ebitda": 243280003072,
-  "enterpriseToEbitda": 15.279,
+  "enterpriseToEbitda": 12.916,
   "fiftyTwoWeekHigh": 243.37,
   "fiftyTwoWeekLow": 124.5,
   "financialCurrency": "USD",
-  "forwardPE": 9.1369,
+  "forwardPE": 7.5404,
   "freeCashflow": 99241377792,
   "grossMargins": 0.7492,
   "industry": "Semiconductors",
   "longBusinessSummary": "NVIDIA Corporation operates as a data center scale AI infrastructure company in the United States, Taiwan, China, Hong Kong, Europe, and internationally. It operates through Compute & Networking, and Graphics segments. The Compute & Networking segment provides data center accelerated computing and networking platforms and artificial intelligence solutions and software, and automotive platforms and autonomous and electric vehicle solutions, including software. The Graphics segment offers GeForce GPUs for gaming and PCs; Quadro/NVIDIA RTX GPUs for enterprise workstation graphics. The company's products are used in gaming, professional visualization, data center, and automotive markets. It sells its products to original equipment manufacturers, original device manufacturers, system integrators and distributors, independent software vendors, cloud service providers, add-in board manufacturers, distributors, automotive manufacturers and tier-1 automotive suppliers, and other ecosystem…",
   "longName": "NVIDIA Corporation",
-  "marketCap": 3663582724096,
-  "numberOfAnalystOpinions": 58,
+  "marketCap": 3032138645504,
+  "numberOfAnalystOpinions": 59,
   "operatingCashflow": 158862999552,
   "operatingMargins": 0.6608,
-  "payoutRatio": 0.0354,
-  "priceToBook": 13.7154,
+  "payoutRatio": 0.0559,
+  "priceToBook": 11.3515,
   "profitMargins": 0.6253,
   "quickRatio": 3.288,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 1.1736,
   "revenueGrowth": 1.032,
   "sector": "Technology",
-  "targetMeanPrice": 239.1076,
+  "targetMeanPrice": 235.6312,
   "totalCash": 97731002368,
   "totalDebt": 38148001792,
-  "trailingPE": 15.8703
+  "trailingPE": 13.1901
  },
  "v": 3
 }

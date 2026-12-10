@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-10",
  "dati": {
-  "beta": 0.473,
+  "beta": 0.48,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 4324385000.0,
-    "2023": 4695991000.0,
-    "2024": 5124915000.0,
-    "2025": 5339939000.0
-   },
    "utile_netto": {
     "2022": 483602000.0,
     "2023": 501557000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 16955760352,
   "debito_netto_su_ebitda": 7.67,
   "debtToEquity": 225.576,
-  "dividendYield": 3.59,
+  "dividendYield": 3.65,
   "earningsGrowth": 0.03,
   "ebitda": 2209865984,
-  "enterpriseToEbitda": 13.344,
+  "enterpriseToEbitda": 13.262,
   "fiftyTwoWeekHigh": 111.16,
-  "fiftyTwoWeekLow": 86.18,
+  "fiftyTwoWeekLow": 86.33,
   "financialCurrency": "USD",
-  "forwardPE": 18.6266,
+  "forwardPE": 17.7811,
   "freeCashflow": -997653888,
   "grossMargins": 0.4384,
   "industry": "Utilities - Regulated Electric",
   "longBusinessSummary": "Pinnacle West Capital Corporation, through its subsidiary, provides retail and wholesale electric services in the state of Arizona. The company engages in the generation, transmission, and distribution of electricity using nuclear, gas, oil, coal, and solar generating facilities. Its transmission facilities include overhead lines and underground lines; and distribution facilities consist of overhead lines and underground primary cables. The company also owns and maintains substations, including transmission and distribution yards; and owns energy storage facilities. Pinnacle West Capital Corporation was incorporated in 1985 and is headquartered in Phoenix, Arizona.",
   "longName": "Pinnacle West Capital Corporation",
-  "marketCap": 12626742272,
-  "numberOfAnalystOpinions": 15,
+  "marketCap": 12064368640,
+  "numberOfAnalystOpinions": 16,
   "operatingCashflow": 1829220992,
   "operatingMargins": 0.2094,
   "payoutRatio": 0.6842,
-  "priceToBook": 1.6882,
+  "priceToBook": 1.613,
   "profitMargins": 0.1159,
   "quickRatio": 0.405,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.0909,
   "revenueGrowth": 0.083,
   "sector": "Utilities",
-  "targetMeanPrice": 106.0,
+  "targetMeanPrice": 106.75,
   "totalCash": 11124000,
   "totalDebt": 16966884352,
-  "trailingPE": 19.5827
+  "trailingPE": 18.6754
  },
  "v": 3
 }

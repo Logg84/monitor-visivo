@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-10",
  "dati": {
-  "beta": 0.784,
+  "beta": 0.772,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 18280000000.0,
-    "2023": 20590000000.0,
-    "2024": 22535000000.0,
-    "2025": 23257000000.0
-   },
    "utile_netto": {
     "2022": 1578000000.0,
     "2023": 1922000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 110473000960,
   "debito_netto_su_ebitda": 25.42,
   "debtToEquity": 452.672,
-  "dividendYield": 5.23,
+  "dividendYield": 5.38,
   "earningsGrowth": 2.636,
   "ebitda": 4345999872,
-  "enterpriseToEbitda": 34.748,
+  "enterpriseToEbitda": 34.787,
   "fiftyTwoWeekHigh": 29.48,
   "fiftyTwoWeekLow": 19.28,
   "financialCurrency": "EUR",
-  "forwardPE": 12.4494,
+  "forwardPE": 12.2751,
   "freeCashflow": 2351749888,
   "grossMargins": 0.3467,
   "industry": "Integrated Freight & Logistics",
   "longBusinessSummary": "Poste Italiane S.p.A. provides postal, logistics, and financial and insurance products and services in Italy. The company operates through four segments: Mail, Parcels and Distribution; PostePay Services; Financial Services; and Insurance Services. Its Mail, Parcels and Distribution segment engages in the mail, parcel, and logistics activities, as well as provision of welfare services. The PostePay Services segment provides payment management and e-money services through a network of LIS sales points, as well as mobile and fixed telephone services and electricity and gas sales services. Its Financial Services segment engages in the placement and distribution of financial and insurance products and services, such as current accounts, postal savings products, mutual funds, financing, insurance policies, and activities. The Insurance Services segment is involved in the investment, retirement, and protection businesses through the issuance of life and P&C insurance products. The company…",
   "longName": "Poste Italiane S.p.A.",
-  "marketCap": 38875123712,
+  "marketCap": 38317031424,
   "numberOfAnalystOpinions": 16,
   "operatingCashflow": 4144999936,
   "operatingMargins": 0.2422,
-  "payoutRatio": 0.4073,
-  "priceToBook": 1.7281,
+  "payoutRatio": 0.2616,
+  "priceToBook": 1.7033,
   "profitMargins": 0.2711,
   "quickRatio": 0.207,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.2039,
   "revenueGrowth": 0.067,
   "sector": "Industrials",
-  "targetMeanPrice": 29.9812,
+  "targetMeanPrice": 29.9875,
   "totalCash": 7171999744,
   "totalDebt": 117645000704,
-  "trailingPE": 7.9414
+  "trailingPE": 7.0263
  },
  "v": 3
 }

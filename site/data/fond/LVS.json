@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-10",
  "dati": {
-  "beta": 0.754,
+  "beta": 0.729,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 4110000000.0,
-    "2023": 10372000000.0,
-    "2024": 11298000000.0,
-    "2025": 13017000000.0
-   },
    "utile_netto": {
     "2022": 1832000000.0,
     "2023": 1221000000.0,
@@ -27,25 +21,25 @@
   "currentRatio": 0.826,
   "debito_netto": 12601999872,
   "debito_netto_su_ebitda": 2.83,
-  "dividendYield": 3.17,
+  "dividendYield": 3.22,
   "earningsGrowth": -0.22,
   "ebitda": 4446000128,
-  "enterpriseToEbitda": 8.225,
-  "fiftyTwoWeekHigh": 68.99,
-  "fiftyTwoWeekLow": 35.03,
+  "enterpriseToEbitda": 8.116,
+  "fiftyTwoWeekHigh": 68.03,
+  "fiftyTwoWeekLow": 34.82,
   "financialCurrency": "USD",
-  "forwardPE": 11.8657,
+  "forwardPE": 12.0385,
   "freeCashflow": 2107374976,
   "grossMargins": 0.7862,
   "industry": "Resorts & Casinos",
   "longBusinessSummary": "Las Vegas Sands Corp., together with its subsidiaries, owns, develops, and operates integrated resorts in Macao and Singapore. It owns and operates The Venetian Macao Resort Hotel, The Londoner Macao, The Parisian Macao, The Plaza Macao and Four Seasons Hotel Macao, and The Sands Macao in Macao, the People's Republic of China; and Marina Bay Sands in Singapore. The company's integrated resorts feature accommodations, gaming, entertainment and retail malls, convention and exhibition facilities, celebrity chef restaurants, and other amenities. The company was founded in 1988 and is based in Las Vegas, Nevada.",
   "longName": "Las Vegas Sands Corp.",
-  "marketCap": 22809903104,
+  "marketCap": 23142205440,
   "numberOfAnalystOpinions": 19,
   "operatingCashflow": 3487000064,
   "operatingMargins": 0.2224,
   "payoutRatio": 0.4713,
-  "priceToBook": -66.2659,
+  "priceToBook": -67.2313,
   "profitMargins": 0.1185,
   "quickRatio": 0.762,
   "quoteType": "EQUITY",
@@ -57,7 +51,7 @@
   "targetMeanPrice": 49.1474,
   "totalCash": 2857999872,
   "totalDebt": 15459999744,
-  "trailingPE": 14.9098
+  "trailingPE": 15.1893
  },
  "v": 3
 }

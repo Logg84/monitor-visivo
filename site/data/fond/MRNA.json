@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-10",
  "dati": {
-  "beta": 1.166,
+  "beta": 1.123,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 18875000000.0,
-    "2023": 6754000000.0,
-    "2024": 3199000000.0,
-    "2025": 1922000000.0
-   },
    "utile_netto": {
     "2022": 8362000000.0,
     "2023": -4714000000.0,
@@ -30,22 +24,22 @@
   "debtToEquity": 61.855,
   "dividendYield": 0.0,
   "ebitda": -1783000064,
-  "enterpriseToEbitda": -53.602,
+  "enterpriseToEbitda": -56.287,
   "fiftyTwoWeekHigh": 280.8,
-  "fiftyTwoWeekLow": 23.93,
+  "fiftyTwoWeekLow": 28.66,
   "financialCurrency": "USD",
-  "forwardPE": -60.3214,
+  "forwardPE": -56.9862,
   "freeCashflow": -584499968,
   "grossMargins": -0.4202,
   "industry": "Biotechnology",
   "longBusinessSummary": "Moderna, Inc., a biotechnology company, provides messenger RNA medicines in the United States, Europe, and internationally. The company's respiratory vaccines include spikevax, mNEXSPIKE, mRESVIA, COVID, RSV, seasonal influenza, combination, and pandemic influenza vaccine; latent vaccines comprise cytomegalovirus, epstein-barr virus, and human immunodeficiency virus vaccines; enteric viruses include norovirus; public health vaccines consist of Zika, Nipah, and Mpox vaccines; and bacterial diseases vaccines, such as lyme vaccines. It also provides oncology therapeutics, such as intismeran autogene, cancer antigen therapy, t-cell engager, and cell therapy enhancer; and rare disease products, including propionic and methylmalonic acidemia, and cystic fibrosis. It has strategic alliances and collaborations with Merck & Co., Inc; Vertex Pharmaceuticals Incorporated; Vertex Pharmaceuticals (Europe) Limited; immatics N.V.; Defense Advanced Research Projects Agency; Biomedical Advanced…",
   "longName": "Moderna, Inc.",
-  "marketCap": 102235578368,
+  "marketCap": 96583024640,
   "numberOfAnalystOpinions": 19,
   "operatingCashflow": -1784999936,
   "operatingMargins": -0.8079,
   "payoutRatio": 0.0,
-  "priceToBook": 14.9306,
+  "priceToBook": 14.1051,
   "profitMargins": -1.1045,
   "quickRatio": 3.317,
   "quoteType": "EQUITY",
@@ -54,7 +48,7 @@
   "returnOnEquity": -0.345,
   "revenueGrowth": 0.292,
   "sector": "Healthcare",
-  "targetMeanPrice": 163.7369,
+  "targetMeanPrice": 166.3684,
   "totalCash": 5170999808,
   "totalDebt": 4228999936
  },

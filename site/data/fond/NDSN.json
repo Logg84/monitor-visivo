@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-10",
  "dati": {
-  "beta": 0.992,
+  "beta": 0.979,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 2590278000.0,
-    "2023": 2628632000.0,
-    "2024": 2689921000.0,
-    "2025": 2791687000.0
-   },
    "utile_netto": {
     "2022": 513103000.0,
     "2023": 487493000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 1704287968,
   "debito_netto_su_ebitda": 1.78,
   "debtToEquity": 55.619,
-  "dividendYield": 1.12,
+  "dividendYield": 1.13,
   "earningsGrowth": 0.23,
   "ebitda": 957891008,
-  "enterpriseToEbitda": 21.258,
-  "fiftyTwoWeekHigh": 339.12,
+  "enterpriseToEbitda": 21.053,
+  "fiftyTwoWeekHigh": 340.68,
   "fiftyTwoWeekLow": 231.39,
   "financialCurrency": "USD",
-  "forwardPE": 25.7008,
+  "forwardPE": 24.4391,
   "freeCashflow": 613806656,
   "grossMargins": 0.5539,
   "industry": "Specialty Industrial Machinery",
   "longBusinessSummary": "Nordson Corporation engineers, manufactures, and markets products and systems to dispense, apply, and control adhesives, coatings, polymers, sealants, biomaterials, medical components, and other fluids. The Industrial Precision Solutions segment provides dispensing, coating, and laminating systems for adhesives, lotions, liquids, and fibers to disposable products and roll goods; automated adhesive dispensing systems; components and systems for thermoplastic and biopolymer melt stream; fluid components, such as nozzles, pumps, and filters; smart components that measure and control the flow, quantity and location of dispensed fluid; control systems; and product assembly solutions. It also offers automated and manual dispensing products and systems for cold materials, container coating, liquid finishing, and powder coating, as well as ultraviolet equipment. The Medical and Fluid Solutions segment offers precision manual and semi-automated dispensers, plastic molded syringes, cartridges,…",
   "longName": "Nordson Corporation",
-  "marketCap": 18585208832,
+  "marketCap": 17672853504,
   "numberOfAnalystOpinions": 7,
   "operatingCashflow": 773384000,
   "operatingMargins": 0.272,
   "payoutRatio": 0.332,
-  "priceToBook": 5.6852,
+  "priceToBook": 5.4061,
   "profitMargins": 0.1863,
   "quickRatio": 1.047,
   "quoteType": "EQUITY",
@@ -58,7 +52,7 @@
   "targetMeanPrice": 349.7143,
   "totalCash": 113924000,
   "totalDebt": 1818211968,
-  "trailingPE": 32.777
+  "trailingPE": 32.1795
  },
  "v": 3
 }

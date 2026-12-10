@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-10",
  "dati": {
-  "beta": 0.945,
+  "beta": 0.923,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 10851000000.0,
-    "2023": 11468000000.0,
-    "2024": 12639000000.0,
-    "2025": 13842000000.0
-   },
    "utile_netto": {
     "2022": 1509000000.0,
     "2023": 1739000000.0,
@@ -21,22 +15,22 @@
   "currentRatio": 1.985,
   "debito_netto": -9087000064,
   "debtToEquity": 46.312,
-  "dividendYield": 1.33,
+  "dividendYield": 1.5,
   "earningsGrowth": 0.151,
   "fiftyTwoWeekHigh": 182.73,
   "fiftyTwoWeekLow": 138.82,
   "financialCurrency": "USD",
-  "forwardPE": 9.8253,
+  "forwardPE": 9.3711,
   "grossMargins": 0.9329,
   "industry": "Asset Management",
   "longBusinessSummary": "Raymond James Financial, Inc., a diversified financial services company, provides private client group, capital markets, asset management, banking, and other services to individuals, corporations, and municipalities in the United States, Canada, and Europe. The Private Client Group segment offers financial planning, investment advisory, securities transaction, investment and portfolio management services, insurance and annuity products, and mutual funds; support to third-party mutual fund and annuity companies, including sales and marketing support, as well as distribution and accounting, and administrative services; margin loans; securities borrowing and lending services; and custodial, trade execution, research, and other support and services. The Capital Markets segment provides investment banking services, such as equity and debt underwriting, and merger and acquisition advisory; and fixed income and equity brokerage services. This segment also offers institutional sales,…",
   "longName": "Raymond James Financial, Inc.",
-  "marketCap": 30800304128,
+  "marketCap": 29435650048,
   "numberOfAnalystOpinions": 14,
   "operatingCashflow": 2612000000,
   "operatingMargins": 0.1984,
   "payoutRatio": 0.1814,
-  "priceToBook": 2.357,
+  "priceToBook": 2.2525,
   "profitMargins": 0.1498,
   "quickRatio": 1.976,
   "quoteType": "EQUITY",
@@ -45,10 +39,10 @@
   "returnOnEquity": 0.1842,
   "revenueGrowth": 0.153,
   "sector": "Financial Services",
-  "targetMeanPrice": 182.2143,
+  "targetMeanPrice": 180.8571,
   "totalCash": 15201999872,
   "totalDebt": 6114999808,
-  "trailingPE": 13.5762
+  "trailingPE": 13.0517
  },
  "v": 3
 }

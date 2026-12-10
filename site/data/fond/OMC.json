@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-10",
  "dati": {
-  "beta": 0.737,
+  "beta": 0.692,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 14289100000.0,
-    "2023": 14692200000.0,
-    "2024": 15689100000.0,
-    "2025": 17271900000.0
-   },
    "utile_netto": {
     "2022": 1316500000.0,
     "2023": 1391400000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 7564600320,
   "debito_netto_su_ebitda": 1.82,
   "debtToEquity": 107.252,
-  "dividendYield": 3.49,
+  "dividendYield": 3.37,
   "earningsGrowth": 0.36,
   "ebitda": 4159600128,
-  "enterpriseToEbitda": 7.98,
-  "fiftyTwoWeekHigh": 93.29,
+  "enterpriseToEbitda": 8.187,
+  "fiftyTwoWeekHigh": 96.6,
   "fiftyTwoWeekLow": 66.33,
   "financialCurrency": "USD",
-  "forwardPE": 8.4648,
+  "forwardPE": 8.339,
   "freeCashflow": 4594287616,
   "grossMargins": 0.1933,
   "industry": "Advertising Agencies",
   "longBusinessSummary": "Omnicom Group Inc., together with its subsidiaries, offers advertising, marketing, and corporate communications services. It provides a range of services in the areas of media and advertising, precision marketing, public relations, healthcare, branding and retail commerce, experiential, execution, and support. The company's services include advertising, branding, content marketing, crisis communications, customer data analytics and data-driven decision making, customer relationship management, decision sciences, digital experience design, digital transformation, e-commerce optimization, entertainment marketing, experiential marketing, field marketing, healthcare marketing and communications, in-store design, investor relations, and marketing research.Its services also comprise media planning and buying, merchandising and point of sale, mobile marketing, multi-cultural marketing, organizational communications, package design, performance marketing, product placement, promotional…",
   "longName": "Omnicom Group Inc.",
-  "marketCap": 25385728000,
+  "marketCap": 25044668416,
   "numberOfAnalystOpinions": 12,
   "operatingCashflow": 3075200000,
   "operatingMargins": 0.1449,
   "payoutRatio": 3.2323,
-  "priceToBook": 2.5511,
+  "priceToBook": 2.5169,
   "profitMargins": 0.0285,
   "quickRatio": 0.667,
   "quoteType": "EQUITY",
@@ -58,7 +52,7 @@
   "targetMeanPrice": 102.3333,
   "totalCash": 3796400128,
   "totalDebt": 11361000448,
-  "trailingPE": 93.04
+  "trailingPE": 92.7172
  },
  "v": 3
 }

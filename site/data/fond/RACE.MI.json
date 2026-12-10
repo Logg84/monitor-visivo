@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-10",
  "dati": {
-  "beta": 0.662,
+  "beta": 0.642,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 5095254000.0,
-    "2023": 5970146000.0,
-    "2024": 6676668000.0,
-    "2025": 7145768000.0
-   },
    "utile_netto": {
     "2022": 932614000.0,
     "2023": 1252048000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 1426948992,
   "debito_netto_su_ebitda": 0.56,
   "debtToEquity": 79.675,
-  "dividendYield": 0.98,
+  "dividendYield": 0.96,
   "earningsGrowth": 0.14,
   "ebitda": 2537487872,
-  "enterpriseToEbitda": 25.818,
+  "enterpriseToEbitda": 26.8,
   "fiftyTwoWeekHigh": 390.7,
   "fiftyTwoWeekLow": 269.0,
   "financialCurrency": "EUR",
-  "forwardPE": 33.2624,
+  "forwardPE": 33.4153,
   "freeCashflow": 1119842688,
   "grossMargins": 0.5219,
   "industry": "Auto Manufacturers",
   "longBusinessSummary": "Ferrari N.V., through its subsidiaries, engages in design, engineering, production, and sale of luxury performance sports cars worldwide. It offers sports, track, one-off, and road cars, as well as supercars. The company also provides spare parts and engines, as well as after sales, repair, maintenance, and restoration services for cars; and licenses its Ferrari brand to various producers and retailers of luxury and lifestyle goods. In addition, it operates Ferrari museums in Modena and Maranello; Il Cavallino restaurant in Maranello; and theme parks in Abu Dhabi and Spain. Further, the company provides direct or indirect finance and leasing services; range of financial and ancillary services; special financing arrangements; and operates franchised and owned Ferrari stores. The company was founded in 1947 and is headquartered in Maranello, Italy.",
   "longName": "Ferrari N.V.",
-  "marketCap": 64755777536,
+  "marketCap": 65053466624,
   "numberOfAnalystOpinions": 18,
   "operatingCashflow": 2555948032,
   "operatingMargins": 0.297,
   "payoutRatio": 0.3793,
-  "priceToBook": 16.5859,
+  "priceToBook": 16.6622,
   "profitMargins": 0.2251,
   "quickRatio": 1.748,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.4384,
   "revenueGrowth": 0.074,
   "sector": "Consumer Cyclical",
-  "targetMeanPrice": 402.0222,
+  "targetMeanPrice": 402.1333,
   "totalCash": 1694809984,
   "totalDebt": 3121758976,
-  "trailingPE": 38.8038
+  "trailingPE": 38.9822
  },
  "v": 3
 }

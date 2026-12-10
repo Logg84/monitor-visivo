@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-10",
  "dati": {
-  "beta": 0.871,
+  "beta": 0.851,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 4182163000.0,
-    "2023": 4517690000.0,
-    "2024": 4695616000.0,
-    "2025": 4824113000.0
-   },
    "utile_netto": {
     "2022": 4349147000.0,
     "2023": 2148327000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 11631653760,
   "debito_netto_su_ebitda": 3.3,
   "debtToEquity": 80.106,
-  "dividendYield": 3.65,
+  "dividendYield": 3.56,
   "earningsGrowth": -0.354,
   "ebitda": 3524419072,
-  "enterpriseToEbitda": 22.262,
+  "enterpriseToEbitda": 22.652,
   "fiftyTwoWeekHigh": 345.89,
   "fiftyTwoWeekLow": 256.54,
   "financialCurrency": "USD",
-  "forwardPE": 37.7537,
+  "forwardPE": 37.3659,
   "freeCashflow": 2964851712,
   "grossMargins": 0.7429,
   "industry": "REIT - Industrial",
   "longBusinessSummary": "Public Storage is a REIT that primarily acquires, develops, owns, and operates self-storage facilities. At September 30, 2026, the firm: (i) owned and/or operated 4,764 self-storage facilities with approximately 339 million net rentable square feet located in 42 states, Puerto Rico and Canada and (ii) owned a 35% common equity interest in Shurgard Self Storage Limited, which owned 338 self-storage facilities located in seven Western European countries with approximately 19 million net rentable square feet operated under the Shurgard brand. Public Storage headquarters are in Frisco, Texas. Public Storage was incorporated in 1972 in Maryland.",
   "longName": "Public Storage",
-  "marketCap": 62398238720,
+  "marketCap": 61757366272,
   "numberOfAnalystOpinions": 18,
   "operatingCashflow": 3005678080,
   "operatingMargins": 0.4437,
   "payoutRatio": 1.2618,
-  "priceToBook": 6.3785,
+  "priceToBook": 6.313,
   "profitMargins": 0.3768,
   "quickRatio": 0.154,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.156,
   "revenueGrowth": 0.108,
   "sector": "Real Estate",
-  "targetMeanPrice": 344.3889,
+  "targetMeanPrice": 346.5556,
   "totalCash": 560379008,
   "totalDebt": 12192032768,
-  "trailingPE": 35.6034
+  "trailingPE": 34.9029
  },
  "v": 3
 }
