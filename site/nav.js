@@ -43,8 +43,9 @@
         .then((r) => (r.ok ? r.json() : null))
         .then((j) => {
           if (!j) return;
-          if (!(visto > 0)) { try { localStorage.setItem("allert_visto", String(j.max)); } catch (e) { /* ignora */ } return; }
-          if (j.nuovi > 0 && corrente !== "allert") { const b = document.createElement("span"); b.className = "nb"; b.textContent = j.nuovi > 99 ? "99+" : String(j.nuovi); b.title = "Allert non letti"; voce.append(b); }
+          if (!(visto > 0)) { try { localStorage.setItem("allert_visto", String(j.max)); } catch (e) { /* ignora */ } }
+          const n = visto > 0 ? j.nuovi : 0, c = j.com_nuovi || 0;   // allert nuovi + commenti altrui non letti (questi ultimi salvati sul server)
+          if ((n > 0 || c > 0) && corrente !== "allert") { const b = document.createElement("span"); b.className = "nb"; b.textContent = (n ? (n > 99 ? "99+" : String(n)) : "") + (c ? (n ? " · " : "") + "💬" + (c > 99 ? "99+" : String(c)) : ""); b.title = [n ? n + " allert non letti" : "", c ? c + " commenti non letti" : ""].filter(Boolean).join(" · "); voce.append(b); }
         }).catch(() => {});
     } }
   // Pulsante «torna su»: compare dopo un po' di scorrimento, in basso a destra (tutte le pagine).

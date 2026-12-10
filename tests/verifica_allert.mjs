@@ -60,6 +60,34 @@ for (let i = 0; i < al.MAX_COMMENTI_GIORNO - 2; i++) { r = await chiama("u@x.it"
 r = await chiama("u@x.it", "POST", "/api/allert/commento", { allert_id: idA, testo: "uno di troppo" }); assert.equal(r.status, 429); j = await r.json(); assert.ok(j.errore.includes("30"));
 r = await chiama("admin@x.it", "POST", "/api/allert/commento", { allert_id: idA, testo: "admin senza limite" }); assert.equal(r.status, 200); ok("30 commenti al giorno per persona (429 oltre), admin escluso");
 
+// commenti non letti, filtri e storico (10/12/2026)
+{
+  const idB = sq.prepare("SELECT id FROM allert WHERE chiave='a2'").get().id;
+  await chiama("admin@x.it", "POST", "/api/allert/commento", { allert_id: idB, testo: "BBB da guardare" });
+  let rr = await chiama("v@x.it", "GET", "/api/allert?com=con"); let jj = await rr.json();
+  assert.ok(jj.allert.length >= 2 && jj.allert.every((a) => a.commenti.length > 0)); ok("filtro «con commenti»: solo allert commentati");
+  rr = await chiama("v@x.it", "GET", "/api/allert?com=nuovi"); jj = await rr.json();
+  const per = Object.fromEntries(jj.allert.map((a) => [a.ticker, a.nuovi_com]));
+  assert.ok(per.BBB === 1 && per.AAA >= 1); assert.ok(jj.allert.find((a) => a.ticker === "BBB").commenti[0].nuovo === true); ok("filtro «non letti»: i commenti altrui sono nuovi");
+  rr = await chiama("admin@x.it", "GET", "/api/allert?com=nuovi"); jj = await rr.json(); assert.ok(!jj.allert.some((a) => a.ticker === "BBB")); ok("i propri commenti non contano come non letti");
+  rr = await chiama("v@x.it", "GET", "/api/allert/nuovi"); jj = await rr.json(); const prima = jj.com_nuovi; assert.ok(prima >= 2); ok("contatore commenti non letti nel menu");
+  rr = await chiama("v@x.it", "POST", "/api/allert/letti", { allert_id: idB }); assert.equal(rr.status, 200);
+  rr = await chiama("v@x.it", "GET", "/api/allert?q=BBB"); jj = await rr.json(); assert.equal(jj.allert[0].nuovi_com, 0);
+  rr = await chiama("u@x.it", "GET", "/api/allert?q=BBB"); jj = await rr.json(); assert.equal(jj.allert[0].nuovi_com, 1); ok("«letto» è per utente: l'altro lo vede ancora nuovo");
+  rr = await chiama("v@x.it", "GET", "/api/allert/nuovi"); jj = await rr.json(); assert.equal(jj.com_nuovi, prima - 1);
+  rr = await chiama("v@x.it", "POST", "/api/allert/letti", { tutti: true }); assert.equal(rr.status, 200);
+  rr = await chiama("v@x.it", "GET", "/api/allert/nuovi"); jj = await rr.json(); assert.equal(jj.com_nuovi, 0); ok("«segna tutti come letti» azzera il contatore");
+  await chiama("admin@x.it", "POST", "/api/allert/commento", { allert_id: idB, testo: "ancora" });
+  rr = await chiama("v@x.it", "GET", "/api/allert/nuovi"); jj = await rr.json(); assert.equal(jj.com_nuovi, 1); ok("un nuovo commento dopo la lettura torna «nuovo»");
+  rr = await chiama("v@x.it", "POST", "/api/allert/letti", { allert_id: -1 }); assert.equal(rr.status, 400);
+  rr = await chiama("w@x.it", "POST", "/api/allert/letti", { tutti: true }); assert.equal(rr.status, 403);
+  rr = await chiama("v@x.it", "GET", "/api/allert/commenti"); jj = await rr.json();
+  assert.ok(jj.commenti.length >= 3); assert.ok(jj.commenti.every((c, i, a) => !i || a[i - 1].id > c.id)); assert.ok(jj.commenti[0].ticker && jj.commenti[0].allert_testo); assert.ok(!JSON.stringify(jj).includes("@x.it")); ok("storico: commenti dal più recente con allert di riferimento, senza email");
+  rr = await chiama("v@x.it", "GET", "/api/allert/commenti?nuovi=1"); jj = await rr.json(); assert.equal(jj.commenti.length, 1); assert.equal(jj.commenti[0].nuovo, true);
+  rr = await chiama("v@x.it", "GET", "/api/allert/commenti?q=bbb"); jj = await rr.json(); assert.ok(jj.commenti.length >= 2 && jj.commenti.every((c) => c.ticker === "BBB" || /bbb/i.test(c.testo))); ok("storico: solo non letti e ricerca");
+  rr = await chiama("v@x.it", "POST", "/api/allert/commenti", {}); assert.equal(rr.status, 405);
+}
+
 // eliminazione
 const cv = sq.prepare("SELECT id FROM allert_commenti WHERE email='v@x.it'").get().id, cu = sq.prepare("SELECT id FROM allert_commenti WHERE email='u@x.it' LIMIT 1").get().id;
 r = await chiama("u@x.it", "POST", "/api/allert/commento/elimina", { id: cv }); assert.equal(r.status, 403); ok("non si elimina il commento di un altro");

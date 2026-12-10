@@ -317,25 +317,30 @@ export default {
       catch (e) { return json({ errore: "database non raggiungibile: " + e.message }, 502); }
     }
 
-    if (url.pathname === "/api/allert" || url.pathname === "/api/allert/nuovi" || url.pathname === "/api/allert/commento" || url.pathname === "/api/allert/commento/elimina") {   // archivio allert Telegram (90 giorni) + commenti: solo con login
+    if (url.pathname === "/api/allert" || url.pathname === "/api/allert/nuovi" || url.pathname === "/api/allert/commento" || url.pathname === "/api/allert/commento/elimina" || url.pathname === "/api/allert/letti" || url.pathname === "/api/allert/commenti") {   // archivio allert Telegram (90 giorni) + commenti: solo con login
       const io = await identita(request, env);
       if (!io) return json({ errore: "non autenticato" }, 401);
       if (!env.DB) return json({ errore: "database non collegato" }, 503);
       try {
         if (url.pathname === "/api/allert/nuovi") {
           if (request.method !== "GET") return json({ errore: "metodo non consentito" }, 405);
-          return new Response(JSON.stringify(await al.nuovi(env.DB, parseInt(url.searchParams.get("dopo"), 10))), { headers: { "content-type": "application/json", "cache-control": "no-store" } });
+          return new Response(JSON.stringify(await al.nuovi(env.DB, parseInt(url.searchParams.get("dopo"), 10), new Date(), io)), { headers: { "content-type": "application/json", "cache-control": "no-store" } });
+        }
+        if (url.pathname === "/api/allert/commenti") {   // storico dei commenti
+          if (request.method !== "GET") return json({ errore: "metodo non consentito" }, 405);
+          const g = url.searchParams;
+          return new Response(JSON.stringify(await al.storico(env.DB, { prima: parseInt(g.get("prima"), 10), q: g.get("q") || "", nuovi: g.get("nuovi") === "1", limite: g.get("limite") }, io)), { headers: { "content-type": "application/json", "cache-control": "no-store" } });
         }
         if (url.pathname === "/api/allert") {
           if (request.method !== "GET") return json({ errore: "metodo non consentito" }, 405);
           const g = url.searchParams;
-          return new Response(JSON.stringify(await al.elenco(env.DB, { prima: parseInt(g.get("prima"), 10), tipo: g.get("tipo") || "", q: g.get("q") || "", limite: g.get("limite") }, io)), { headers: { "content-type": "application/json", "cache-control": "no-store" } });
+          return new Response(JSON.stringify(await al.elenco(env.DB, { prima: parseInt(g.get("prima"), 10), tipo: g.get("tipo") || "", q: g.get("q") || "", com: g.get("com") || "", limite: g.get("limite") }, io)), { headers: { "content-type": "application/json", "cache-control": "no-store" } });
         }
         if (request.method !== "POST") return json({ errore: "metodo non consentito" }, 405);
         const origine = request.headers.get("origin");
         if (origine && origine !== url.origin) return json({ errore: "origine non consentita" }, 403);
         let b; try { b = await request.json(); } catch (e) { return json({ errore: "richiesta non valida" }, 400); }
-        const r = url.pathname === "/api/allert/commento" ? await al.commenta(env.DB, io, b) : await al.elimina(env.DB, io, b);
+        const r = url.pathname === "/api/allert/commento" ? await al.commenta(env.DB, io, b) : url.pathname === "/api/allert/letti" ? await al.segnaLetti(env.DB, io, b) : await al.elimina(env.DB, io, b);
         return r.ok ? json({ ok: true }) : json({ errore: r.errore }, r.stato || 400);
       } catch (e) { return json({ errore: "database non raggiungibile: " + e.message }, 502); }
     }
