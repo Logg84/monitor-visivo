@@ -345,12 +345,21 @@ export default {
       } catch (e) { return json({ errore: "database non raggiungibile: " + e.message }, 502); }
     }
 
-    if (url.pathname === "/api/tv/token" || url.pathname === "/api/tv/livelli") {   // token personale TradingView e livelli ricevuti: solo con login
+    if (url.pathname === "/api/tv/token" || url.pathname === "/api/tv/livelli" || url.pathname === "/api/tv/revisione") {   // token personale TradingView e livelli ricevuti: solo con login
       const io = await identita(request, env);
       if (!io || io.modalita !== "access") return json({ errore: "non autenticato" }, 401);
       if (!env.DB) return json({ errore: "database non collegato" }, 503);
       try {
         const abil = await tv.abilitato(env.DB, env, io.email);
+        if (url.pathname === "/api/tv/revisione") {   // accetta / rifiuta gli allert arrivati
+          if (request.method !== "POST") return json({ errore: "metodo non consentito" }, 405);
+          const og = request.headers.get("origin");
+          if (og && og !== url.origin) return json({ errore: "origine non consentita" }, 403);
+          if (!abil) return json({ errore: "funzione non ancora abilitata per il tuo account" }, 403);
+          let b; try { b = await request.json(); } catch (e) { return json({ errore: "richiesta non valida" }, 400); }
+          const r = await tv.revisiona(env.DB, io.email, b);
+          return r.ok ? json({ ok: true }) : json({ errore: r.errore }, r.stato || 400);
+        }
         if (url.pathname === "/api/tv/livelli") {
           if (request.method !== "GET") return json({ errore: "metodo non consentito" }, 405);
           return json(abil ? { disponibile: true, ...(await tv.livelli(env.DB, io.email)) } : { disponibile: false, livelli: [] });

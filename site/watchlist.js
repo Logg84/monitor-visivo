@@ -90,7 +90,11 @@
       if (s.ok && s.dati) { dataScr = s.dati.data; for (const x of s.dati.righe || []) scr[x.ticker] = x; if (window.Live) { await window.Live.carica(); window.Live.applica(Object.values(scr)); } }
       try {   // facoltativo: senza funzione o senza allert la colonna non compare
         const tv = await (await fetch("/api/tv/livelli", { cache: "no-store" })).json();
-        if (tv && tv.disponibile) for (const v of tv.livelli || []) tvLiv[v.ticker] = v;
+        if (tv && tv.disponibile) {
+          for (const v of tv.livelli || []) if ((v.revisione || "accettato") === "accettato") tvLiv[v.ticker] = v;
+          const att = (tv.livelli || []).filter((v) => v.revisione === "in_attesa").length;
+          if (att) $("esito").insertAdjacentHTML("beforebegin", `<div role="status" style="background:rgba(34,197,94,.15);padding:8px 12px;border-radius:8px;margin:10px 0">📥 ${att} allert TradingView da confermare: <a href="profilo.html#tv">apri il Profilo</a>.</div>`);
+        }
       } catch (e) { /* colonna assente */ }
       $("f-se").innerHTML = '<option value="">tutti</option>' + [...new Set(W.entries.map(nomeSett))].sort().map((x) => `<option>${esc(x)}</option>`).join("");
       try { const o = localStorage.getItem("wl-origine"); if (o !== null && ["", "manual", "auto"].includes(o)) $("f-or").value = o; } catch (e) { /* facoltativo */ }

@@ -26,6 +26,12 @@
     <b>Allert di TradingView nel portale</b>
     <p class="muted" style="margin:0;font-size:12.5px">Gli allert che imposti in TradingView arrivano qui: il titolo entra nella tua watchlist con il livello dell'allert e il portale ti mostra se è sopra o sotto quel livello. Richiede un piano TradingView con i webhook (Essential o superiore) e l'autenticazione a due fattori attiva. È solo un registro: il portale non fa previsioni né dà consigli.</p>
     <div id="tv-stato" class="muted" style="font-size:13px"></div>
+    <div id="tv-coda" hidden style="border:1px solid var(--accento);border-radius:10px;padding:8px 12px">
+      <b>📥 Allert da confermare (<span id="tv-n"></span>)</b>
+      <p class="muted" style="margin:2px 0 6px;font-size:12.5px">Gli allert nuovi non entrano da soli nella watchlist: accettali o rifiutali qui. Un titolo rifiutato resta ignorato anche se TradingView continua a inviarlo (lo ritrovi sotto «Rifiutati»).</p>
+      <div><button type="button" id="tv-acc-tutti">✔ Accetta tutti (simboli riconosciuti)</button> <button type="button" id="tv-rif-tutti">✖ Rifiuta tutti</button></div>
+      <div id="tv-lista" style="font-size:13px;margin-top:6px"></div>
+    </div>
     <div><button class="primario" type="button" id="tv-gen">Genera token</button> <button type="button" id="tv-rev" hidden>Revoca</button> <span id="tv-esito" role="status"></span></div>
     <div id="tv-out" hidden><div style="display:grid;gap:8px">
       <label>1) Webhook URL (incollalo nell'alert di TradingView, scheda «Notifiche»)<input id="tv-url" readonly onclick="this.select()"></label>
@@ -33,7 +39,8 @@
       <label>Messaggio opzionale (con borsa esplicita)<input id="tv-msg" readonly onclick="this.select()"></label>
       <p class="muted" style="margin:0;font-size:12.5px"><b>Si vede una sola volta</b>: copialo ora. Se lo perdi, rigeneralo (il vecchio token smette di funzionare). Nel messaggio <code>{{close}}</code> è il prezzo al momento dello scatto: per usare un livello preciso scrivi al suo posto il numero (es. <code>"liv":152.5</code>). Per una borsa non riconosciuta puoi aggiungere il simbolo di Yahoo: <code>"y":"RY.TO"</code>.</p>
     </div></div>
-    <details><summary class="muted" style="font-size:12.5px">Titoli ricevuti da TradingView</summary><div id="tv-liv" style="font-size:13px;margin-top:6px"></div></details>
+    <details><summary class="muted" style="font-size:12.5px">Titoli accettati da TradingView</summary><div id="tv-liv" style="font-size:13px;margin-top:6px"></div></details>
+    <details><summary class="muted" style="font-size:12.5px">Rifiutati</summary><div id="tv-rif" style="font-size:13px;margin-top:6px"></div></details>
   </section>
   <form id="fb" class="box" hidden>
     <b>Briefing LLM ogni mattina per email</b>
@@ -86,11 +93,32 @@
       $("tv").hidden = false;
       const stato = (x) => { $("tv-stato").textContent = x.attivo ? "Token attivo dal " + String(x.creato || "").slice(0, 10) + ". Per vederlo di nuovo devi rigenerarlo." : "Nessun token: generalo per collegare TradingView."; $("tv-rev").hidden = !x.attivo; $("tv-gen").textContent = x.attivo ? "Rigenera token" : "Genera token"; };
       stato(t);
-      const liv = async () => {
-        const l = await (await fetch("/api/tv/livelli", { cache: "no-store" })).json().catch(() => ({})); const b = $("tv-liv"); b.textContent = "";
-        if (!(l.livelli || []).length) { b.textContent = "Nessun allert ricevuto finora."; return; }
-        for (const x of l.livelli) { const d = document.createElement("div"); d.textContent = `${x.ticker}${x.livello ? " · livello " + x.livello : ""}${x.stato === "da_verificare" ? " · ⚠️ simbolo da verificare (aggiungi il campo y con il simbolo Yahoo)" : ""} · ${String(x.aggiornato || "").slice(0, 16).replace("T", " ")} UTC · ${x.n} allert`; b.appendChild(d); }
+      const post = async (corpo) => {
+        const x = await fetch("/api/tv/revisione", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(corpo) });
+        const j = await x.json().catch(() => ({})); if (!x.ok) alert(j.errore || "errore " + x.status); await liv();
       };
+      const descr = (x) => `${x.ticker}${x.livello ? " · livello " + x.livello : ""}${x.chiusura ? " · ultima chiusura " + x.chiusura : ""} · ${String(x.aggiornato || "").slice(0, 16).replace("T", " ")} UTC · ${x.n} allert`;
+      const bottone = (testo, azione, ticker, extra) => { const b = document.createElement("button"); b.type = "button"; b.textContent = testo; b.style.marginLeft = "6px"; b.addEventListener("click", () => post({ azione, ticker, ...(extra ? extra() : {}) })); return b; };
+      const riga = (x, bottoni) => { const d = document.createElement("div"); d.style.padding = "3px 0"; d.append(descr(x)); for (const b of bottoni) d.append(b); return d; };
+      const liv = async () => {
+        const l = await (await fetch("/api/tv/livelli", { cache: "no-store" })).json().catch(() => ({}));
+        const tutti = l.livelli || [], rv = (x) => x.revisione || "accettato";
+        const att = tutti.filter((x) => rv(x) === "in_attesa"), acc = tutti.filter((x) => rv(x) === "accettato"), rif = tutti.filter((x) => rv(x) === "rifiutato");
+        $("tv-coda").hidden = !att.length; $("tv-n").textContent = att.length;
+        const c = $("tv-lista"); c.textContent = "";
+        for (const x of att) {
+          const dv = x.stato === "da_verificare";
+          let inp = null; const bb = [];
+          if (dv) { inp = document.createElement("input"); inp.placeholder = "simbolo Yahoo (es. RY.TO)"; inp.style.cssText = "margin-left:6px;width:150px"; }
+          const acc1 = bottone("✔ Accetta", "accetta", x.ticker, dv ? () => ({ y: inp.value }) : null);
+          bb.push(acc1); if (inp) bb.push(inp); bb.push(bottone("✖ Rifiuta", "rifiuta", x.ticker));
+          const r = riga(x, []); if (dv) { const w = document.createElement("span"); w.textContent = " ⚠️ borsa non riconosciuta"; r.append(w); } for (const b of bb) r.append(b); c.append(r);
+        }
+        const a = $("tv-liv"); a.textContent = ""; if (!acc.length) a.textContent = "Nessun allert accettato finora."; for (const x of acc) a.append(riga(x, [bottone("✖ Togli", "rifiuta", x.ticker)]));
+        const f = $("tv-rif"); f.textContent = ""; if (!rif.length) f.textContent = "Nessun titolo rifiutato."; for (const x of rif) f.append(riga(x, [bottone("↩ Ripristina", "ripristina", x.ticker)]));
+      };
+      $("tv-acc-tutti").addEventListener("click", () => { if (confirm("Accettare tutti gli allert con simbolo riconosciuto? Quelli «da verificare» restano in lista.")) post({ azione: "accetta_tutti" }); });
+      $("tv-rif-tutti").addEventListener("click", () => { if (confirm("Rifiutare tutti gli allert in attesa?")) post({ azione: "rifiuta_tutti" }); });
       await liv();
       $("tv-gen").addEventListener("click", async () => {
         if (t.attivo && !confirm("Rigenerando, il token attuale smette di funzionare e dovrai aggiornare gli alert in TradingView. Continuare?")) return;

@@ -17,9 +17,12 @@ export async function schema(db) {
     db.prepare("CREATE TABLE IF NOT EXISTS tv_token (email TEXT PRIMARY KEY, hash TEXT NOT NULL UNIQUE, creato TEXT NOT NULL)"),
     // Coda + livelli: una riga per (persona, titolo). `applicato` = la voce è già stata aggiunta alla watchlist personale.
     // stato 'ok' = simbolo Yahoo riconosciuto; 'da_verificare' = borsa non riconosciuta (mai inventare un suffisso).
-    db.prepare("CREATE TABLE IF NOT EXISTS tv_livelli (email TEXT NOT NULL, ticker TEXT NOT NULL, livello REAL, stato TEXT NOT NULL DEFAULT 'ok', raw TEXT, aggiornato TEXT NOT NULL, n INTEGER NOT NULL DEFAULT 1, applicato INTEGER NOT NULL DEFAULT 0, chiusura REAL, data_chiusura TEXT, PRIMARY KEY (email, ticker))"),
+    db.prepare("CREATE TABLE IF NOT EXISTS tv_livelli (email TEXT NOT NULL, ticker TEXT NOT NULL, livello REAL, stato TEXT NOT NULL DEFAULT 'ok', raw TEXT, aggiornato TEXT NOT NULL, n INTEGER NOT NULL DEFAULT 1, applicato INTEGER NOT NULL DEFAULT 0, chiusura REAL, data_chiusura TEXT, revisione TEXT NOT NULL DEFAULT 'in_attesa', PRIMARY KEY (email, ticker))"),
     db.prepare("CREATE TABLE IF NOT EXISTS tv_uso (email TEXT NOT NULL, giorno TEXT NOT NULL, n INTEGER NOT NULL DEFAULT 0, PRIMARY KEY (email, giorno))"),
   ]);
+  // Revisione manuale (10/12/2026): 'in_attesa' = allert appena arrivato, da accettare o rifiutare; 'accettato' = entra nella watchlist; 'rifiutato' = ignorato.
+  // Le righe già presenti prima di questa colonna valgono 'accettato' (comportamento di prima); le nuove nascono 'in_attesa'.
+  try { await db.prepare("ALTER TABLE tv_livelli ADD COLUMN revisione TEXT NOT NULL DEFAULT 'accettato'").run(); } catch (e) { /* colonna già presente */ }
   pronto = true;
 }
 export const _azzeraSchema = () => { pronto = false; };
@@ -167,23 +170,49 @@ export async function registra(db, env, d, ora = new Date()) {
     db.prepare("INSERT INTO tv_uso (email, giorno, n) VALUES (?,?,1) ON CONFLICT(email, giorno) DO UPDATE SET n = n + 1").bind(email, giorno),
     db.prepare("DELETE FROM tv_uso WHERE giorno < ?").bind(new Date(ora.getTime() - 7 * 864e5).toISOString().slice(0, 10)),
     // L'allert più recente vale: livello e data si aggiornano, `applicato` resta com'è (la voce in watchlist c'è già).
-    db.prepare("INSERT INTO tv_livelli (email, ticker, livello, stato, raw, aggiornato) VALUES (?,?,?,?,?,?) ON CONFLICT(email, ticker) DO UPDATE SET livello=COALESCE(excluded.livello, tv_livelli.livello), aggiornato=excluded.aggiornato, n=tv_livelli.n+1")
+    db.prepare("INSERT INTO tv_livelli (email, ticker, livello, stato, raw, aggiornato, revisione) VALUES (?,?,?,?,?,?,'in_attesa') ON CONFLICT(email, ticker) DO UPDATE SET livello=COALESCE(excluded.livello, tv_livelli.livello), aggiornato=excluded.aggiornato, n=tv_livelli.n+1")
       .bind(email, ticker, d.liv, c.ok ? "ok" : "da_verificare", String(d.t || "").slice(0, 40), iso),
   ]);
   return { ok: true, ticker, stato: c.ok ? "ok" : "da_verificare", ...(c.ok ? {} : { motivo: c.motivo }) };
 }
 
+/** Revisione manuale degli allert arrivati: accetta (anche con il simbolo Yahoo corretto in `y`), rifiuta, ripristina, accetta/rifiuta tutti. */
+export async function revisiona(db, email, corpo) {
+  await schema(db);
+  const e = norm(email), az = String((corpo && corpo.azione) || "");
+  if (az === "accetta_tutti") { await db.prepare("UPDATE tv_livelli SET revisione='accettato' WHERE email=? AND revisione='in_attesa' AND stato='ok'").bind(e).run(); return { ok: true }; }
+  if (az === "rifiuta_tutti") { await db.prepare("UPDATE tv_livelli SET revisione='rifiutato' WHERE email=? AND revisione='in_attesa'").bind(e).run(); return { ok: true }; }
+  if (!["accetta", "rifiuta", "ripristina"].includes(az)) return { ok: false, stato: 400, errore: "azione sconosciuta" };
+  const t = String((corpo && corpo.ticker) || "").trim().slice(0, 40);
+  if (!t) return { ok: false, stato: 400, errore: "titolo mancante" };
+  const r = await db.prepare("SELECT ticker, livello, stato, raw, aggiornato, n FROM tv_livelli WHERE email=? AND ticker=?").bind(e, t).first();
+  if (!r) return { ok: false, stato: 404, errore: "voce non trovata" };
+  const imposta = (rev) => db.prepare("UPDATE tv_livelli SET revisione=? WHERE email=? AND ticker=?").bind(rev, e, t).run();
+  if (az === "rifiuta") { await imposta("rifiutato"); return { ok: true }; }
+  if (az === "ripristina") { await imposta("in_attesa"); return { ok: true }; }
+  const y = String((corpo && corpo.y) || "").trim().toUpperCase();
+  if (r.stato === "da_verificare" && !y) return { ok: false, stato: 400, errore: "Indica il simbolo Yahoo del titolo (es. RY.TO) per accettarlo." };
+  if (!y) { await imposta("accettato"); return { ok: true }; }
+  if (!TICKER.test(y)) return { ok: false, stato: 400, errore: "simbolo non valido" };
+  if (y === r.ticker) { await db.prepare("UPDATE tv_livelli SET revisione='accettato', stato='ok' WHERE email=? AND ticker=?").bind(e, t).run(); return { ok: true }; }
+  await db.batch([   // la voce passa al simbolo corretto (se esiste già, ne aggiorna il livello)
+    db.prepare("DELETE FROM tv_livelli WHERE email=? AND ticker=?").bind(e, t),
+    db.prepare("INSERT INTO tv_livelli (email, ticker, livello, stato, raw, aggiornato, n, revisione) VALUES (?,?,?,'ok',?,?,?,'accettato') ON CONFLICT(email, ticker) DO UPDATE SET livello=COALESCE(excluded.livello, tv_livelli.livello), stato='ok', revisione='accettato', aggiornato=excluded.aggiornato, n=tv_livelli.n+excluded.n").bind(e, y, r.livello, r.raw, r.aggiornato, r.n),
+  ]);
+  return { ok: true };
+}
+
 /** Livelli dell'utente (per la colonna «vs livello TV» della Watchlist e per il Profilo). */
 export async function livelli(db, email) {
   await schema(db);
-  const r = await db.prepare("SELECT ticker, livello, stato, aggiornato, n, chiusura, data_chiusura FROM tv_livelli WHERE email=? ORDER BY aggiornato DESC LIMIT 1000").bind(norm(email)).all();
+  const r = await db.prepare("SELECT ticker, livello, stato, aggiornato, n, chiusura, data_chiusura, revisione FROM tv_livelli WHERE email=? ORDER BY aggiornato DESC LIMIT 1000").bind(norm(email)).all();
   return { livelli: r.results || [] };
 }
 
 /** Voci in attesa di entrare nella watchlist (solo simboli riconosciuti). */
 export async function inCoda(db, email) {
   await schema(db);
-  const r = await db.prepare("SELECT ticker, livello FROM tv_livelli WHERE email=? AND applicato=0 AND stato='ok' ORDER BY aggiornato LIMIT ?").bind(norm(email), MAX_VOCI_PER_COMMIT).all();
+  const r = await db.prepare("SELECT ticker, livello FROM tv_livelli WHERE email=? AND applicato=0 AND stato='ok' AND revisione='accettato' ORDER BY aggiornato LIMIT ?").bind(norm(email), MAX_VOCI_PER_COMMIT).all();
   return r.results || [];
 }
 export async function segnaApplicate(db, email, tickers) {

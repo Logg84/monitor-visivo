@@ -13,6 +13,17 @@ const db = { prepare: (q) => { const st = sq.prepare(q); let a = [];
   const o = { bind: (...x) => { a = x; return o; }, first: async () => st.get(...a) || null, all: async () => ({ results: st.all(...a) }), run: async () => { st.run(...a); return {}; }, _run: () => st.run(...a) }; return o; },
   batch: async (l) => { for (const s of l) s._run(); } };
 
+// ── Migrazione: le righe esistenti prima della colonna «revisione» restano accettate ──
+{
+  const sq2 = new DatabaseSync(":memory:");
+  sq2.exec("CREATE TABLE tv_livelli (email TEXT NOT NULL, ticker TEXT NOT NULL, livello REAL, stato TEXT NOT NULL DEFAULT 'ok', raw TEXT, aggiornato TEXT NOT NULL, n INTEGER NOT NULL DEFAULT 1, applicato INTEGER NOT NULL DEFAULT 0, chiusura REAL, data_chiusura TEXT, PRIMARY KEY (email, ticker))");
+  sq2.exec("INSERT INTO tv_livelli (email, ticker, livello, aggiornato) VALUES ('a@x.it','NVDA',130.77,'2026-12-08T10:00:00Z')");
+  const db2 = { prepare: (q) => { const st = sq2.prepare(q); let a = []; const o = { bind: (...x) => { a = x; return o; }, first: async () => st.get(...a) || null, all: async () => ({ results: st.all(...a) }), run: async () => { st.run(...a); return {}; }, _run: () => st.run(...a) }; return o; }, batch: async (l) => { for (const x of l) x._run(); } };
+  tv._azzeraSchema(); await tv.schema(db2); tv._azzeraSchema(); await tv.schema(db2);   // due volte: la colonna c'è già la seconda
+  assert.equal(sq2.prepare("SELECT revisione FROM tv_livelli WHERE ticker='NVDA'").get().revisione, "accettato"); ok("migrazione: gli allert già presenti restano accettati (nessun cambio di comportamento)");
+  tv._azzeraSchema();
+}
+
 // ── Conversione dei simboli ──
 sq.exec("CREATE TABLE punteggi (ticker TEXT)"); sq.exec("INSERT INTO punteggi VALUES ('AIR.PA'), ('ASML.AS'), ('DUP.PA'), ('DUP.AS')");
 const cv = (r, y) => tv.convertiTicker(r, y, db);
@@ -115,6 +126,16 @@ let q = sq.prepare("SELECT livello, n FROM tv_livelli WHERE ticker='AAPL'").get(
 r = await hook(JSON.stringify({ t: "NASDAQ:AAPL" })); q = sq.prepare("SELECT livello FROM tv_livelli WHERE ticker='AAPL'").get(); assert.equal(q.livello, 195); ok("allert senza livello: il livello precedente resta");
 assert.equal(put.length, 0); ok("il webhook non scrive nulla sul repo privato");
 
+// Revisione manuale: gli allert nuovi restano «in attesa» finché non li accetti
+const rev = (corpo, utente = A) => chiama("/api/tv/revisione", utente, { metodo: "POST", body: corpo });
+r = await chiama("/api/tv/livelli", A); j = await r.json(); assert.ok(j.livelli.length >= 3 && j.livelli.every((x) => x.revisione === "in_attesa")); ok("allert nuovi: in attesa di conferma");
+r = await chiama("/api/dati/watchlist", A); j = await r.json(); assert.ok(!j.dati.entries.some((e) => e.ticker === "AAPL" || e.ticker === "ENI.MI")); assert.equal(put.length, 0); ok("in attesa: nulla entra nella watchlist, nessun commit");
+assert.equal((await rev({ azione: "accetta", ticker: "TSX:RY" })).status, 400); ok("«da verificare» senza simbolo Yahoo: non si accetta");
+assert.equal((await rev({ azione: "accetta", ticker: "AAPL" })).status, 200); assert.equal((await rev({ azione: "accetta", ticker: "ENI.MI" })).status, 200); assert.equal((await rev({ azione: "rifiuta", ticker: "TSX:RY" })).status, 200); ok("accetta e rifiuta");
+assert.equal((await rev({ azione: "accetta", ticker: "NOPE" })).status, 404); assert.equal((await rev({ azione: "boh" })).status, 400); assert.equal((await rev({ azione: "accetta" })).status, 400); ok("titolo inesistente 404, azione o titolo mancanti 400");
+assert.equal((await chiama("/api/tv/revisione", A)).status, 405); assert.equal((await chiama("/api/tv/revisione", null, { metodo: "POST", body: {} })).status, 401); assert.equal((await rev({ azione: "accetta", ticker: "AAPL" }, null)).status, 401);
+assert.equal((await chiama("/api/tv/revisione", A, { metodo: "POST", body: { azione: "accetta", ticker: "AAPL" }, origin: "https://evil.test" })).status, 403); ok("revisione: GET 405, senza login 401, origine diversa 403");
+
 // Coda → watchlist con UN solo commit, alla prima lettura
 r = await chiama("/api/dati/watchlist", A); j = await r.json();
 const tick = j.dati.entries.map((e) => e.ticker).sort(); assert.deepEqual(tick, ["AAA", "AAPL", "ENI.MI"]); ok("alla lettura della watchlist le voci TradingView entrano (da verificare escluse)");
@@ -131,6 +152,8 @@ repo.set("data/users/luca-bianchi/watchlist.json", JSON.stringify({ updated: "x"
 env.TV_APERTO = "1";
 r = await chiama("/api/tv/token", "luca@x.it", { metodo: "POST", body: { azione: "genera" } }); j = await r.json(); assert.equal(r.status, 200); const TL = j.token; ok("TV_APERTO=1: anche gli utenti abilitati generano il token");
 r = await hook(JSON.stringify({ t: "NASDAQ:MSFT", liv: 400 }), TL); assert.equal(r.status, 200);
+assert.equal((await rev({ azione: "accetta", ticker: "MSFT" }, "admin@x.it")).status, 404); ok("la revisione tocca solo i propri allert (l'amministratore non vede quelli di un altro)");
+assert.equal((await rev({ azione: "accetta", ticker: "MSFT" }, "luca@x.it")).status, 200);
 r = await chiama("/api/dati/watchlist", "luca@x.it"); j = await r.json();
 assert.ok(j.dati.entries.some((e) => e.ticker === "MSFT")); assert.deepEqual(j.dati.esclusi, []); ok("utente: la voce entra nella SUA watchlist e esce da «esclusi»");
 assert.ok(!JSON.parse(repo.get("data/watchlist.json")).entries.some((e) => e.ticker === "MSFT")); ok("la watchlist dell'amministratore non è toccata");
@@ -154,6 +177,20 @@ r = await hook("NVDA Crossing 130.77", T4); j = await r.json(); assert.ok(r.stat
 r = await hook("DUP Crossing 10", T4); j = await r.json(); assert.ok(r.status === 200 && j.stato === "da_verificare"); ok("testo di default: titolo ambiguo salvato «da verificare»");
 r = await hook("ciao a tutti", T4); assert.equal(r.status, 400); ok("testo senza titolo né livello: 400, nulla di scritto");
 r = await hook("NVDA Crossing 130.77", ""); assert.equal(r.status, 403); ok("testo di default senza token: 403");
+
+// Revisione: simbolo Yahoo, rifiutato che resta ignorato, accetta/rifiuta tutti, ripristino
+r = await rev({ azione: "accetta", ticker: "DUP", y: "dup.pa" }); assert.equal(r.status, 200);
+q = sq.prepare("SELECT stato, revisione, livello FROM tv_livelli WHERE ticker='DUP.PA' AND email='admin@x.it'").get(); assert.ok(q.stato === "ok" && q.revisione === "accettato" && q.livello === 10); assert.equal(sq.prepare("SELECT COUNT(*) n FROM tv_livelli WHERE ticker='DUP' AND email='admin@x.it'").get().n, 0); ok("da verificare accettato col simbolo Yahoo: la voce passa al simbolo corretto");
+assert.equal((await rev({ azione: "accetta", ticker: "NVDA", y: "../x" })).status, 400); ok("simbolo Yahoo non valido: rifiutato");
+await rev({ azione: "rifiuta", ticker: "NVDA" }); await hook("NVDA Crossing 140", T4);
+q = sq.prepare("SELECT revisione, livello, n FROM tv_livelli WHERE ticker='NVDA' AND email='admin@x.it'").get(); assert.ok(q.revisione === "rifiutato" && q.livello === 140 && q.n >= 2); ok("rifiutato resta rifiutato anche se TradingView continua a inviare allert");
+await rev({ azione: "ripristina", ticker: "NVDA" }); assert.equal(sq.prepare("SELECT revisione FROM tv_livelli WHERE ticker='NVDA' AND email='admin@x.it'").get().revisione, "in_attesa"); ok("ripristino: torna in attesa");
+await hook("ZZZ9 Crossing 5", T4); assert.equal(sq.prepare("SELECT stato FROM tv_livelli WHERE ticker='ZZZ9'").get().stato, "da_verificare");
+await rev({ azione: "accetta_tutti" });
+assert.equal(sq.prepare("SELECT revisione FROM tv_livelli WHERE ticker='NVDA' AND email='admin@x.it'").get().revisione, "accettato"); assert.equal(sq.prepare("SELECT revisione FROM tv_livelli WHERE ticker='ZZZ9'").get().revisione, "in_attesa"); ok("accetta tutti: solo i simboli riconosciuti, «da verificare» resta in lista");
+await rev({ azione: "rifiuta_tutti" }); assert.equal(sq.prepare("SELECT revisione FROM tv_livelli WHERE ticker='ZZZ9'").get().revisione, "rifiutato"); assert.equal(sq.prepare("SELECT revisione FROM tv_livelli WHERE ticker='NVDA' AND email='admin@x.it'").get().revisione, "accettato"); ok("rifiuta tutti: solo quelli in attesa");
+// una voce accettata entra nella watchlist alla lettura successiva
+r = await chiama("/api/dati/watchlist", A); j = await r.json(); assert.ok(j.dati.entries.some((e) => e.ticker === "NVDA") && j.dati.entries.some((e) => e.ticker === "DUP.PA")); assert.ok(!j.dati.entries.some((e) => e.ticker === "ZZZ9")); ok("accettati entrano nella watchlist, rifiutati no");
 
 // Limite giornaliero
 r = await chiama("/api/tv/token", A, { metodo: "POST", body: { azione: "genera" } }); const T3 = (await r.json()).token;
