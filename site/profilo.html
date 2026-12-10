@@ -29,7 +29,8 @@
     <div><button class="primario" type="button" id="tv-gen">Genera token</button> <button type="button" id="tv-rev" hidden>Revoca</button> <span id="tv-esito" role="status"></span></div>
     <div id="tv-out" hidden><div style="display:grid;gap:8px">
       <label>1) Webhook URL (incollalo nell'alert di TradingView, scheda «Notifiche»)<input id="tv-url" readonly onclick="this.select()"></label>
-      <label>2) Messaggio dell'alert (incollalo nel campo «Messaggio»)<input id="tv-msg" readonly onclick="this.select()"></label>
+      <p class="muted" style="margin:0;font-size:12.5px">2) <b>Messaggio: non serve cambiarlo.</b> Lascia il testo che TradingView precompila (es. «NVDA Crossing 130.77»): il portale ne ricava titolo e livello. Se il titolo è europeo e non è tra quelli del portale, finisce in «da verificare». Per più precisione, in alternativa, incolla questo messaggio:</p>
+      <label>Messaggio opzionale (con borsa esplicita)<input id="tv-msg" readonly onclick="this.select()"></label>
       <p class="muted" style="margin:0;font-size:12.5px"><b>Si vede una sola volta</b>: copialo ora. Se lo perdi, rigeneralo (il vecchio token smette di funzionare). Nel messaggio <code>{{close}}</code> è il prezzo al momento dello scatto: per usare un livello preciso scrivi al suo posto il numero (es. <code>"liv":152.5</code>). Per una borsa non riconosciuta puoi aggiungere il simbolo di Yahoo: <code>"y":"RY.TO"</code>.</p>
     </div></div>
     <details><summary class="muted" style="font-size:12.5px">Titoli ricevuti da TradingView</summary><div id="tv-liv" style="font-size:13px;margin-top:6px"></div></details>

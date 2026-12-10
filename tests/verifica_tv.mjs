@@ -29,9 +29,30 @@ assert.equal((await cv("TSX:RY", "RY.TO")).ticker, "RY.TO"); ok("simbolo Yahoo e
 assert.equal((await cv("AAPL")).senza_borsa, true); ok("senza borsa: accettato com'è");
 assert.equal((await cv("NASDAQ:../x")).ok, false); ok("simbolo non valido rifiutato");
 
+// ── Messaggio di default di TradingView (testo libero) ──
+const N = tv.leggiNumero;
+assert.equal(N("130.77"), 130.77); assert.equal(N("130,77"), 130.77); assert.equal(N("1,234.56"), 1234.56); assert.equal(N("1.234,56"), 1234.56);
+assert.equal(N("43,000"), 43000); assert.equal(N("1,234,567"), 1234567); assert.equal(N("1.234.567"), 1234567); assert.equal(N("0.0123"), 0.0123); assert.ok(Number.isNaN(N("abc")) && Number.isNaN(N("12."))); ok("numeri inglesi e italiani, con migliaia e decimali");
+const L = tv.leggiTesto;
+assert.deepEqual(L("NVDA Crossing 130.77"), { t: "NVDA", liv: 130.77 }); ok("testo di default: «NVDA Crossing 130.77»");
+assert.deepEqual(L("NASDAQ:NVDA Crossing 1,130.50"), { t: "NASDAQ:NVDA", liv: 1130.5 }); ok("con borsa e migliaia");
+assert.deepEqual(L("ENI Attraversamento 14,2"), { t: "ENI", liv: 14.2 }); ok("interfaccia italiana: decimali con la virgola");
+assert.deepEqual(L("Alert: AAPL Crossing Up 190.5\nscattato"), { t: "AAPL", liv: 190.5 }); ok("parole iniziali ignorate, andata a capo");
+assert.deepEqual(L("BRK.B Crossing 450"), { t: "BRK.B", liv: 450 }); ok("simbolo con punto");
+assert.equal(L("ciao a tutti"), null); assert.equal(L("NVDA senza numero"), null); assert.equal(L(""), null); ok("testo senza titolo o senza livello: non riconosciuto");
+assert.deepEqual(L("MIL:ENI"), { t: "MIL:ENI", liv: null }); ok("con borsa esplicita il livello può mancare");
+const rs = (x) => tv.risolviSenzaBorsa(x, db);
+sq.exec("INSERT INTO punteggi VALUES ('ENI.MI'), ('AAPL'), ('BOTH'), ('BOTH.MI')");
+assert.equal((await rs("ENI")).ticker, "ENI.MI"); assert.equal((await rs("AIR")).ticker, "AIR.PA"); assert.equal((await rs("AAPL")).ticker, "AAPL"); ok("senza borsa: risolto con l'universo del portale (ENI→ENI.MI, AIR→AIR.PA)");
+assert.equal((await rs("BOTH")).ok, false); assert.equal((await rs("DUP")).ok, false); ok("senza borsa e ambiguo: da verificare");
+assert.equal((await rs("NVDA")).ticker, "NVDA"); assert.equal((await rs("BRK.B")).ticker, "BRK-B"); ok("fuori universo ma di forma USA: accettato");
+assert.equal((await rs("SPOTIFY1")).ok, false); ok("fuori universo e di forma dubbia: da verificare");
+
 // ── Lettura del corpo ──
 const K = "a".repeat(48);
-assert.equal(tv.leggiCorpo("non json", null).stato, 400); ok("corpo non JSON → 400");
+assert.equal(tv.leggiCorpo("non json", null).stato, 403); assert.equal(tv.leggiCorpo("non json", "a".repeat(48)).stato, 400); ok("testo non riconosciuto: senza token 403, con token 400");
+const tl = tv.leggiCorpo("NVDA Crossing 130.77", "a".repeat(48)); assert.ok(tl.ok && tl.dati.t === "NVDA" && tl.dati.liv === 130.77 && tl.dati.libero); ok("testo di default accettato col token nell'URL");
+assert.equal(tv.leggiCorpo("NVDA Crossing 130.77", null).stato, 403); ok("testo di default senza token → 403");
 assert.equal(tv.leggiCorpo(JSON.stringify({ t: "NASDAQ:AAPL" }), null).stato, 403); ok("senza token → 403");
 assert.equal(tv.leggiCorpo(JSON.stringify({ k: "corto", t: "X" }), null).stato, 403); ok("token malformato → 403");
 assert.equal(tv.leggiCorpo(JSON.stringify({ k: K, t: "X", liv: "abc" }), null).stato, 400); ok("livello non numerico → 400");
@@ -123,6 +144,16 @@ env.TV_APERTO = "0"; r = await hook(JSON.stringify({ t: "NASDAQ:NVDA", liv: 100 
 r = await chiama("/api/tv/token", A, { metodo: "POST", body: { azione: "genera" } }); j = await r.json(); const T2 = j.token;
 assert.notEqual(T2, T); assert.equal((await hook(JSON.stringify({ t: "NASDAQ:KO" }), T)).status, 403); assert.equal((await hook(JSON.stringify({ t: "NASDAQ:KO" }), T2)).status, 200); ok("rigenerando, il vecchio token smette di funzionare");
 await chiama("/api/tv/token", A, { metodo: "POST", body: { azione: "revoca" } }); assert.equal((await hook(JSON.stringify({ t: "NASDAQ:KO" }), T2)).status, 403); ok("revoca: il token non vale più");
+
+// Testo di default di TradingView (senza JSON): titolo e livello dal testo, borsa dall'universo
+sq.prepare("DELETE FROM tv_uso").run();
+r = await chiama("/api/tv/token", A, { metodo: "POST", body: { azione: "genera" } }); const T4 = (await r.json()).token;
+r = await hook("ENI Crossing 14,25", T4); j = await r.json(); assert.ok(r.status === 200 && j.ticker === "ENI.MI" && j.stato === "ok"); ok("testo di default: ENI → ENI.MI col livello 14,25");
+q = sq.prepare("SELECT livello FROM tv_livelli WHERE ticker='ENI.MI'").get(); assert.equal(q.livello, 14.25);
+r = await hook("NVDA Crossing 130.77", T4); j = await r.json(); assert.ok(r.status === 200 && j.ticker === "NVDA" && j.stato === "ok"); ok("testo di default: titolo USA fuori universo accettato");
+r = await hook("DUP Crossing 10", T4); j = await r.json(); assert.ok(r.status === 200 && j.stato === "da_verificare"); ok("testo di default: titolo ambiguo salvato «da verificare»");
+r = await hook("ciao a tutti", T4); assert.equal(r.status, 400); ok("testo senza titolo né livello: 400, nulla di scritto");
+r = await hook("NVDA Crossing 130.77", ""); assert.equal(r.status, 403); ok("testo di default senza token: 403");
 
 // Limite giornaliero
 r = await chiama("/api/tv/token", A, { metodo: "POST", body: { azione: "genera" } }); const T3 = (await r.json()).token;

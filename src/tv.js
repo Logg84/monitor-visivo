@@ -86,11 +86,61 @@ export async function convertiTicker(raw, y, db) {
   return { ok: false, motivo: `borsa «${borsa}» non riconosciuta` };
 }
 
-/** Corpo del webhook: JSON {k, t, liv, y}. `k` può stare anche nell'URL (?k=). Ritorna {ok, dati} | {ok:false, stato, errore}. */
+// ── Messaggio di default di TradingView (testo libero, es. «NVDA Crossing 130.77») ────────────────────
+/** Numero come lo scrive TradingView: «1,234.56» (inglese) o «130,77» (italiano). Con un solo separatore seguito da 3 cifre: «,» = migliaia, «.» = decimali. */
+export function leggiNumero(s) {
+  const t = String(s || "").trim();
+  if (!/^\d[\d.,]*$/.test(t) || /[.,]$/.test(t)) return NaN;
+  const p = (t.match(/\./g) || []).length, c = (t.match(/,/g) || []).length;
+  let x;
+  if (p && c) x = t.lastIndexOf(".") > t.lastIndexOf(",") ? t.replace(/,/g, "") : t.replace(/\./g, "").replace(",", ".");
+  else if (c > 1) x = t.replace(/,/g, "");
+  else if (p > 1) x = t.replace(/\./g, "");
+  else if (c === 1) x = /^\d{1,3},\d{3}$/.test(t) ? t.replace(",", "") : t.replace(",", ".");
+  else x = t;
+  const n = Number(x);
+  return Number.isFinite(n) ? n : NaN;
+}
+const NON_TICKER = new Set(["ALERT", "ALLERT", "PRICE", "CROSSING", "CROSSES", "UP", "DOWN", "GREATER", "LESS", "THAN", "ENTERING", "EXITING", "MOVING", "ON", "AT", "THE", "IL", "LA", "SU", "DI", "ATTRAVERSAMENTO", "SOPRA", "SOTTO", "PREZZO", "NEW", "TV"]);
+/** Estrae titolo e livello da un testo libero: ticker = primo «BORSA:SIMBOLO», altrimenti la prima parola tutta maiuscola; livello = ultimo numero. */
+export function leggiTesto(testo) {
+  const s = String(testo || "").replace(/\s+/g, " ").trim();
+  if (!s) return null;
+  const ex = s.match(/(?:^|[\s(\[])([A-Za-z][A-Za-z0-9_]{1,15}:[A-Za-z0-9][A-Za-z0-9._!-]{0,19})(?=$|[\s)\].,;])/);
+  let t = ex ? ex[1].toUpperCase() : "";
+  if (!t) for (const w of s.split(" ")) { const x = w.replace(/^[(\[]+|[)\],;:]+$/g, ""); if (/^[A-Z][A-Z0-9._-]{0,14}$/.test(x) && !NON_TICKER.has(x)) { t = x; break; } }
+  if (!t) return null;
+  const nums = s.replace(ex ? ex[1] : "\u0000", " ").match(/\d[\d.,]*\d|\d/g) || [];
+  const liv = nums.length ? leggiNumero(nums[nums.length - 1]) : NaN;
+  if (!(liv > 0 && liv < 1e9)) return ex ? { t, liv: null } : null;
+  return { t, liv };
+}
+const SUFF_UNIVERSO = [".MI", ".PA", ".AS", ".BR", ".LS", ".DE", ".L"];
+/** Titolo senza borsa (testo di default): si cerca nell'universo del portale; se non è univoco resta «da verificare». */
+export async function risolviSenzaBorsa(t, db) {
+  const base = /^[A-Z]{1,5}\.[A-Z]$/.test(t) ? t.replace(".", "-") : t;           // BRK.B → BRK-B
+  const cand = [base, ...SUFF_UNIVERSO.map((x) => base + x)];
+  if (db) {
+    try {
+      const r = (await db.prepare(`SELECT DISTINCT ticker FROM punteggi WHERE ticker IN (${cand.map(() => "?").join(",")})`).bind(...cand).all()).results || [];
+      if (r.length === 1) return { ok: true, ticker: r[0].ticker };
+      if (r.length > 1) return { ok: false, motivo: "simbolo ambiguo: " + r.map((x) => x.ticker).join(", ") };
+    } catch (e) { /* tabella punteggi assente: si decide dalla forma */ }
+  }
+  return /^[A-Z]{1,5}(-[A-Z])?$/.test(base) ? { ok: true, ticker: base } : { ok: false, motivo: "borsa non indicata" };   // fuori universo e di forma USA: si accetta
+}
+
+/** Corpo del webhook: JSON {k, t, liv, y} oppure il testo di default di TradingView (token nell'URL). `k` può stare anche nell'URL (?k=). Ritorna {ok, dati} | {ok:false, stato, errore}. */
 export function leggiCorpo(testo, kUrl) {
   if (String(testo || "").length > MAX_CORPO) return { ok: false, stato: 413, errore: "messaggio troppo lungo" };
-  let b; try { b = JSON.parse(testo); } catch (e) { return { ok: false, stato: 400, errore: "il messaggio dell'alert deve essere un JSON" }; }
-  if (!b || typeof b !== "object" || Array.isArray(b)) return { ok: false, stato: 400, errore: "messaggio non valido" };
+  let b = null; try { b = JSON.parse(testo); } catch (e) { b = null; }
+  if (!b || typeof b !== "object" || Array.isArray(b)) {                                   // non è un JSON a oggetti: testo libero
+    const k0 = String(kUrl || "").trim();
+    if (!/^[0-9a-f]{48}$/.test(k0)) return { ok: false, stato: 403, errore: "token non valido" };
+    const f = leggiTesto(testo);
+    if (!f) return { ok: false, stato: 400, errore: "messaggio non riconosciuto: serve il titolo (es. «NVDA Crossing 130.77») oppure il JSON" };
+    return { ok: true, dati: { k: k0, t: f.t.slice(0, 40), y: "", liv: f.liv, libero: true } };
+  }
   const k = String(b.k || kUrl || "").trim();
   if (!/^[0-9a-f]{48}$/.test(k)) return { ok: false, stato: 403, errore: "token non valido" };
   const n = b.liv === undefined || b.liv === null || b.liv === "" ? null : Number(b.liv);
@@ -108,7 +158,8 @@ export async function registra(db, env, d, ora = new Date()) {
   const giorno = ora.toISOString().slice(0, 10);
   const u = await db.prepare("SELECT n FROM tv_uso WHERE email=? AND giorno=?").bind(email, giorno).first();
   if (u && u.n >= MAX_AL_GIORNO) return { ok: false, stato: 429, errore: "troppi allert oggi" };
-  const c = await convertiTicker(d.t, d.y, db);
+  let c = await convertiTicker(d.t, d.y, db);
+  if (d.libero && c.ok && c.senza_borsa) c = await risolviSenzaBorsa(c.ticker, db);        // testo di default: manca la borsa
   const ticker = c.ok ? c.ticker : String(d.t || "").toUpperCase().slice(0, 40);
   if (!ticker) return { ok: false, stato: 400, errore: "simbolo mancante" };
   const iso = ora.toISOString();
