@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-03",
+ "aggiornato": "2026-12-11",
  "dati": {
-  "beta": 1.026,
+  "beta": 1.018,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 24184000000.0,
-    "2023": 28013000000.0,
-    "2024": 27335000000.0,
-    "2025": 28540000000.0
-   },
    "utile_netto": {
     "2022": 5825000000.0,
     "2023": 5429000000.0,
@@ -19,33 +13,33 @@
   "country": "United States",
   "currency": "USD",
   "debito_netto": 23707004928,
-  "dividendYield": 3.69,
+  "dividendYield": 4.04,
   "earningsGrowth": 0.102,
   "fiftyTwoWeekHigh": 66.08,
   "fiftyTwoWeekLow": 50.32,
   "financialCurrency": "USD",
-  "forwardPE": 9.7158,
+  "forwardPE": 8.9536,
   "grossMargins": 0.0,
   "industry": "Banks - Regional",
   "longBusinessSummary": "U.S. Bancorp, a financial services holding company, provides various financial services to individuals, businesses, institutional organizations, governmental entities, and other financial institutions in the United States. The company operates through Wealth, Corporate, Commercial and Institutional Banking; Consumer and Business Banking; Payment Services; and Treasury and Corporate Support segments. It offers depository services, including checking accounts, savings accounts, and time certificate contracts; and lending services, such as traditional credit products and credit card services, lease financing and import/export trade, agricultural finance, asset-backed lending, and other products. The company also provides cash management, capital markets, and trust and investment management services; and ancillary services comprising capital markets, treasury management, and receivable lock-box collection services to corporate and governmental entity customers. In addition, it offers…",
   "longName": "U.S. Bancorp",
-  "marketCap": 88724406272,
+  "marketCap": 81790377984,
   "numberOfAnalystOpinions": 22,
   "operatingCashflow": 12938000384,
   "operatingMargins": 0.3927,
   "payoutRatio": 0.4086,
-  "priceToBook": 1.4882,
+  "priceToBook": 1.3719,
   "profitMargins": 0.3001,
   "quoteType": "EQUITY",
-  "recommendationKey": "none",
+  "recommendationKey": "buy",
   "returnOnAssets": 0.012,
   "returnOnEquity": 0.1284,
   "revenueGrowth": 0.084,
   "sector": "Financial Services",
-  "targetMeanPrice": 68.7955,
+  "targetMeanPrice": 68.6136,
   "totalCash": 55005999104,
   "totalDebt": 78713004032,
-  "trailingPE": 11.0778
+  "trailingPE": 10.2121
  },
  "v": 3
 }

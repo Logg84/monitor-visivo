@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-03",
+ "aggiornato": "2026-12-11",
  "dati": {
-  "beta": 0.494,
+  "beta": 0.461,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 120741000000.0,
-    "2023": 122428000000.0,
-    "2024": 122336000000.0,
-    "2025": 125648000000.0
-   },
    "utile_netto": {
     "2022": -8524000000.0,
     "2023": 14400000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 169845006336,
   "debito_netto_su_ebitda": 3.7,
   "debtToEquity": 144.768,
-  "dividendYield": 4.82,
+  "dividendYield": 4.94,
   "earningsGrowth": -0.904,
   "ebitda": 45940998144,
-  "enterpriseToEbitda": 7.468,
+  "enterpriseToEbitda": 7.383,
   "fiftyTwoWeekHigh": 29.44,
   "fiftyTwoWeekLow": 19.89,
   "financialCurrency": "USD",
-  "forwardPE": 8.8181,
+  "forwardPE": 8.6998,
   "freeCashflow": 11961749504,
   "grossMargins": 0.5974,
   "industry": "Telecom Services",
   "longBusinessSummary": "AT&T Inc. provides telecommunications and technology services worldwide. It operates through two segments, Communications and Latin America. The Communications segment offers wireless voice and data communications services; and sells handsets, wireless data cards, wireless computing devices, carrying cases/protective covers, and wireless chargers through its own company-owned stores, agents, and third-party retail stores. It also provides AT&T Dedicated Internet, fiber ethernet and broadband, fixed wireless, and hosted and managed professional services; and copper-based voice and data, Virtual Private Networks (VPN), wholesale, outsourcing, and IP, as well as customer premises equipment for multinational corporations, small and mid-sized businesses, governmental, and wholesale customers. In addition, this segment offers broadband services, including fiber connections, legacy telephony voice communication services, and other VoIP services and equipment to residential customers. This…",
   "longName": "AT&T Inc.",
-  "marketCap": 154197868544,
+  "marketCap": 151772758016,
   "numberOfAnalystOpinions": 23,
   "operatingCashflow": 40432001024,
   "operatingMargins": 0.2259,
   "payoutRatio": 0.5936,
-  "priceToBook": 1.4495,
+  "priceToBook": 1.4267,
   "profitMargins": 0.1019,
   "quickRatio": 0.411,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.1161,
   "revenueGrowth": 0.053,
   "sector": "Communication Services",
-  "targetMeanPrice": 27.5435,
+  "targetMeanPrice": 27.2174,
   "totalCash": 10766999552,
   "totalDebt": 180612005888,
-  "trailingPE": 12.2406
+  "trailingPE": 12.0481
  },
  "v": 3
 }

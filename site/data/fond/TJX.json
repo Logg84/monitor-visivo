@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-03",
+ "aggiornato": "2026-12-11",
  "dati": {
   "beta": 0.588,
   "bilancio_annuale": {
-   "ricavi": {
-    "2023": 49936000000.0,
-    "2024": 54217000000.0,
-    "2025": 56360000000.0,
-    "2026": 60372000000.0
-   },
    "utile_netto": {
     "2023": 3498000000.0,
     "2024": 4474000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 8807000064,
   "debito_netto_su_ebitda": 0.98,
   "debtToEquity": 125.007,
-  "dividendYield": 1.41,
+  "dividendYield": 1.44,
   "earningsGrowth": 0.086,
   "ebitda": 8952000512,
-  "enterpriseToEbitda": 17.682,
+  "enterpriseToEbitda": 17.241,
   "fiftyTwoWeekHigh": 170.0,
   "fiftyTwoWeekLow": 122.78,
   "financialCurrency": "USD",
-  "forwardPE": 24.1394,
+  "forwardPE": 23.716,
   "freeCashflow": 4483624960,
   "grossMargins": 0.3134,
   "industry": "Apparel Retail",
   "longBusinessSummary": "The TJX Companies, Inc., together with its subsidiaries, operates as an off-price apparel and home fashions retailer worldwide. It operates through four segments: Marmaxx, HomeGoods, TJX Canada, and TJX International. The company provides family apparel comprising footwear; accessories, such as beauty and jewelry; home fashion products, including home basics, decorative accessories and giftware, as well as furniture, rugs, lighting, soft home, decorative accessories, tabletop, and cookware; pet and gourmet food; and other merchandise. It also offers home decor, furniture, and seasonal home merchandise. The company sells its products through stores and e-commerce sites. The TJX Companies, Inc. was incorporated in 1962 and is headquartered in Framingham, Massachusetts.",
   "longName": "The TJX Companies, Inc.",
-  "marketCap": 150477504512,
+  "marketCap": 147862503424,
   "numberOfAnalystOpinions": 20,
   "operatingCashflow": 8199000064,
   "operatingMargins": 0.1203,
   "payoutRatio": 0.3285,
-  "priceToBook": 14.2106,
+  "priceToBook": 13.7814,
   "profitMargins": 0.0976,
   "quickRatio": 0.382,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.614,
   "revenueGrowth": 0.055,
   "sector": "Consumer Cyclical",
-  "targetMeanPrice": 165.4,
+  "targetMeanPrice": 165.15,
   "totalCash": 4609999872,
   "totalDebt": 13416999936,
-  "trailingPE": 25.3745
+  "trailingPE": 24.6157
  },
  "v": 3
 }

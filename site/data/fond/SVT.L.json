@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-03",
+ "aggiornato": "2026-12-11",
  "dati": {
-  "beta": 0.562,
+  "beta": 0.558,
   "bilancio_annuale": {
-   "ricavi": {
-    "2023": 2165100000.0,
-    "2024": 2338200000.0,
-    "2025": 2427000000.0,
-    "2026": 2831000000.0
-   },
    "utile_netto": {
     "2023": 132200000.0,
     "2024": 140200000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 11012999936,
   "debito_netto_su_ebitda": 7.93,
   "debtToEquity": 591.827,
-  "dividendYield": 3.85,
+  "dividendYield": 3.84,
   "earningsGrowth": 0.003,
   "ebitda": 1388999936,
-  "enterpriseToEbitda": 15.176,
-  "fiftyTwoWeekHigh": 3382.0,
-  "fiftyTwoWeekLow": 2666.0,
+  "enterpriseToEbitda": 15.045,
+  "fiftyTwoWeekHigh": 3399.0,
+  "fiftyTwoWeekLow": 2677.0,
   "financialCurrency": "GBP",
-  "forwardPE": 13.1665,
+  "forwardPE": 13.0027,
   "freeCashflow": -1215600000,
   "grossMargins": 0.3335,
   "industry": "Utilities - Regulated Water",
   "longBusinessSummary": "Severn Trent PLC provides water and wastewater services in the United Kingdom. It operates in two segments, Regulated Water and Wastewater, and Infrastructure Services. It offers water and wastewater services. The company also generates renewable energy through solar, wind, hydro, and crop digestion, as well as through anaerobic digestion of sewage sludge and food waste. In addition, it engages in property development and the management of the sale of surplus land. The company was founded in 1974 and is headquartered in Coventry, the United Kingdom.",
   "longName": "Severn Trent PLC",
-  "marketCap": 10066440192,
+  "marketCap": 9909341184,
   "numberOfAnalystOpinions": 13,
   "operatingCashflow": 1287000064,
   "operatingMargins": 0.3151,
   "payoutRatio": 1.0221,
-  "priceToBook": 5.2398,
+  "priceToBook": 5.158,
   "profitMargins": 0.1267,
   "quickRatio": 1.07,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.2002,
   "revenueGrowth": 0.079,
   "sector": "Utilities",
-  "targetMeanPrice": 3345.5378,
+  "targetMeanPrice": 3341.692,
   "totalCash": 356000000,
   "totalDebt": 11368999936,
-  "trailingPE": 27.0894
+  "trailingPE": 26.4516
  },
  "v": 3
 }

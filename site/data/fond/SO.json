@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-03",
+ "aggiornato": "2026-12-11",
  "dati": {
-  "beta": 0.286,
+  "beta": 0.283,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 29279000000.0,
-    "2023": 25253000000.0,
-    "2024": 26724000000.0,
-    "2025": 29553000000.0
-   },
    "utile_netto": {
     "2022": 3535000000.0,
     "2023": 3976000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 73754998016,
   "debito_netto_su_ebitda": 5.01,
   "debtToEquity": 168.493,
-  "dividendYield": 3.17,
+  "dividendYield": 3.24,
   "earningsGrowth": 0.143,
   "ebitda": 14727000064,
-  "enterpriseToEbitda": 12.776,
+  "enterpriseToEbitda": 12.621,
   "fiftyTwoWeekHigh": 99.58,
   "fiftyTwoWeekLow": 81.69,
   "financialCurrency": "USD",
-  "forwardPE": 19.481,
+  "forwardPE": 18.7354,
   "freeCashflow": -5089625088,
   "grossMargins": 0.4855,
   "industry": "Utilities - Regulated Electric",
   "longBusinessSummary": "The Southern Company, through its subsidiaries, engages in the sale of electricity. The company offers electric service to retail customers and wholesale customers; and energy-related products and services to natural gas choice markets. It also develops, constructs, acquires, owns, operates, and manages power generation assets, as well as battery energy storage projects; sells electricity at market-based rates in the wholesale market; and deploys microgrids for commercial, industrial, governmental, and utility customers. In addition, the company is involved in the distribution of natural gas in Illinois, Georgia, Virginia, and Tennessee; distributes energy and resilience solutions; and invests in telecommunications. The Southern Company was incorporated in 1945 and is headquartered in Atlanta, Georgia.",
   "longName": "The Southern Company",
-  "marketCap": 111943696384,
+  "marketCap": 107659214848,
   "numberOfAnalystOpinions": 20,
   "operatingCashflow": 10476999680,
   "operatingMargins": 0.2738,
   "payoutRatio": 0.6849,
-  "priceToBook": 2.6618,
+  "priceToBook": 2.5599,
   "profitMargins": 0.16,
   "quickRatio": 0.431,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.119,
   "revenueGrowth": 0.13,
   "sector": "Utilities",
-  "targetMeanPrice": 97.375,
+  "targetMeanPrice": 98.45,
   "totalCash": 1740000000,
   "totalDebt": 75494998016,
-  "trailingPE": 21.9521
+  "trailingPE": 21.1119
  },
  "v": 3
 }

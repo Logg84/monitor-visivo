@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-03",
+ "aggiornato": "2026-12-11",
  "dati": {
-  "beta": 0.856,
+  "beta": 0.801,
   "bilancio_annuale": {
-   "ricavi": {
-    "2023": 4536266000.0,
-    "2024": 5138700000.0,
-    "2025": 5459500000.0,
-    "2026": 5935900000.0
-   },
    "utile_netto": {
     "2023": 107030000.0,
     "2024": 378300000.0,
@@ -28,37 +22,37 @@
   "debito_netto": 1518500000,
   "debito_netto_su_ebitda": 0.91,
   "debtToEquity": 28.186,
-  "dividendYield": 1.07,
+  "dividendYield": 1.11,
   "earningsGrowth": 0.129,
   "ebitda": 1677900032,
-  "enterpriseToEbitda": 15.877,
+  "enterpriseToEbitda": 15.333,
   "fiftyTwoWeekHigh": 269.44,
   "fiftyTwoWeekLow": 195.14,
   "financialCurrency": "USD",
-  "forwardPE": 20.5532,
+  "forwardPE": 20.179,
   "freeCashflow": 822287488,
   "grossMargins": 0.443,
   "industry": "Medical Devices",
   "longBusinessSummary": "STERIS plc provides infection prevention products and services in the United States, Ireland, and internationally. It operates through three segments: Healthcare, Applied Sterilization Technologies, and Life Sciences. The company offers cleaning chemistries and sterility assurance products, automated endoscope reprocessing system and tracking products, endoscopy accessories, instruments, washers, and sterilizers and other pieces of capital equipment, as well as equipment used directly in the procedure rooms, including surgical tables, lights, equipment management services, and connectivity solutions; and various preventive maintenance programs, repair services, custom process improvement consulting, and outsourced instrument sterile processing, as well as instrument, devices, and endoscope repair and maintenance services. It also provides process controls and monitoring systems, as well as integrated sterilization equipment, such as accelerators, product handling, and automation; and…",
   "longName": "STERIS plc",
-  "marketCap": 24858427392,
+  "marketCap": 24405909504,
   "numberOfAnalystOpinions": 7,
   "operatingCashflow": 1289699968,
   "operatingMargins": 0.1918,
   "payoutRatio": 0.3061,
-  "priceToBook": 3.4251,
+  "priceToBook": 3.3627,
   "profitMargins": 0.1341,
   "quickRatio": 1.272,
   "quoteType": "EQUITY",
-  "recommendationKey": "none",
+  "recommendationKey": "buy",
   "returnOnAssets": 0.07,
   "returnOnEquity": 0.1161,
   "revenueGrowth": 0.088,
   "sector": "Healthcare",
-  "targetMeanPrice": 281.1429,
+  "targetMeanPrice": 281.4286,
   "totalCash": 531100000,
   "totalDebt": 2049600000,
-  "trailingPE": 30.3665
+  "trailingPE": 29.9559
  },
  "v": 3
 }

@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-03",
+ "aggiornato": "2026-12-11",
  "dati": {
-  "beta": 1.494,
+  "beta": 1.506,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 3826321000.0,
-    "2023": 4153945000.0,
-    "2024": 4458036000.0,
-    "2025": 5067220000.0
-   },
    "utile_netto": {
     "2022": -1256145000.0,
     "2023": -1015441000.0,
@@ -31,22 +25,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": 3.348,
   "ebitda": 586718016,
-  "enterpriseToEbitda": 48.063,
+  "enterpriseToEbitda": 41.478,
   "fiftyTwoWeekHigh": 308.4,
   "fiftyTwoWeekLow": 105.0,
   "financialCurrency": "USD",
-  "forwardPE": 28.0611,
+  "forwardPE": 24.1514,
   "freeCashflow": 1077864576,
   "grossMargins": 0.4861,
   "industry": "Software - Infrastructure",
   "longBusinessSummary": "Twilio Inc., together with its subsidiaries, provides customer engagement platform solutions in the United States and internationally. The company provides various application programming interfaces and software solutions for communications between customers and end users, including messaging, voice, email, video interactions, digital engagement centers, marketing campaigns, and user authentication and identity solutions. It also offers software products to build direct and personalized relationships with their end users, such as Segment, a platform that provides tools to harness the power of contextual data by unifying real-time information collected throughout each customer's journey into a unique profile. Twilio Inc. was incorporated in 2008 and is headquartered in San Francisco, California.",
   "longName": "Twilio Inc.",
-  "marketCap": 29752258560,
+  "marketCap": 25606936576,
   "numberOfAnalystOpinions": 29,
   "operatingCashflow": 1186310016,
   "operatingMargins": 0.0768,
   "payoutRatio": 0.0,
-  "priceToBook": 3.2446,
+  "priceToBook": 2.7926,
   "profitMargins": 0.2182,
   "quickRatio": 4.09,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.1492,
   "revenueGrowth": 0.199,
   "sector": "Technology",
-  "targetMeanPrice": 268.3679,
+  "targetMeanPrice": 264.7986,
   "totalCash": 2891471104,
   "totalDebt": 1057000000,
-  "trailingPE": 23.335
+  "trailingPE": 20.0837
  },
  "v": 3
 }

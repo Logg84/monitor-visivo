@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-03",
+ "aggiornato": "2026-12-11",
  "dati": {
-  "beta": 0.767,
+  "beta": 0.75,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 4129193000.0,
-    "2023": 4497827000.0,
-    "2024": 4924266000.0,
-    "2025": 5833980000.0
-   },
    "utile_netto": {
     "2022": -47447000.0,
     "2023": -40973000.0,
@@ -31,22 +25,22 @@
   "dividendYield": 2.36,
   "earningsGrowth": -0.091,
   "ebitda": 2465501952,
-  "enterpriseToEbitda": 24.214,
+  "enterpriseToEbitda": 24.184,
   "fiftyTwoWeekHigh": 101.6,
   "fiftyTwoWeekLow": 73.82,
   "financialCurrency": "USD",
-  "forwardPE": 141.0952,
+  "forwardPE": 140.7778,
   "freeCashflow": 1476931712,
   "grossMargins": 0.3934,
   "industry": "REIT - Healthcare Facilities",
-  "longBusinessSummary": "Ventas, Inc. is an S&P 500 company enabling exceptional environments that benefit a large and growing aging population. With approximately 1,450 properties in North America and the United Kingdom, Ventas occupies an essential role in the longevity economy. The Company's growth is fueled by its more than 900 senior housing communities, which provide valuable services to residents and enable them to thrive in supported environments. Ventas aims to deliver outsized performance by leveraging its operational expertise, data-driven insights from its Ventas OITM platform, extensive relationships and strong financial position. The Ventas portfolio also includes outpatient medical buildings, research centers and healthcare facilities. Ventas, Inc. is based in Illinois, Chicago. Ventas, Inc. was incorporated in 1983 in Maryland.",
+  "longBusinessSummary": "Ventas, Inc. is a company enabling exceptional environments that benefit a large and growing aging population. With approximately 1,500 properties in North America and the United Kingdom, Ventas occupies an essential role in the longevity economy. The Company's growth is fueled by its more than 1000 senior housing communities, which provide valuable services to residents and enable them to thrive in supported environments. Ventas aims to deliver outsized performance by leveraging its operational expertise, data-driven insights from its Ventas OITM platform, extensive relationships and strong financial position. The Ventas portfolio also includes outpatient medical buildings, research centers and healthcare facilities. Ventas, Inc. is based in Illinois, Chicago. Ventas, Inc. was incorporated in 1983 in Maryland.",
   "longName": "Ventas, Inc.",
-  "marketCap": 47006810112,
+  "marketCap": 46901047296,
   "numberOfAnalystOpinions": 22,
   "operatingCashflow": 1912422016,
   "operatingMargins": 0.1462,
   "payoutRatio": 3.9231,
-  "priceToBook": 2.9738,
+  "priceToBook": 2.9671,
   "profitMargins": 0.0389,
   "quickRatio": 0.296,
   "quoteType": "EQUITY",
@@ -58,7 +52,7 @@
   "targetMeanPrice": 100.1818,
   "totalCash": 202008992,
   "totalDebt": 12667219968,
-  "trailingPE": 170.9423
+  "trailingPE": 170.5577
  },
  "v": 3
 }

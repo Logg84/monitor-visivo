@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-03",
+ "aggiornato": "2026-12-11",
  "dati": {
-  "beta": 0.52,
+  "beta": 0.557,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 324162000000.0,
-    "2023": 371622000000.0,
-    "2024": 400278000000.0,
-    "2025": 447567000000.0
-   },
    "utile_netto": {
     "2022": 20120000000.0,
     "2023": 22381000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 45781997568,
   "debito_netto_su_ebitda": 1.58,
   "debtToEquity": 70.426,
-  "dividendYield": 2.58,
+  "dividendYield": 2.68,
   "earningsGrowth": 0.761,
   "ebitda": 28903000064,
-  "enterpriseToEbitda": 12.979,
+  "enterpriseToEbitda": 12.569,
   "fiftyTwoWeekHigh": 461.62,
   "fiftyTwoWeekLow": 255.97,
   "financialCurrency": "USD",
-  "forwardPE": 15.4673,
+  "forwardPE": 14.5655,
   "freeCashflow": 26501249024,
   "grossMargins": 0.2005,
   "industry": "Healthcare Plans",
   "longBusinessSummary": "UnitedHealth Group Incorporated operates as a health care company in the United States and internationally. It operates through four segments: Optum Health, Optum Insight, Optum Rx; and UnitedHealthcare. The Optum Health segment provides care delivery, care management, wellness and consumer engagement, and health financial services with patients, consumers, care delivery systems, providers, employers, payers, and public-sector entities. The Optum Insight segment offers software and information products, advisory consulting arrangements, and managed services outsourcing contracts to hospital systems, physicians, health plans, public entities, life sciences companies and other organizations. The Optum Rx segment provides pharmacy care services and programs, including retail network contracting, home delivery, specialty and community health pharmacy services, infusion, and purchasing and clinical capabilities, as well as develops programs in the areas of step therapy, formulary…",
   "longName": "UnitedHealth Group Incorporated",
-  "marketCap": 325229314048,
+  "marketCap": 306161975296,
   "numberOfAnalystOpinions": 26,
   "operatingCashflow": 26194999296,
   "operatingMargins": 0.0585,
   "payoutRatio": 0.5171,
-  "priceToBook": 3.3153,
+  "priceToBook": 3.121,
   "profitMargins": 0.0353,
   "quickRatio": 0.662,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.1577,
   "revenueGrowth": -0.004,
   "sector": "Healthcare",
-  "targetMeanPrice": 473.6934,
+  "targetMeanPrice": 471.9627,
   "totalCash": 28548999168,
   "totalDebt": 74330996736,
-  "trailingPE": 20.7175
+  "trailingPE": 19.5029
  },
  "v": 3
 }

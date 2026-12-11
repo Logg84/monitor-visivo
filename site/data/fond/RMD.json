@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-11",
  "dati": {
-  "beta": 0.763,
+  "beta": 0.739,
   "bilancio_annuale": {
-   "ricavi": {
-    "2023": 4222993000.0,
-    "2024": 4685297000.0,
-    "2025": 5146327000.0,
-    "2026": 5653443000.0
-   },
    "utile_netto": {
     "2023": 897556000.0,
     "2024": 1020951000.0,
@@ -28,25 +22,25 @@
   "debito_netto": -400164032,
   "debito_netto_su_ebitda": -0.19,
   "debtToEquity": 10.266,
-  "dividendYield": 1.12,
+  "dividendYield": 1.14,
   "earningsGrowth": 0.232,
   "ebitda": 2129511040,
-  "enterpriseToEbitda": 15.342,
+  "enterpriseToEbitda": 15.092,
   "fiftyTwoWeekHigh": 277.67,
   "fiftyTwoWeekLow": 180.27,
   "financialCurrency": "USD",
-  "forwardPE": 17.8742,
+  "forwardPE": 17.9058,
   "freeCashflow": 1299983744,
   "grossMargins": 0.6177,
   "industry": "Medical Instruments & Supplies",
   "longBusinessSummary": "ResMed Inc. engages in the digital health and cloud-connected medical devices business in the United States and internationally. It operates in two segments, Sleep and Breathing Health, and Residential Care Software. The company offers sleep recorders for the diagnosis and titration of sleep apnea in sleep clinics, hospitals, and at home, including ApneaLink Air, a portable diagnostic device that measures oximetry, respiratory effort, pulse, nasal flow, and snoring; NightOwl, a portable, cloud-connected, and disposable diagnostic device that measures AHI based on derived peripheral arterial tone, actigraphy, and oximetry; and EasyCare Tx, a sleep lab solution. It also provides AirView, a cloud-based system that enables remote monitoring and changing of patients' device settings; myAir, a personalized therapy management application for patients with sleep apnea that provides support, education, and troubleshooting tools for increased patient engagement and improved compliance; and…",
   "longName": "ResMed Inc.",
-  "marketCap": 33252739072,
+  "marketCap": 33355417600,
   "numberOfAnalystOpinions": 17,
   "operatingCashflow": 1770930048,
   "operatingMargins": 0.3407,
   "payoutRatio": 0.224,
-  "priceToBook": 5.5902,
+  "priceToBook": 5.6075,
   "profitMargins": 0.2779,
   "quickRatio": 1.537,
   "quoteType": "EQUITY",
@@ -58,7 +52,7 @@
   "targetMeanPrice": 264.3347,
   "totalCash": 1010742016,
   "totalDebt": 610577984,
-  "trailingPE": 21.9101
+  "trailingPE": 21.5974
  },
  "v": 3
 }

@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-11",
  "dati": {
-  "beta": 0.287,
+  "beta": 0.263,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 14453000000.0,
-    "2023": 14607000000.0,
-    "2024": 14169000000.0,
-    "2025": 14205000000.0
-   },
    "utile_netto": {
     "2022": 2330000000.0,
     "2023": 1643000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 9376000128,
   "debito_netto_su_ebitda": 2.61,
   "debtToEquity": 179.737,
-  "dividendYield": 3.78,
+  "dividendYield": 3.81,
   "earningsGrowth": -0.309,
   "ebitda": 3590000128,
-  "enterpriseToEbitda": 12.871,
+  "enterpriseToEbitda": 12.404,
   "fiftyTwoWeekHigh": 6522.9165,
   "fiftyTwoWeekLow": 3664.0,
   "financialCurrency": "GBP",
-  "forwardPE": 16.3231,
+  "forwardPE": 15.6304,
   "freeCashflow": 3094000128,
   "grossMargins": 0.5957,
   "industry": "Household & Personal Products",
   "longBusinessSummary": "Reckitt Benckiser Group plc manufactures and sells health, hygiene, and nutrition products in the United Kingdom and internationally. The company offers germ protection under Dettol name; intimate wellness under Durex and KY brand names; over the counter under the Biofreeze, Gaviscon, Mucinex, Nurofen, Delsym, Cepacol, and Strepsils names. It also provides personal care products under Clearasil and Veet brand names; vitamins, minerals, and supplements under MegaRed, Airborne, Digestive-Advantage, Movefree, and neuriva names; stain removal under Vanish brand name; and disinfectant products under the Finish, Harpic, and Lysol brands. In addition, the company offers nutritious complementary foods and milk formulas for infant and young children under the Enfamil and Nutramigen brands. Reckitt Benckiser Group plc was founded in 1819 and is headquartered in Slough, the United Kingdom.",
   "longName": "Reckitt Benckiser Group plc",
-  "marketCap": 36663357440,
+  "marketCap": 35074105344,
   "numberOfAnalystOpinions": 19,
   "operatingCashflow": 2099000064,
   "operatingMargins": 0.2268,
   "payoutRatio": 0.4863,
-  "priceToBook": 6.4897,
+  "priceToBook": 6.2097,
   "profitMargins": 0.2109,
   "quickRatio": 0.382,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.4802,
   "revenueGrowth": -0.082,
   "sector": "Consumer Defensive",
-  "targetMeanPrice": 6356.947,
+  "targetMeanPrice": 6335.895,
   "totalCash": 878000000,
   "totalDebt": 10254000128,
-  "trailingPE": 12.962
+  "trailingPE": 12.4865
  },
  "v": 3
 }

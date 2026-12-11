@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-03",
+ "aggiornato": "2026-12-11",
  "dati": {
-  "beta": 1.197,
+  "beta": 1.184,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 15991700000.0,
-    "2023": 17677600000.0,
-    "2024": 19838200000.0,
-    "2025": 21321900000.0
-   },
    "utile_netto": {
     "2022": 1756500000.0,
     "2023": 2023900000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 2990200064,
   "debito_netto_su_ebitda": 0.66,
   "debtToEquity": 46.181,
-  "dividendYield": 0.98,
+  "dividendYield": 1.06,
   "earningsGrowth": 0.254,
   "ebitda": 4505800192,
-  "enterpriseToEbitda": 21.476,
+  "enterpriseToEbitda": 19.855,
   "fiftyTwoWeekHigh": 505.87,
   "fiftyTwoWeekLow": 348.06,
   "financialCurrency": "USD",
-  "forwardPE": 24.4392,
+  "forwardPE": 22.5578,
   "freeCashflow": 3464924928,
   "grossMargins": 0.3499,
   "industry": "Building Products & Equipment",
   "longBusinessSummary": "Trane Technologies plc designs, manufactures, sells, and services of solutions for heating, ventilation, air conditioning, and custom and transport refrigeration. It offers air conditioners, exchangers, and handlers; airside and terminal devices; air sourced heat pumps; chillers; coils and condensers; auxiliary power, cold storage, and condensing units; controls contracting and commissioning, decarbonization programs, and gensets; dehumidifiers; energy and water efficiency programs; energy recovery ventilators and power solutions; energy storage; furnaces; home automation; humidifiers; HVAC performance-monitoring products; and indoor air quality assessments and related products for HVAC and transport solutions. The company also provides asset management, building management, bus air purification, bus and rail HVAC, container refrigeration, control, ductless, geothermal, data center and multi-pipe HVAC, package heating and cooling, rail refrigeration, residential air filtration, self…",
   "longName": "Trane Technologies plc",
-  "marketCap": 94895505408,
+  "marketCap": 87625998336,
   "numberOfAnalystOpinions": 23,
   "operatingCashflow": 4186099968,
   "operatingMargins": 0.178,
   "payoutRatio": 0.2842,
-  "priceToBook": 10.4264,
+  "priceToBook": 9.6277,
   "profitMargins": 0.1356,
   "quickRatio": 0.744,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.3694,
   "revenueGrowth": 0.177,
   "sector": "Industrials",
-  "targetMeanPrice": 514.34,
+  "targetMeanPrice": 514.1226,
   "totalCash": 1227399936,
   "totalDebt": 4217600000,
-  "trailingPE": 30.1265
+  "trailingPE": 27.5127
  },
  "v": 3
 }

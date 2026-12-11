@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-03",
+ "aggiornato": "2026-12-11",
  "dati": {
-  "beta": 0.88,
+  "beta": 0.881,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 12869000000.0,
-    "2023": 13683000000.0,
-    "2024": 13702000000.0,
-    "2025": 14799000000.0
-   },
    "utile_netto": {
     "2022": 861000000.0,
     "2023": 921000000.0,
@@ -31,22 +25,22 @@
   "dividendYield": 0.1,
   "earningsGrowth": 0.191,
   "ebitda": 1692000000,
-  "enterpriseToEbitda": 9.872,
+  "enterpriseToEbitda": 9.633,
   "fiftyTwoWeekHigh": 101.57,
   "fiftyTwoWeekLow": 71.87,
   "financialCurrency": "USD",
-  "forwardPE": 12.7567,
+  "forwardPE": 12.3588,
   "freeCashflow": 756499968,
   "grossMargins": 0.1753,
   "industry": "Aerospace & Defense",
   "longBusinessSummary": "Textron Inc. operates in the aircraft, defense, industrial, and finance businesses worldwide. It operates in six segments: Textron Aviation, Bell, Textron Systems, Industrial, Textron eAviation, and Finance. The Textron Aviation segment manufactures, sells, and services business jets, turboprop and piston engine aircraft, and military trainer and defense aircraft, as well as offers maintenance, inspection, and repair services; commercial parts; and advanced flight training devices. The Bell segment supplies military and commercial helicopters, tiltrotor aircraft, and related spare parts and services. The Textron Systems segment offers unmanned aircraft systems, electronic systems and solutions, advanced marine crafts, piston aircraft engines, live military air-to-air and air-to-ship training, weapons and related components, and armored and specialty vehicles. The Industrial segment offers blow-molded solutions, including conventional plastic fuel tanks and pressurized fuel tanks;…",
   "longName": "Textron Inc.",
-  "marketCap": 14173696000,
+  "marketCap": 13731562496,
   "numberOfAnalystOpinions": 15,
   "operatingCashflow": 1312000000,
   "operatingMargins": 0.0834,
   "payoutRatio": 0.0144,
-  "priceToBook": 1.7469,
+  "priceToBook": 1.6924,
   "profitMargins": 0.063,
   "quickRatio": 0.652,
   "quoteType": "EQUITY",
@@ -58,7 +52,7 @@
   "targetMeanPrice": 101.4,
   "totalCash": 1610000000,
   "totalDebt": 4208999936,
-  "trailingPE": 15.0486
+  "trailingPE": 14.5791
  },
  "v": 3
 }

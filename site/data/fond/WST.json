@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-03",
+ "aggiornato": "2026-12-11",
  "dati": {
-  "beta": 1.139,
+  "beta": 1.159,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 2886900000.0,
-    "2023": 2949800000.0,
-    "2024": 2893200000.0,
-    "2025": 3074100000.0
-   },
    "utile_netto": {
     "2022": 585900000.0,
     "2023": 593400000.0,
@@ -28,25 +22,25 @@
   "debito_netto": -150200000,
   "debito_netto_su_ebitda": -0.16,
   "debtToEquity": 10.575,
-  "dividendYield": 0.29,
+  "dividendYield": 0.28,
   "earningsGrowth": 0.573,
   "ebitda": 961299968,
-  "enterpriseToEbitda": 26.26,
+  "enterpriseToEbitda": 26.294,
   "fiftyTwoWeekHigh": 438.27,
   "fiftyTwoWeekLow": 223.83,
   "financialCurrency": "USD",
-  "forwardPE": 35.1923,
+  "forwardPE": 35.2644,
   "freeCashflow": 345562496,
   "grossMargins": 0.3759,
   "industry": "Medical Instruments & Supplies",
   "longBusinessSummary": "West Pharmaceutical Services, Inc. designs, manufactures, and sells containment and delivery systems for injectable drugs and healthcare products in the Americas, Europe, the Middle East, Africa, and the Asia Pacific. It operates in two segments, Proprietary Products and Contract-Manufactured Products. The Proprietary Products segment offers stoppers and seals for injectable packaging systems; syringe and cartridge components, including custom solutions for the needs of injectable drug applications, as well as administration systems that enhance the safe delivery of drugs through advanced reconstitution, mixing, and transfer technologies; and films, coatings, washing, and vision inspection and sterilization processes and services to enhance the quality of packaging products. This segment also provides drug containment solutions in the form of vials, syringes, and cartridges; and self-injection devices; and a range of integrated solutions, including analytical lab services,…",
   "longName": "West Pharmaceutical Services, Inc.",
-  "marketCap": 25479917568,
-  "numberOfAnalystOpinions": 15,
+  "marketCap": 25532164096,
+  "numberOfAnalystOpinions": 16,
   "operatingCashflow": 654499968,
   "operatingMargins": 0.2288,
   "payoutRatio": 0.0988,
-  "priceToBook": 8.6015,
+  "priceToBook": 8.6191,
   "profitMargins": 0.1881,
   "quickRatio": 1.905,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.2123,
   "revenueGrowth": 0.087,
   "sector": "Healthcare",
-  "targetMeanPrice": 471.0,
+  "targetMeanPrice": 465.9375,
   "totalCash": 464100000,
   "totalDebt": 313900000,
-  "trailingPE": 41.0516
+  "trailingPE": 42.718
  },
  "v": 3
 }

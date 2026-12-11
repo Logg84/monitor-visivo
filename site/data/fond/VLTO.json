@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-03",
+ "aggiornato": "2026-12-11",
  "dati": {
-  "beta": 0.666,
+  "beta": 0.575,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 4870000000.0,
-    "2023": 5021000000.0,
-    "2024": 5193000000.0,
-    "2025": 5503000000.0
-   },
    "utile_netto": {
     "2022": 845000000.0,
     "2023": 839000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 1340000000,
   "debito_netto_su_ebitda": 0.99,
   "debtToEquity": 96.689,
-  "dividendYield": 0.43,
+  "dividendYield": 0.45,
   "earningsGrowth": 0.084,
   "ebitda": 1348000000,
-  "enterpriseToEbitda": 22.648,
-  "fiftyTwoWeekHigh": 121.04,
+  "enterpriseToEbitda": 21.831,
+  "fiftyTwoWeekHigh": 122.0,
   "fiftyTwoWeekLow": 80.03,
   "financialCurrency": "USD",
-  "forwardPE": 24.6695,
+  "forwardPE": 23.8187,
   "freeCashflow": 763374976,
   "grossMargins": 0.5984,
   "industry": "Pollution & Treatment Controls",
   "longBusinessSummary": "Veralto Corporation provides water analytics, water treatment, marking and coding, and packaging and color solutions worldwide. It operates through two segments, Water Quality (WQ) and Product Quality & Innovation (PQI). The WQ segment offers precision instrumentation and water treatment technologies to measure, analyze, and treat water in residential, commercial, municipal, industrial, research, and natural resource applications under the Hach, Trojan Technologies, ChemTreat, and other brands. This segment also provides water solutions, including chemical reagents, services, and software solutions. The PQI segment offers marking and coding for packaged goods and related consumables; a software solution that provides digital asset management, marketing resource management, and product information management; inline printing solutions for products and packaging with marking and coding systems; design software and imaging systems for the creation of new packaging designs; color…",
   "longName": "Veralto Corporation",
-  "marketCap": 29113800704,
-  "numberOfAnalystOpinions": 16,
+  "marketCap": 28109627392,
+  "numberOfAnalystOpinions": 15,
   "operatingCashflow": 1156000000,
   "operatingMargins": 0.215,
   "payoutRatio": 0.1284,
-  "priceToBook": 9.0206,
+  "priceToBook": 8.7095,
   "profitMargins": 0.1727,
   "quickRatio": 1.655,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.3296,
   "revenueGrowth": 0.075,
   "sector": "Industrials",
-  "targetMeanPrice": 124.8125,
+  "targetMeanPrice": 124.8667,
   "totalCash": 1784999936,
   "totalDebt": 3124999936,
-  "trailingPE": 29.5654
+  "trailingPE": 28.7587
  },
  "v": 3
 }

@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-03",
+ "aggiornato": "2026-12-11",
  "dati": {
-  "beta": 0.345,
+  "beta": 0.339,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 15310000000.0,
-    "2023": 14206000000.0,
-    "2024": 13441000000.0,
-    "2025": 14669000000.0
-   },
    "utile_netto": {
     "2022": 1736000000.0,
     "2023": 1771000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 40252999424,
   "debito_netto_su_ebitda": 6.35,
   "debtToEquity": 167.652,
-  "dividendYield": 2.89,
+  "dividendYield": 3.04,
   "earningsGrowth": 0.727,
   "ebitda": 6335000064,
-  "enterpriseToEbitda": 14.664,
+  "enterpriseToEbitda": 14.247,
   "fiftyTwoWeekHigh": 84.23,
   "fiftyTwoWeekLow": 68.72,
   "financialCurrency": "USD",
-  "forwardPE": 18.0484,
+  "forwardPE": 16.5373,
   "freeCashflow": -8347624960,
   "grossMargins": 0.4727,
   "industry": "Utilities - Regulated Electric",
   "longBusinessSummary": "Xcel Energy Inc., through its subsidiaries, operates as an electric and natural gas delivery company in the United States. It operates through Regulated Electric Utility and Regulated Natural Gas Utility segments. The company generates, purchases, transmits, distributes, and sells electricity through its energy portfolio, including wind, nuclear, hydroelectric, biomass, and solar power from both owned generation facilities and PPAs, as well as its fossil fuel energy portfolio, such as coal and natural gas; sale and resale of wholesale transmission service; and engages in wholesale commodity and trading operations. It also purchases, transports, stores, distributes, and sells natural gas; develops and leases natural gas pipelines and storage facilities; operates interstate natural gas pipeline; and invests in rental housing projects, energy technology companies, and community solar garden nonregulated assets. It serves electric and natural gas customers in portions of Colorado,…",
   "longName": "Xcel Energy Inc.",
-  "marketCap": 52896874496,
+  "marketCap": 48467939328,
   "numberOfAnalystOpinions": 19,
   "operatingCashflow": 5077000192,
   "operatingMargins": 0.2166,
   "payoutRatio": 0.5472,
-  "priceToBook": 2.0525,
+  "priceToBook": 1.8806,
   "profitMargins": 0.1794,
   "quickRatio": 0.487,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.1144,
   "revenueGrowth": 0.066,
   "sector": "Utilities",
-  "targetMeanPrice": 90.8684,
+  "targetMeanPrice": 90.921,
   "totalCash": 2500000000,
   "totalDebt": 42752999424,
-  "trailingPE": 19.2098
+  "trailingPE": 17.6014
  },
  "v": 3
 }

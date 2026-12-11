@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-03",
+ "aggiornato": "2026-12-11",
  "dati": {
-  "beta": 0.774,
+  "beta": 0.725,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 18449000000.0,
-    "2023": 20498000000.0,
-    "2024": 22595000000.0,
-    "2025": 25116000000.0
-   },
    "utile_netto": {
     "2022": 2358000000.0,
     "2023": 3165000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 12161999872,
   "debito_netto_su_ebitda": 1.62,
   "debtToEquity": 65.793,
-  "dividendYield": 1.11,
+  "dividendYield": 1.25,
   "earningsGrowth": -0.117,
   "ebitda": 7510000128,
-  "enterpriseToEbitda": 17.636,
+  "enterpriseToEbitda": 16.572,
   "fiftyTwoWeekHigh": 389.33,
   "fiftyTwoWeekLow": 267.0,
   "financialCurrency": "USD",
-  "forwardPE": 19.2564,
+  "forwardPE": 18.4676,
   "freeCashflow": 3702125056,
   "grossMargins": 0.657,
   "industry": "Medical Devices",
   "longBusinessSummary": "Stryker Corporation operates as a medical technology company in the United States and internationally. It operates through two segments, MedSurg and Neurotechnology, and Orthopaedics. The MedSurg and Neurotechnology segment offers surgical equipment, patient and caregiver safety technologies, navigation systems, endoscopic and communications systems, patient handling, emergency medical equipment and intensive care disposable products, clinical communication and artificial intelligence-assisted virtual care platform technology, and minimally invasive products for the treatment of acute ischemic and hemorrhagic stroke and venous thromboembolism; traditional brain and open skull based surgical procedures products; and orthobiologic and biosurgery products, including synthetic bone grafts and vertebral augmentation products. The Orthopaedics segment provides implants for use in total joint replacements, such as hip, knee and shoulder, ankle, and trauma and extremities surgeries; and Mako…",
   "longName": "Stryker Corporation",
-  "marketCap": 119403732992,
+  "marketCap": 114439520256,
   "numberOfAnalystOpinions": 28,
   "operatingCashflow": 5446000128,
   "operatingMargins": 0.2397,
   "payoutRatio": 0.3749,
-  "priceToBook": 5.0903,
+  "priceToBook": 4.8787,
   "profitMargins": 0.1378,
   "quickRatio": 1.071,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.1602,
   "revenueGrowth": 0.076,
   "sector": "Healthcare",
-  "targetMeanPrice": 338.2168,
+  "targetMeanPrice": 340.2168,
   "totalCash": 3271000064,
   "totalDebt": 15432999936,
-  "trailingPE": 33.4026
+  "trailingPE": 32.8535
  },
  "v": 3
 }

@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-03",
+ "aggiornato": "2026-12-11",
  "dati": {
-  "beta": 0.748,
+  "beta": 0.656,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 8130000000.0,
-    "2023": 8197000000.0,
-    "2024": 8254000000.0,
-    "2025": 8325000000.0
-   },
    "utile_netto": {
     "2022": 1343000000.0,
     "2023": 1346000000.0,
@@ -30,22 +24,22 @@
   "debtToEquity": 110.177,
   "dividendYield": 0.0,
   "ebitda": 1003000000,
-  "enterpriseToEbitda": 19.173,
+  "enterpriseToEbitda": 19.074,
   "fiftyTwoWeekHigh": 94.16,
   "fiftyTwoWeekLow": 62.38,
   "financialCurrency": "USD",
-  "forwardPE": 11.3333,
+  "forwardPE": 11.0422,
   "freeCashflow": 180124992,
   "grossMargins": 0.5383,
   "industry": "Medical Instruments & Supplies",
   "longBusinessSummary": "Solventum Corporation, a healthcare company, develops, manufactures, and commercializes a portfolio of solutions to address critical customer and patient needs in the United States and internationally. It operates through three segments: Medsurg, Dental Solutions, and Health Information Systems. The Medsurg segment offers solutions, such as negative pressure wound therapy, advanced wound dressings, advanced skin care, synthetic tissue matrices, I.V. site management, sterilization assurance, temperature management, surgical supplies, medical tapes and wraps, stethoscopes, medical electrodes, and medical technologies for original equipment manufacturers. The Dental Solutions segment provides dental and orthodontic products, including brackets, aligners, restorative cements, and bonding agents to span the life of the tooth, and products for preventative dental care, direct and indirect restoration, and orthodontic needs. The Health Information Systems segment offers healthcare systems…",
   "longName": "Solventum Corporation",
-  "marketCap": 14531314688,
+  "marketCap": 14216894464,
   "numberOfAnalystOpinions": 13,
   "operatingCashflow": 310000000,
   "operatingMargins": 0.059,
   "payoutRatio": 0.0,
-  "priceToBook": 3.0242,
+  "priceToBook": 2.9588,
   "profitMargins": 0.0191,
   "quickRatio": 0.515,
   "quoteType": "EQUITY",
@@ -57,7 +51,7 @@
   "targetMeanPrice": 99.2308,
   "totalCash": 451000000,
   "totalDebt": 5294000128,
-  "trailingPE": 96.0674
+  "trailingPE": 93.9888
  },
  "v": 3
 }

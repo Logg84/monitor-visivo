@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-11",
  "dati": {
-  "beta": 1.302,
+  "beta": 1.286,
   "bilancio_annuale": {
-   "ricavi": {
-    "2023": 6443600000.0,
-    "2024": 6631400000.0,
-    "2025": 7079000000.0,
-    "2026": 8114500000.0
-   },
    "utile_netto": {
     "2023": 522700000.0,
     "2024": 646300000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 1181000192,
   "debito_netto_su_ebitda": 0.73,
   "debtToEquity": 110.001,
-  "dividendYield": 0.98,
+  "dividendYield": 1.05,
   "earningsGrowth": 0.467,
   "ebitda": 1627699968,
-  "enterpriseToEbitda": 15.54,
+  "enterpriseToEbitda": 14.589,
   "fiftyTwoWeekHigh": 421.6,
   "fiftyTwoWeekLow": 317.23,
   "financialCurrency": "USD",
-  "forwardPE": 19.2904,
+  "forwardPE": 18.4254,
   "freeCashflow": 1110662528,
   "grossMargins": 0.7087,
   "industry": "Apparel Manufacturing",
   "longBusinessSummary": "Ralph Lauren Corporation designs, markets, and distributes lifestyle products in North America, Europe, Asia, and internationally. The company offers apparel, including a range of men's, women's, and children's clothing; footwear and accessories, which comprise casual shoes, dress shoes, boots, sneakers, sandals, eyewear, watches, fashion and fine jewelry, scarves, hats, gloves, and umbrellas, as well as leather goods comprising handbags, luggage, small leather goods, and belts; home products, such as bed and bath lines, furniture, fabric and wall coverings, lighting, dining, floor coverings, decorative accessories, and giftware; and fragrances. The company sells apparel and accessories under the Ralph Lauren Collection, Ralph Lauren Purple Label, Polo Ralph Lauren, Double RL, Lauren Ralph Lauren, RLX Ralph Lauren, Polo Ralph Lauren Children, and Chaps brands; women's fragrances under the Ralph Lauren Collection, Woman by Ralph Lauren, Romance Collection, and Ralph Collection brand…",
   "longName": "Ralph Lauren Corporation",
-  "marketCap": 24171417600,
+  "marketCap": 23087491072,
   "numberOfAnalystOpinions": 17,
   "operatingCashflow": 1543100032,
   "operatingMargins": 0.1626,
   "payoutRatio": 0.2196,
-  "priceToBook": 8.8543,
+  "priceToBook": 8.4572,
   "profitMargins": 0.1256,
   "quickRatio": 1.293,
   "quoteType": "EQUITY",
@@ -58,7 +52,7 @@
   "targetMeanPrice": 447.6471,
   "totalCash": 1821799936,
   "totalDebt": 3002800128,
-  "trailingPE": 23.4776
+  "trailingPE": 22.4248
  },
  "v": 3
 }

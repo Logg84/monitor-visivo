@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-03",
+ "aggiornato": "2026-12-11",
  "dati": {
-  "beta": 0.552,
+  "beta": 0.608,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 176383000000.0,
-    "2023": 144766000000.0,
-    "2024": 129881000000.0,
-    "2025": 122687000000.0
-   },
    "utile_netto": {
     "2022": 11528000000.0,
     "2023": 8835000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 1160999936,
   "debito_netto_su_ebitda": 0.06,
   "debtToEquity": 35.391,
-  "dividendYield": 1.35,
+  "dividendYield": 1.39,
   "earningsGrowth": 5.768,
   "ebitda": 20747999232,
-  "enterpriseToEbitda": 5.001,
+  "enterpriseToEbitda": 4.844,
   "fiftyTwoWeekHigh": 461.52,
   "fiftyTwoWeekLow": 159.9,
   "financialCurrency": "USD",
-  "forwardPE": 6.9668,
+  "forwardPE": 6.4905,
   "freeCashflow": 12579375104,
   "grossMargins": 0.1952,
   "industry": "Oil & Gas Refining & Marketing",
   "longBusinessSummary": "Valero Energy Corporation manufactures, markets, and sells petroleum-based and low-carbon liquid transportation fuels and petrochemical products in the United States, Canada, the United Kingdom, Ireland, Latin America, Mexico, Peru, and internationally. It operates through three segments: Refining, Renewable Diesel, and Ethanol. The company produces California Reformulated Gasoline Blendstock for Oxygenate Blending (CARBOB) and Conventional Blendstock for Oxygenate Blending (CBOB) gasolines, CARB diesel, diesel, jet fuel, heating oil, and asphalt; feedstocks; aromatics; sulfur and residual fuel oil; intermediate oils; and sulfur, sweet, and sour crude oils. It sells its refined products through wholesale rack and bulk markets; and through outlets under the Valero, Beacon, Diamond Shamrock, Shamrock, Ultramar, and Texaco brands. The company also owns and operates renewable diesel and ethanol plants, as well as produces and sells renewable diesel, renewable naphtha, and neat sustainable…",
   "longName": "Valero Energy Corporation",
-  "marketCap": 99522691072,
+  "marketCap": 92717907968,
   "numberOfAnalystOpinions": 19,
   "operatingCashflow": 15959000064,
   "operatingMargins": 0.1222,
   "payoutRatio": 0.1076,
-  "priceToBook": 3.5577,
+  "priceToBook": 3.3145,
   "profitMargins": 0.0883,
   "quickRatio": 1.129,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.4687,
   "revenueGrowth": 0.465,
   "sector": "Energy",
-  "targetMeanPrice": 407.579,
+  "targetMeanPrice": 403.7271,
   "totalCash": 9840000000,
   "totalDebt": 11000999936,
-  "trailingPE": 8.116
+  "trailingPE": 7.5611
  },
  "v": 3
 }

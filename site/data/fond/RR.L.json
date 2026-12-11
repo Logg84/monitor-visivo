@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-03",
+ "aggiornato": "2026-12-11",
  "dati": {
-  "beta": 1.291,
+  "beta": 1.267,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 13520000000.0,
-    "2023": 16486000000.0,
-    "2024": 18909000000.0,
-    "2025": 21207000000.0
-   },
    "utile_netto": {
     "2022": -1269000000.0,
     "2023": 2412000000.0,
@@ -31,7 +25,7 @@
   "dividendYield": 0.87,
   "earningsGrowth": -0.63,
   "ebitda": 5096999936,
-  "enterpriseToEbitda": 22.837,
+  "enterpriseToEbitda": 22.66,
   "fiftyTwoWeekHigh": 1586.0,
   "fiftyTwoWeekLow": 990.0,
   "financialCurrency": "GBP",
@@ -41,8 +35,8 @@
   "industry": "Aerospace & Defense",
   "longBusinessSummary": "Rolls-Royce Holdings plc designs and manages mission-critical power systems in the United Kingdom and internationally. The company operates through three segments: Civil Aerospace, Defence, and Power Systems. The Civil Aerospace segment develops, manufactures, markets, and sells aero engines for large commercial aircraft, regional jet, and business aviation markets, as well as provides aftermarket services. The Defence segment is involved in the development, manufacture, marketing, and sale of military aero engines, naval engines, and submarine nuclear power plants, as well as offers aftermarket services. The Power Systems segment engages in the development, manufacture, marketing, and sale of integrated solutions for onsite power and propulsion under the mtu brand name. Rolls-Royce Holdings plc was founded in 1884 and is headquartered in London, the United Kingdom.",
   "longName": "Rolls-Royce Holdings plc",
-  "marketCap": 116250755072,
-  "numberOfAnalystOpinions": 19,
+  "marketCap": 116141178880,
+  "numberOfAnalystOpinions": 20,
   "operatingCashflow": 5117000192,
   "operatingMargins": 0.2072,
   "payoutRatio": 0.2619,
@@ -55,7 +49,7 @@
   "returnOnEquity": 1.1448,
   "revenueGrowth": 0.206,
   "sector": "Industrials",
-  "targetMeanPrice": 1745.105,
+  "targetMeanPrice": 1751.1,
   "totalCash": 6483999744,
   "totalDebt": 4373000192,
   "trailingPE": 39.5722

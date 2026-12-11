@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-03",
+ "aggiornato": "2026-12-11",
  "dati": {
-  "beta": 1.012,
+  "beta": 0.981,
   "bilancio_annuale": {
-   "ricavi": {
-    "2023": 35975600000.0,
-    "2024": 36176200000.0,
-    "2025": 37184400000.0,
-    "2026": 37910600000.0
-   },
    "utile_netto": {
     "2023": 4124500000.0,
     "2024": 3760900000.0,
@@ -27,25 +21,25 @@
   "currentRatio": 0.759,
   "debito_netto": 18571799808,
   "debito_netto_su_ebitda": 3.23,
-  "dividendYield": 2.29,
+  "dividendYield": 2.42,
   "earningsGrowth": 4.053,
   "ebitda": 5745900032,
-  "enterpriseToEbitda": 25.062,
+  "enterpriseToEbitda": 23.907,
   "fiftyTwoWeekHigh": 112.12,
-  "fiftyTwoWeekLow": 81.97,
+  "fiftyTwoWeekLow": 83.02,
   "financialCurrency": "USD",
-  "forwardPE": 29.3534,
+  "forwardPE": 27.5718,
   "freeCashflow": 3193850112,
   "grossMargins": 0.2256,
   "industry": "Restaurants",
   "longBusinessSummary": "Starbucks Corporation, together with its subsidiaries, operates as a roaster, marketer, and retailer of coffee internationally. The company operates through three segments: North America, International, and Channel Development. Its stores offer coffee, tea, and other beverages, roasted whole beans and ground coffees, complementary food, packaged coffees, single-serve products, and ready-to-drink beverages; and various food products, such as pastries, breakfast sandwiches, and lunch items. The company also licenses its trademarks through licensed stores, and grocery and foodservice accounts. The company offers its products under the Starbucks Coffee, Teavana, Ethos, and Starbucks Reserve brands. Starbucks Corporation was founded in 1971 and is based in Seattle, Washington.",
   "longName": "Starbucks Corporation",
-  "marketCap": 124726935552,
+  "marketCap": 117156675584,
   "numberOfAnalystOpinions": 31,
   "operatingCashflow": 4988400128,
   "operatingMargins": 0.1095,
   "payoutRatio": 1.1222,
-  "priceToBook": -16.2628,
+  "priceToBook": -15.2758,
   "profitMargins": 0.0667,
   "quickRatio": 0.498,
   "quoteType": "EQUITY",
@@ -56,7 +50,7 @@
   "targetMeanPrice": 111.5807,
   "totalCash": 3864199936,
   "totalDebt": 22435999744,
-  "trailingPE": 49.5023
+  "trailingPE": 46.7091
  },
  "v": 3
 }

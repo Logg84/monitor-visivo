@@ -1,13 +1,7 @@
 {
- "aggiornato": "2026-12-03",
+ "aggiornato": "2026-12-11",
  "dati": {
   "bilancio_annuale": {
-   "ricavi": {
-    "2023": 6086000000.0,
-    "2024": 6663000000.0,
-    "2025": 7355000000.0,
-    "2026": 20248000000.0
-   },
    "utile_netto": {
     "2023": -2143000000.0,
     "2024": -672000000.0,
@@ -30,22 +24,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": 69.096,
   "ebitda": 21212000256,
-  "enterpriseToEbitda": 4.598,
+  "enterpriseToEbitda": 4.349,
   "fiftyTwoWeekHigh": 294.2987,
-  "fiftyTwoWeekLow": 23.71,
+  "fiftyTwoWeekLow": 24.9375,
   "financialCurrency": "USD",
-  "forwardPE": 2.8501,
+  "forwardPE": 2.4124,
   "freeCashflow": 11241124864,
   "grossMargins": 0.7995,
   "industry": "Computer Hardware",
   "longBusinessSummary": "Sandisk Corporation develops, manufactures, and sells data storage devices and solutions using NAND flash technology in the Americas, Europe, the Middle East, Africa, Asia, and internationally. The company provides solid state drives for desktop and notebook PCs, gaming consoles, and set top boxes; and flash-based embedded storage products for mobile phones, tablets, notebook PCs and other portable and wearable devices, automotive applications, Internet of Things, industrial, and connected home applications, as well as removable cards, universal serial bus drives, and wafers and components. It sells its products to computer manufacturers and original equipment manufacturers, datacenters, private cloud customers, cloud service providers, resellers, distributors, and retailers through its sales personnel, dealers, distributors, retailers, and subsidiaries. Sandisk Corporation was incorporated in 2024 and is based in Milpitas, California.",
   "longName": "Sandisk Corporation",
-  "marketCap": 115106406400,
+  "marketCap": 97428365312,
   "numberOfAnalystOpinions": 24,
   "operatingCashflow": 17546000384,
   "operatingMargins": 0.7268,
   "payoutRatio": 0.0,
-  "priceToBook": 6.424,
+  "priceToBook": 5.4374,
   "profitMargins": 0.6704,
   "quickRatio": 1.994,
   "quoteType": "EQUITY",
@@ -54,10 +48,10 @@
   "returnOnEquity": 1.4117,
   "revenueGrowth": 3.779,
   "sector": "Technology",
-  "targetMeanPrice": 236.0,
+  "targetMeanPrice": 235.9896,
   "totalCash": 5206000128,
   "totalDebt": 201000000,
-  "trailingPE": 6.449
+  "trailingPE": 5.547
  },
  "v": 3
 }

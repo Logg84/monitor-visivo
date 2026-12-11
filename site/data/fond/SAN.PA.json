@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-03",
+ "aggiornato": "2026-12-11",
  "dati": {
-  "beta": 0.256,
+  "beta": 0.175,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 40561000000.0,
-    "2023": 41618000000.0,
-    "2024": 44286000000.0,
-    "2025": 46716000000.0
-   },
    "utile_netto": {
     "2022": 8371000000.0,
     "2023": 5400000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 13878999040,
   "debito_netto_su_ebitda": 0.94,
   "debtToEquity": 27.095,
-  "dividendYield": 4.09,
+  "dividendYield": 4.17,
   "earningsGrowth": 0.094,
   "ebitda": 14773000192,
-  "enterpriseToEbitda": 9.152,
+  "enterpriseToEbitda": 8.868,
   "fiftyTwoWeekHigh": 102.36,
   "fiftyTwoWeekLow": 69.75,
   "financialCurrency": "EUR",
-  "forwardPE": 10.6006,
+  "forwardPE": 10.3779,
   "freeCashflow": 8273750016,
   "grossMargins": 0.7429,
   "industry": "Drug Manufacturers - General",
   "longBusinessSummary": "Sanofi engages in the research, development, manufacture, and marketing of therapeutic solutions in Finland and Germany. It provides immunology and inflammation, rare diseases neurology, oncology, and other vaccines. It also offers poliomyelitis, pertussis, and haemophilus influenzae type b (Hib) pediatric vaccines; respiratory syncytial virus protection; hexavalent combination vaccines that includes hepatitis A, typhoid, yellow fever, and rabies vaccines; and Fluzone, a flu vaccine. It has a collaboration and license agreement with Exscientia to develop small-molecule for oncology and immunology; ABL Bio, Inc. to develop ABL301 for treatment of alpha-synucleinopathies; and Innate Pharma SA for cell engager program targeting B7-H3. Further, it has a collaboration agreements with Atomwise to use ATOMNET platform and Insilico Medicine to use Pharma.AI, a medicine's AI platform; Kymera Therapeutics, Inc. to develop and commercialize protein degrader therapies targeting IRAK4 in patients…",
   "longName": "Sanofi",
-  "marketCap": 120588902400,
+  "marketCap": 118055624704,
   "numberOfAnalystOpinions": 21,
   "operatingCashflow": 11959000064,
   "operatingMargins": 0.2228,
-  "payoutRatio": 1.1908,
-  "priceToBook": 1.6538,
+  "payoutRatio": 1.1978,
+  "priceToBook": 1.6191,
   "profitMargins": 0.0819,
   "quickRatio": 0.211,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.0572,
   "revenueGrowth": 0.157,
   "sector": "Healthcare",
-  "targetMeanPrice": 108.581,
+  "targetMeanPrice": 110.2667,
   "totalCash": 5966000128,
   "totalDebt": 19844999168,
-  "trailingPE": 29.0289
+  "trailingPE": 28.4191
  },
  "v": 3
 }

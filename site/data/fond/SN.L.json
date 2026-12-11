@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-03",
+ "aggiornato": "2026-12-11",
  "dati": {
-  "beta": 0.666,
+  "beta": 0.632,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 5215000000.0,
-    "2023": 5549000000.0,
-    "2024": 5810000000.0,
-    "2025": 6164000000.0
-   },
    "utile_netto": {
     "2022": 223000000.0,
     "2023": 263000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 3030999936,
   "debito_netto_su_ebitda": 2.19,
   "debtToEquity": 73.069,
-  "dividendYield": 2.47,
+  "dividendYield": 2.44,
   "earningsGrowth": 0.057,
   "ebitda": 1382000000,
-  "enterpriseToEbitda": 9.488,
+  "enterpriseToEbitda": 9.5,
   "fiftyTwoWeekHigh": 1396.5,
   "fiftyTwoWeekLow": 980.4,
   "financialCurrency": "USD",
-  "forwardPE": 13.6424,
+  "forwardPE": 14.1905,
   "freeCashflow": 1059000000,
   "grossMargins": 0.6844,
   "industry": "Medical Devices",
   "longBusinessSummary": "Smith & Nephew plc, together with its subsidiaries, develops, manufactures, markets, and sells medical devices and services in the United Kingdom, the United States, and internationally. The company operates in three segments: Orthopaedics, Sports Medicine & ENT, and Advanced Wound Management. It offers knee implant products for knee replacement procedures; hip implants for revision procedures; trauma and extremities products that include internal and external devices used in the stabilization of severe fractures and deformity correction procedures; and other reconstruction products. The company also provides sports medicine joint repair products comprise instruments, technologies, and implants to perform minimally invasive surgery, as well as treating soft tissue injuries and degenerative conditions of the shoulder, knee, hip, and small joints. In addition, it provides arthroscopic enabling technologies comprising fluid management equipment for surgical access, cameras, digital image…",
   "longName": "Smith & Nephew plc",
-  "marketCap": 9858348032,
+  "marketCap": 10274891776,
   "numberOfAnalystOpinions": 17,
   "operatingCashflow": 1339000064,
   "operatingMargins": 0.1422,
   "payoutRatio": 0.5316,
-  "priceToBook": 2.6069,
+  "priceToBook": 2.7202,
   "profitMargins": 0.1008,
   "quickRatio": 1.109,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.1185,
   "revenueGrowth": 0.046,
   "sector": "Healthcare",
-  "targetMeanPrice": 1262.1162,
+  "targetMeanPrice": 1293.1426,
   "totalCash": 754000000,
   "totalDebt": 3784999936,
-  "trailingPE": 21.5364
+  "trailingPE": 22.4727
  },
  "v": 3
 }

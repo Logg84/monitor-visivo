@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-03",
+ "aggiornato": "2026-12-11",
  "dati": {
-  "beta": 1.633,
+  "beta": 1.64,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 5781000000.0,
-    "2023": 4584000000.0,
-    "2024": 4981000000.0,
-    "2025": 5396000000.0
-   },
    "utile_netto": {
     "2022": 463000000.0,
     "2023": 296000000.0,
@@ -31,34 +25,34 @@
   "dividendYield": 0.0,
   "earningsGrowth": 0.741,
   "ebitda": 1244000000,
-  "enterpriseToEbitda": 14.555,
+  "enterpriseToEbitda": 13.662,
   "fiftyTwoWeekHigh": 392.78,
   "fiftyTwoWeekLow": 199.05,
   "financialCurrency": "USD",
-  "forwardPE": 14.7663,
+  "forwardPE": 13.8587,
   "freeCashflow": 699374976,
   "grossMargins": 0.489,
   "industry": "Communication Equipment",
   "longBusinessSummary": "Zebra Technologies Corporation, together with its subsidiaries, operates in the automatic identification and data capture solutions industry worldwide. It operates in two segments, Connected Frontline, and Asset Visibility and Automation. The company designs, manufactures, and sells printers that produce labels, wristbands, tickets, receipts, and plastic cards; dye-sublimination thermal card printers that produce images, which are used for personal identification, access control, and financial transactions; radio frequency identification device (RFID) printers that encode data into passive RFID transponders; accessories and options for printers, including carrying cases, vehicle mounts, and battery chargers; stock and customized thermal labels, receipts, ribbons, plastic cards, and RFID tags for printers; and electronic sensors and temperature-monitoring labels. It also provides various maintenance, technical support, repair, and managed and professional services; fixed readers, RFID…",
   "longName": "Zebra Technologies Corporation",
-  "marketCap": 15486594048,
+  "marketCap": 14485043200,
   "numberOfAnalystOpinions": 16,
   "operatingCashflow": 1068000000,
   "operatingMargins": 0.1653,
   "payoutRatio": 0.0,
-  "priceToBook": 4.3486,
+  "priceToBook": 4.0674,
   "profitMargins": 0.098,
   "quickRatio": 0.32,
   "quoteType": "EQUITY",
-  "recommendationKey": "none",
+  "recommendationKey": "buy",
   "returnOnAssets": 0.0751,
   "returnOnEquity": 0.1646,
   "revenueGrowth": 0.223,
   "sector": "Technology",
-  "targetMeanPrice": 411.4869,
+  "targetMeanPrice": 410.8619,
   "totalCash": 182000000,
   "totalDebt": 2776000000,
-  "trailingPE": 26.5877
+  "trailingPE": 24.8682
  },
  "v": 3
 }

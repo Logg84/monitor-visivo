@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-03",
+ "aggiornato": "2026-12-11",
  "dati": {
-  "beta": 0.558,
+  "beta": 0.552,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 38415000000.0,
-    "2023": 28521000000.0,
-    "2024": 24224000000.0,
-    "2025": 17628000000.0
-   },
    "utile_netto": {
     "2022": 2717000000.0,
     "2023": 1515000000.0,
@@ -28,24 +22,24 @@
   "debito_netto": 14641998848,
   "debito_netto_su_ebitda": 14.6,
   "debtToEquity": 53.863,
-  "dividendYield": 2.03,
+  "dividendYield": 2.01,
   "ebitda": 1003000000,
-  "enterpriseToEbitda": 66.367,
+  "enterpriseToEbitda": 64.53,
   "fiftyTwoWeekHigh": 62.0,
-  "fiftyTwoWeekLow": 42.82,
+  "fiftyTwoWeekLow": 43.03,
   "financialCurrency": "EUR",
-  "forwardPE": 17.7055,
+  "forwardPE": 16.9727,
   "freeCashflow": -11799124992,
   "grossMargins": 0.3098,
   "industry": "Utilities - Diversified",
   "longBusinessSummary": "RWE Aktiengesellschaft generates and supplies electricity from renewable and conventional sources in Germany, the United Kingdom, rest of Europe, North America, and internationally. It operates through five segments: Offshore Wind; Onshore Wind/Solar; Flexible Generation; Supply & Trading; and Phaseout Technologies. The company generates wind, hydro, solar, gas, lignite, and biomass electricity. It also trades in electricity, gas, and energy commodities; operates gas storage facilities; and engages in battery storage activities, as well as lignite mining and refining. The company serves commercial, industrial, and municipal customers. RWE Aktiengesellschaft was founded in 1898 and is headquartered in Essen, Germany.",
   "longName": "RWE Aktiengesellschaft",
-  "marketCap": 47485497344,
+  "marketCap": 45519933440,
   "numberOfAnalystOpinions": 18,
   "operatingCashflow": 6062000128,
   "operatingMargins": -0.0598,
   "payoutRatio": 1.2632,
-  "priceToBook": 1.1399,
+  "priceToBook": 1.0927,
   "profitMargins": 0.0403,
   "quickRatio": 0.484,
   "quoteType": "EQUITY",
@@ -54,10 +48,10 @@
   "returnOnEquity": 0.0268,
   "revenueGrowth": 0.456,
   "sector": "Utilities",
-  "targetMeanPrice": 70.4222,
+  "targetMeanPrice": 70.7556,
   "totalCash": 10451000320,
   "totalDebt": 25092999168,
-  "trailingPE": 61.495
+  "trailingPE": 58.9495
  },
  "v": 3
 }

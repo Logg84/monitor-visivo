@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-03",
+ "aggiornato": "2026-12-11",
  "dati": {
-  "beta": 0.918,
+  "beta": 0.823,
   "bilancio_annuale": {
-   "ricavi": {
-    "2023": 5349900000.0,
-    "2024": 5349600000.0,
-    "2025": 5633600000.0,
-    "2026": 6656400000.0
-   },
    "utile_netto": {
     "2023": -1124700000.0,
     "2024": -3744200000.0,
@@ -30,22 +24,22 @@
   "debtToEquity": 79.252,
   "dividendYield": 0.0,
   "ebitda": 724899968,
-  "enterpriseToEbitda": 63.765,
+  "enterpriseToEbitda": 60.023,
   "fiftyTwoWeekHigh": 265.94,
   "fiftyTwoWeekLow": 183.86,
   "financialCurrency": "USD",
-  "forwardPE": 21.8803,
+  "forwardPE": 22.1438,
   "freeCashflow": 787574976,
   "grossMargins": 0.5772,
   "industry": "Electronic Gaming & Multimedia",
   "longBusinessSummary": "Take-Two Interactive Software, Inc. develops, publishes, and markets interactive entertainment solutions for consumers worldwide. The company develops and publishes action/adventure products under the Grand Theft Auto, LA Noire, Max Payne, Midnight Club, and Red Dead Redemption names, as well as other franchises. It also publishes various entertainment properties across various platforms and a range of genres, such as shooter, action, role-playing, strategy, sports, and family/casual entertainment under the BioShock, Mafia, Sid Meier's Civilization, XCOM series, Borderlands, and Tiny Tina's Wonderland names. In addition, the company publishes sports simulation titles comprising NBA 2K series, a basketball video game; the WWE 2K professional wrestling series; mobile titles, including WWE SuperCard; and PGA TOUR 2K. Further, it offers free-to-play mobile games, such as CSR Racing, Dragon City, Empires & Puzzles, FarmVille 3, Game of Thrones: Legends, Golf Rival, Harry Potter: Puzzles &…",
   "longName": "Take-Two Interactive Software, Inc.",
-  "marketCap": 42909331456,
+  "marketCap": 43426041856,
   "numberOfAnalystOpinions": 28,
   "operatingCashflow": 367100000,
   "operatingMargins": -0.0175,
   "payoutRatio": 0.0,
-  "priceToBook": 11.6796,
+  "priceToBook": 11.8202,
   "profitMargins": -0.0375,
   "quickRatio": 0.825,
   "quoteType": "EQUITY",
@@ -54,7 +48,7 @@
   "returnOnEquity": -0.0677,
   "revenueGrowth": -0.156,
   "sector": "Communication Services",
-  "targetMeanPrice": 287.64,
+  "targetMeanPrice": 290.14,
   "totalCash": 1673600000,
   "totalDebt": 2911399936
  },

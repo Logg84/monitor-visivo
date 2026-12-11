@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-03",
+ "aggiornato": "2026-12-11",
  "dati": {
-  "beta": 0.527,
+  "beta": 0.503,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 6842000000.0,
-    "2023": 7076000000.0,
-    "2024": 7549000000.0,
-    "2025": 8214000000.0
-   },
    "utile_netto": {
     "2022": 1325000000.0,
     "2023": 1597000000.0,
@@ -27,25 +21,25 @@
   "currentRatio": 0.963,
   "debito_netto": 10645999872,
   "debito_netto_su_ebitda": 3.48,
-  "dividendYield": 1.82,
+  "dividendYield": 1.79,
   "earningsGrowth": 3.199,
   "ebitda": 3060000000,
-  "enterpriseToEbitda": 17.959,
-  "fiftyTwoWeekHigh": 170.14,
+  "enterpriseToEbitda": 18.204,
+  "fiftyTwoWeekHigh": 171.33,
   "fiftyTwoWeekLow": 134.26,
   "financialCurrency": "USD",
-  "forwardPE": 24.8566,
+  "forwardPE": 25.1842,
   "freeCashflow": 1327374976,
   "grossMargins": 0.447,
   "industry": "Restaurants",
   "longBusinessSummary": "Yum! Brands, Inc., together with its subsidiaries, develops, operates, and franchises traditional and non-traditional quick service restaurants in the United States, China, and internationally. The company operates in four segments: KFC Division, Taco Bell Division, Pizza Hut Division, and Habit Burger & Grill Division. It also operates restaurants under the KFC, Pizza Hut, Taco Bell, and Habit Burger & Grill brands, which specialize in chicken, Mexican-style food and pizza categories, made-to-order chargrilled burgers, sandwiches, and other products. The company was formerly known as TRICON Global Restaurants, Inc. and changed its name to Yum! Brands, Inc. in May 2002. Yum! Brands, Inc. was incorporated in 1997 and is headquartered in Louisville, Kentucky.",
   "longName": "Yum! Brands, Inc.",
-  "marketCap": 44780417024,
+  "marketCap": 45370589184,
   "numberOfAnalystOpinions": 23,
   "operatingCashflow": 2015000064,
   "operatingMargins": 0.3201,
   "payoutRatio": 0.2383,
-  "priceToBook": -7.2838,
+  "priceToBook": -7.3798,
   "profitMargins": 0.3914,
   "quickRatio": 0.838,
   "quoteType": "EQUITY",
@@ -56,7 +50,7 @@
   "targetMeanPrice": 175.9174,
   "totalCash": 2108000000,
   "totalDebt": 12753999872,
-  "trailingPE": 13.4404
+  "trailingPE": 13.6176
  },
  "v": 3
 }

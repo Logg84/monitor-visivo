@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-03",
+ "aggiornato": "2026-12-11",
  "dati": {
-  "beta": 0.845,
+  "beta": 0.842,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 24875000000.0,
-    "2023": 24119000000.0,
-    "2024": 24250000000.0,
-    "2025": 24510000000.0
-   },
    "utile_netto": {
     "2022": 6998000000.0,
     "2023": 6379000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 28025999360,
   "debito_netto_su_ebitda": 2.11,
   "debtToEquity": 141.303,
-  "dividendYield": 1.87,
+  "dividendYield": 2.0,
   "earningsGrowth": 0.159,
   "ebitda": 13281000448,
-  "enterpriseToEbitda": 15.692,
+  "enterpriseToEbitda": 14.844,
   "fiftyTwoWeekHigh": 315.99,
   "fiftyTwoWeekLow": 219.98,
   "financialCurrency": "USD",
-  "forwardPE": 20.9781,
+  "forwardPE": 19.822,
   "freeCashflow": 5069624832,
   "grossMargins": 0.5577,
   "industry": "Railroads",
   "longBusinessSummary": "Union Pacific Corporation, through its subsidiary, Union Pacific Railroad Company, operates in the railroad business in the United States. It offers transportation services for grain and grain products, fertilizers, food and refrigerated products, and coal and renewables to grain processors, animal feeders, and ethanol and renewable biofuel producers; and construction products, industrial chemicals, plastics, forest products, specialized products, metals and ores, petroleum, liquid petroleum gases, soda ash, and sand, as well as finished automobiles, automotive parts, and merchandise in intermodal containers. The company was founded in 1862 and is headquartered in Omaha, Nebraska.",
   "longName": "Union Pacific Corporation",
-  "marketCap": 179439861760,
+  "marketCap": 170312171520,
   "numberOfAnalystOpinions": 24,
   "operatingCashflow": 10526999552,
   "operatingMargins": 0.4075,
   "payoutRatio": 0.4337,
-  "priceToBook": 8.1494,
+  "priceToBook": 7.7349,
   "profitMargins": 0.289,
   "quickRatio": 0.932,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.3875,
   "revenueGrowth": 0.153,
   "sector": "Industrials",
-  "targetMeanPrice": 329.9583,
+  "targetMeanPrice": 332.7917,
   "totalCash": 3086000128,
   "totalDebt": 31111999488,
-  "trailingPE": 23.5538
+  "trailingPE": 23.0943
  },
  "v": 3
 }

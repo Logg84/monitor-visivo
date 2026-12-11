@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-03",
+ "aggiornato": "2026-12-11",
  "dati": {
-  "beta": 0.324,
+  "beta": 0.313,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 13511000000.0,
-    "2023": 14965000000.0,
-    "2024": 16032000000.0,
-    "2025": 16591000000.0
-   },
    "utile_netto": {
     "2022": 1488000000.0,
     "2023": 1731000000.0,
@@ -28,37 +22,37 @@
   "debito_netto": 14181000448,
   "debito_netto_su_ebitda": 2.64,
   "debtToEquity": 116.609,
-  "dividendYield": 1.08,
+  "dividendYield": 1.09,
   "earningsGrowth": 0.097,
   "ebitda": 5377999872,
-  "enterpriseToEbitda": 16.73,
+  "enterpriseToEbitda": 16.605,
   "fiftyTwoWeekHigh": 256.79,
   "fiftyTwoWeekLow": 196.41,
   "financialCurrency": "USD",
-  "forwardPE": 30.8434,
+  "forwardPE": 30.7248,
   "freeCashflow": 1928999936,
   "grossMargins": 0.4301,
   "industry": "Waste Management",
   "longBusinessSummary": "Republic Services, Inc., together with its subsidiaries, offers environmental services in the United States and Canada. It is involved in the collection and processing of recyclable, solid waste, and industrial waste materials; transportation and disposal of non-hazardous and hazardous waste streams; and other environmental solutions. Its residential collection services include curbside collection of material for transport to transfer stations, landfills, recycling centers, and organics processing facilities; supply of recycling and waste containers; and renting of compactors. The company also engages in the processing and sale of old corrugated containers, old newsprint, aluminum, glass, and other materials; and provision of landfill services. It serves small-container, large-container, and residential customers. The company was incorporated in 1996 and is based in Phoenix, Arizona.",
   "longName": "Republic Services, Inc.",
-  "marketCap": 75306917888,
-  "numberOfAnalystOpinions": 24,
+  "marketCap": 74883473408,
+  "numberOfAnalystOpinions": 25,
   "operatingCashflow": 4499999744,
   "operatingMargins": 0.2012,
   "payoutRatio": 0.3525,
-  "priceToBook": 6.1607,
+  "priceToBook": 6.1261,
   "profitMargins": 0.1292,
   "quickRatio": 0.654,
   "quoteType": "EQUITY",
-  "recommendationKey": "none",
+  "recommendationKey": "buy",
   "returnOnAssets": 0.0626,
   "returnOnEquity": 0.1848,
   "revenueGrowth": 0.082,
   "sector": "Industrials",
-  "targetMeanPrice": 257.4167,
+  "targetMeanPrice": 258.8,
   "totalCash": 92000000,
   "totalDebt": 14273000448,
-  "trailingPE": 34.3811
+  "trailingPE": 34.0457
  },
  "v": 3
 }

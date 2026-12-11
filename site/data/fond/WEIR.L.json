@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-03",
+ "aggiornato": "2026-12-11",
  "dati": {
-  "beta": 1.101,
+  "beta": 1.138,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 2472100000.0,
-    "2023": 2636000000.0,
-    "2024": 2505600000.0,
-    "2025": 2564500000.0
-   },
    "utile_netto": {
     "2022": 213400000.0,
     "2023": 227900000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 1448600000,
   "debito_netto_su_ebitda": 2.78,
   "debtToEquity": 91.086,
-  "dividendYield": 1.85,
+  "dividendYield": 1.84,
   "earningsGrowth": 0.156,
   "ebitda": 521800000,
-  "enterpriseToEbitda": 14.069,
+  "enterpriseToEbitda": 14.375,
   "fiftyTwoWeekHigh": 3580.0,
   "fiftyTwoWeekLow": 2048.0,
   "financialCurrency": "GBP",
-  "forwardPE": 16.3397,
+  "forwardPE": 16.4937,
   "freeCashflow": 124050000,
   "grossMargins": 0.3927,
   "industry": "Specialty Industrial Machinery",
   "longBusinessSummary": "Weir PLC, together with its subsidiaries, produces and sells highly engineered original equipment worldwide. The company provides mining solutions, such as comminution, classification, pumping and slurry transportation, concentrate and filtration, tailings, dewatering, food processing, desulfurisation, dredging, recycling, chemical processing and storage, and swaging machines process solutions; wear parts for surface extraction and earthmoving, underground extraction and earthmoving, hauling, comminution, classification, milling, pumping and slurry transportation, concentrate and filtration, dewatering, dredging, snow removal, chemical processing and storage, fiber processing, food processing, liquor servicing, metal recycling, metal smelting and refining, packaging and belting, rubber lining and protection, rubber sealing, skirting rubber, structural rigging, wire rope rigging, tailings, desulfurisation, recycling, swaging machines, and process solutions; and equipment attachments…",
   "longName": "Weir PLC",
-  "marketCap": 6028191744,
+  "marketCap": 6069729280,
   "numberOfAnalystOpinions": 21,
   "operatingCashflow": 368800000,
   "operatingMargins": 0.1641,
   "payoutRatio": 0.4096,
-  "priceToBook": 2.988,
+  "priceToBook": 3.0086,
   "profitMargins": 0.1001,
   "quickRatio": 1.539,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.1393,
   "revenueGrowth": 0.062,
   "sector": "Industrials",
-  "targetMeanPrice": 3135.7139,
+  "targetMeanPrice": 3119.0479,
   "totalCash": 386600000,
   "totalDebt": 1835200000,
-  "trailingPE": 22.9901
+  "trailingPE": 23.1485
  },
  "v": 3
 }

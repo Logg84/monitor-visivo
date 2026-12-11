@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-03",
+ "aggiornato": "2026-12-11",
  "dati": {
-  "beta": 1.46,
+  "beta": 1.408,
   "bilancio_annuale": {
-   "ricavi": {
-    "2023": 6660900000.0,
-    "2024": 6671200000.0,
-    "2025": 7010700000.0,
-    "2026": 8004200000.0
-   },
    "utile_netto": {
     "2023": 936000000.0,
     "2024": 816000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 3472000128,
   "debito_netto_su_ebitda": 1.65,
   "debtToEquity": 1236.628,
-  "dividendYield": 1.41,
+  "dividendYield": 1.54,
   "earningsGrowth": 0.375,
   "ebitda": 2103500032,
-  "enterpriseToEbitda": 13.948,
+  "enterpriseToEbitda": 12.859,
   "fiftyTwoWeekHigh": 164.8,
   "fiftyTwoWeekLow": 109.13,
   "financialCurrency": "USD",
-  "forwardPE": 14.3153,
+  "forwardPE": 13.0649,
   "freeCashflow": 1368075008,
   "grossMargins": 0.7713,
   "industry": "Luxury Goods",
   "longBusinessSummary": "Tapestry, Inc. provides accessories and lifestyle brand products in North America, Greater China, rest of Asia, and internationally. The company operates in two segments, Coach and Kate Spade. It offers handbags, fashion designs, business cases, computer bags, messenger style bags, backpacks, travel bags, and totes; accessories, such as small leather goods which includes mini and micro handbags, money pieces, wristlets, pouches, and cosmetic cases, as well as novelty accessories, including address books, time management and travel accessories, sketchbooks, and portfolios; and belts, key rings, technology accessories, gifting, straps, and charms. The company also provides women's and men's footwear, which casual and dress shoes, boots, sneakers, and sandals; and other products which includes outerwear, ready-to-wear, jewelry, watches, eyewear, fragrance, scarves, hats, gloves, and other products. It offers its products through retail and outlet stores, brand e-commerce sites, and…",
   "longName": "Tapestry, Inc.",
-  "marketCap": 25928386560,
+  "marketCap": 23762774016,
   "numberOfAnalystOpinions": 20,
   "operatingCashflow": 2062499968,
   "operatingMargins": 0.2367,
   "payoutRatio": 0.2137,
-  "priceToBook": 75.8712,
+  "priceToBook": 69.5342,
   "profitMargins": 0.1968,
   "quickRatio": 0.648,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 4.3381,
   "revenueGrowth": 0.111,
   "sector": "Consumer Cyclical",
-  "targetMeanPrice": 163.55,
+  "targetMeanPrice": 164.25,
   "totalCash": 782000000,
   "totalDebt": 4254000128,
-  "trailingPE": 16.9589
+  "trailingPE": 15.5424
  },
  "v": 3
 }

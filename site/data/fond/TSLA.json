@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-03",
+ "aggiornato": "2026-12-11",
  "dati": {
-  "beta": 1.743,
+  "beta": 1.713,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 81462000000.0,
-    "2023": 96773000000.0,
-    "2024": 97690000000.0,
-    "2025": 94827000000.0
-   },
    "utile_netto": {
     "2022": 12583000000.0,
     "2023": 14999000000.0,
@@ -31,22 +25,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": -0.436,
   "ebitda": 10227999744,
-  "enterpriseToEbitda": 161.312,
+  "enterpriseToEbitda": 131.662,
   "fiftyTwoWeekHigh": 498.83,
   "fiftyTwoWeekLow": 297.38,
   "financialCurrency": "USD",
-  "forwardPE": 196.7192,
+  "forwardPE": 161.2802,
   "freeCashflow": 5210999808,
   "grossMargins": 0.1929,
   "industry": "Auto Manufacturers",
   "longBusinessSummary": "Tesla, Inc. designs, develops, manufactures, leases, and sells electric vehicles, and energy generation and storage systems in the United States, China, and internationally. The company operates in two segments, Automotive; and Energy Generation and Storage. The company offers electric vehicles, as well as sells automotive regulatory credits; and non-warranty maintenance services and collision, automotive insurance services, as well as part sales and retail merchandise sale. It also provides sedans and sport utility vehicles through direct and used vehicle sales, a network of Tesla Superchargers, and in-app upgrades; purchase financing and leasing services; services for electric vehicles through its company-owned service locations and Tesla mobile service technicians; and vehicle limited warranties and extended service plans. In addition, the company engages in the design, manufacture, installation, sale, and leasing of solar energy generation and energy storage products, and related…",
   "longName": "Tesla, Inc.",
-  "marketCap": 1678973468672,
-  "numberOfAnalystOpinions": 41,
+  "marketCap": 1380184621056,
+  "numberOfAnalystOpinions": 42,
   "operatingCashflow": 18709999616,
   "operatingMargins": 0.034,
   "payoutRatio": 0.0,
-  "priceToBook": 18.8047,
+  "priceToBook": 15.4582,
   "profitMargins": 0.0311,
   "quickRatio": 1.239,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.0384,
   "revenueGrowth": -0.002,
   "sector": "Consumer Cyclical",
-  "targetMeanPrice": 421.9768,
+  "targetMeanPrice": 409.7393,
   "totalCash": 45447000064,
   "totalDebt": 16444999680,
-  "trailingPE": 466.7692
+  "trailingPE": 387.9667
  },
  "v": 3
 }

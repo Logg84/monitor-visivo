@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-03",
+ "aggiornato": "2026-12-11",
  "dati": {
-  "beta": 0.28,
+  "beta": 0.309,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 8930700000.0,
-    "2023": 9869200000.0,
-    "2024": 11020100000.0,
-    "2025": 12001300000.0
-   },
    "utile_netto": {
     "2022": 3322000000.0,
     "2023": 3619600000.0,
@@ -31,22 +25,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": -0.39,
   "ebitda": 5100800000,
-  "enterpriseToEbitda": 26.869,
+  "enterpriseToEbitda": 26.109,
   "fiftyTwoWeekHigh": 571.75,
   "fiftyTwoWeekLow": 412.27,
   "financialCurrency": "USD",
-  "forwardPE": 26.7483,
+  "forwardPE": 26.1774,
   "freeCashflow": 2337787392,
   "grossMargins": 0.5481,
   "industry": "Biotechnology",
   "longBusinessSummary": "Vertex Pharmaceuticals Incorporated operates as a biotechnology company in the United States, Europe, and internationally. The company offers transformative medicines for people with serious diseases with a focus on specialty markets, such as cystic fibrosis (CF), sickle cell disease (SCD), transfusion dependent beta thalassemia (TDT), and acute pain. It markets TRIKAFTA/KAFTRIO for people with CF with at least one F508del mutation for 2 years of age and older; ALYFTREK for the treatment for people with CF 6 years of age and older; SYMDEKO/SYMKEVI for treatment of patients with CF 6 years of age and older; ORKAMBI for CF patients 1 year or older; and KALYDECO for the treatment of patients with 1 month or older who have CF with ivacaftor. The company also develops CASGEVY for the treatment of SCD and TDT; JOURNAVX for the treatment of acute pain in adults; VX-522, a CFTR mRNA therapeutic designed to treat the underlying cause of CF, which is in Phase 1/2 clinical trial; inaxaplin for…",
   "longName": "Vertex Pharmaceuticals Incorporated",
-  "marketCap": 135072202752,
+  "marketCap": 132189478912,
   "numberOfAnalystOpinions": 28,
   "operatingCashflow": 3694599936,
   "operatingMargins": 0.3779,
   "payoutRatio": 0.0,
-  "priceToBook": 6.4601,
+  "priceToBook": 6.3222,
   "profitMargins": 0.307,
   "quickRatio": 1.723,
   "quoteType": "EQUITY",
@@ -58,7 +52,7 @@
   "targetMeanPrice": 595.7857,
   "totalCash": 6303300096,
   "totalDebt": 6478400000,
-  "trailingPE": 34.2825
+  "trailingPE": 33.9219
  },
  "v": 3
 }

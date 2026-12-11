@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-03",
+ "aggiornato": "2026-12-11",
  "dati": {
-  "beta": 0.49,
+  "beta": 0.513,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 16158000000.0,
-    "2023": 17456000000.0,
-    "2024": 20046000000.0,
-    "2025": 20553000000.0
-   },
    "utile_netto": {
     "2022": 2948000000.0,
     "2023": 3469000000.0,
@@ -19,21 +13,21 @@
   "country": "United Kingdom",
   "currency": "GBp",
   "debito_netto": -204979011584,
-  "dividendYield": 2.55,
+  "dividendYield": 2.67,
   "earningsGrowth": 0.55,
   "fiftyTwoWeekHigh": 2364.0,
   "fiftyTwoWeekLow": 1471.5,
   "financialCurrency": "USD",
-  "forwardPE": 9.5899,
+  "forwardPE": 9.0369,
   "grossMargins": 0.0,
   "industry": "Banks - Diversified",
   "longBusinessSummary": "Standard Chartered PLC, together with its subsidiaries, provides various banking products and services in Asia, Africa, the Middle East, Europe, and the Americas. The company operates in three segments: Corporate & Investment Banking, Wealth & Retail Banking, and Ventures. It offers retail products, such as deposits, mortgages, credit cards, and personal loans; wealth management products and services that include investments, portfolio management, bancassurance, and wealth advice; and transaction banking services, such as cash management, working capital, trade financing, securities and prime services, and payments and liquidity products. The company also provides mergers and acquisitions, leveraged and acquisition finance, infrastructure and development finance, fund finance, and transportation and sustainable finance solutions. In addition, it offers international banking, private banking, priority banking, wealth solutions, financing for SMEs, and Islamic banking products. Further,…",
   "longName": "Standard Chartered PLC",
-  "marketCap": 43251507200,
+  "marketCap": 40685355008,
   "numberOfAnalystOpinions": 14,
   "operatingMargins": 0.3733,
   "payoutRatio": 0.2954,
-  "priceToBook": 1.3238,
+  "priceToBook": 1.2462,
   "profitMargins": 0.2722,
   "quoteType": "EQUITY",
   "recommendationKey": "buy",
@@ -41,10 +35,10 @@
   "returnOnEquity": 0.109,
   "revenueGrowth": 0.156,
   "sector": "Financial Services",
-  "targetMeanPrice": 2535.0227,
+  "targetMeanPrice": 2545.5781,
   "totalCash": 393488007168,
   "totalDebt": 188508995584,
-  "trailingPE": 11.2067
+  "trailingPE": 10.7914
  },
  "v": 3
 }

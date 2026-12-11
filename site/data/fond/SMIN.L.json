@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-03",
+ "aggiornato": "2026-12-11",
  "dati": {
-  "beta": 0.769,
+  "beta": 0.772,
   "bilancio_annuale": {
-   "ricavi": {
-    "2023": 3037000000.0,
-    "2024": 2778000000.0,
-    "2025": 1898000000.0,
-    "2026": 1937000000.0
-   },
    "utile_netto": {
     "2022": 1033000000.0,
     "2023": 231000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": -1730000000,
   "debito_netto_su_ebitda": -3.97,
   "debtToEquity": 47.063,
-  "dividendYield": 1.78,
+  "dividendYield": 1.74,
   "earningsGrowth": 15.501,
   "ebitda": 436000000,
-  "enterpriseToEbitda": 14.938,
+  "enterpriseToEbitda": 14.871,
   "fiftyTwoWeekHigh": 2885.0,
   "fiftyTwoWeekLow": 2088.0,
   "financialCurrency": "GBP",
-  "forwardPE": 19.4501,
+  "forwardPE": 19.29,
   "freeCashflow": 1153874944,
   "grossMargins": 0.4171,
   "industry": "Specialty Industrial Machinery",
   "longBusinessSummary": "Smiths Group plc operates as an industrial engineering company in Americas, Europe, the Asia Pacific, and internationally. The company operates through two segments, John Crane and Flex-Tek. Its John Crane business offers mechanical seals, seal support systems, power transmission couplings, and specialized filtration systems. The Flex-Tek business offers engineered components, flexible hosing, and rigid tubing that heat and move fluids and gases. It serves energy, process industries, aerospace, construction, and other markets. The company was formerly known as Smiths Industries and changed its name to Smiths Group plc in 2000. Smiths Group plc was founded in 1851 and is headquartered in London, the United Kingdom.",
   "longName": "Smiths Group plc",
-  "marketCap": 7470811648,
+  "marketCap": 7375054336,
   "numberOfAnalystOpinions": 15,
   "operatingCashflow": 241000000,
   "operatingMargins": 0.1915,
   "payoutRatio": 0.9487,
-  "priceToBook": 3.1836,
+  "priceToBook": 3.1574,
   "profitMargins": 1.017,
   "quickRatio": 2.517,
   "quoteType": "EQUITY",
@@ -58,7 +52,7 @@
   "targetMeanPrice": 2954.667,
   "totalCash": 2956000000,
   "totalDebt": 1226000000,
-  "trailingPE": 57.0
+  "trailingPE": 56.5306
  },
  "v": 3
 }

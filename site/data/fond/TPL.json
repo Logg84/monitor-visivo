@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-03",
+ "aggiornato": "2026-12-11",
  "dati": {
-  "beta": 0.58,
+  "beta": 0.647,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 667422000.0,
-    "2023": 631595000.0,
-    "2024": 705823000.0,
-    "2025": 798190000.0
-   },
    "utile_netto": {
     "2022": 446362000.0,
     "2023": 405645000.0,
@@ -28,25 +22,25 @@
   "debito_netto": -351870016,
   "debito_netto_su_ebitda": -0.44,
   "debtToEquity": 0.982,
-  "dividendYield": 0.88,
+  "dividendYield": 0.9,
   "earningsGrowth": 0.376,
   "ebitda": 808473984,
-  "enterpriseToEbitda": 22.958,
+  "enterpriseToEbitda": 22.41,
   "fiftyTwoWeekHigh": 547.2,
   "fiftyTwoWeekLow": 245.26,
   "financialCurrency": "USD",
-  "forwardPE": 3.7451,
+  "forwardPE": 3.4873,
   "freeCashflow": 81014624,
   "grossMargins": 0.9409,
   "industry": "Oil & Gas E&P",
   "longBusinessSummary": "Texas Pacific Land Corporation engages in the land and resource management, and water services and operations businesses. The Land and Resource Management segment manages surface acres of land, and oil and gas royalty interest in Permian Basin. This segment also engages in easements, such as transporting oil, gas and related hydrocarbons, power line and utility, and subsurface wellbore easements. In addition, this segment leases its land for processing, storage, and compression facilities and roads; and is involved in sale of materials, such as caliche, sand, and other material, as well as sells land. The Water Services and Operations segment provides full-service water offerings, including water sourcing, produced-water treatment, infrastructure development, and disposal solutions to operators in the Permian Basin. This segment also holds produced water royalties. The company owns a 1/128th nonparticipating perpetual oil and gas royalty interest (NPRI) under approximately 85,000…",
   "longName": "Texas Pacific Land Corporation",
-  "marketCap": 18888026112,
+  "marketCap": 17587853312,
   "numberOfAnalystOpinions": 2,
   "operatingCashflow": 640931968,
   "operatingMargins": 0.7574,
   "payoutRatio": 0.2742,
-  "priceToBook": 10.4811,
+  "priceToBook": 9.7596,
   "profitMargins": 0.6071,
   "quickRatio": 5.269,
   "quoteType": "EQUITY",
@@ -58,7 +52,7 @@
   "targetMeanPrice": 319.0,
   "totalCash": 369558016,
   "totalDebt": 17688000,
-  "trailingPE": 32.1786
+  "trailingPE": 30.5377
  },
  "v": 3
 }

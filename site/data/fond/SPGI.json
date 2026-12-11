@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-03",
+ "aggiornato": "2026-12-11",
  "dati": {
-  "beta": 1.033,
+  "beta": 1.024,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 11181000000.0,
-    "2023": 12497000000.0,
-    "2024": 14208000000.0,
-    "2025": 15336000000.0
-   },
    "utile_netto": {
     "2022": 3248000000.0,
     "2023": 2626000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 11141999616,
   "debito_netto_su_ebitda": 1.33,
   "debtToEquity": 53.948,
-  "dividendYield": 0.83,
+  "dividendYield": 0.84,
   "earningsGrowth": 0.101,
   "ebitda": 8402999808,
-  "enterpriseToEbitda": 18.122,
+  "enterpriseToEbitda": 17.868,
   "fiftyTwoWeekHigh": 522.4692,
   "fiftyTwoWeekLow": 361.0312,
   "financialCurrency": "USD",
-  "forwardPE": 22.8537,
+  "forwardPE": 22.7952,
   "freeCashflow": 6038875136,
   "grossMargins": 0.7099,
   "industry": "Financial Data & Stock Exchanges",
   "longBusinessSummary": "S&P Global Inc., together with its subsidiaries, provides benchmarks, data, analytics, and workflow solutions in the global capital, energy and commodity, and automotive markets. It operates through four segments: S&P Global Market Intelligence, S&P Global Ratings, S&P Global Energy, and S&P Dow Jones Indices. The S&P Global Market Intelligence segment provides multi-asset-class data and analytics integrated with purpose-built workflow solutions. This segment offers Data, Analytics & Insights, a desktop product suite that provides data, analytics, and third-party research for global finance and corporate professionals; research, reference data, market data, derived analytics, and valuation services; enterprise solutions, such as software and workflow solutions; and credit and risk solutions for selling Ratings' credit ratings and related data and research, analytics, and financial risk solutions. The S&P Global Ratings segment operates as an independent provider of credit ratings,…",
   "longName": "S&P Global Inc.",
-  "marketCap": 133664194560,
+  "marketCap": 133322113024,
   "numberOfAnalystOpinions": 21,
   "operatingCashflow": 5830000128,
   "operatingMargins": 0.4409,
   "payoutRatio": 0.2206,
-  "priceToBook": 6.7815,
+  "priceToBook": 6.7642,
   "profitMargins": 0.306,
   "quickRatio": 0.635,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.1788,
   "revenueGrowth": 0.068,
   "sector": "Financial Services",
-  "targetMeanPrice": 530.6667,
+  "targetMeanPrice": 533.1429,
   "totalCash": 2440999936,
   "totalDebt": 13582999552,
-  "trailingPE": 27.543
+  "trailingPE": 27.4725
  },
  "v": 3
 }

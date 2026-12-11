@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-03",
+ "aggiornato": "2026-12-11",
  "dati": {
-  "beta": 0.549,
+  "beta": 0.573,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 14439000000.0,
-    "2023": 16720000000.0,
-    "2024": 13185000000.0,
-    "2025": 13702000000.0
-   },
    "utile_netto": {
     "2022": 2139000000.0,
     "2023": 3075000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 37440000896,
   "debito_netto_su_ebitda": 6.18,
   "debtToEquity": 84.829,
-  "dividendYield": 3.26,
+  "dividendYield": 3.33,
   "earningsGrowth": 10.363,
   "ebitda": 6058999808,
-  "enterpriseToEbitda": 16.667,
+  "enterpriseToEbitda": 16.487,
   "fiftyTwoWeekHigh": 101.04,
   "fiftyTwoWeekLow": 75.97,
   "financialCurrency": "USD",
-  "forwardPE": 14.8392,
+  "forwardPE": 13.9051,
   "freeCashflow": -11427500032,
   "grossMargins": 0.4481,
   "industry": "Utilities - Diversified",
   "longBusinessSummary": "Sempra engages in the regulated utilities business in the United States and Mexico. It operates through three segments: Sempra California, Sempra Texas Utilities, and Sempra Infrastructure. It also invests in and operates electric and gas utilities and other energy infrastructure that provides energy services to customers. The Sempra California segment provides natural gas and electric services to Southern California and part of central California. As of December 31, 2025, it offered electric services to approximately 3.6 million population and natural gas services to approximately 3.3 million population that covers 4,100 square miles. This segment owns and operates a natural gas distribution, transmission, and storage system that supplies natural gas. As of December 31, 2025, it served a population of 21.3 million covering an area of 24,000 square miles. The Sempra Texas Utilities segment engages in the regulated electricity transmission and distribution utility business. As of…",
   "longName": "Sempra",
-  "marketCap": 53513523200,
+  "marketCap": 50144813056,
   "numberOfAnalystOpinions": 19,
   "operatingCashflow": 5869000192,
   "operatingMargins": 0.2638,
   "payoutRatio": 0.5605,
-  "priceToBook": 1.6053,
+  "priceToBook": 1.5042,
   "profitMargins": 0.2253,
   "quickRatio": 0.089,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.0873,
   "revenueGrowth": 0.013,
   "sector": "Utilities",
-  "targetMeanPrice": 96.8074,
+  "targetMeanPrice": 96.3337,
   "totalCash": 34000000,
   "totalDebt": 37474000896,
-  "trailingPE": 17.5182
+  "trailingPE": 16.4154
  },
  "v": 3
 }

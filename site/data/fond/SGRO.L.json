@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-03",
+ "aggiornato": "2026-12-11",
  "dati": {
-  "beta": 1.187,
+  "beta": 1.167,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 669000000.0,
-    "2023": 749000000.0,
-    "2024": 675000000.0,
-    "2025": 726000000.0
-   },
    "utile_netto": {
     "2022": -1927000000.0,
     "2023": -253000000.0,
@@ -30,22 +24,22 @@
   "debtToEquity": 43.745,
   "dividendYield": 3.39,
   "ebitda": 533000000,
-  "enterpriseToEbitda": 33.091,
+  "enterpriseToEbitda": 32.827,
   "fiftyTwoWeekHigh": 997.4,
   "fiftyTwoWeekLow": 632.2,
   "financialCurrency": "GBP",
-  "forwardPE": 22.9365,
+  "forwardPE": 22.8181,
   "freeCashflow": 300624992,
   "grossMargins": 0.792,
   "industry": "REIT - Industrial",
   "longBusinessSummary": "SEGRO Plc is a UK Real Estate Investment Trust (REIT), listed on the London Stock Exchange and Euronext Paris. The company owns, manages and develops modern warehousing, industrial property and data centres across the UK and seven other European countries, with a portfolio of 10.9 million square meters of space (117 million square feet) valued at 22.0 billion pounds. SEGRO's active approach to asset management and disciplined approach to capital allocation has created a portfolio of high-quality, sustainable buildings in some of Europe's largest cities and at key transport and digital infrastructure hubs. From big-box logistics to urban warehousing and data centres, SEGRO Plc creates the space that enables extraordinary things to happen. It provides the infrastructure of modern economies and everyday life, enabling efficient, low-carbon supply chains and digital connectivity across Europe, helping drive growth and job creation. This space supports a diverse customer base including…",
   "longName": "SEGRO Plc",
-  "marketCap": 12580296704,
+  "marketCap": 12515374080,
   "numberOfAnalystOpinions": 11,
   "operatingCashflow": 452000000,
   "operatingMargins": 0.6926,
   "payoutRatio": 1.4136,
-  "priceToBook": 1.0511,
+  "priceToBook": 1.0457,
   "profitMargins": 0.4,
   "quickRatio": 0.584,
   "quoteType": "EQUITY",
@@ -57,7 +51,7 @@
   "targetMeanPrice": 967.455,
   "totalCash": 176000000,
   "totalDebt": 5234999808,
-  "trailingPE": 42.2636
+  "trailingPE": 42.0455
  },
  "v": 3
 }

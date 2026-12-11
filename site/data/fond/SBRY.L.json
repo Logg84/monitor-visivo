@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-03",
+ "aggiornato": "2026-12-11",
  "dati": {
-  "beta": 0.958,
+  "beta": 0.96,
   "bilancio_annuale": {
-   "ricavi": {
-    "2023": 31491000000.0,
-    "2024": 32238000000.0,
-    "2025": 32772000000.0,
-    "2026": 33647000000.0
-   },
    "utile_netto": {
     "2023": 207000000.0,
     "2024": 137000000.0,
@@ -28,24 +22,24 @@
   "debito_netto": 5549999808,
   "debito_netto_su_ebitda": 3.63,
   "debtToEquity": 115.359,
-  "dividendYield": 4.04,
+  "dividendYield": 4.22,
   "ebitda": 1528999936,
-  "enterpriseToEbitda": 8.488,
+  "enterpriseToEbitda": 8.241,
   "fiftyTwoWeekHigh": 380.3,
   "fiftyTwoWeekLow": 293.7,
   "financialCurrency": "GBP",
-  "forwardPE": 12.6891,
+  "forwardPE": 12.2606,
   "freeCashflow": 1105500032,
   "grossMargins": 0.0664,
   "industry": "Grocery Stores",
   "longBusinessSummary": "J Sainsbury plc, together with its subsidiaries, engages in the food, general merchandise and clothing retailing, and financial services activities in the United Kingdom. The company operates through Retail and Financial Services segments. It sells food, household, general merchandise, clothing, and fuel through convenience stores and supermarkets, as well as online channels. The company also provides banking and insurance services. It offers its products under the Sainsbury's, Argos, Habitat, Tu, Smart Charge, Nectar, Nectar360, and Sainsbury's Bank brand names. The company was founded in 1869 and is headquartered in London, the United Kingdom.",
   "longName": "J Sainsbury plc",
-  "marketCap": 7260367872,
+  "marketCap": 7012100096,
   "numberOfAnalystOpinions": 14,
   "operatingCashflow": 1506000000,
   "operatingMargins": 0.0299,
   "payoutRatio": 0.7211,
-  "priceToBook": 1.3519,
+  "priceToBook": 1.3063,
   "profitMargins": 0.0022,
   "quickRatio": 0.172,
   "quoteType": "EQUITY",
@@ -54,10 +48,10 @@
   "returnOnEquity": 0.0733,
   "revenueGrowth": 0.041,
   "sector": "Consumer Defensive",
-  "targetMeanPrice": 366.429,
+  "targetMeanPrice": 365.714,
   "totalCash": 789000000,
   "totalDebt": 6338999808,
-  "trailingPE": 17.6105
+  "trailingPE": 17.0158
  },
  "v": 3
 }

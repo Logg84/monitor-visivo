@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-03",
+ "aggiornato": "2026-12-11",
  "dati": {
-  "beta": 0.845,
+  "beta": 0.841,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 44915000000.0,
-    "2023": 42857000000.0,
-    "2024": 42879000000.0,
-    "2025": 44557000000.0
-   },
    "utile_netto": {
     "2022": 6950000000.0,
     "2023": 5995000000.0,
@@ -28,25 +22,25 @@
   "debito_netto": 35309001216,
   "debito_netto_su_ebitda": 2.91,
   "debtToEquity": 75.362,
-  "dividendYield": 0.27,
+  "dividendYield": 0.28,
   "earningsGrowth": 0.087,
   "ebitda": 12131999744,
-  "enterpriseToEbitda": 24.376,
+  "enterpriseToEbitda": 23.502,
   "fiftyTwoWeekHigh": 727.56,
   "fiftyTwoWeekLow": 435.27,
   "financialCurrency": "USD",
-  "forwardPE": 24.9945,
+  "forwardPE": 24.1607,
   "freeCashflow": 6441625088,
   "grossMargins": 0.4126,
   "industry": "Diagnostics & Research",
   "longBusinessSummary": "Thermo Fisher Scientific Inc. provides life sciences solutions, analytical instruments, specialty diagnostics, and laboratory products and biopharma services internationally. It operates through four segments: Life Sciences Solutions, Analytical Instruments, Specialty Diagnostics, and Laboratory Products and Biopharma Services. The Life Sciences Solutions segment includes reagents, instruments, and consumables for biological and medical research; discovery and production of drugs and vaccines; and diagnosis of infections and diseases. Its Analytical Instruments segment provides instruments, consumables, software, and services for pharmaceutical, biotechnology, academic, government, environmental, and other research and industrial markets, as well as clinical laboratories. The Specialty Diagnostics segment offers clinical diagnostics products, such as liquid ready-to-use and lyophilized immunodiagnostic reagent kits, calibrators, controls, protein detection assays, and instruments;…",
   "longName": "Thermo Fisher Scientific Inc.",
-  "marketCap": 257326989312,
-  "numberOfAnalystOpinions": 26,
+  "marketCap": 248742133760,
+  "numberOfAnalystOpinions": 27,
   "operatingCashflow": 9324000256,
   "operatingMargins": 0.1906,
   "payoutRatio": 0.097,
-  "priceToBook": 4.6991,
+  "priceToBook": 4.5423,
   "profitMargins": 0.1494,
   "quickRatio": 1.226,
   "quoteType": "EQUITY",
@@ -55,10 +49,10 @@
   "returnOnEquity": 0.1338,
   "revenueGrowth": 0.091,
   "sector": "Healthcare",
-  "targetMeanPrice": 755.1223,
+  "targetMeanPrice": 761.9696,
   "totalCash": 6061000192,
   "totalDebt": 41370001408,
-  "trailingPE": 36.6303
+  "trailingPE": 35.4082
  },
  "v": 3
 }

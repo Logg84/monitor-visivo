@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-03",
+ "aggiornato": "2026-12-11",
  "dati": {
   "beta": 0.917,
   "bilancio_annuale": {
-   "ricavi": {
-    "2022": 74368000000.0,
-    "2023": 82597000000.0,
-    "2024": 82296000000.0,
-    "2025": 83699000000.0
-   },
    "utile_netto": {
     "2022": 13677000000.0,
     "2023": 19142000000.0,
@@ -19,22 +13,22 @@
   "country": "United States",
   "currency": "USD",
   "debito_netto": 2061991936,
-  "dividendYield": 2.44,
+  "dividendYield": 2.6,
   "earningsGrowth": 0.127,
   "fiftyTwoWeekHigh": 97.76,
   "fiftyTwoWeekLow": 72.78,
   "financialCurrency": "USD",
-  "forwardPE": 10.1449,
+  "forwardPE": 9.4628,
   "grossMargins": 0.0,
   "industry": "Banks - Diversified",
   "longBusinessSummary": "Wells Fargo & Company, a financial services company, provides diversified banking, investment, mortgage, and consumer and commercial finance products and services in the United States and internationally. It operates through four segments: Consumer Banking and Lending; Commercial Banking; Corporate and Investment Banking; and Wealth and Investment Management. The company's financial products and services includes checking and savings accounts, and credit and debit cards, as well as home, auto, personal, and small business lending services. It also provides personalized wealth management, brokerage, financial planning, lending, private banking, trust and fiduciary products and services; and financial solutions to private, family owned and public companies through products and services including banking and credit products across multiple industry sectors and municipalities, secured lending and lease products, and treasury management. In addition, it offers a suite of capital markets,…",
   "longName": "Wells Fargo & Company",
-  "marketCap": 243329990656,
+  "marketCap": 226969911296,
   "numberOfAnalystOpinions": 25,
   "operatingCashflow": 28906000384,
   "operatingMargins": 0.3291,
   "payoutRatio": 0.2609,
-  "priceToBook": 1.5335,
+  "priceToBook": 1.4304,
   "profitMargins": 0.2764,
   "quoteType": "EQUITY",
   "recommendationKey": "buy",
@@ -42,10 +36,10 @@
   "returnOnEquity": 0.1291,
   "revenueGrowth": 0.004,
   "sector": "Financial Services",
-  "targetMeanPrice": 96.64,
+  "targetMeanPrice": 96.8,
   "totalCash": 461864009728,
   "totalDebt": 463926001664,
-  "trailingPE": 11.3689
+  "trailingPE": 10.6045
  },
  "v": 3
 }
