@@ -34,6 +34,9 @@ export const PIANO = [
   // 10:30 = borse europee aperte da 2 ore e mezza; 14:45 = Wall Street aperta da un quarto d'ora (ora solare). Il file vale 3 ore nel sito.
   pub("prezzi-live-1030", "prezzi_live.yml", "10:30", LV),
   pub("prezzi-live-1445", "prezzi_live.yml", "14:45", LV),
+  // 11/12/2026: giro dopo la chiusura di Wall Street (21:00 UTC in ora solare): le barre USA sono complete, quindi i titoli fuori
+  // dallo screening (posizioni del portafoglio condiviso, es. ANT) restano con la chiusura vera e non con il prezzo delle 14:45.
+  pub("prezzi-live-2145", "prezzi_live.yml", "21:45", LV),
   // 16/11/2026: pilota riuscito (canary lanciato dal Worker alle 12:30:13 UTC; il cron di GitHub quel giorno non è partito,
   // lo screening delle 06:30 e gli alert delle 07:00/11:00 nemmeno, il report delle 05:00 è partito alle 13:20). Migrati
   // al Worker: canary, report quindicinale, screening e alerts. Per questi lavori lo `schedule:` va TOLTO dal workflow
@@ -59,7 +62,7 @@ export const PIANO = [
   priv("regime-sabato", "regime.yml", "09:30", [6], { attivo: true }),
   priv("registro-segnali", "registro_segnali.yml", "10:00", [0], { attivo: true }),
   priv("alerts-1100", "alerts.yml", "11:00", LV, { attivo: true }),
-  // 19/11/2026: tolto lo screening delle 14:30. Il prezzo di giornata lo danno i giri leggeri «prezzi-live» (10:30 e 14:45, repo pubblico).
+  // 19/11/2026: tolto lo screening delle 14:30. Il prezzo di giornata lo danno i giri leggeri «prezzi-live» (10:30, 14:45 e 21:45, repo pubblico).
   // Era 15:50: d'inverno le borse europee chiudono alle 16:30 UTC. 17:00 è dopo la chiusura tutto l'anno (con la grazia di 15 minuti).
   priv("alerts-1700", "alerts.yml", "17:00", LV, { attivo: true }),
   // 19/11/2026: screening a barre europee chiuse (borse UE chiudono alle 16:30 UTC). 90 minuti dopo gli alert delle 17:00 e 3 ore

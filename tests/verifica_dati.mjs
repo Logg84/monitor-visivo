@@ -135,18 +135,18 @@ for (const [hh, mm, idl, wf] of MIGRATI) {
   assert.match(chiamate.at(-1).url, new RegExp(`monitor-trading-marco/actions/workflows/${wf.replace(".", "\\.")}/dispatches$`));
 }
 ok("migrati: report 05:00 (lun), screening 18:30/22:00, alerts 07:00/11:00/17:00/21:30 → workflow giusto sul repo privato");
-for (const [hh, mm, idl] of [[10, 30, "prezzi-live-1030"], [14, 45, "prezzi-live-1445"]]) {
+for (const [hh, mm, idl] of [[10, 30, "prezzi-live-1030"], [14, 45, "prezzi-live-1445"], [21, 45, "prezzi-live-2145"]]) {
   assert.deepEqual(await lanciati(lun(8, hh, mm)), [idl]);
   assert.equal(chiamate.at(-1).url, "https://api.github.com/repos/Logg84/monitor-visivo/actions/workflows/prezzi_live.yml/dispatches");
   assert.equal(chiamate.at(-1).init.headers.Authorization, "Bearer tok");
 }
-assert.deepEqual(await lanciati(sab(8, 10, 30)), []); assert.deepEqual(await lanciati(sab(8, 14, 45)), []);
-ok("prezzi live: lun-ven 10:30 e 14:45 → prezzi_live.yml sul repo pubblico (token del Worker), sabato niente");
+assert.deepEqual(await lanciati(sab(8, 10, 30)), []); assert.deepEqual(await lanciati(sab(8, 14, 45)), []); assert.deepEqual(await lanciati(sab(8, 21, 45)), []);
+ok("prezzi live: lun-ven 10:30, 14:45 e 21:45 → prezzi_live.yml sul repo pubblico (token del Worker), sabato niente");
 assert.deepEqual(await lanciati(lun(8, 14, 30)), []); ok("14:30: nessuno screening (i prezzi di giornata li danno i giri prezzi-live)");
 assert.deepEqual(await lanciati(lun(8, 6, 30)), []); ok("lunedì 06:30: lo screening del mattino non parte più (dati europei non affidabili prima dell'apertura)");
 assert.deepEqual(await lanciati(sab(8, 6, 30)), []); assert.deepEqual(await lanciati(sab(8, 7, 0)), []); assert.deepEqual(await lanciati(sab(8, 5, 0)), []); ok("sabato: screening e alerts (lun-ven) e report (lun) non partono");
 assert.deepEqual(await lanciati(new Date(lun(8, 5, 0).getTime() + GIORNO)), []); ok("report quindicinale: solo il lunedì (martedì 05:00 niente)");
-assert.deepEqual(await lanciati(lun(8, 21, 45)), []); ok("21:45: nessun lancio (lo screening serale è stato spostato alle 22:00)");
+assert.deepEqual(await lanciati(lun(8, 21, 45)), ["prezzi-live-2145"]); ok("21:45: parte solo il giro leggero dei prezzi live (lo screening serale resta alle 22:00)");
 // 25/11/2026: gruppo del mattino migrato al Worker (lunedì = giorno con più lavori)
 const rep = (u, f) => assert.match(chiamate.at(-1).url, new RegExp(`monitor-trading-marco/actions/workflows/${f}\\.yml/dispatches$`));
 assert.deepEqual(await lanciati(lun(8, 7, 10)), []); ok("07:10: la salute non parte più (spostata alle 08:30)");

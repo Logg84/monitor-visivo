@@ -44,9 +44,9 @@ Controllare anche che gli script trattino allo stesso modo l'input assente (cron
 
 ## Prezzi live (19/11/2026)
 Lo screening delle 14:30 UTC è stato tolto: restano 18:30 (Europa) e 22:00 (USA).
-Giro leggero `prezzi_live.yml` (repo pubblico, minuti gratuiti): lun-ven 10:30 e 14:45 UTC. Scarica da Yahoo le barre giornaliere,
+Giro leggero `prezzi_live.yml` (repo pubblico, minuti gratuiti): lun-ven 10:30, 14:45 e 21:45 UTC (l'ultimo, dall'11/12/2026, a Wall Street chiusa: barre USA complete). Scarica da Yahoo le barre giornaliere,
 tiene un titolo solo se l'ultima barra ha la data di oggi nel fuso della sua borsa, e scrive `site/data/prezzi_live.json`
-(prezzo e variazione sulla chiusura precedente). Il sito (Screening, Watchlist, scheda) lo sovrappone a «Prezzo live» / «Var oggi %»
+(prezzo e variazione sulla chiusura precedente) e, nel campo `posizioni`, l'ultimo prezzo con la data della barra dei titoli con trade aperto nel portafoglio condiviso (anche fuori dallo screening, es. ANT; i portafogli personali non vanno nel file: è pubblico). Il sito (Screening, Watchlist, scheda) lo sovrappone a «Prezzo live» / «Var oggi %»
 solo se il file ha meno di 3 ore; altrimenti mostra la chiusura dello screening. Informativo: non entra in punteggi, segnali o alert.
 Se si scarica meno della metà dei titoli il file precedente non viene toccato e il giro fallisce (si vede in Actions).
 
