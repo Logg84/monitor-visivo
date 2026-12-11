@@ -49,8 +49,21 @@ def estrai(ticker: str, close: pd.Series, adesso: dt.datetime) -> dict | None:
     return {"p": round(p, 4), "v": round(v, 2)}
 
 
-def costruisci(frames: dict[str, pd.Series], richiesti: int, adesso: dt.datetime) -> dict:
-    """Corpo del file pubblico site/data/prezzi_live.json."""
+def ultimo_prezzo(ticker: str, close: pd.Series) -> dict | None:
+    """{'p': ultimo prezzo disponibile, 'd': data della barra} per un titolo IN PORTAFOGLIO, senza il vincolo «barra di oggi».
+    Serve ai titoli fuori dall'universo di screening (nessuna chiusura nello screening): il sito mostra questo prezzo con la sua data.
+    Seduta in corso → la barra è parziale (ultimo prezzo); seduta chiusa → chiusura. Mai in punteggi o segnali."""
+    s = pd.to_numeric(close, errors="coerce").dropna()
+    if len(s) < 1 or esclusi_dal_live(ticker):
+        return None
+    p = float(s.iloc[-1])
+    if not p > 0:
+        return None
+    return {"p": round(p, 4), "d": pd.Timestamp(s.index[-1]).date().isoformat()}
+
+
+def costruisci(frames: dict[str, pd.Series], richiesti: int, adesso: dt.datetime, posizioni=()) -> dict:
+    """Corpo del file pubblico site/data/prezzi_live.json. `posizioni` = ticker con un trade aperto in uno dei portafogli."""
     titoli, fuori = {}, 0
     for t, close in frames.items():
         r = estrai(t, close, adesso)
@@ -58,6 +71,11 @@ def costruisci(frames: dict[str, pd.Series], richiesti: int, adesso: dt.datetime
             titoli[t] = r
         else:
             fuori += 1
+    ultimi = {}
+    for t in sorted(set(posizioni)):
+        r = ultimo_prezzo(t, frames[t]) if t in frames else None
+        if r:
+            ultimi[t] = r
     return {"aggiornato": adesso.astimezone(dt.timezone.utc).isoformat(timespec="seconds"),
             "richiesti": richiesti, "scaricati": len(frames), "in_seduta": len(titoli), "fuori_seduta": fuori,
-            "titoli": dict(sorted(titoli.items()))}
+            "titoli": dict(sorted(titoli.items())), "posizioni": ultimi}

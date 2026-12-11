@@ -22,7 +22,14 @@ window.C = (() => {
     try { const ix = await (await fetch("data/index.json", { cache: "no-store" })).json(); for (const [t, v] of Object.entries(ix.titoli || {})) if (num(v.ultimo) !== null) p[t] = v.ultimo; } catch (e) { /* facoltativo */ }
     const s = await api("/api/screening"); let data = null;
     if (s.ok && s.dati) { data = s.dati.data; for (const r of s.dati.righe || []) { const v = r.extra && num(r.extra.Prezzo); if (v !== null) p[r.ticker] = v; } }
-    return { p, data, righe: s.ok && s.dati ? s.dati.righe || [] : [] };
+    // 11/12/2026: titoli con un trade aperto FUORI dallo screening (es. ANT: mai scesa abbastanza da entrarci) non hanno chiusura qui:
+    // si ripiega sull'ultimo prezzo del giro «prezzi-live» (campo «posizioni», senza limite di età: ha la sua data). Mai in punteggi o segnali.
+    const da = {};
+    try {
+      const lv = await (await fetch("data/prezzi_live.json", { cache: "no-store" })).json();
+      for (const [t, v] of Object.entries((lv && lv.posizioni) || {})) if (p[t] === undefined && num(v && v.p) !== null) { p[t] = v.p; da[t] = v.d || null; }
+    } catch (e) { /* facoltativo */ }
+    return { p, data, da, righe: s.ok && s.dati ? s.dati.righe || [] : [] };
   }
   return { $, esc, num, fmt, dmy, msg, api, erroreDi, prezzi };
 })();

@@ -1,7 +1,7 @@
 // Motore comune di Portafoglio e Portafoglio condiviso: tabella dei trade, P&L, livelli, modifica con salvataggio.
 window.Trade = (cfg) => {
   const { $, esc, num, fmt, dmy, msg, api, erroreDi, prezzi } = window.C;
-  let righe = [], sha = null, puo = false, px = {}, dataPx = null, sel = null;
+  let righe = [], sha = null, puo = false, px = {}, dataPx = null, sel = null, daLive = {};
   const COMM = 1.0;
   const comm = (v) => (num(v) === null ? COMM : num(v));
   const LIV = { sl: "🔴 Stop loss raggiunto", tp3: "🟢 TP3 raggiunto", tp2: "🟢 TP2 raggiunto", tp1: "🟢 TP1 raggiunto", gain: "In guadagno", loss: "In perdita (sopra lo stop)", chiuso: "Chiuso", nd: "Prezzo non disponibile" };
@@ -81,13 +81,13 @@ window.Trade = (cfg) => {
     if (!r.ok) { $("sottotitolo").textContent = erroreDi(r); return; }
     righe = r.dati.righe || []; sha = r.dati.sha; puo = !!r.dati.puo_modificare;
     if (prima) {
-      const p = await prezzi(); px = p.p; dataPx = p.data;
+      const p = await prezzi(); px = p.p; dataPx = p.data; daLive = p.da || {};
       $("tab").addEventListener("click", (e) => { const tr = e.target.closest("tr[data-i]"); if (tr) { sel = tr.dataset.i; disegna(); } });
       const blocco = $("blocco-add") || $("f-add").closest(".box"); blocco.hidden = !puo;
       $("f-add").addEventListener("submit", async (e) => { e.preventDefault(); const g = (i) => ($(i).value === "" ? null : $(i).value);
         righe = [...righe, nuovo(g)]; if (await invia("Trade aggiunto")) $("f-add").reset(); });
     }
-    $("sottotitolo").textContent = `${righe.length} trade${puo ? "" : " · sola lettura"} · prezzi: ultima chiusura dello screening${dataPx ? " del " + dataPx : " (non disponibile)"}`;
+    $("sottotitolo").textContent = `${righe.length} trade${puo ? "" : " · sola lettura"} · prezzi: ultima chiusura dello screening${dataPx ? " del " + dataPx : " (non disponibile)"}${Object.keys(daLive).length ? " · fuori screening, ultimo prezzo disponibile: " + Object.entries(daLive).map(([t, d]) => t + (d ? " (" + dmy(d) + ")" : "")).join(", ") : ""}`;
     disegna();
   }
   carica(true);

@@ -54,6 +54,19 @@ c = live.costruisci(frames, 5, ADESSO)
 check("corpo: conteggi e titoli", c["richiesti"] == 5 and c["scaricati"] == 3 and c["in_seduta"] == 2 and c["fuori_seduta"] == 1 and list(c["titoli"]) == ["AAPL", "BP.L"])
 check("corpo: data in UTC con offset", c["aggiornato"] == "2026-11-19T15:00:00+00:00")
 
+# posizioni aperte (11/12/2026): ultimo prezzo disponibile anche senza barra di oggi, con la data della barra; titolo non scaricato → assente
+c2 = live.costruisci(frames, 5, ADESSO, posizioni=["MSFT", "AAPL", "ZZZ"])
+check("posizioni: MSFT senza barra di oggi ha comunque ultimo prezzo e data", c2["posizioni"]["MSFT"] == {"p": 402.0, "d": "2026-11-18"})
+check("posizioni: AAPL con barra di oggi", c2["posizioni"]["AAPL"] == {"p": 204.0, "d": "2026-11-19"})
+check("posizioni: titolo non scaricato assente, nessun errore", "ZZZ" not in c2["posizioni"] and set(c2["posizioni"]) == {"AAPL", "MSFT"})
+check("posizioni: senza posizioni il campo c'è ed è vuoto; i «titoli» in seduta non cambiano", c["posizioni"] == {} and c2["titoli"] == c["titoli"])
+check("posizioni: prezzo non positivo o indice → escluso", live.ultimo_prezzo("AAPL", serie(["2026-11-19"], [0.0])) is None and live.ultimo_prezzo("^GSPC", serie(["2026-11-19"], [5000.0])) is None)
+
+from basewatch import io as bio  # noqa: E402
+csv = b"ID,Ticker,Direzione,Stato\n1,ant,Long,Aperto\n2,NVDA,Long,Chiuso\n3,googl,Long,\n4,,Long,Aperto\n"
+check("titoli_aperti: maiuscole, chiusi esclusi, stato vuoto = aperto, ticker vuoto saltato", bio.titoli_aperti(csv) == ["ANT", "GOOGL"])
+check("titoli_aperti: file assente/vuoto/senza colonna Ticker → []", bio.titoli_aperti(None) == [] and bio.titoli_aperti(b"") == [] and bio.titoli_aperti(b"A,B\n1,2\n") == [])
+
 # script: file scritto; < metà scaricati → codice 1 e file precedente intatto
 with tempfile.TemporaryDirectory() as d:
     prezzi_live.USCITA = Path(d) / "site" / "data" / "prezzi_live.json"

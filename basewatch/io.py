@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import base64
+import io
 import json
 import os
 import time
@@ -20,6 +21,43 @@ def candidati_dal_vecchio_portale(repo: str, token: str, path: str = "data/watch
     d = json.loads(base64.b64decode(r.json()["content"]))
     out = [str(e["ticker"]).strip().upper() for e in d.get("entries", []) if e.get("ticker")]
     return sorted(dict.fromkeys(out))
+
+
+def _file_privato(repo: str, token: str, path: str) -> bytes | None:
+    """Contenuto di un file del repo privato (API GitHub, token read-only); None se il file non esiste (404)."""
+    r = requests.get(f"https://api.github.com/repos/{repo}/contents/{path}",
+                     headers={"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json"}, timeout=30)
+    if r.status_code == 404:
+        return None
+    r.raise_for_status()
+    return base64.b64decode(r.json()["content"])
+
+
+def titoli_aperti(csv_bytes: bytes | None) -> list[str]:
+    """Ticker con Stato «Aperto» (o stato vuoto) in un CSV di portafoglio (colonne Ticker, Stato). File vuoto/illeggibile → []."""
+    if not csv_bytes:
+        return []
+    try:
+        df = pd.read_csv(io.BytesIO(csv_bytes), dtype=str).fillna("")
+    except Exception:
+        return []
+    if "Ticker" not in df.columns:
+        return []
+    stato = df["Stato"].str.strip() if "Stato" in df.columns else pd.Series([""] * len(df), index=df.index)
+    aperti = df[stato.str.lower() != "chiuso"]
+    return sorted({t.strip().upper() for t in aperti["Ticker"] if t.strip()})
+
+
+def posizioni_aperte_dal_privato(repo: str, token: str) -> list[str]:
+    """Ticker delle posizioni APERTE nel portafoglio CONDIVISO (data/portafoglio_condiviso.csv, visibile a tutti gli utenti).
+    Serve a far comparire un prezzo anche per i titoli fuori dall'universo di screening (es. ANT).
+    ATTENZIONE: il risultato finisce in site/data/prezzi_live.json, un file PUBBLICO: i portafogli personali
+    (data/portafoglio.csv, data/users/*/portafoglio.csv) NON vanno letti qui, altrimenti le posizioni private diventerebbero pubbliche."""
+    try:
+        return titoli_aperti(_file_privato(repo, token, "data/portafoglio_condiviso.csv"))
+    except Exception as e:
+        print(f"⚠️ portafoglio condiviso non letto ({type(e).__name__})")
+        return []
 
 
 def _colonne_titolo(raw: pd.DataFrame, t: str) -> pd.DataFrame:
