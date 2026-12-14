@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-07",
+ "aggiornato": "2026-12-14",
  "dati": {
   "beta": 1.109,
   "bilancio_annuale": {
@@ -24,22 +24,22 @@
   "debtToEquity": 56.961,
   "dividendYield": 0.0,
   "ebitda": 2000359040,
-  "enterpriseToEbitda": 11.056,
+  "enterpriseToEbitda": 11.573,
   "fiftyTwoWeekHigh": 147.25,
   "fiftyTwoWeekLow": 79.6,
   "financialCurrency": "USD",
-  "forwardPE": 5.3923,
+  "forwardPE": 5.4599,
   "freeCashflow": -2278972672,
   "grossMargins": 0.3249,
   "industry": "Telecom Services",
   "longBusinessSummary": "EchoStar Corporation provides pay-tv services in the United States, Mexico, Canada, South and Central America, Asia, Africa, Australia, Europe, India, and the Middle East. The Pay-TV segment offers a direct broadcast and fixed satellite, owned and leased satellites, leased fiber optic networks, in-home services, and call center operation services; digital broadcast operations, including satellite uplinking/downlinking, transmission and, other services to third-party pay-TV providers; multichannel, live-linear and on-demand streaming over-the-top Internet-based domestic, international, Latino, and Freestream video programming services; and receiver systems. Its Wireless segment provides wireless communication services and products; and a range of wireless devices. The Broadband and Satellite Services offers broadband satellite technologies, and internet products and services to consumer customers, including home and small to medium-sized businesses; managed services, equipment,…",
   "longName": "EchoStar Corporation",
-  "marketCap": 26930028544,
+  "marketCap": 27267561472,
   "numberOfAnalystOpinions": 10,
   "operatingCashflow": -83955000,
   "operatingMargins": 0.1121,
   "payoutRatio": 0.0,
-  "priceToBook": 1.5885,
+  "priceToBook": 1.6084,
   "profitMargins": 0.8129,
   "quickRatio": 9.765,
   "quoteType": "EQUITY",
@@ -51,7 +51,7 @@
   "targetMeanPrice": 143.1,
   "totalCash": 13968699392,
   "totalDebt": 9679403008,
-  "trailingPE": 3.3557
+  "trailingPE": 3.3978
  },
  "v": 3
 }

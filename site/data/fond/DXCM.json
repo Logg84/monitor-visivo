@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-07",
+ "aggiornato": "2026-12-14",
  "dati": {
   "beta": 1.423,
   "bilancio_annuale": {
@@ -25,22 +25,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": 0.026,
   "ebitda": 1498800000,
-  "enterpriseToEbitda": 17.762,
+  "enterpriseToEbitda": 19.036,
   "fiftyTwoWeekHigh": 92.59,
   "fiftyTwoWeekLow": 56.72,
   "financialCurrency": "USD",
-  "forwardPE": 24.2759,
+  "forwardPE": 24.687,
   "freeCashflow": 811900032,
   "grossMargins": 0.6342,
   "industry": "Medical Devices",
   "longBusinessSummary": "DexCom, Inc., a medical device company, focuses on the design, development, and commercialization of continuous glucose monitoring (CGM) systems for the management of diabetes and metabolic health in the United States and internationally. The company offers Dexcom G7 and G7 15 Day, an integrated continuous glucose monitoring system; Dexcom G6, a CGM system; Dexcom ONE+ to replace fingerstick blood glucose testing for diabetes treatment decisions; Stelo, a biosensor designed for adults with prediabetes and Type 2 diabetes who do not use insulin; Dexcom Share, a remote monitoring system; and Dexcom Follow application. It markets its products directly to endocrinologists, physicians, and diabetes educators. The company was incorporated in 1999 and is headquartered in San Diego, California.",
   "longName": "DexCom, Inc.",
-  "marketCap": 28430049280,
-  "numberOfAnalystOpinions": 26,
+  "marketCap": 28918614016,
+  "numberOfAnalystOpinions": 27,
   "operatingCashflow": 1414400000,
   "operatingMargins": 0.2397,
   "payoutRatio": 0.0,
-  "priceToBook": 11.2152,
+  "priceToBook": 11.408,
   "profitMargins": 0.1942,
   "quickRatio": 1.342,
   "quoteType": "EQUITY",
@@ -49,10 +49,10 @@
   "returnOnEquity": 0.3767,
   "revenueGrowth": 0.112,
   "sector": "Healthcare",
-  "targetMeanPrice": 97.1539,
+  "targetMeanPrice": 97.1482,
   "totalCash": 1817900032,
   "totalDebt": 1392899968,
-  "trailingPE": 30.0118
+  "trailingPE": 30.5276
  },
  "v": 3
 }

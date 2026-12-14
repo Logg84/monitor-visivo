@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-07",
+ "aggiornato": "2026-12-14",
  "dati": {
   "beta": 1.684,
   "bilancio_annuale": {
@@ -25,22 +25,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": 1.436,
   "ebitda": 962401984,
-  "enterpriseToEbitda": 10.306,
+  "enterpriseToEbitda": 9.775,
   "fiftyTwoWeekHigh": 200.44,
   "fiftyTwoWeekLow": 138.05,
   "financialCurrency": "USD",
-  "forwardPE": 12.7101,
+  "forwardPE": 11.6326,
   "freeCashflow": 573700352,
   "grossMargins": 0.7153,
   "industry": "Medical Instruments & Supplies",
   "longBusinessSummary": "Align Technology, Inc. provides Invisalign clear aligners, Vivera retainers, and iTero intraoral scanners and services in the United States, Switzerland, and internationally. The company's Clear Aligner segment offers Invisalign comprehensive package to treat adults and teens malocclusion and features, and orthodontic needs of teenage or younger patients; and Invisalign First Phase I and Invisalign First Comprehensive Phase 2 package for younger patients between the ages of six and ten years with a mixture of primary/baby and permanent teeth. This segment also provides Invisalign express, Invisalign lite, and Invisalign moderate; Invisalign Go, Invisalign Go express, and Invisalign Go Plus; retention products, Invisalign training, adjusting tools used by dental professionals during treatment, ancillary Invisalign accessory products, and other oral health products; Invisalign Professional Whitening system; Invisalign Palatal Expander, a 3D printed orthodontic device; and 3D printing…",
   "longName": "Align Technology, Inc.",
-  "marketCap": 11008667648,
+  "marketCap": 10075419648,
   "numberOfAnalystOpinions": 14,
   "operatingCashflow": 749892992,
   "operatingMargins": 0.1964,
   "payoutRatio": 0.0,
-  "priceToBook": 2.5642,
+  "priceToBook": 2.3468,
   "profitMargins": 0.1183,
   "quickRatio": 1.228,
   "quoteType": "EQUITY",
@@ -49,10 +49,10 @@
   "returnOnEquity": 0.119,
   "revenueGrowth": 0.019,
   "sector": "Healthcare",
-  "targetMeanPrice": 185.7857,
+  "targetMeanPrice": 185.0714,
   "totalCash": 1144930944,
   "totalDebt": 146459008,
-  "trailingPE": 22.7668
+  "trailingPE": 20.8367
  },
  "v": 3
 }

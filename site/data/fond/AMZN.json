@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-07",
+ "aggiornato": "2026-12-14",
  "dati": {
   "beta": 1.46,
   "bilancio_annuale": {
@@ -25,22 +25,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": -0.031,
   "ebitda": 183719002112,
-  "enterpriseToEbitda": 16.018,
+  "enterpriseToEbitda": 15.892,
   "fiftyTwoWeekHigh": 287.2,
   "fiftyTwoWeekLow": 196.0,
   "financialCurrency": "USD",
-  "forwardPE": 23.3512,
+  "forwardPE": 23.1701,
   "freeCashflow": -34731749376,
   "grossMargins": 0.5137,
   "industry": "Internet Retail",
   "longBusinessSummary": "Amazon.com, Inc. engages in the retail sale of consumer products, advertising, and subscriptions service through online and physical stores in North America and internationally. The company operates through three segments: North America, International, and Amazon Web Services (AWS). It also manufactures and sells electronic devices, including Kindle, fire tablets, fire TVs, echo, ring, blink, and eero; and develops and produces media content. In addition, the company offers programs that enable sellers to sell their products in its stores; and programs that allow authors, independent publishers, musicians, filmmakers, Twitch streamers, skill and app developers, and others to publish and sell content. Further, it provides compute, storage, Artificial intelligence, database, analytics, machine learning, and other services, as well as advertising services through programs, such as sponsored ads, display, and video advertising. Additionally, the company offers Amazon Prime, a membership…",
   "longName": "Amazon.com, Inc.",
-  "marketCap": 2760161624064,
-  "numberOfAnalystOpinions": 60,
+  "marketCap": 2738751537152,
+  "numberOfAnalystOpinions": 61,
   "operatingCashflow": 168300003328,
   "operatingMargins": 0.1309,
   "payoutRatio": 0.0,
-  "priceToBook": 4.4974,
+  "priceToBook": 4.4625,
   "profitMargins": 0.169,
   "quickRatio": 0.793,
   "quoteType": "EQUITY",
@@ -49,10 +49,10 @@
   "returnOnEquity": 0.2742,
   "revenueGrowth": 0.121,
   "sector": "Consumer Cyclical",
-  "targetMeanPrice": 326.6737,
+  "targetMeanPrice": 327.2036,
   "totalCash": 114226003968,
   "totalDebt": 304840998912,
-  "trailingPE": 20.6354
+  "trailingPE": 20.1496
  },
  "v": 3
 }

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-07",
+ "aggiornato": "2026-12-14",
  "dati": {
   "beta": 0.556,
   "bilancio_annuale": {
@@ -25,22 +25,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": -0.215,
   "ebitda": 5569999872,
-  "enterpriseToEbitda": 13.783,
+  "enterpriseToEbitda": 13.52,
   "fiftyTwoWeekHigh": 100.9,
   "fiftyTwoWeekLow": 39.57,
   "financialCurrency": "USD",
-  "forwardPE": 14.1236,
+  "forwardPE": 14.4304,
   "freeCashflow": 2491875072,
   "grossMargins": 0.6798,
   "industry": "Medical Devices",
   "longBusinessSummary": "Boston Scientific Corporation develops, manufactures, and markets medical devices for use in various interventional medical specialties worldwide. The company operates in two segments, MedSurg and Cardiovascular. It offers devices to diagnose and treat a range of gastrointestinal conditions, such as resolution clips, biliary stent systems, stents and electrocautery enhanced delivery systems, SpyGlass, single-use scopes used for diagnostic and therapeutic procedures in the pancreaticobiliary system, in endoscopic retrograde cholangiopancreatography procedures, and single-use duodenoscopes, as well as endoluminal surgery and infection prevention products; devices to treat urological conditions, including ureteral stents, catheters, baskets, guidewires, urinary and bowel dysfunction, sheaths, balloons, single-use digital flexible ureteroscopes, holmium laser systems, penile implants, artificial urinary sphincter, laser system, and hydrogel systems; and devices to treat neurological…",
   "longName": "Boston Scientific Corporation",
-  "marketCap": 64066719744,
-  "numberOfAnalystOpinions": 28,
+  "marketCap": 65458212864,
+  "numberOfAnalystOpinions": 29,
   "operatingCashflow": 4233999872,
   "operatingMargins": 0.1964,
   "payoutRatio": 0.0,
-  "priceToBook": 2.4997,
+  "priceToBook": 2.554,
   "profitMargins": 0.1662,
   "quickRatio": 0.622,
   "quoteType": "EQUITY",
@@ -49,10 +49,10 @@
   "returnOnEquity": 0.1412,
   "revenueGrowth": 0.014,
   "sector": "Healthcare",
-  "targetMeanPrice": 49.5986,
+  "targetMeanPrice": 49.8193,
   "totalCash": 609000000,
   "totalDebt": 11953000448,
-  "trailingPE": 18.6498
+  "trailingPE": 19.0549
  },
  "v": 3
 }

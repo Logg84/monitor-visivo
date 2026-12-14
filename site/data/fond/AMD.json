@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-07",
+ "aggiornato": "2026-12-14",
  "dati": {
   "beta": 2.573,
   "bilancio_annuale": {
@@ -25,22 +25,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": 0.938,
   "ebitda": 11143000064,
-  "enterpriseToEbitda": 65.812,
+  "enterpriseToEbitda": 61.27,
   "fiftyTwoWeekHigh": 658.52,
   "fiftyTwoWeekLow": 188.22,
   "financialCurrency": "USD",
-  "forwardPE": 24.3489,
+  "forwardPE": 23.2021,
   "freeCashflow": 7357125120,
   "grossMargins": 0.56,
   "industry": "Semiconductors",
   "longBusinessSummary": "Advanced Micro Devices, Inc. operates as a semiconductor company internationally. It operates in three segments: Data Center, Client and Gaming, and Embedded. The company offers artificial intelligence (AI) accelerators, microprocessors, and graphics processing units (GPUs) as standalone devices or as incorporated into accelerated processing units, chipsets, and data center and professional GPUs; and embedded processors and semi-custom system-on-chip (SoC) products, microprocessor and SoC development services and technology, data processing units, field programmable gate arrays (FPGA), system on modules, AI network interface cards, and adaptive SoC products. It provides processors under the AMD Ryzen, AMD Ryzen AI, AMD Ryzen PRO, AMD Ryzen Threadripper, AMD Ryzen Threadripper PRO, AMD Athlon, and AMD PRO A-Series brands; graphics under the AMD Radeon graphics and AMD Embedded Radeon graphics; professional graphics under the AMD Radeon Pro graphics brand; and AI and general-purpose…",
   "longName": "Advanced Micro Devices, Inc.",
-  "marketCap": 709510103040,
+  "marketCap": 676094279680,
   "numberOfAnalystOpinions": 49,
   "operatingCashflow": 9123000320,
   "operatingMargins": 0.1782,
   "payoutRatio": 0.0,
-  "priceToBook": 10.2801,
+  "priceToBook": 9.7959,
   "profitMargins": 0.1677,
   "quickRatio": 1.725,
   "quoteType": "EQUITY",
@@ -49,10 +49,10 @@
   "returnOnEquity": 0.1196,
   "revenueGrowth": 0.447,
   "sector": "Technology",
-  "targetMeanPrice": 646.8245,
+  "targetMeanPrice": 643.1306,
   "totalCash": 15776000000,
   "totalDebt": 9210999808,
-  "trailingPE": 91.6004
+  "trailingPE": 87.2863
  },
  "v": 3
 }

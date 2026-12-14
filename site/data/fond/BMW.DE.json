@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-07",
+ "aggiornato": "2026-12-14",
  "dati": {
   "beta": 0.793,
   "bilancio_annuale": {
@@ -24,22 +24,22 @@
   "debtToEquity": 120.725,
   "dividendYield": 7.67,
   "ebitda": 13326999552,
-  "enterpriseToEbitda": 10.422,
-  "fiftyTwoWeekHigh": 97.92,
+  "enterpriseToEbitda": 10.48,
+  "fiftyTwoWeekHigh": 97.3,
   "fiftyTwoWeekLow": 51.98,
   "financialCurrency": "EUR",
-  "forwardPE": 7.3829,
+  "forwardPE": 7.6837,
   "freeCashflow": 3478267904,
   "grossMargins": 0.1224,
   "industry": "Auto Manufacturers",
   "longBusinessSummary": "Bayerische Motoren Werke Aktiengesellschaft develops, manufactures, and sells automobiles and motorcycles, spare parts, and accessories worldwide. It operates through Automotive, Motorcycles, and Financial Services segments. The company offers automobiles under the BMW, MINI, and Rolls-Royce brands. It also develops, manufactures, and sells scooters, and motorcycles for private use and special-purpose vehicles for operational use under the BMW Motorrad brand. In addition, the company provides car rentals; credit financing; leasing that include insurance and service products; financing for dealership and customer deposits; vehicle fleet financing services for corporate car fleets under the Alphabet brand; and financial services for the automotive sector. It sells its products through retail outlet, agent, and independent dealerships. Bayerische Motoren Werke Aktiengesellschaft was founded in 1916 and is headquartered in Munich, Germany.",
   "longName": "Bayerische Motoren Werke Aktiengesellschaft",
-  "marketCap": 34072946688,
+  "marketCap": 34841419776,
   "numberOfAnalystOpinions": 19,
   "operatingCashflow": 4696000000,
   "operatingMargins": 0.0565,
   "payoutRatio": 0.4352,
-  "priceToBook": 0.3543,
+  "priceToBook": 0.3623,
   "profitMargins": 0.0483,
   "quickRatio": 0.706,
   "quoteType": "EQUITY",
@@ -48,10 +48,10 @@
   "returnOnEquity": 0.0625,
   "revenueGrowth": -0.058,
   "sector": "Consumer Cyclical",
-  "targetMeanPrice": 66.3,
+  "targetMeanPrice": 65.2474,
   "totalCash": 15932000256,
   "totalDebt": 118646996992,
-  "trailingPE": 5.7013
+  "trailingPE": 5.8299
  },
  "v": 3
 }

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-07",
+ "aggiornato": "2026-12-14",
  "dati": {
   "beta": 1.017,
   "bilancio_annuale": {
@@ -22,25 +22,25 @@
   "debito_netto": 559220736,
   "debito_netto_su_ebitda": 0.04,
   "debtToEquity": 40.283,
-  "dividendYield": 2.67,
+  "dividendYield": 2.86,
   "earningsGrowth": 0.464,
   "ebitda": 13419352064,
-  "enterpriseToEbitda": 11.465,
+  "enterpriseToEbitda": 10.686,
   "fiftyTwoWeekHigh": 291.09,
   "fiftyTwoWeekLow": 118.15,
   "financialCurrency": "USD",
-  "forwardPE": 15.6075,
+  "forwardPE": 14.7459,
   "freeCashflow": 10684486656,
   "grossMargins": 0.3205,
   "industry": "Information Technology Services",
   "longBusinessSummary": "Accenture plc provides consulting and managed services in the Americas, Europe, the Middle East, Africa, and the Asia Pacific. It offers artificial intelligence and data; cloud consulting; cybersecurity consulting; digital engineering and manufacturing; ecosystem partners; emerging technology; finance and risk management consulting; infrastructure and capital projects; digital learning; supply chain consulting; technology consulting; sustainability consulting; and metaverse solutions, as well as customer services. The company also provides proprietary assets and platforms, such as GenWizard, SynOps and reinvention.AI to clients. It serves aerospace and defense, automotive, banking, capital markets, chemicals, communications and media, consumer goods and services, energy, health, high tech, industrial, insurance, life sciences, natural resources, private equity, public service, retail, software and platforms, travel, and utilities industries. Accenture plc was founded in 1951 and is…",
   "longName": "Accenture plc",
-  "marketCap": 146473353216,
+  "marketCap": 138197123072,
   "numberOfAnalystOpinions": 25,
   "operatingCashflow": 12363345920,
   "operatingMargins": 0.1642,
   "payoutRatio": 0.4808,
-  "priceToBook": 4.6777,
+  "priceToBook": 4.4134,
   "profitMargins": 0.1128,
   "quickRatio": 1.308,
   "quoteType": "EQUITY",
@@ -49,10 +49,10 @@
   "returnOnEquity": 0.2602,
   "revenueGrowth": 0.062,
   "sector": "Technology",
-  "targetMeanPrice": 243.7636,
+  "targetMeanPrice": 246.5636,
   "totalCash": 12837769216,
   "totalDebt": 13396989952,
-  "trailingPE": 18.2854
+  "trailingPE": 17.2522
  },
  "v": 3
 }

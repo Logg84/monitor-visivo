@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-07",
+ "aggiornato": "2026-12-14",
  "dati": {
   "beta": 0.777,
   "bilancio_annuale": {
@@ -22,25 +22,25 @@
   "debito_netto": 56082001920,
   "debito_netto_su_ebitda": 3.37,
   "debtToEquity": 185.439,
-  "dividendYield": 2.5,
+  "dividendYield": 2.46,
   "earningsGrowth": 0.25,
   "ebitda": 16634000384,
-  "enterpriseToEbitda": 18.787,
+  "enterpriseToEbitda": 19.054,
   "fiftyTwoWeekHigh": 332.46,
   "fiftyTwoWeekLow": 199.19,
   "financialCurrency": "USD",
-  "forwardPE": 20.2436,
+  "forwardPE": 20.4304,
   "freeCashflow": 12354875392,
   "grossMargins": 0.5796,
   "industry": "Information Technology Services",
   "longBusinessSummary": "International Business Machines Corporation, together with its subsidiaries, provides integrated solutions and services in the Americas, Europe, the Middle East, Africa, and the Asia Pacific. It operates through Software, Consulting, Infrastructure, and Financing segments. The Software segment offers hybrid cloud and AI platforms that allow clients to realize their digital and AI transformations across the applications, data, and environments in which they operate. The Consulting segment delivers strategy and technology services and intelligent operations, providing business transformation, technology implementation, managed services, application modernization, and AI-powered solutions. The Infrastructure segment provides on-premises and cloud-based server, and storage solutions, as well as life-cycle services for hybrid cloud infrastructure deployment. The Financing segment offers client and commercial financing, and facilitates IBM clients' acquisition of hardware, software, and…",
   "longName": "International Business Machines Corporation",
-  "marketCap": 253367975936,
+  "marketCap": 255891472384,
   "numberOfAnalystOpinions": 24,
   "operatingCashflow": 15831000064,
   "operatingMargins": 0.1838,
   "payoutRatio": 0.5751,
-  "priceToBook": 7.1298,
+  "priceToBook": 7.2008,
   "profitMargins": 0.1599,
   "quickRatio": 0.681,
   "quoteType": "EQUITY",
@@ -49,10 +49,10 @@
   "returnOnEquity": 0.3477,
   "revenueGrowth": 0.047,
   "sector": "Technology",
-  "targetMeanPrice": 259.3538,
+  "targetMeanPrice": 276.3538,
   "totalCash": 11057999872,
   "totalDebt": 67140001792,
-  "trailingPE": 22.8737
+  "trailingPE": 23.1015
  },
  "v": 3
 }

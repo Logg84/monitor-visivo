@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-07",
+ "aggiornato": "2026-12-14",
  "dati": {
   "beta": 1.897,
   "bilancio_annuale": {
@@ -22,25 +22,25 @@
   "debito_netto": 5097800128,
   "debito_netto_su_ebitda": 2.73,
   "debtToEquity": 83.647,
-  "dividendYield": 2.91,
+  "dividendYield": 3.06,
   "earningsGrowth": 25.418,
   "ebitda": 1866300032,
-  "enterpriseToEbitda": 20.957,
+  "enterpriseToEbitda": 20.082,
   "fiftyTwoWeekHigh": 105.91,
   "fiftyTwoWeekLow": 53.42,
   "financialCurrency": "USD",
-  "forwardPE": 13.5864,
+  "forwardPE": 12.7114,
   "freeCashflow": 1538937472,
   "grossMargins": 0.627,
   "industry": "Semiconductors",
   "longBusinessSummary": "Microchip Technology Incorporated develops, manufactures, and sells smart, connected, and secure embedded control solutions in the Americas, Europe, and Asia. It operates in two segments, Semiconductor Products and Technology Licensing. The company offers general-purpose 8-bit, 16-bit, 32-bit, and 64-bit mixed-signal microcontrollers; 32-bit and 64-bit embedded mixed-signal microprocessors; and specialized mixed-signal microcontrollers for automotive, industrial, computing, communications, lighting, power supplies, motor control, human-machine interface, security, wired connectivity, and wireless connectivity applications. It also provides analog products, including power management, linear, mixed-signal, high voltage, thermal management, discrete diodes and MOSFETs, radio frequency (RF), gate drivers, safety, security, timing, application-specific standard products, USB, Ethernet, wireless, and other interface products; field-programmable gate array (FPGA) products; and application…",
   "longName": "Microchip Technology Incorporated",
-  "marketCap": 32958183424,
+  "marketCap": 30835709952,
   "numberOfAnalystOpinions": 25,
   "operatingCashflow": 1529100032,
   "operatingMargins": 0.2157,
   "payoutRatio": 1.3684,
-  "priceToBook": 4.9631,
+  "priceToBook": 4.6435,
   "profitMargins": 0.1496,
   "quickRatio": 1.16,
   "quoteType": "EQUITY",
@@ -49,10 +49,10 @@
   "returnOnEquity": 0.1257,
   "revenueGrowth": 0.422,
   "sector": "Technology",
-  "targetMeanPrice": 85.08,
+  "targetMeanPrice": 84.88,
   "totalCash": 457000000,
   "totalDebt": 5554800128,
-  "trailingPE": 45.5338
+  "trailingPE": 41.058
  },
  "v": 3
 }

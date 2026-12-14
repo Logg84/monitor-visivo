@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-07",
+ "aggiornato": "2026-12-14",
  "dati": {
   "beta": 0.652,
   "bilancio_annuale": {
@@ -22,25 +22,25 @@
   "debito_netto": 4687100064,
   "debito_netto_su_ebitda": 3.12,
   "debtToEquity": 66.141,
-  "dividendYield": 4.15,
+  "dividendYield": 4.21,
   "earningsGrowth": -0.571,
   "ebitda": 1504099968,
-  "enterpriseToEbitda": 12.295,
+  "enterpriseToEbitda": 12.173,
   "fiftyTwoWeekHigh": 72.41,
   "fiftyTwoWeekLow": 43.25,
   "financialCurrency": "USD",
-  "forwardPE": 15.4735,
+  "forwardPE": 15.1561,
   "freeCashflow": 742000000,
   "grossMargins": 0.3891,
   "industry": "Packaged Foods",
   "longBusinessSummary": "McCormick & Company, Incorporated manufactures, markets, and distributes herbs, spices, seasoning mixes, condiments, and other flavorful products to the food industry. It operates in two segments, Consumer and Flavor Solutions. The Consumer segment offers spices, herbs, and seasonings, as well as condiments, sauces, and desserts. This segment markets its products under the McCormick, French's, Frank's RedHot, Lawry's, Cholula Hot Sauce, Club House, Gourmet Garden, and OLD BAY brands in the Americas; Ducros, Schwartz, Kamis, LA Drogheria, and Vahiné brands in Europe, the Middle East, and Africa; and McCormick and DaQiao brands in the Asia/Pacific (APAC), as well as desserts under the Aeroplane brand; and packaged chilled herbs under the Gourmet Garden brand. Its authentic regional brands include Zatarain's, Stubb's, Thai Kitchen, and Simply Asia. The company also supplies its products under private labels. This segment serves retailers, including grocery, mass merchandise, warehouse…",
   "longName": "McCormick & Company, Incorporated",
-  "marketCap": 13380576256,
+  "marketCap": 13106130944,
   "numberOfAnalystOpinions": 14,
   "operatingCashflow": 1140800000,
   "operatingMargins": 0.1634,
   "payoutRatio": 0.3418,
-  "priceToBook": 1.9106,
+  "priceToBook": 1.8714,
   "profitMargins": 0.1939,
   "quickRatio": 0.263,
   "quoteType": "EQUITY",
@@ -52,7 +52,7 @@
   "targetMeanPrice": 54.0979,
   "totalCash": 331100000,
   "totalDebt": 5018200064,
-  "trailingPE": 8.9928
+  "trailingPE": 8.8083
  },
  "v": 3
 }

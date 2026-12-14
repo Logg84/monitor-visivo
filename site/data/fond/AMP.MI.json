@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-07",
+ "aggiornato": "2026-12-14",
  "dati": {
   "beta": 0.95,
   "bilancio_annuale": {
@@ -22,25 +22,25 @@
   "debito_netto": 1074492032,
   "debito_netto_su_ebitda": 3.14,
   "debtToEquity": 116.033,
-  "dividendYield": 2.4,
+  "dividendYield": 2.32,
   "earningsGrowth": 0.002,
   "ebitda": 342017984,
-  "enterpriseToEbitda": 12.525,
+  "enterpriseToEbitda": 12.843,
   "fiftyTwoWeekHigh": 14.39,
   "fiftyTwoWeekLow": 7.836,
   "financialCurrency": "EUR",
-  "forwardPE": 14.0121,
+  "forwardPE": 14.5479,
   "freeCashflow": 354601248,
   "grossMargins": 0.2411,
   "industry": "Medical Distribution",
   "longBusinessSummary": "Amplifon S.p.A. distributes hearing solutions and the fitting of customized products that helps people to rediscover various emotions of sound in Europe, the Middle East, Africa, the Americas, and the Asia Pacific. It operates Ampli-care, a platform to deliver audiological care experience; and Amplifon App to manage the device functions in real-time directly from smartphone. The company also offers Ampli-power and Ampli-mini hearing devices. Amplifon S.p.A. was founded in 1950 and is headquartered in Milan, Italy.",
   "longName": "Amplifon S.p.A.",
-  "marketCap": 4013811968,
+  "marketCap": 4255036416,
   "numberOfAnalystOpinions": 17,
   "operatingCashflow": 416847008,
   "operatingMargins": 0.1066,
   "payoutRatio": 0.9348,
-  "priceToBook": 2.1572,
+  "priceToBook": 2.2454,
   "profitMargins": 0.0312,
   "quickRatio": 0.719,
   "quoteType": "EQUITY",
@@ -49,10 +49,10 @@
   "returnOnEquity": 0.0603,
   "revenueGrowth": 0.021,
   "sector": "Healthcare",
-  "targetMeanPrice": 14.1176,
+  "targetMeanPrice": 14.0941,
   "totalCash": 708982016,
   "totalDebt": 1783474048,
-  "trailingPE": 40.2419
+  "trailingPE": 41.8871
  },
  "v": 3
 }

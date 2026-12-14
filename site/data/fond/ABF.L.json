@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-07",
+ "aggiornato": "2026-12-14",
  "dati": {
   "beta": 0.854,
   "bilancio_annuale": {
@@ -22,25 +22,25 @@
   "debito_netto": 2842999936,
   "debito_netto_su_ebitda": 1.31,
   "debtToEquity": 32.736,
-  "dividendYield": 3.22,
+  "dividendYield": 3.34,
   "earningsGrowth": -0.018,
   "ebitda": 2176999936,
-  "enterpriseToEbitda": 7.673,
+  "enterpriseToEbitda": 7.449,
   "fiftyTwoWeekHigh": 2187.0,
   "fiftyTwoWeekLow": 1729.45,
   "financialCurrency": "GBP",
-  "forwardPE": 11.9537,
+  "forwardPE": 11.5608,
   "freeCashflow": 628625024,
   "grossMargins": 0.0697,
   "industry": "Packaged Foods",
   "longBusinessSummary": "Associated British Foods plc engages in the food, ingredients, and retail businesses in the United Kingdom, Europe, the Americas, Africa, and the Asia Pacific. It operates through Retail, Grocery, and Ingredients segments. The Retail segment is involved in buying and merchandising clothing and accessories through the Primark and Penneys retail chains, which offer women's, men's, and kidswear, as well as beauty, homeware, and accessories. The Grocery segment offers hot beverages, sugar, vegetable oils, balsamic vinegars, bread and baked goods, cereals, international food and meat products to retail, wholesale, and foodservice businesses. The Ingredients segment manufactures yeast and bakery ingredients; specialty ingredients focused on enzymes, procession extracts, health and nutrition; and pharmaceutical delivery systems. The company was incorporated in 1934 and is headquartered in London, the United Kingdom. Associated British Foods plc operates as a subsidiary of Wittington…",
   "longName": "Associated British Foods plc",
-  "marketCap": 13697331200,
+  "marketCap": 13211139072,
   "numberOfAnalystOpinions": 18,
   "operatingCashflow": 2483000064,
   "operatingMargins": 0.0743,
   "payoutRatio": 0.4776,
-  "priceToBook": 1.1801,
+  "priceToBook": 1.1382,
   "profitMargins": 0.0475,
   "quickRatio": 0.639,
   "quoteType": "EQUITY",
@@ -49,10 +49,10 @@
   "returnOnEquity": 0.0818,
   "revenueGrowth": 0.016,
   "sector": "Consumer Defensive",
-  "targetMeanPrice": 1803.889,
+  "targetMeanPrice": 1811.1111,
   "totalCash": 1010000000,
   "totalDebt": 3852999936,
-  "trailingPE": 14.8333
+  "trailingPE": 14.3068
  },
  "v": 3
 }

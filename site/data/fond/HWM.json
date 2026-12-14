@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-07",
+ "aggiornato": "2026-12-14",
  "dati": {
   "beta": 1.254,
   "bilancio_annuale": {
@@ -25,34 +25,34 @@
   "dividendYield": 0.24,
   "earningsGrowth": 0.495,
   "ebitda": 3056999936,
-  "enterpriseToEbitda": 31.088,
+  "enterpriseToEbitda": 31.82,
   "fiftyTwoWeekHigh": 310.0,
   "fiftyTwoWeekLow": 183.52,
   "financialCurrency": "USD",
-  "forwardPE": 34.224,
+  "forwardPE": 35.748,
   "freeCashflow": 1291250048,
   "grossMargins": 0.3663,
   "industry": "Aerospace & Defense",
   "longBusinessSummary": "Howmet Aerospace Inc. provides advanced engineered solutions for the aerospace and transportation industries in the United States, Japan, France, Germany, the United Kingdom, Mexico, Italy, Canada, Poland, China, and internationally. It operates through four segments: Engine Products, Fastening Systems, Engineered Structures, and Forged Wheels. The Engine Products segment offers airfoils and seamless rolled rings primarily for aircraft engines and industrial gas turbines; and rotating and structural parts. The Fastening Systems segment produces aerospace fastening systems, as well as commercial transportation, industrial, and other fasteners; and latches, bearings, fluid fittings, and installation tools. The Engineered Structures segment provides titanium ingots and mill products, aluminum and nickel forgings, and machined components and assemblies for aerospace and defense applications; and titanium forgings, extrusions, and forming and machining services for airframe, wing,…",
   "longName": "Howmet Aerospace Inc.",
-  "marketCap": 90459807744,
+  "marketCap": 94488109056,
   "numberOfAnalystOpinions": 21,
   "operatingCashflow": 2399000064,
   "operatingMargins": 0.2808,
   "payoutRatio": 0.098,
-  "priceToBook": 15.6991,
+  "priceToBook": 16.3982,
   "profitMargins": 0.211,
   "quickRatio": 0.733,
   "quoteType": "EQUITY",
-  "recommendationKey": "none",
+  "recommendationKey": "strong_buy",
   "returnOnAssets": 0.1397,
   "returnOnEquity": 0.3765,
   "revenueGrowth": 0.294,
   "sector": "Industrials",
-  "targetMeanPrice": 296.2857,
+  "targetMeanPrice": 296.7619,
   "totalCash": 507000000,
   "totalDebt": 4621000192,
-  "trailingPE": 44.6039
+  "trailingPE": 45.7823
  },
  "v": 3
 }

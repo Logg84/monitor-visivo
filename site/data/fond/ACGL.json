@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-07",
+ "aggiornato": "2026-12-14",
  "dati": {
   "beta": 0.189,
   "bilancio_annuale": {
@@ -19,22 +19,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": -0.157,
   "ebitda": 5224999936,
-  "enterpriseToEbitda": 6.66,
+  "enterpriseToEbitda": 6.338,
   "fiftyTwoWeekHigh": 113.63,
   "fiftyTwoWeekLow": 87.05,
   "financialCurrency": "USD",
-  "forwardPE": 10.5325,
+  "forwardPE": 10.0707,
   "freeCashflow": 3900875008,
   "grossMargins": 0.3764,
   "industry": "Insurance - Diversified",
   "longBusinessSummary": "Arch Capital Group Ltd., together with its subsidiaries, provides insurance, reinsurance, and mortgage insurance products in the United States, Canada, Bermuda, the United Kingdom, Europe, and Australia. The company operates through three segments: Insurance, Reinsurance, and Mortgage. The Insurance segment offers commercial automobile; commercial multiperil; financial and professional line liability; admitted, excess, and surplus casualty lines; property and short-tail specialty; workers compensation; and casualty insurance. Its Reinsurance segment provides reinsurance products for casualty; marine and aviation; property catastrophe; property excluding property catastrophe; and other specialty products. The Mortgage segment offers U.S. primary mortgage insurance business written predominantly on loans sold to the Federal National Mortgage Association and Federal Home Loan Mortgage Corporation; reinsurance and underwriting services related to the U.S. credit-risk transfer business and…",
   "longName": "Arch Capital Group Ltd.",
-  "marketCap": 34215968768,
+  "marketCap": 32669724672,
   "numberOfAnalystOpinions": 19,
   "operatingCashflow": 5672999936,
   "operatingMargins": 0.271,
   "payoutRatio": 0.0,
-  "priceToBook": 1.5414,
+  "priceToBook": 1.4717,
   "profitMargins": 0.2331,
   "quickRatio": 0.275,
   "quoteType": "EQUITY",
@@ -43,10 +43,10 @@
   "returnOnEquity": 0.1874,
   "revenueGrowth": -0.089,
   "sector": "Financial Services",
-  "targetMeanPrice": 114.2632,
+  "targetMeanPrice": 114.5263,
   "totalCash": 4464999936,
   "totalDebt": 4286000128,
-  "trailingPE": 8.5944
+  "trailingPE": 8.2061
  },
  "v": 3
 }

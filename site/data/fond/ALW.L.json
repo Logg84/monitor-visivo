@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-07",
+ "aggiornato": "2026-12-14",
  "dati": {
   "bilancio_annuale": {
    "utile_netto": {
@@ -14,11 +14,11 @@
   "fiftyTwoWeekLow": 1178.0,
   "financialCurrency": "GBP",
   "longName": "Alliance Witan Ord",
-  "marketCap": 4891201536,
-  "priceToBook": 0.9681,
+  "marketCap": 4858641920,
+  "priceToBook": 0.9616,
   "quoteType": "EQUITY",
   "recommendationKey": "none",
-  "trailingPE": 19.1147
+  "trailingPE": 18.9874
  },
  "v": 3
 }

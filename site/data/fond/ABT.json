@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-07",
+ "aggiornato": "2026-12-14",
  "dati": {
   "beta": 0.53,
   "bilancio_annuale": {
@@ -22,25 +22,25 @@
   "debito_netto": 27140000256,
   "debito_netto_su_ebitda": 2.37,
   "debtToEquity": 60.899,
-  "dividendYield": 2.43,
+  "dividendYield": 2.42,
   "earningsGrowth": -0.436,
   "ebitda": 11457999872,
-  "enterpriseToEbitda": 18.112,
+  "enterpriseToEbitda": 18.156,
   "fiftyTwoWeekHigh": 129.64,
   "fiftyTwoWeekLow": 81.97,
   "financialCurrency": "USD",
-  "forwardPE": 17.9536,
+  "forwardPE": 17.4804,
   "freeCashflow": 6066999808,
   "grossMargins": 0.5717,
   "industry": "Medical Devices",
   "longBusinessSummary": "Abbott Laboratories, together with its subsidiaries, discovers, develops, manufactures, and sells health care products worldwide. It operates in four segments: Established Pharmaceutical Products, Diagnostic Products, Nutritional Products, and Medical Devices. The company offers generic pharmaceuticals for the treatment of pancreatic exocrine insufficiency, irritable bowel syndrome or biliary spasm, intrahepatic cholestasis or depressive symptoms, gynecological disorder, hormone replacement therapy, dyslipidemia, hypertension, hypothyroidism, hypertriglyceridemia, Ménière's disease and vestibular vertigo, pain, fever, inflammation, and migraine, as well as provides anti-infective clarithromycin, influenza vaccine, and products to regulate physiological rhythm of the colon. It also provides laboratory and transfusion medicine systems in the areas of immunoassay, clinical chemistry, hematology, and transfusion serology testing; molecular diagnostics polymerase chain reaction instrument…",
   "longName": "Abbott Laboratories",
-  "marketCap": 184399822848,
-  "numberOfAnalystOpinions": 26,
+  "marketCap": 179550388224,
+  "numberOfAnalystOpinions": 27,
   "operatingCashflow": 8855000064,
   "operatingMargins": 0.1565,
   "payoutRatio": 0.9254,
-  "priceToBook": 3.6138,
+  "priceToBook": 3.5188,
   "profitMargins": 0.0975,
   "quickRatio": 0.825,
   "quoteType": "EQUITY",
@@ -49,10 +49,10 @@
   "returnOnEquity": 0.0914,
   "revenueGrowth": 0.145,
   "sector": "Healthcare",
-  "targetMeanPrice": 119.2465,
+  "targetMeanPrice": 119.2374,
   "totalCash": 4297999872,
   "totalDebt": 31438000128,
-  "trailingPE": 39.7276
+  "trailingPE": 38.6828
  },
  "v": 3
 }

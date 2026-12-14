@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-07",
+ "aggiornato": "2026-12-14",
  "dati": {
   "beta": 1.113,
   "bilancio_annuale": {
@@ -22,25 +22,25 @@
   "debito_netto": 4332999936,
   "debito_netto_su_ebitda": 1.46,
   "debtToEquity": 89.85,
-  "dividendYield": 1.63,
+  "dividendYield": 1.7,
   "earningsGrowth": 0.581,
   "ebitda": 2958000128,
-  "enterpriseToEbitda": 11.644,
+  "enterpriseToEbitda": 11.126,
   "fiftyTwoWeekHigh": 188.8,
   "fiftyTwoWeekLow": 129.95,
   "financialCurrency": "EUR",
-  "forwardPE": 14.6642,
+  "forwardPE": 13.932,
   "freeCashflow": 1745549952,
   "grossMargins": 0.5227,
   "industry": "Footwear & Accessories",
   "longBusinessSummary": "adidas AG, together with its subsidiaries, designs, develops, produces, and markets a range of athletic and sports lifestyle products in Europe, Greater China, Japan, South Korea, Latin America, North America, and internationally. The company offers footwear and apparel, as well as accessories and gear, including bags, balls, sunglasses, and fitness equipment under the adidas brand; golf footwear and apparel under the adidas Golf brand; and outdoor footwear under the Five Ten brand. It sells its products through its own retail stores, mono-branded franchise stores, shop-in-shops, joint ventures with retail partners, and co-branded stores, as well as through its wholesale and e-commerce platforms. The company was formerly known as adidas-Salomon AG and changed its name to adidas AG in June 2006. adidas AG was founded in 1920 and is headquartered in Herzogenaurach, Germany.",
   "longName": "adidas AG",
-  "marketCap": 29129535488,
-  "numberOfAnalystOpinions": 31,
+  "marketCap": 27624873984,
+  "numberOfAnalystOpinions": 30,
   "operatingCashflow": 2996999936,
   "operatingMargins": 0.0918,
   "payoutRatio": 0.3021,
-  "priceToBook": 4.7492,
+  "priceToBook": 4.5039,
   "profitMargins": 0.0609,
   "quickRatio": 0.593,
   "quoteType": "EQUITY",
@@ -49,10 +49,10 @@
   "returnOnEquity": 0.2633,
   "revenueGrowth": 0.094,
   "sector": "Consumer Cyclical",
-  "targetMeanPrice": 197.8387,
+  "targetMeanPrice": 196.8333,
   "totalCash": 1651000064,
   "totalDebt": 5984000000,
-  "trailingPE": 19.4032
+  "trailingPE": 17.6268
  },
  "v": 3
 }

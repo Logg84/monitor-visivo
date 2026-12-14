@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-07",
+ "aggiornato": "2026-12-14",
  "dati": {
   "beta": 1.086,
   "bilancio_annuale": {
@@ -25,22 +25,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": -0.01,
   "ebitda": 921758016,
-  "enterpriseToEbitda": 22.995,
+  "enterpriseToEbitda": 23.184,
   "fiftyTwoWeekHigh": 483.3,
-  "fiftyTwoWeekLow": 247.6,
+  "fiftyTwoWeekLow": 252.04,
   "financialCurrency": "USD",
-  "forwardPE": 19.7172,
+  "forwardPE": 20.4051,
   "freeCashflow": 605018880,
   "grossMargins": 0.8188,
   "industry": "Software - Infrastructure",
   "longBusinessSummary": "F5, Inc. provides multi-cloud application security and delivery solutions in the United States, Europe, the Middle East, Africa, and the Asia Pacific region. The company's distributed cloud services enable its customers to deploy, secure, and operate applications in architecture, from on-premises to the public cloud. It also offers unified, security, networking, and application management solutions, such as web app and API protection; multi-cloud networking; application delivery and deployment; domain name system; content delivery network; and application deployment and orchestration. In addition, the company provides application security and delivery products, including NGINX Plus; NGINX One Console; NGINX Ingress Controller; WAF for NGINX; BIG-IP Packaged Software; and BIG-IP Systems. Further, it provides a range of professional services, including maintenance, consulting, training, and other technical support services. The company sells its products to large enterprise businesses,…",
   "longName": "F5, Inc.",
-  "marketCap": 22539857920,
+  "marketCap": 22445344768,
   "numberOfAnalystOpinions": 9,
   "operatingCashflow": 959489024,
   "operatingMargins": 0.2415,
   "payoutRatio": 0.0,
-  "priceToBook": 5.6152,
+  "priceToBook": 5.5917,
   "profitMargins": 0.2114,
   "quickRatio": 1.458,
   "quoteType": "EQUITY",
@@ -52,7 +52,7 @@
   "targetMeanPrice": 439.6667,
   "totalCash": 1590528000,
   "totalDebt": 245584992,
-  "trailingPE": 31.6198
+  "trailingPE": 30.5597
  },
  "v": 3
 }

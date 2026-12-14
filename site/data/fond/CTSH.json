@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-07",
+ "aggiornato": "2026-12-14",
  "dati": {
   "beta": 0.826,
   "bilancio_annuale": {
@@ -22,25 +22,25 @@
   "debito_netto": 580000000,
   "debito_netto_su_ebitda": 0.14,
   "debtToEquity": 14.478,
-  "dividendYield": 2.0,
+  "dividendYield": 2.15,
   "earningsGrowth": 1.482,
   "ebitda": 4107000064,
-  "enterpriseToEbitda": 7.327,
+  "enterpriseToEbitda": 6.827,
   "fiftyTwoWeekHigh": 87.03,
   "fiftyTwoWeekLow": 37.08,
   "financialCurrency": "USD",
-  "forwardPE": 10.1805,
+  "forwardPE": 9.6533,
   "freeCashflow": 2079250048,
   "grossMargins": 0.3342,
   "industry": "Information Technology Services",
   "longBusinessSummary": "Cognizant Technology Solutions Corporation, a professional services company, provides consulting and technology, and outsourcing services in North America, Europe, and internationally. It operates through four segments: Financial Services; Health Sciences; Products and Resources; and Communications, Media and Technology. It provides services, such as artificial intelligence (AI) and other technology services and solutions, consulting, application development, systems integration, quality engineering and assurance, engineering research and development, application maintenance, infrastructure, security, and business process services and automation. It also offers AI-led automation, which includes advisory, and process and IT automation solutions designed to simplify and accelerate automation adoption; business process outsourcing services, which help deliver business outcomes including revenue growth, increased customer and employee satisfaction, and cost savings; and Cognizant Moment,…",
   "longName": "Cognizant Technology Solutions Corporation",
-  "marketCap": 28556304384,
-  "numberOfAnalystOpinions": 25,
+  "marketCap": 27090042880,
+  "numberOfAnalystOpinions": 27,
   "operatingCashflow": 2694000128,
   "operatingMargins": 0.1634,
   "payoutRatio": 0.2372,
-  "priceToBook": 1.9434,
+  "priceToBook": 1.8436,
   "profitMargins": 0.1175,
   "quickRatio": 1.76,
   "quoteType": "EQUITY",
@@ -49,10 +49,10 @@
   "returnOnEquity": 0.1737,
   "revenueGrowth": 0.046,
   "sector": "Technology",
-  "targetMeanPrice": 69.424,
+  "targetMeanPrice": 70.1556,
   "totalCash": 1552000000,
   "totalDebt": 2132000000,
-  "trailingPE": 11.6569
+  "trailingPE": 11.0584
  },
  "v": 3
 }

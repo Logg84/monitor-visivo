@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-07",
+ "aggiornato": "2026-12-14",
  "dati": {
   "beta": 0.755,
   "bilancio_annuale": {
@@ -25,34 +25,34 @@
   "dividendYield": 0.0,
   "earningsGrowth": 1.548,
   "ebitda": 606740992,
-  "enterpriseToEbitda": 10.847,
+  "enterpriseToEbitda": 11.163,
   "fiftyTwoWeekHigh": 20.44,
   "fiftyTwoWeekLow": 9.618,
   "financialCurrency": "EUR",
-  "forwardPE": 16.618,
+  "forwardPE": 17.2264,
   "freeCashflow": 655885760,
   "grossMargins": 0.2268,
   "industry": "Aerospace & Defense",
   "longBusinessSummary": "Fincantieri S.p.A. operates in the shipbuilding industry worldwide. It operates through four segments: Shipbuilding; Offshore and Specialized Vessels; Underwater; and Equipment, Systems, and Infrastructure. The company designs and constructs cruise ships, submarines, offshore support vessels, specialized vessels, and offshore wind plant vessels, as well as semi-submersible drilling ships and platforms products; cable-laying vessels and ferries; unmanned vessels; expedition cruise vessels; and aircraft carriers, destroyers, frigates, corvettes, patrol vessels, amphibious and logistic support ships, multirole and research vessels, and special vessels. It also provides product lifecycle management, and training and assistance services; cabins, wet units, public areas, catering, glazing, and interior design solutions; and ship repairs, refitting, conversions, and refurbishment services, as well as products that reduce environmental impact. In addition, the company offers technologies in…",
   "longName": "Fincantieri S.p.A.",
-  "marketCap": 4917579776,
+  "marketCap": 5034980864,
   "numberOfAnalystOpinions": 10,
   "operatingCashflow": 684734976,
   "operatingMargins": 0.044,
   "payoutRatio": 0.0,
-  "priceToBook": 2.8804,
+  "priceToBook": 2.9492,
   "profitMargins": 0.0217,
   "quickRatio": 0.739,
   "quoteType": "EQUITY",
-  "recommendationKey": "none",
+  "recommendationKey": "strong_buy",
   "returnOnAssets": 0.0229,
   "returnOnEquity": 0.1494,
   "revenueGrowth": -0.027,
   "sector": "Industrials",
-  "targetMeanPrice": 17.47,
+  "targetMeanPrice": 17.22,
   "totalCash": 590689024,
   "totalDebt": 2510167040,
-  "trailingPE": 24.5
+  "trailingPE": 25.0849
  },
  "v": 3
 }

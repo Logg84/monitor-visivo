@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-07",
+ "aggiornato": "2026-12-14",
  "dati": {
   "beta": 2.164,
   "bilancio_annuale": {
@@ -25,34 +25,34 @@
   "dividendYield": 0.0,
   "earningsGrowth": 0.601,
   "ebitda": 1662311040,
-  "enterpriseToEbitda": 30.705,
+  "enterpriseToEbitda": 32.071,
   "fiftyTwoWeekHigh": 440.0,
   "fiftyTwoWeekLow": 160.23,
   "financialCurrency": "USD",
-  "forwardPE": 15.1701,
+  "forwardPE": 15.956,
   "freeCashflow": -1684611840,
   "grossMargins": 0.3816,
   "industry": "Scientific & Technical Instruments",
   "longBusinessSummary": "Coherent Corp. develops, manufactures, and markets lasers, transceivers, other optical and optoelectronic devices, modules, and systems worldwide. Its products include critical components consisting of detectors, passive optics, thermal solutions, and PICS; silicon photonics and other advanced optical technologies; and coherent transmission components, transport products, optical amplifiers, passive optical components, optical line systems, and multi-rail platform. The company's Datacenter and Communications segment offers transceivers, co-packaged optics, and optical circuit switches, as well as other systems, such as subsystems, modules, and semiconductor devices for datacenter and communications applications; and VCSELS, EELS, pump lasers, and other components, optics, and ICs for datacenter and communication applications. Its Industrial segment offers excimer lasers, solid-state lasers, and CO2 lasers; laser systems for various industrial applications, including semiconductor…",
   "longName": "Coherent Corp.",
-  "marketCap": 47063273472,
+  "marketCap": 49657221120,
   "numberOfAnalystOpinions": 25,
   "operatingCashflow": -59122000,
   "operatingMargins": 0.1411,
   "payoutRatio": 0.0,
-  "priceToBook": 4.1533,
+  "priceToBook": 4.3822,
   "profitMargins": 0.1218,
   "quickRatio": 0.972,
   "quoteType": "EQUITY",
-  "recommendationKey": "buy",
+  "recommendationKey": "none",
   "returnOnAssets": 0.0399,
   "returnOnEquity": 0.0927,
   "revenueGrowth": 0.499,
   "sector": "Technology",
-  "targetMeanPrice": 367.1185,
+  "targetMeanPrice": 370.5185,
   "totalCash": 1754929024,
   "totalDebt": 4346979840,
-  "trailingPE": 49.4721
+  "trailingPE": 52.1988
  },
  "v": 3
 }

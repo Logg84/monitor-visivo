@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-07",
+ "aggiornato": "2026-12-14",
  "dati": {
   "beta": -0.131,
   "bilancio_annuale": {
@@ -22,25 +22,25 @@
   "debito_netto": 13654999040,
   "debito_netto_su_ebitda": 1.87,
   "debtToEquity": 93.127,
-  "dividendYield": 1.68,
+  "dividendYield": 1.74,
   "earningsGrowth": 0.029,
   "ebitda": 7312999936,
-  "enterpriseToEbitda": 13.267,
+  "enterpriseToEbitda": 12.911,
   "fiftyTwoWeekHigh": 774.0,
   "fiftyTwoWeekLow": 470.06,
   "financialCurrency": "USD",
-  "forwardPE": 19.2135,
+  "forwardPE": 19.1876,
   "freeCashflow": 3143124992,
   "grossMargins": 0.2003,
   "industry": "Aerospace & Defense",
   "longBusinessSummary": "Northrop Grumman Corporation operates as an aerospace and defense technology company in the United States, Asia/Pacific, Europe, and internationally. It operates through four segments: Aeronautics Systems, Defense Systems, Mission Systems and Space Systems. The Aeronautics Systems segment designs, develops, produces, integrates, sustains, and modernizes aircraft systems. This segment also offers unmanned autonomous aircraft systems, including high-altitude long-endurance strategic, surveillance and reconnaissance systems; and strategic long-range strike aircraft, tactical fighter and air dominance aircraft, and airborne battle management and command and control systems. Its Defense Systems segment designs, develops, integrates, and produces strategic deterrent systems, tactical weapons, and missile defense solutions; and provides sustainment, modernization, and training services for manned and unmanned aircraft and electronics systems. This segment also offers strategic missiles;…",
   "longName": "Northrop Grumman Corporation",
-  "marketCap": 81699872768,
+  "marketCap": 81614635008,
   "numberOfAnalystOpinions": 25,
   "operatingCashflow": 5265999872,
   "operatingMargins": 0.1328,
   "payoutRatio": 0.3018,
-  "priceToBook": 4.3729,
+  "priceToBook": 4.3684,
   "profitMargins": 0.1037,
   "quickRatio": 1.071,
   "quoteType": "EQUITY",
@@ -52,7 +52,7 @@
   "targetMeanPrice": 638.24,
   "totalCash": 3744000000,
   "totalDebt": 17398999040,
-  "trailingPE": 18.1531
+  "trailingPE": 18.1342
  },
  "v": 3
 }

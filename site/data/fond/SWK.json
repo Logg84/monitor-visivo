@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-07",
+ "aggiornato": "2026-12-14",
  "dati": {
   "beta": 1.119,
   "bilancio_annuale": {
@@ -22,25 +22,25 @@
   "debito_netto": 4408899968,
   "debito_netto_su_ebitda": 2.69,
   "debtToEquity": 58.249,
-  "dividendYield": 3.07,
+  "dividendYield": 3.3,
   "earningsGrowth": 4.388,
   "ebitda": 1640800000,
-  "enterpriseToEbitda": 12.618,
+  "enterpriseToEbitda": 11.904,
   "fiftyTwoWeekHigh": 122.68,
   "fiftyTwoWeekLow": 65.76,
   "financialCurrency": "USD",
-  "forwardPE": 16.6928,
+  "forwardPE": 14.9897,
   "freeCashflow": 1942300032,
   "grossMargins": 0.3216,
   "industry": "Tools & Accessories",
   "longBusinessSummary": "Stanley Black & Decker, Inc. provides hand tools, power tools, outdoor products, and related accessories in the United States, Canada, Other Americas, Europe, and Asia. Its Tools & Outdoor segment offers professional grade corded and cordless electric power tools and equipment, including drills, impact wrenches and drivers, grinders, saws, routers, concrete prep and placement tools, and sanders; pneumatic tools and fasteners; corded and cordless electric power tools; household power tools, hand-held vacuums, and small appliances; leveling and layout tools, planes, hammers, demolition tools, clamps, vises, knives, saws, chisels, and industrial and automotive tools; drill, screwdriver, router bits, abrasives, saw blades, and threading products; tool boxes, sawhorses, medical cabinets, and engineered storage solutions; and electric and gas-powered lawn and garden products. This segment sells its products under the DEWALT, CRAFTSMAN, CUB CADET, STANLEY, BLACK+DECKER, and HUSTLER brands…",
   "longName": "Stanley Black & Decker, Inc.",
-  "marketCap": 16347663360,
+  "marketCap": 14593047552,
   "numberOfAnalystOpinions": 11,
   "operatingCashflow": 1988499968,
   "operatingMargins": 0.0765,
   "payoutRatio": 0.5968,
-  "priceToBook": 1.8488,
+  "priceToBook": 1.6504,
   "profitMargins": 0.0553,
   "quickRatio": 0.467,
   "quoteType": "EQUITY",
@@ -52,7 +52,7 @@
   "targetMeanPrice": 116.4545,
   "totalCash": 741200000,
   "totalDebt": 5150099968,
-  "trailingPE": 19.7025
+  "trailingPE": 17.5878
  },
  "v": 3
 }
