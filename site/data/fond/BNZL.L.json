@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-08",
+ "aggiornato": "2026-12-15",
  "dati": {
   "beta": 0.32,
   "bilancio_annuale": {
@@ -22,25 +22,25 @@
   "debito_netto": 2178400000,
   "debito_netto_su_ebitda": 2.2,
   "debtToEquity": 97.83,
-  "dividendYield": 2.48,
+  "dividendYield": 2.53,
   "earningsGrowth": 0.182,
   "ebitda": 990099968,
-  "enterpriseToEbitda": 11.985,
+  "enterpriseToEbitda": 11.66,
   "fiftyTwoWeekHigh": 3042.0,
   "fiftyTwoWeekLow": 1981.0,
   "financialCurrency": "GBP",
-  "forwardPE": 15.2795,
+  "forwardPE": 14.7722,
   "freeCashflow": 701812480,
   "grossMargins": 0.2874,
   "industry": "Specialty Business Services",
   "longBusinessSummary": "Bunzl plc operates as a distribution and services company in the North America, Continental Europe, the United Kingdom, Ireland, and internationally. It provides personal protection and safety equipment, including gloves, boots, hard hats, ear and eye protection, other workwear, as well as cleaning and hygiene supplies and asset protection products; and healthcare consumables, such as gloves, masks, swabs, gowns, bandages, healthcare devices, and other healthcare related equipment. The company also offers cleaning and hygiene materials comprising chemicals and hygiene paper; goods-not-for-resale, including food packaging, films, labels, and other store supplies; non-food consumables, such as food packaging, disposable tableware, guest amenities, catering equipment, and agricultural supplies; and other products. It serves its products to industrial, construction, e-commerce, hospitals, care homes and other facilities serving the healthcare, public sector customers, grocery stores,…",
   "longName": "Bunzl plc",
-  "marketCap": 9351447552,
+  "marketCap": 9031697408,
   "numberOfAnalystOpinions": 18,
   "operatingCashflow": 996700032,
   "operatingMargins": 0.0661,
   "payoutRatio": 0.4907,
-  "priceToBook": 3.4169,
+  "priceToBook": 3.3035,
   "profitMargins": 0.0406,
   "quickRatio": 0.801,
   "quoteType": "EQUITY",
@@ -52,7 +52,7 @@
   "targetMeanPrice": 2834.111,
   "totalCash": 598099968,
   "totalDebt": 2776499968,
-  "trailingPE": 19.8158
+  "trailingPE": 19.2848
  },
  "v": 3
 }

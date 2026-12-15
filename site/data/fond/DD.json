@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-08",
+ "aggiornato": "2026-12-15",
  "dati": {
   "beta": 1.045,
   "bilancio_annuale": {
@@ -22,24 +22,24 @@
   "debito_netto": 1528000000,
   "debito_netto_su_ebitda": 0.93,
   "debtToEquity": 23.229,
-  "dividendYield": 1.52,
+  "dividendYield": 1.59,
   "ebitda": 1639000064,
-  "enterpriseToEbitda": 13.736,
+  "enterpriseToEbitda": 13.233,
   "fiftyTwoWeekHigh": 162.6,
   "fiftyTwoWeekLow": 120.54,
   "financialCurrency": "USD",
-  "forwardPE": 18.9933,
+  "forwardPE": 18.1796,
   "freeCashflow": 4748624896,
   "grossMargins": 0.3549,
   "industry": "Specialty Chemicals",
   "longBusinessSummary": "DuPont de Nemours, Inc. provides technology-based materials and solutions in the United States, Canada, the Asia Pacific, Latin America, Europe, the Middle East, and Africa. It operates through two segments, Healthcare & Water Technologies and Diversified Industrials. The company offers specialty components for medical devices, packaging and garments, and protective suits under the brand TYVEK; provides water filtration and separation solutions, including elements, modules, and systems serving primarily industrial wastewater and energy markets, municipal and desalination applications, and life sciences and specialty sectors. It also offers AMBERLITE ion exchange resins, FILMTEC reverse osmosis and nanofiltration elements, and INGE and ITEGRATEC ultrafiltration modules. In addition, the company offers engineered products and integrated solutions for the non-residential, residential, and repair-and-remodel construction markets, includes TYVEK house wrap, STYROFOAM insulation, and CORIAN…",
   "longName": "DuPont de Nemours, Inc.",
-  "marketCap": 20672393216,
+  "marketCap": 19719485440,
   "numberOfAnalystOpinions": 17,
   "operatingCashflow": 903000000,
   "operatingMargins": 0.1439,
   "payoutRatio": 0.8362,
-  "priceToBook": 1.524,
+  "priceToBook": 1.4537,
   "profitMargins": 0.0426,
   "quickRatio": 1.584,
   "quoteType": "EQUITY",
@@ -48,10 +48,10 @@
   "returnOnEquity": 0.0218,
   "revenueGrowth": 0.041,
   "sector": "Basic Materials",
-  "targetMeanPrice": 172.9412,
+  "targetMeanPrice": 174.2353,
   "totalCash": 1652000000,
   "totalDebt": 3180000000,
-  "trailingPE": 54.3484
+  "trailingPE": 51.8432
  },
  "v": 3
 }

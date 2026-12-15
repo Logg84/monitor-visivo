@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-08",
+ "aggiornato": "2026-12-15",
  "dati": {
   "beta": 0.801,
   "bilancio_annuale": {
@@ -22,29 +22,29 @@
   "debito_netto": 360700000,
   "debito_netto_su_ebitda": 0.89,
   "debtToEquity": 166.534,
-  "dividendYield": 2.09,
+  "dividendYield": 2.03,
   "earningsGrowth": 0.049,
   "ebitda": 403700000,
-  "enterpriseToEbitda": 11.764,
-  "fiftyTwoWeekHigh": 623.4,
+  "enterpriseToEbitda": 11.775,
+  "fiftyTwoWeekHigh": 622.924,
   "fiftyTwoWeekLow": 418.6,
   "financialCurrency": "GBP",
-  "forwardPE": 13.2012,
+  "forwardPE": 13.2151,
   "freeCashflow": 263187504,
   "grossMargins": 0.799,
   "industry": "Internet Content & Information",
   "longBusinessSummary": "Autotrader Group plc operates an automotive platform in the United Kingdom. The company operates through Autotrader and Autorama segments. It provides vehicle advertisement on its websites for private sellers, as well as insurance and loan finance products to consumers; and display advertising on its websites for manufacturers and their advertising agencies. The company also sells new vehicles and accessories; and facilitates the lease of new vehicles. It offers its products to retailers, home traders, and logistics customers. The company was formerly known as Auto Trader Group plc and changed its name to Autotrader Group plc in January 2026. The company was founded in 1977 and is headquartered in Manchester, the United Kingdom.",
   "longName": "Autotrader Group plc",
-  "marketCap": 4314947072,
+  "marketCap": 4314563072,
   "numberOfAnalystOpinions": 19,
   "operatingCashflow": 322800000,
   "operatingMargins": 0.6239,
   "payoutRatio": 0.3323,
-  "priceToBook": 19.4422,
+  "priceToBook": 19.4626,
   "profitMargins": 0.4623,
   "quickRatio": 1.381,
   "quoteType": "EQUITY",
-  "recommendationKey": "buy",
+  "recommendationKey": "hold",
   "returnOnAssets": 0.3508,
   "returnOnEquity": 0.7259,
   "revenueGrowth": -0.014,
@@ -52,7 +52,7 @@
   "targetMeanPrice": 605.684,
   "totalCash": 15000000,
   "totalDebt": 375700000,
-  "trailingPE": 16.3314
+  "trailingPE": 16.3486
  },
  "v": 3
 }

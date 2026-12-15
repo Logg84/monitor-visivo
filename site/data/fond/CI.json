@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-08",
+ "aggiornato": "2026-12-15",
  "dati": {
   "beta": 0.277,
   "bilancio_annuale": {
@@ -22,25 +22,25 @@
   "debito_netto": 23847000576,
   "debito_netto_su_ebitda": 1.87,
   "debtToEquity": 71.227,
-  "dividendYield": 2.31,
+  "dividendYield": 2.44,
   "earningsGrowth": -0.216,
   "ebitda": 12743999488,
-  "enterpriseToEbitda": 7.473,
+  "enterpriseToEbitda": 7.179,
   "fiftyTwoWeekHigh": 318.05,
-  "fiftyTwoWeekLow": 257.85,
+  "fiftyTwoWeekLow": 249.51,
   "financialCurrency": "USD",
-  "forwardPE": 8.0401,
+  "forwardPE": 7.504,
   "freeCashflow": 8189125120,
   "grossMargins": 0.0909,
   "industry": "Healthcare Plans",
   "longBusinessSummary": "The Cigna Group, together with its subsidiaries, provides insurance and related products and services in the United States. It operates through two segments: Evernorth Health Services and Cigna Healthcare. The Evernorth Health Services segment includes Pharmacy Benefit Services and Specialty and Care Services, offering pharmacy benefit management, drug claim adjudication, retail pharmacy network administration, benefit design consultation, drug utilization review, drug formulary management, pharmacy benefits, home delivery pharmacy, specialty pharmacy, specialty pharmaceutical distribution, and clinical programs for whole-person health outcomes. The Cigna Healthcare segment comprises U.S. Healthcare and International Health, delivering comprehensive medical and coordinated solutions such as employer medical plans, individual and family plans, behavioral health, consumer health engagement, dental, pharmacy management, stop-loss insurance, global health care, and local health care…",
   "longName": "The Cigna Group",
-  "marketCap": 70513287168,
+  "marketCap": 65751793664,
   "numberOfAnalystOpinions": 25,
   "operatingCashflow": 9429999616,
   "operatingMargins": 0.0379,
   "payoutRatio": 0.2729,
-  "priceToBook": 1.6272,
+  "priceToBook": 1.5173,
   "profitMargins": 0.0209,
   "quickRatio": 0.694,
   "quoteType": "EQUITY",
@@ -49,10 +49,10 @@
   "returnOnEquity": 0.1565,
   "revenueGrowth": 0.056,
   "sector": "Healthcare",
-  "targetMeanPrice": 342.5616,
+  "targetMeanPrice": 342.2416,
   "totalCash": 7295000064,
   "totalDebt": 31142000640,
-  "trailingPE": 11.7989
+  "trailingPE": 11.0022
  },
  "v": 3
 }

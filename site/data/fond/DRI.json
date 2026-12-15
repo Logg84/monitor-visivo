@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-08",
+ "aggiornato": "2026-12-15",
  "dati": {
   "beta": 0.592,
   "bilancio_annuale": {
@@ -22,25 +22,25 @@
   "debito_netto": 8369600480,
   "debito_netto_su_ebitda": 3.91,
   "debtToEquity": 415.302,
-  "dividendYield": 2.72,
+  "dividendYield": 2.79,
   "earningsGrowth": -0.067,
   "ebitda": 2142300032,
-  "enterpriseToEbitda": 16.494,
+  "enterpriseToEbitda": 16.19,
   "fiftyTwoWeekHigh": 246.83,
-  "fiftyTwoWeekLow": 177.07,
+  "fiftyTwoWeekLow": 183.34,
   "financialCurrency": "USD",
-  "forwardPE": 19.3289,
+  "forwardPE": 18.2662,
   "freeCashflow": 794787520,
   "grossMargins": 0.2166,
   "industry": "Restaurants",
   "longBusinessSummary": "Darden Restaurants, Inc., together with its subsidiaries, owns and operates full-service restaurants in the United States and Canada. The company operates under Olive Garden, LongHorn Steakhouse, Cheddar's Scratch Kitchen, Chuy's, Yard House, Ruth's Chris Steak House, The Capital Grille, Seasons 52, Eddie V's Prime Seafood, Bahama Breeze, The Capital Burger, Darden and Darden Restaurants brand names. Darden Restaurants, Inc. was founded in 1938 and is based in Orlando, Florida.",
   "longName": "Darden Restaurants, Inc.",
-  "marketCap": 27109117952,
+  "marketCap": 25697087488,
   "numberOfAnalystOpinions": 26,
   "operatingCashflow": 1782499968,
   "operatingMargins": 0.119,
   "payoutRatio": 0.5942,
-  "priceToBook": 13.1245,
+  "priceToBook": 12.4408,
   "profitMargins": 0.0885,
   "quickRatio": 0.106,
   "quoteType": "EQUITY",
@@ -49,10 +49,10 @@
   "returnOnEquity": 0.5543,
   "revenueGrowth": 0.051,
   "sector": "Consumer Cyclical",
-  "targetMeanPrice": 242.5,
+  "targetMeanPrice": 243.8846,
   "totalCash": 220500000,
   "totalDebt": 8590100480,
-  "trailingPE": 23.2621
+  "trailingPE": 22.0505
  },
  "v": 3
 }

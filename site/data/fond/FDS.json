@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-08",
+ "aggiornato": "2026-12-15",
  "dati": {
   "beta": 0.694,
   "bilancio_annuale": {
@@ -22,25 +22,25 @@
   "debito_netto": 1277081952,
   "debito_netto_su_ebitda": 1.42,
   "debtToEquity": 77.049,
-  "dividendYield": 1.42,
+  "dividendYield": 1.55,
   "earningsGrowth": -0.154,
   "ebitda": 900307968,
-  "enterpriseToEbitda": 14.244,
+  "enterpriseToEbitda": 13.165,
   "fiftyTwoWeekHigh": 348.0,
   "fiftyTwoWeekLow": 185.0,
   "financialCurrency": "USD",
-  "forwardPE": 15.5424,
+  "forwardPE": 13.3955,
   "freeCashflow": 653727232,
   "grossMargins": 0.506,
   "industry": "Financial Data & Stock Exchanges",
   "longBusinessSummary": "FactSet Research Systems Inc., together with its subsidiaries, operates as a global data and artificial intelligence solutions provider for the financial markets in the Americas, Europe, the Middle East, Africa, and Asia Pacific. It offers data, products, and analytical applications; and workstations, portfolio analytics, and enterprise data solutions, as well as managed services for supporting data, performance, risk and reporting, and AI-enabled workflows. The company also provides financial data and market intelligence on securities, companies, industries, and people that enable clients to research advisory, dealmaking and investment ideas, as well as analyze, monitor, and manage portfolios; and solutions covering investment lifecycle of investment research, portfolio construction and analysis, trade execution, performance measurement, risk management, and reporting. In addition, it offers banking solutions that supports company and market research; wealth solutions which supports…",
   "longName": "FactSet Research Systems Inc.",
-  "marketCap": 11916766208,
-  "numberOfAnalystOpinions": 16,
+  "marketCap": 10270679040,
+  "numberOfAnalystOpinions": 17,
   "operatingCashflow": 822200000,
   "operatingMargins": 0.2905,
   "payoutRatio": 0.3102,
-  "priceToBook": 5.9531,
+  "priceToBook": 5.1308,
   "profitMargins": 0.2154,
   "quickRatio": 0.518,
   "quoteType": "EQUITY",
@@ -49,10 +49,10 @@
   "returnOnEquity": 0.2547,
   "revenueGrowth": 0.063,
   "sector": "Financial Services",
-  "targetMeanPrice": 311.1875,
+  "targetMeanPrice": 315.4118,
   "totalCash": 265332000,
   "totalDebt": 1542413952,
-  "trailingPE": 23.199
+  "trailingPE": 19.3697
  },
  "v": 3
 }

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-08",
+ "aggiornato": "2026-12-15",
  "dati": {
   "beta": 1.021,
   "bilancio_annuale": {
@@ -22,25 +22,25 @@
   "debito_netto": 20054689152,
   "debito_netto_su_ebitda": 5.95,
   "debtToEquity": 69.085,
-  "dividendYield": 2.93,
+  "dividendYield": 3.03,
   "earningsGrowth": 2.205,
   "ebitda": 3367802112,
-  "enterpriseToEbitda": 25.497,
+  "enterpriseToEbitda": 24.877,
   "fiftyTwoWeekHigh": 208.14,
   "fiftyTwoWeekLow": 146.23,
   "financialCurrency": "USD",
-  "forwardPE": 57.5989,
+  "forwardPE": 55.1397,
   "freeCashflow": 3930522112,
   "grossMargins": 0.5703,
   "industry": "REIT - Specialty",
   "longBusinessSummary": "Digital Realty Trust, Inc. brings companies and data together by delivering the full spectrum of data center, colocation and interconnection solutions. Platform DIGITAL, the company's global data center platform, provides customers with a secure data meeting place and a proven Pervasive Datacenter Architecture (PDx) solution methodology for powering innovation, from cloud and digital transformation to emerging technologies like artificial intelligence (AI), and efficiently managing Data Gravity challenges. Digital Realty gives its customers access to the connected data communities that matter to them with a global data center footprint of 300+ facilities in 55+ metros across 30+ countries on six continents. Digital Realty Trust, Inc. was founded in 2004 and is based in Austin, Texas.",
   "longName": "Digital Realty Trust, Inc.",
-  "marketCap": 64143331328,
+  "marketCap": 63442644992,
   "numberOfAnalystOpinions": 33,
   "operatingCashflow": 2696439040,
   "operatingMargins": 0.1885,
   "payoutRatio": 2.0591,
-  "priceToBook": 2.2812,
+  "priceToBook": 2.2563,
   "profitMargins": 0.1309,
   "quickRatio": 0.574,
   "quoteType": "EQUITY",
@@ -49,10 +49,10 @@
   "returnOnEquity": 0.0334,
   "revenueGrowth": 0.207,
   "sector": "Real Estate",
-  "targetMeanPrice": 223.697,
+  "targetMeanPrice": 222.4545,
   "totalCash": 837094016,
   "totalDebt": 20891783168,
-  "trailingPE": 70.2996
+  "trailingPE": 69.5316
  },
  "v": 3
 }

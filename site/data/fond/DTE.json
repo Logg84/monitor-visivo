@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-08",
+ "aggiornato": "2026-12-15",
  "dati": {
   "beta": 0.347,
   "bilancio_annuale": {
@@ -22,25 +22,25 @@
   "debito_netto": 28749000128,
   "debito_netto_su_ebitda": 8.0,
   "debtToEquity": 227.149,
-  "dividendYield": 3.38,
+  "dividendYield": 3.48,
   "earningsGrowth": 0.119,
   "ebitda": 3592000000,
-  "enterpriseToEbitda": 16.006,
+  "enterpriseToEbitda": 15.757,
   "fiftyTwoWeekHigh": 155.75,
   "fiftyTwoWeekLow": 119.68,
   "financialCurrency": "USD",
-  "forwardPE": 16.7507,
+  "forwardPE": 16.5367,
   "freeCashflow": -2702000128,
   "grossMargins": 0.2889,
   "industry": "Utilities - Regulated Electric",
   "longBusinessSummary": "DTE Energy Company engages in energy-related businesses and services. The company operates through four segments: Electric, Gas, DTE Vantage, and Energy Trading. The company's Electric segment generates, purchases, distributes, and sells electricity to approximately 2.3 million residential, commercial, and industrial customers in southeastern Michigan. It generates electricity through coal-fired plants, natural gas plant, hydroelectric pumped storage, and nuclear plants, as well as wind and solar assets. This segment owns and operates 702 distribution substations with a capacity of approximately 37,870,000 kilovolt-amperes (kVA) and approximately 4,56,900 line transformers with a capacity of approximately 33,770,000 kVA. The company's Gas segment purchases, stores, transports, distributes, and sells natural gas to approximately 1.4 million residential, commercial, and industrial customers throughout Michigan; and sells storage and transportation capacity. This segment has…",
   "longName": "DTE Energy Company",
-  "marketCap": 28439240704,
-  "numberOfAnalystOpinions": 14,
+  "marketCap": 27600343040,
+  "numberOfAnalystOpinions": 15,
   "operatingCashflow": 3495000064,
   "operatingMargins": 0.1376,
   "payoutRatio": 0.7104,
-  "priceToBook": 2.2453,
+  "priceToBook": 2.1791,
   "profitMargins": 0.0821,
   "quickRatio": 0.281,
   "quoteType": "EQUITY",
@@ -49,10 +49,10 @@
   "returnOnEquity": 0.1102,
   "revenueGrowth": 0.057,
   "sector": "Utilities",
-  "targetMeanPrice": 152.1071,
+  "targetMeanPrice": 152.3667,
   "totalCash": 33000000,
   "totalDebt": 28782000128,
-  "trailingPE": 20.8262
+  "trailingPE": 20.4299
  },
  "v": 3
 }

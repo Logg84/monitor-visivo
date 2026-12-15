@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-08",
+ "aggiornato": "2026-12-15",
  "dati": {
   "beta": 2.434,
   "bilancio_annuale": {
@@ -29,18 +29,18 @@
   "fiftyTwoWeekHigh": 34.03,
   "fiftyTwoWeekLow": 21.45,
   "financialCurrency": "USD",
-  "forwardPE": 11.2579,
+  "forwardPE": 11.0138,
   "freeCashflow": 1807624960,
   "grossMargins": 0.5538,
   "industry": "Travel Services",
   "longBusinessSummary": "Carnival Corporation Ltd., a cruise company, provides leisure travel services. The company operates through four segments: North America Cruise Operations, Europe Cruise Operations, Cruise Support, and Tour and Other. It operates port destinations and islands, as well as owns and operates hotels, lodges, glass-domed railcars, and motorcoaches. The company offers its services under the AIDA Cruises, Carnival Cruise Line, Costa Cruises, Cunard, Holland America Line, P&O Cruises (Australia), P&O Cruises (UK), Princess Cruises, and Seabourn brands. It sells its cruises through travel agents, tour operators, vacation planners, websites, and onboard future cruise consultants. Carnival Corporation Ltd. was founded in 1972 and is headquartered in Miami, Florida.",
   "longName": "Carnival Corporation Ltd.",
-  "marketCap": 39007141888,
+  "marketCap": 38065913856,
   "numberOfAnalystOpinions": 27,
   "operatingCashflow": 6821000192,
   "operatingMargins": 0.1592,
   "payoutRatio": 0.1982,
-  "priceToBook": 2.7644,
+  "priceToBook": 2.6977,
   "profitMargins": 0.1137,
   "quickRatio": 0.152,
   "quoteType": "EQUITY",
@@ -49,10 +49,10 @@
   "returnOnEquity": 0.24,
   "revenueGrowth": 0.035,
   "sector": "Consumer Cyclical",
-  "targetMeanPrice": 33.8222,
+  "targetMeanPrice": 34.2667,
   "totalCash": 1220000000,
   "totalDebt": 25162000384,
-  "trailingPE": 12.7797
+  "trailingPE": 12.4714
  },
  "v": 3
 }

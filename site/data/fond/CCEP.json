@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-08",
+ "aggiornato": "2026-12-15",
  "dati": {
   "beta": 0.442,
   "bilancio_annuale": {
@@ -22,25 +22,25 @@
   "debito_netto": 10194999680,
   "debito_netto_su_ebitda": 2.89,
   "debtToEquity": 139.064,
-  "dividendYield": 2.04,
+  "dividendYield": 2.14,
   "earningsGrowth": 0.09,
   "ebitda": 3531000064,
-  "enterpriseToEbitda": 18.364,
-  "fiftyTwoWeekHigh": 122.86,
+  "enterpriseToEbitda": 17.666,
+  "fiftyTwoWeekHigh": 123.02,
   "fiftyTwoWeekLow": 84.66,
   "financialCurrency": "EUR",
-  "forwardPE": 22.0763,
+  "forwardPE": 21.1613,
   "freeCashflow": 1583000064,
   "grossMargins": 0.3557,
   "industry": "Beverages - Non-Alcoholic",
   "longBusinessSummary": "Coca-Cola Europacific Partners PLC, together with its subsidiaries, produces, distributes, and sells a range of non-alcoholic ready-to-drink beverages. It offers flavours, mixers, energy drinks, soft drinks, water, enhanced water, isotonic drinks, tea and coffee, juices, and other drinks. The company provides its products under the Coca-Cola Original Taste, Coca-Cola Zero Sugar, Diet Coke, Sprite, Sprite Zero Sugar, Fanta, Fanta Zero Sugar, Monster Energy, A&W, Absolut Vodka & SPRITE, Ades, Appletiser, aquaBona, Aquarius, BACARDÍ Mixed with Coca Cola RTD, Barista Bros, Bonaqua, BURN, Deep Spring, Dr Pepper, Dr Pepper Zero Sugar, Feral Brewing Co, Fuze Tea, Giancarlo Coffee, GLACEAU smartwater, Grinders, HALO, Jack Daniel's & Coca-Cola ready-to-drink, Kristal, L&P, MER, Minute Maid, Mother, Mount Franklin, Nordic Mist, Nutriboost, Oasis, Pulpy, pump, pumped, Reign, Rekorderlig Cider, Relentless, Royal, Royal Bliss, Schweppes, Schweppes Mix, SOCO, URGE, Vilas del Turbón, Voyage, Wilkins…",
   "longName": "Coca-Cola Europacific Partners PLC",
-  "marketCap": 53655793664,
+  "marketCap": 51409870848,
   "numberOfAnalystOpinions": 12,
   "operatingCashflow": 3001999872,
   "operatingMargins": 0.1357,
   "payoutRatio": 0.4662,
-  "priceToBook": 5.8324,
+  "priceToBook": 5.5894,
   "profitMargins": 0.0935,
   "quickRatio": 0.592,
   "quoteType": "EQUITY",
@@ -49,10 +49,10 @@
   "returnOnEquity": 0.2354,
   "revenueGrowth": 0.044,
   "sector": "Consumer Defensive",
-  "targetMeanPrice": 117.045,
+  "targetMeanPrice": 118.1444,
   "totalCash": 1994000000,
   "totalDebt": 12188999680,
-  "trailingPE": 23.3124
+  "trailingPE": 22.6429
  },
  "v": 3
 }

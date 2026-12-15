@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-08",
+ "aggiornato": "2026-12-15",
  "dati": {
   "beta": 1.367,
   "bilancio_annuale": {
@@ -22,25 +22,25 @@
   "debito_netto": -10772099840,
   "debito_netto_su_ebitda": -0.67,
   "debtToEquity": 8.897,
-  "dividendYield": 0.7,
+  "dividendYield": 0.73,
   "earningsGrowth": 1.359,
   "ebitda": 16181000192,
-  "enterpriseToEbitda": 1753.417,
+  "enterpriseToEbitda": 1671.867,
   "fiftyTwoWeekHigh": 1999.96,
   "fiftyTwoWeekLow": 1010.01,
   "financialCurrency": "EUR",
-  "forwardPE": 20.7699,
+  "forwardPE": 19.8704,
   "freeCashflow": 10374124544,
   "grossMargins": 0.5434,
   "industry": "Semiconductor Equipment & Materials",
   "longBusinessSummary": "ASML Holding N.V. provides lithography solutions for the development, production, marketing, sales, upgrading, and servicing of advanced semiconductor equipment systems. The company offers lithography, metrology, and inspection systems. It also provides extreme ultraviolet lithography systems; and deep ultraviolet lithography systems comprising immersion and dry lithography systems solutions to manufacture various range of semiconductor nodes and technologies. In addition, the company offers metrology and inspection systems, including YieldStar optical metrology systems, a diffraction-based wafer metrology platform to assess the quality of patterns on the wafers; and HMI electron beam solutions to locate and analyze individual chip defects. Further, it provides computational lithography solutions, and lithography systems and control software solutions; and refurbishes and upgrades lithography systems, as well as offers customer support and related services. Additionally, the company…",
   "longName": "ASML Holding N.V.",
-  "marketCap": 512439812096,
+  "marketCap": 490247487488,
   "numberOfAnalystOpinions": 16,
   "operatingCashflow": 22725300224,
   "operatingMargins": 0.3855,
   "payoutRatio": 0.2226,
-  "priceToBook": 1141.6339,
+  "priceToBook": 1092.1929,
   "profitMargins": 0.3413,
   "quickRatio": 0.934,
   "quoteType": "EQUITY",
@@ -49,10 +49,10 @@
   "returnOnEquity": 0.6564,
   "revenueGrowth": 0.552,
   "sector": "Technology",
-  "targetMeanPrice": 2079.286,
+  "targetMeanPrice": 1985.4502,
   "totalCash": 12735099904,
   "totalDebt": 1963000064,
-  "trailingPE": 32.7158
+  "trailingPE": 31.3917
  },
  "v": 3
 }

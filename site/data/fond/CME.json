@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-08",
+ "aggiornato": "2026-12-15",
  "dati": {
   "beta": 0.168,
   "bilancio_annuale": {
@@ -22,25 +22,25 @@
   "debito_netto": 1523500032,
   "debito_netto_su_ebitda": 0.31,
   "debtToEquity": 14.507,
-  "dividendYield": 1.62,
+  "dividendYield": 1.65,
   "earningsGrowth": 0.161,
   "ebitda": 4940700160,
-  "enterpriseToEbitda": 23.507,
+  "enterpriseToEbitda": 23.13,
   "fiftyTwoWeekHigh": 329.16,
   "fiftyTwoWeekLow": 218.31,
   "financialCurrency": "USD",
-  "forwardPE": 24.3403,
+  "forwardPE": 23.6356,
   "freeCashflow": 3051225088,
   "grossMargins": 1.0,
   "industry": "Financial Data & Stock Exchanges",
   "longBusinessSummary": "CME Group Inc., together with its subsidiaries, operates contract markets for the trading of futures and options on futures contracts worldwide. It offers futures and options products based on interest rates, equity indexes, and foreign exchange; and agricultural, energy, and metals commodities, as well as fixed income and foreign currency trading services. The company provides clearing house services, including clearing, settling, and guaranteeing futures and options contracts, and cleared swaps products traded through its exchanges. In addition, the company offers a range of market data services, including real-time and historical data services. It serves professional traders, financial institutions, institutional and individual investors, corporations, manufacturers, producers, governments, and central banks. CME Group Inc. partners with FutureSports to futures on sports indexes. The company was formerly known as Chicago Mercantile Exchange Holdings Inc. and changed its name to CME…",
   "longName": "CME Group Inc.",
-  "marketCap": 115465887744,
+  "marketCap": 112036888576,
   "numberOfAnalystOpinions": 16,
   "operatingCashflow": 4426800128,
   "operatingMargins": 0.6623,
   "payoutRatio": 0.9262,
-  "priceToBook": 4.3411,
+  "priceToBook": 4.2122,
   "profitMargins": 0.6348,
   "quickRatio": 0.02,
   "quoteType": "EQUITY",
@@ -49,10 +49,10 @@
   "returnOnEquity": 0.1613,
   "revenueGrowth": 0.13,
   "sector": "Financial Services",
-  "targetMeanPrice": 321.9375,
+  "targetMeanPrice": 323.6875,
   "totalCash": 2329499904,
   "totalDebt": 3852999936,
-  "trailingPE": 26.4418
+  "trailingPE": 25.6566
  },
  "v": 3
 }

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-08",
+ "aggiornato": "2026-12-15",
  "dati": {
   "beta": 0.553,
   "bilancio_annuale": {
@@ -22,25 +22,25 @@
   "debito_netto": 836000000,
   "debito_netto_su_ebitda": 0.21,
   "debtToEquity": 41.083,
-  "dividendYield": 2.04,
+  "dividendYield": 2.22,
   "earningsGrowth": 0.311,
   "ebitda": 3960000000,
-  "enterpriseToEbitda": 5.361,
+  "enterpriseToEbitda": 5.01,
   "fiftyTwoWeekHigh": 141.96,
-  "fiftyTwoWeekLow": 75.42,
+  "fiftyTwoWeekLow": 75.87,
   "financialCurrency": "USD",
-  "forwardPE": 9.8537,
+  "forwardPE": 8.8122,
   "freeCashflow": 1589750016,
   "grossMargins": 0.4252,
   "industry": "Agricultural Inputs",
   "longBusinessSummary": "CF Industries Holdings, Inc., together with its subsidiaries, engages in the production of ammonia in North America, Europe, and internationally. It operates through Ammonia, Granular Urea, UAN, AN, and Other segments. The company offers ammonia products; nitrogen products, such as granular urea, urea ammonium nitrate solution, and ammonium nitrate; diesel exhaust fluid, urea liquor, and nitric acid products. It serves cooperatives, retailers, independent fertilizer distributors, traders, wholesalers, and industrial users. The company was founded in 1946 and is headquartered in Northbrook, Illinois.",
   "longName": "CF Industries Holdings, Inc.",
-  "marketCap": 17053895680,
-  "numberOfAnalystOpinions": 20,
+  "marketCap": 15512051712,
+  "numberOfAnalystOpinions": 19,
   "operatingCashflow": 3083000064,
   "operatingMargins": 0.3849,
   "payoutRatio": 0.1481,
-  "priceToBook": 3.0247,
+  "priceToBook": 2.7512,
   "profitMargins": 0.2748,
   "quickRatio": 2.527,
   "quoteType": "EQUITY",
@@ -49,10 +49,10 @@
   "returnOnEquity": 0.3085,
   "revenueGrowth": 0.121,
   "sector": "Basic Materials",
-  "targetMeanPrice": 130.336,
+  "targetMeanPrice": 131.4589,
   "totalCash": 2820000000,
   "totalDebt": 3656000000,
-  "trailingPE": 8.2214
+  "trailingPE": 7.4781
  },
  "v": 3
 }

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-08",
+ "aggiornato": "2026-12-15",
  "dati": {
   "beta": 0.841,
   "bilancio_annuale": {
@@ -25,22 +25,22 @@
   "dividendYield": 0.94,
   "earningsGrowth": 0.133,
   "ebitda": 3104722944,
-  "enterpriseToEbitda": 28.91,
+  "enterpriseToEbitda": 28.964,
   "fiftyTwoWeekHigh": 233.46,
   "fiftyTwoWeekLow": 161.16,
   "financialCurrency": "USD",
-  "forwardPE": 35.9928,
+  "forwardPE": 35.1455,
   "freeCashflow": 1743985280,
   "grossMargins": 0.5099,
   "industry": "Specialty Business Services",
   "longBusinessSummary": "Cintas Corporation provides corporate identity uniforms and other garments in the United States, Canada, and Latin America. It operates through Uniform Rental and Facility Services, First Aid and Safety Services, and All Other segments. The company offers rental and servicing of uniforms and other garments, including flame resistant clothing, mats, mops and shop towels, and other ancillary items. It also provides restroom cleaning services and supplies; and sells uniforms from catalogs. In addition, the company offers first aid and safety products and services; workplace water services; and fire protection products and services. Further, it provides automated external defibrillators; eye-wash stations; safety training; fire extinguishers; sprinkler systems; and alarm services. The company sells its products and services through its distribution network and local delivery routes, or local representatives to small service and manufacturing companies, as well as major corporations. It…",
   "longName": "Cintas Corporation",
-  "marketCap": 88051400704,
+  "marketCap": 85978669056,
   "numberOfAnalystOpinions": 16,
   "operatingCashflow": 2434129920,
   "operatingMargins": 0.2361,
   "payoutRatio": 0.3688,
-  "priceToBook": 17.0223,
+  "priceToBook": 16.6216,
   "profitMargins": 0.1782,
   "quickRatio": 0.722,
   "quoteType": "EQUITY",
@@ -49,10 +49,10 @@
   "returnOnEquity": 0.4138,
   "revenueGrowth": 0.109,
   "sector": "Industrials",
-  "targetMeanPrice": 218.4375,
+  "targetMeanPrice": 219.5625,
   "totalCash": 364579008,
   "totalDebt": 2711374080,
-  "trailingPE": 43.7377
+  "trailingPE": 43.0477
  },
  "v": 3
 }

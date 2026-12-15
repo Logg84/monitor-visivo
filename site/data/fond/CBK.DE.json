@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-08",
+ "aggiornato": "2026-12-15",
  "dati": {
   "beta": 0.757,
   "bilancio_annuale": {
@@ -13,21 +13,21 @@
   "country": "Germany",
   "currency": "EUR",
   "debito_netto": -78689996800,
-  "dividendYield": 3.5,
+  "dividendYield": 3.51,
   "earningsGrowth": 0.525,
   "fiftyTwoWeekHigh": 43.37,
   "fiftyTwoWeekLow": 29.32,
   "financialCurrency": "EUR",
-  "forwardPE": 7.9823,
+  "forwardPE": 8.2148,
   "grossMargins": 0.0,
   "industry": "Banks - Regional",
   "longBusinessSummary": "Commerzbank AG provides banking and capital market products and services to private and small business customers, corporate, financial service providers, and institutional clients in Germany, rest of Europe, the Americas, and Asia. It operates through two segments, Private and Small-Business Customers, and Corporate Clients. The company offers current, money market, checking, business accounts; insurance products; credit and debit cards; pension scheme; card payment terminal; and various loans. It also offers installment loans; renovation loans, debt structuring, car loan, overdraft facility; real estate financing; term deposits; and online banking services, as well as trades securities, such as shares, funds, ETFs, certificates, options and futures, and bonds. In addition, the company provides wealth management services. Commerzbank AG was founded in 1870 and is headquartered in Frankfurt am Main, Germany.",
   "longName": "Commerzbank AG",
-  "marketCap": 33387366400,
-  "numberOfAnalystOpinions": 12,
+  "marketCap": 34360131584,
+  "numberOfAnalystOpinions": 13,
   "operatingMargins": 0.4314,
   "payoutRatio": 0.3833,
-  "priceToBook": 1.2542,
+  "priceToBook": 1.2908,
   "profitMargins": 0.2811,
   "quoteType": "EQUITY",
   "recommendationKey": "hold",
@@ -35,10 +35,10 @@
   "returnOnEquity": 0.1033,
   "revenueGrowth": 0.085,
   "sector": "Financial Services",
-  "targetMeanPrice": 40.2167,
+  "targetMeanPrice": 40.4308,
   "totalCash": 99433996288,
   "totalDebt": 20743999488,
-  "trailingPE": 10.9152
+  "trailingPE": 10.9244
  },
  "v": 3
 }

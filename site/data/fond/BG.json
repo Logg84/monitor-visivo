@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-08",
+ "aggiornato": "2026-12-15",
  "dati": {
   "beta": 0.696,
   "bilancio_annuale": {
@@ -22,25 +22,25 @@
   "debito_netto": 17837000064,
   "debito_netto_su_ebitda": 5.14,
   "debtToEquity": 104.737,
-  "dividendYield": 3.22,
+  "dividendYield": 3.3,
   "earningsGrowth": 0.947,
   "ebitda": 3471000064,
-  "enterpriseToEbitda": 10.543,
+  "enterpriseToEbitda": 10.428,
   "fiftyTwoWeekHigh": 134.87,
   "fiftyTwoWeekLow": 83.6,
   "financialCurrency": "USD",
-  "forwardPE": 8.0188,
+  "forwardPE": 7.8804,
   "freeCashflow": -3016875008,
   "grossMargins": 0.0521,
   "industry": "Farm Products",
   "longBusinessSummary": "Bunge Global SA operates as an agribusiness and food company worldwide. It operates through four segments: Soybean Processing and Refining, Softseed Processing and Refining, Other Oilseeds Processing and Refining, and Grain Merchandising and Milling. The Soybean Processing and Refining segment is involved in the purchase, storage, transportation, processing, distribution, refining, marketing, and sale of soybeans and soybean related products, as well as biodiesel and fertilizer production and distribution for the food, animal feed and biofuel industries. The Softseed Processing and Refining segment is involved in the purchase, storage, transportation, processing, distribution, refining, marketing, and sale of softseeds and softseed related products, as well as biodiesel production and distribution. The Other Oilseeds Processing and Refining Segment is involved in products of a specialty nature, including the purchase, storage, transportation, processing, distribution, refining,…",
   "longName": "Bunge Global SA",
-  "marketCap": 16983460864,
+  "marketCap": 16578040832,
   "numberOfAnalystOpinions": 9,
   "operatingCashflow": -955000000,
   "operatingMargins": 0.0268,
   "payoutRatio": 0.488,
-  "priceToBook": 1.0422,
+  "priceToBook": 1.0173,
   "profitMargins": 0.0124,
   "quickRatio": 0.302,
   "quoteType": "EQUITY",
@@ -52,7 +52,7 @@
   "targetMeanPrice": 137.5556,
   "totalCash": 890000000,
   "totalDebt": 18727000064,
-  "trailingPE": 15.1873
+  "trailingPE": 14.9792
  },
  "v": 3
 }

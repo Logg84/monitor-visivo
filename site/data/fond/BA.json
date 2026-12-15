@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-08",
+ "aggiornato": "2026-12-15",
  "dati": {
   "beta": 1.315,
   "bilancio_annuale": {
@@ -24,22 +24,22 @@
   "debtToEquity": 738.525,
   "dividendYield": 0.0,
   "ebitda": 2012000000,
-  "enterpriseToEbitda": 78.806,
+  "enterpriseToEbitda": 73.363,
   "fiftyTwoWeekHigh": 254.35,
-  "fiftyTwoWeekLow": 155.56,
+  "fiftyTwoWeekLow": 149.62,
   "financialCurrency": "USD",
-  "forwardPE": 79.203,
+  "forwardPE": 72.5592,
   "freeCashflow": 4723874816,
   "grossMargins": 0.0945,
   "industry": "Aerospace & Defense",
   "longBusinessSummary": "The Boeing Company, together with its subsidiaries, designs, develops, manufactures, sells, services, and supports commercial jetliners, military aircraft, satellites, missile defense, human space flight and launch systems, and services worldwide. The company operates through three segments: Commercial Airplanes; Defense, Space & Security; and Global Services. The Commercial Airplanes segment develops, produces, and markets commercial jet aircraft for passenger and cargo requirements. The Defense, Space & Security segment engages in the research, development, production, and modification of manned and unmanned military aircraft and weapons systems; strategic defense and intelligence systems, which include strategic missile and defense systems, command, control, communications, computers, intelligence, surveillance and reconnaissance, cyber and information solutions, and intelligence systems; and satellite systems, such as government and commercial satellites, and space exploration.…",
   "longName": "The Boeing Company",
-  "marketCap": 129898389504,
+  "marketCap": 119002202112,
   "numberOfAnalystOpinions": 27,
   "operatingCashflow": 4012000000,
   "operatingMargins": -0.0029,
   "payoutRatio": 0.0,
-  "priceToBook": 19.845,
+  "priceToBook": 18.1804,
   "profitMargins": 0.0807,
   "quickRatio": 0.306,
   "quoteType": "EQUITY",
@@ -50,7 +50,7 @@
   "targetMeanPrice": 233.0741,
   "totalCash": 20671000576,
   "totalDebt": 48462000128,
-  "trailingPE": 16.9164
+  "trailingPE": 15.4974
  },
  "v": 3
 }

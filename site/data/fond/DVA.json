@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-08",
+ "aggiornato": "2026-12-15",
  "dati": {
   "beta": 0.892,
   "bilancio_annuale": {
@@ -25,22 +25,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": 0.667,
   "ebitda": 2846491904,
-  "enterpriseToEbitda": 8.635,
+  "enterpriseToEbitda": 8.67,
   "fiftyTwoWeekHigh": 247.49,
   "fiftyTwoWeekLow": 101.0,
   "financialCurrency": "USD",
-  "forwardPE": 9.444,
+  "forwardPE": 9.3057,
   "freeCashflow": 905084352,
   "grossMargins": 0.3228,
   "industry": "Medical Care Facilities",
   "longBusinessSummary": "DaVita Inc. provides kidney dialysis services for patients suffering from chronic kidney failure in the United States. The company operates kidney dialysis centers and provides related lab services in outpatient dialysis centers. It also offers outpatient, hospital inpatient, and home-based hemodialysis dialysis services; operates clinical laboratories that provide routine laboratory tests for dialysis and other physician-prescribed laboratory tests for ESRD patients; and management and administrative services to outpatient dialysis centers. In addition, the company offers integrated care and disease management services to patients in risk-based and other integrated care arrangements; clinical research programs; physician services; and comprehensive kidney care services. Further, it engages in the transplant software business. The company was formerly known as DaVita HealthCare Partners Inc. and changed its name to DaVita Inc. in September 2016. DaVita Inc. was incorporated in 1994…",
   "longName": "DaVita Inc.",
-  "marketCap": 10050161664,
+  "marketCap": 9902976000,
   "numberOfAnalystOpinions": 7,
   "operatingCashflow": 1870456064,
   "operatingMargins": 0.1517,
   "payoutRatio": 0.0,
-  "priceToBook": -17.1383,
+  "priceToBook": -16.8873,
   "profitMargins": 0.0649,
   "quickRatio": 1.278,
   "quoteType": "EQUITY",
@@ -52,7 +52,7 @@
   "targetMeanPrice": 222.2857,
   "totalCash": 566302016,
   "totalDebt": 13392425984,
-  "trailingPE": 12.0954
+  "trailingPE": 11.9182
  },
  "v": 3
 }

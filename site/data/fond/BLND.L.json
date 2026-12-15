@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-08",
+ "aggiornato": "2026-12-15",
  "dati": {
   "beta": 1.186,
   "bilancio_annuale": {
@@ -29,7 +29,7 @@
   "fiftyTwoWeekHigh": 451.6,
   "fiftyTwoWeekLow": 335.4,
   "financialCurrency": "GBP",
-  "forwardPE": 13.2664,
+  "forwardPE": 13.2669,
   "freeCashflow": 230000000,
   "grossMargins": 0.771,
   "industry": "REIT - Diversified",
@@ -49,7 +49,7 @@
   "returnOnEquity": 0.0849,
   "revenueGrowth": 0.169,
   "sector": "Real Estate",
-  "targetMeanPrice": 456.438,
+  "targetMeanPrice": 460.812,
   "totalCash": 118000000,
   "totalDebt": 3228999936,
   "trailingPE": 8.568

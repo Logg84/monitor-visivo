@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-08",
+ "aggiornato": "2026-12-15",
  "dati": {
   "beta": 0.867,
   "bilancio_annuale": {
@@ -22,25 +22,25 @@
   "debito_netto": 296199936,
   "debito_netto_su_ebitda": 0.82,
   "debtToEquity": 184.323,
-  "dividendYield": 0.66,
+  "dividendYield": 0.64,
   "earningsGrowth": -0.036,
   "ebitda": 359800000,
-  "enterpriseToEbitda": 16.857,
+  "enterpriseToEbitda": 17.666,
   "fiftyTwoWeekHigh": 1527.0,
   "fiftyTwoWeekLow": 871.2,
   "financialCurrency": "GBP",
-  "forwardPE": 16.161,
+  "forwardPE": 16.9784,
   "freeCashflow": 271500000,
   "grossMargins": 0.5591,
   "industry": "Aerospace & Defense",
   "longBusinessSummary": "Babcock International Group PLC, together with its subsidiaries, engages in the design, development, manufacture, and integration of specialist systems for aerospace, defense, and security in the United Kingdom, rest of Europe, Africa, North America, Australasia, and internationally. The company operates through four segments: Marine, Nuclear, Land, and Aviation. The company offers type 31 frigates, arrowhead 140, arrowhead 120, ARMOR force, project lurcher, jackal contract, ground deployed advanced mortar system, general logistics vehicle, Babcock's LGE, and armored land cruiser 300. It also provides weapons handling systems, autonomous and uncrewed aerial systems, and engineering and systems integration. In addition, the company is involved in the design, integration, and through-life support of various connected combat, support, and surveillance vehicles; integration of long-range fires, and command, control, communications, computers, intelligence, surveillance, targeting,…",
   "longName": "Babcock International Group PLC",
-  "marketCap": 5669102592,
-  "numberOfAnalystOpinions": 11,
+  "marketCap": 5955341312,
+  "numberOfAnalystOpinions": 12,
   "operatingCashflow": 468300000,
   "operatingMargins": 0.0522,
   "payoutRatio": 0.187,
-  "priceToBook": 8.2438,
+  "priceToBook": 8.6608,
   "profitMargins": 0.0378,
   "quickRatio": 0.652,
   "quoteType": "EQUITY",
@@ -49,10 +49,10 @@
   "returnOnEquity": 0.2787,
   "revenueGrowth": 0.063,
   "sector": "Industrials",
-  "targetMeanPrice": 1322.618,
+  "targetMeanPrice": 1311.667,
   "totalCash": 1019500032,
   "totalDebt": 1315699968,
-  "trailingPE": 29.1625
+  "trailingPE": 30.6375
  },
  "v": 3
 }

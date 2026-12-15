@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-08",
+ "aggiornato": "2026-12-15",
  "dati": {
   "beta": 0.584,
   "bilancio_annuale": {
@@ -22,25 +22,25 @@
   "debito_netto": 13797001216,
   "debito_netto_su_ebitda": 2.31,
   "debtToEquity": 283.332,
-  "dividendYield": 0.97,
+  "dividendYield": 1.03,
   "earningsGrowth": 0.057,
   "ebitda": 5970999808,
-  "enterpriseToEbitda": 14.313,
+  "enterpriseToEbitda": 13.626,
   "fiftyTwoWeekHigh": 382.34,
   "fiftyTwoWeekLow": 266.33,
   "financialCurrency": "USD",
-  "forwardPE": 16.6164,
+  "forwardPE": 15.5748,
   "freeCashflow": 4397250048,
   "grossMargins": 0.484,
   "industry": "Insurance Brokers",
   "longBusinessSummary": "Aon plc operates as a professional services company in the United States, rest of the Americas, the United Kingdom, Ireland, rest of Europe, the Middle East, Africa, and the Asia Pacific. It operates through two segments, Risk Capital and Human Capital. The company offers commercial risk solutions comprising retail and insurance brokerage, specialty solutions, global risk consulting, captives management, and affinity programs; health solutions, such as consulting and brokerage, consumer benefits, and talent advisory services; and wealth solutions, including retirement consulting and investments. It also provides treaty and facultative reinsurance; strategy and technology group solutions; insurance-linked securities, capital raising, strategic advice, restructuring, and merger and acquisition services; and risk management products and solutions, capital market solutions, and corporate finance advisory services. In addition, the company offers strategic design advice and actuarial…",
   "longName": "Aon plc",
-  "marketCap": 71289053184,
+  "marketCap": 66644938752,
   "numberOfAnalystOpinions": 19,
   "operatingCashflow": 3574000128,
   "operatingMargins": 0.288,
   "payoutRatio": 0.1713,
-  "priceToBook": 7.0591,
+  "priceToBook": 6.5992,
   "profitMargins": 0.2224,
   "quickRatio": 0.797,
   "quoteType": "EQUITY",
@@ -49,10 +49,10 @@
   "returnOnEquity": 0.4338,
   "revenueGrowth": 0.026,
   "sector": "Financial Services",
-  "targetMeanPrice": 368.8421,
+  "targetMeanPrice": 368.1053,
   "totalCash": 15150999552,
   "totalDebt": 28948000768,
-  "trailingPE": 18.3919
+  "trailingPE": 17.1938
  },
  "v": 3
 }

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-08",
+ "aggiornato": "2026-12-15",
  "dati": {
   "beta": 0.293,
   "bilancio_annuale": {
@@ -22,25 +22,25 @@
   "debito_netto": 6103999744,
   "debito_netto_su_ebitda": 1.21,
   "debtToEquity": 1205.625,
-  "dividendYield": 2.15,
+  "dividendYield": 2.21,
   "earningsGrowth": 0.033,
   "ebitda": 5040999936,
-  "enterpriseToEbitda": 16.843,
+  "enterpriseToEbitda": 16.402,
   "fiftyTwoWeekHigh": 101.81,
   "fiftyTwoWeekLow": 75.96,
   "financialCurrency": "USD",
-  "forwardPE": 24.1562,
+  "forwardPE": 23.1192,
   "freeCashflow": 3373499904,
   "grossMargins": 0.6064,
   "industry": "Household & Personal Products",
   "longBusinessSummary": "Colgate-Palmolive Company, together with its subsidiaries, manufactures and sells consumer products in the United States and internationally. It operates through two segments: Oral, Personal and Home Care; and Pet Nutrition. The Oral, Personal and Home Care segment offers toothpaste, toothbrushes, mouthwash, bar and liquid hand soaps, shower gels, shampoos, conditioners, deodorants and antiperspirants, skin health products, dishwashing detergents, fabric conditioners, household cleaners, and other related items. This segment markets and sells its products under the Colgate, Palmolive, Darlie, elmex, hello, meridol, Sorriso, Tom's of Maine, EltaMD, Filorga, Irish Spring, Lady Speed Stick, PCA SKIN, Protex, Sanex, Softsoap, Speed Stick, Ajax, Axion, Fabuloso, Murphy, Soupline, and Suavitel brands to a range of traditional and eCommerce retailers, wholesalers, and distributors, as well as dentists and skin health professionals. It also offers pharmaceutical products for dentists and…",
   "longName": "Colgate-Palmolive Company",
-  "marketCap": 78736875520,
+  "marketCap": 75310768128,
   "numberOfAnalystOpinions": 20,
   "operatingCashflow": 4366000128,
   "operatingMargins": 0.2066,
   "payoutRatio": 0.8171,
-  "priceToBook": 273.6188,
+  "priceToBook": 261.7127,
   "profitMargins": 0.0964,
   "quickRatio": 0.529,
   "quoteType": "EQUITY",
@@ -52,7 +52,7 @@
   "targetMeanPrice": 102.05,
   "totalCash": 1612000000,
   "totalDebt": 7715999744,
-  "trailingPE": 38.5409
+  "trailingPE": 36.8638
  },
  "v": 3
 }

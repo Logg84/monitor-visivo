@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-08",
+ "aggiornato": "2026-12-15",
  "dati": {
   "beta": 0.551,
   "bilancio_annuale": {
@@ -20,18 +20,18 @@
   "fiftyTwoWeekHigh": 47.94,
   "fiftyTwoWeekLow": 36.55,
   "financialCurrency": "EUR",
-  "forwardPE": 10.604,
+  "forwardPE": 10.2454,
   "freeCashflow": -26394499072,
   "grossMargins": 0.1485,
   "industry": "Insurance - Diversified",
   "longBusinessSummary": "AXA SA, through its subsidiaries, provides insurance, asset management, and banking services worldwide. The company operates through France, Europe, AXA XL, Asia, Africa & EME-LATAM, and Transversal & Other segments. It offers life and savings insurance and property and casualty insurance products. The company also provides protection and retirement products for individual and professional customers; reinsurance coverages; property, primary and excess casualty, excess and surplus lines, environmental liability, professional liability, construction, marine, energy, aviation and satellite, fine art and specie, livestock and aquaculture, accident and health, and crisis management. In addition, it offers reinsurance solutions with casualty, property risk, property catastrophe, specialty, and other reinsurance; proportional and non-proportional, and facultative reinsurance; risk management solutions and consulting services; integrated ecosystem between healthcare solutions and the…",
   "longName": "AXA SA",
-  "marketCap": 99475603456,
-  "numberOfAnalystOpinions": 16,
+  "marketCap": 96741146624,
+  "numberOfAnalystOpinions": 17,
   "operatingCashflow": 14919999488,
   "operatingMargins": 0.1127,
   "payoutRatio": 0.6253,
-  "priceToBook": 2.1534,
+  "priceToBook": 2.0827,
   "profitMargins": 0.1038,
   "quickRatio": 8.966,
   "quoteType": "EQUITY",
@@ -40,10 +40,10 @@
   "returnOnEquity": 0.1488,
   "revenueGrowth": 0.045,
   "sector": "Financial Services",
-  "targetMeanPrice": 52.3975,
+  "targetMeanPrice": 52.3741,
   "totalCash": 99860996096,
   "totalDebt": 61108998144,
-  "trailingPE": 12.8221
+  "trailingPE": 12.4016
  },
  "v": 3
 }

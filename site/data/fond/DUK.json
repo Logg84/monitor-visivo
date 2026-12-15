@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-08",
+ "aggiornato": "2026-12-15",
  "dati": {
   "beta": 0.296,
   "bilancio_annuale": {
@@ -22,25 +22,25 @@
   "debito_netto": 93329000768,
   "debito_netto_su_ebitda": 5.57,
   "debtToEquity": 162.977,
-  "dividendYield": 3.29,
+  "dividendYield": 3.43,
   "earningsGrowth": 0.1,
   "ebitda": 16759000064,
-  "enterpriseToEbitda": 11.902,
+  "enterpriseToEbitda": 11.649,
   "fiftyTwoWeekHigh": 134.49,
   "fiftyTwoWeekLow": 112.4,
   "financialCurrency": "USD",
-  "forwardPE": 18.209,
+  "forwardPE": 17.4699,
   "freeCashflow": -6023875072,
   "grossMargins": 0.5258,
   "industry": "Utilities - Regulated Electric",
   "longBusinessSummary": "Duke Energy Corporation, through its subsidiaries, operates as an energy company in the United States. The company operates through two segments: Electric Utilities and Infrastructure (EU&I); and Gas Utilities and Infrastructure (GU&I). The EU&I segment generates, transmits, distributes, and sells electricity to customers in the Southeast and Midwest regions. It generates electricity through coal, hydroelectric, natural gas, oil, renewables, and nuclear fuel. This segment also engages in the wholesale of electricity to municipalities, electric cooperative utilities, and other load-serving entities. The GU&I segment distributes natural gas to customers in the residential, commercial, industrial, and power generation natural gas sectors; and invests in pipeline transmission projects, renewable natural gas projects, and natural gas storage facilities. The company was formerly known as Duke Energy Holding Corp. and changed its name to Duke Energy Corporation in April 2006. Duke Energy…",
   "longName": "Duke Energy Corporation",
-  "marketCap": 101884477440,
+  "marketCap": 97767620608,
   "numberOfAnalystOpinions": 19,
   "operatingCashflow": 11546999808,
   "operatingMargins": 0.2777,
   "payoutRatio": 0.6276,
-  "priceToBook": 1.8734,
+  "priceToBook": 1.7977,
   "profitMargins": 0.1616,
   "quickRatio": 0.277,
   "quoteType": "EQUITY",
@@ -49,10 +49,10 @@
   "returnOnEquity": 0.101,
   "revenueGrowth": 0.066,
   "sector": "Utilities",
-  "targetMeanPrice": 135.0263,
+  "targetMeanPrice": 134.7631,
   "totalCash": 451000000,
   "totalDebt": 93780000768,
-  "trailingPE": 19.1598
+  "trailingPE": 18.3856
  },
  "v": 3
 }

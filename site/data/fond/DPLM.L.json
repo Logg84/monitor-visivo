@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-08",
+ "aggiornato": "2026-12-15",
  "dati": {
   "beta": 0.933,
   "bilancio_annuale": {
@@ -25,22 +25,22 @@
   "dividendYield": 0.88,
   "earningsGrowth": 0.77,
   "ebitda": 497600000,
-  "enterpriseToEbitda": 20.168,
+  "enterpriseToEbitda": 20.317,
   "fiftyTwoWeekHigh": 7980.0,
   "fiftyTwoWeekLow": 4970.0,
   "financialCurrency": "GBP",
-  "forwardPE": 24.5595,
+  "forwardPE": 24.749,
   "freeCashflow": 260087504,
   "grossMargins": 0.4956,
   "industry": "Industrial Distribution",
-  "longBusinessSummary": "Diploma PLC, together with its subsidiaries, supplies specialized technical products and services in the United Kingdom, rest of Europe, the United States, and internationally. It operates through three business sectors: Controls, Seals, and Life Sciences. The Controls sector offers wire and cables, interconnect, specialty fasteners, specialty adhesive and industrial automation solutions for various applications. The Seals sector supplies sealing and fluid power products, gaskets, hoses and fittings, pumps and valves, and solutions for aftermarket repairs, original equipment manufacturing, and maintenance, repair and overhaul projects. The Life Sciences sector supplies and services equipment; provides consumables and instrumentation for surgery, diagnosis of disease, and critical care support; and supplies diagnostic and scientific technologies, surgical instruments, medical devices, endoscopes, patient monitoring equipment, specialist hospital supplies, and clinical nutrition. It…",
+  "longBusinessSummary": "Diploma PLC, together with its subsidiaries, supplies specialized technical products and services in the United Kingdom, Europe, North America, and internationally. It operates through three business sectors: Controls, Seals, and Life Sciences. The Controls sector offers wire and cabling, interconnect, specialty fasteners, specialty adhesive and industrial automation solutions for various applications. The Seals sector supplies sealing and fluid power products, gaskets, hoses and fittings, pumps and valves, and solutions for aftermarket repairs, original equipment manufacturing, and maintenance, repair and overhaul projects. The Life Sciences sector supplies and services equipment; provides consumables and instrumentation for surgery, diagnosis of disease, and critical care support; and supplies diagnostic and scientific technologies, surgical instruments, medical devices, endoscopes, patient monitoring equipment, specialist hospital supplies, and clinical nutrition. It serves public…",
   "longName": "Diploma PLC",
-  "marketCap": 9594589184,
-  "numberOfAnalystOpinions": 16,
+  "marketCap": 9668599808,
+  "numberOfAnalystOpinions": 18,
   "operatingCashflow": 333700000,
   "operatingMargins": 0.2248,
   "payoutRatio": 0.3302,
-  "priceToBook": 8.105,
+  "priceToBook": 8.1676,
   "profitMargins": 0.1403,
   "quickRatio": 0.952,
   "quoteType": "EQUITY",
@@ -49,10 +49,10 @@
   "returnOnEquity": 0.2372,
   "revenueGrowth": 0.243,
   "sector": "Industrials",
-  "targetMeanPrice": 8451.25,
+  "targetMeanPrice": 8433.333,
   "totalCash": 85100000,
   "totalDebt": 537299968,
-  "trailingPE": 37.3298
+  "trailingPE": 37.6178
  },
  "v": 3
 }

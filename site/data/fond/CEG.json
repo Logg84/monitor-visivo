@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-08",
+ "aggiornato": "2026-12-15",
  "dati": {
   "beta": 1.154,
   "bilancio_annuale": {
@@ -22,25 +22,25 @@
   "debito_netto": 22784000832,
   "debito_netto_su_ebitda": 2.4,
   "debtToEquity": 70.786,
-  "dividendYield": 0.7,
+  "dividendYield": 0.72,
   "earningsGrowth": 0.745,
   "ebitda": 9477000192,
-  "enterpriseToEbitda": 11.463,
-  "fiftyTwoWeekHigh": 380.78,
-  "fiftyTwoWeekLow": 228.63,
+  "enterpriseToEbitda": 11.183,
+  "fiftyTwoWeekHigh": 378.5,
+  "fiftyTwoWeekLow": 225.43,
   "financialCurrency": "USD",
-  "forwardPE": 17.9182,
+  "forwardPE": 18.0793,
   "freeCashflow": -5374000128,
   "grossMargins": 0.2524,
   "industry": "Utilities - Independent Power Producers",
   "longBusinessSummary": "Constellation Energy Corporation produces and sells energy products and services in the United States. The company operates through five segments: Mid-Atlantic, Midwest, New York, ERCOT, and Other Power Regions. It offers electricity, natural gas, energy-related products, and sustainable solutions. The company has approximately 31,676 megawatts of generating capacity consisting of nuclear, wind, solar, natural gas, and hydroelectric assets. It serves distribution utilities, municipalities, cooperatives, and commercial, industrial, public sector, and residential customers. The company was incorporated in 2021 and is headquartered in Baltimore, Maryland.",
   "longName": "Constellation Energy Corporation",
-  "marketCap": 84428234752,
+  "marketCap": 85187706880,
   "numberOfAnalystOpinions": 23,
   "operatingCashflow": 5784000000,
   "operatingMargins": 0.1794,
   "payoutRatio": 0.134,
-  "priceToBook": 2.5809,
+  "priceToBook": 2.6042,
   "profitMargins": 0.1276,
   "quickRatio": 0.48,
   "quoteType": "EQUITY",
@@ -49,10 +49,10 @@
   "returnOnEquity": 0.1834,
   "revenueGrowth": 0.454,
   "sector": "Utilities",
-  "targetMeanPrice": 337.8626,
+  "targetMeanPrice": 337.167,
   "totalCash": 603000000,
   "totalDebt": 23387000832,
-  "trailingPE": 19.3023
+  "trailingPE": 19.4759
  },
  "v": 3
 }

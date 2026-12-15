@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-08",
+ "aggiornato": "2026-12-15",
  "dati": {
   "beta": 0.776,
   "bilancio_annuale": {
@@ -22,28 +22,28 @@
   "debito_netto": -535701367,
   "debito_netto_su_ebitda": -22.9,
   "debtToEquity": 1.372,
-  "dividendYield": 0.37,
+  "dividendYield": 0.36,
   "ebitda": 23395468,
-  "enterpriseToEbitda": 56.48,
+  "enterpriseToEbitda": 59.183,
   "fiftyTwoWeekHigh": 44.85,
-  "fiftyTwoWeekLow": 25.8,
+  "fiftyTwoWeekLow": 26.04,
   "financialCurrency": "EUR",
-  "forwardPE": 126.9018,
+  "forwardPE": 131.9627,
   "freeCashflow": 86951360,
   "grossMargins": 0.2545,
   "industry": "Aerospace & Defense",
   "longBusinessSummary": "Avio S.p.A. designs, develops, produces, and integrates space launchers in Italy and internationally. The company involved in the design, development, and production of solid and liquid propulsion systems for launchers; design, development, and production of solid propulsion systems for tactical missiles; development, integration, and supply of complete light space launchers; research and development of new environmentally friendly propulsion systems and attitude control engines for satellites; liquid propulsion systems for satellites; and ground infrastructure for launcher preparation and launch. Avio S.p.A. was founded in 1984 and is headquartered in Colleferro, Italy.",
   "longName": "Avio S.p.A.",
-  "marketCap": 1963361664,
+  "marketCap": 2041661440,
   "numberOfAnalystOpinions": 7,
   "operatingCashflow": 167527008,
   "operatingMargins": 0.0161,
   "payoutRatio": 0.3097,
-  "priceToBook": 2.6405,
+  "priceToBook": 2.7458,
   "profitMargins": 0.0345,
   "quickRatio": 0.892,
   "quoteType": "EQUITY",
-  "recommendationKey": "strong_buy",
+  "recommendationKey": "none",
   "returnOnAssets": 0.0044,
   "returnOnEquity": 0.0405,
   "revenueGrowth": 0.065,
@@ -51,7 +51,7 @@
   "targetMeanPrice": 42.2857,
   "totalCash": 545467264,
   "totalDebt": 9765897,
-  "trailingPE": 83.5833
+  "trailingPE": 86.9167
  },
  "v": 3
 }

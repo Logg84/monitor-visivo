@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-08",
+ "aggiornato": "2026-12-15",
  "dati": {
   "beta": 0.931,
   "bilancio_annuale": {
@@ -22,25 +22,25 @@
   "debito_netto": 17915000832,
   "debito_netto_su_ebitda": 4.24,
   "debtToEquity": 122.277,
-  "dividendYield": 4.13,
+  "dividendYield": 4.2,
   "earningsGrowth": 0.602,
   "ebitda": 4220999936,
-  "enterpriseToEbitda": 12.471,
+  "enterpriseToEbitda": 12.313,
   "fiftyTwoWeekHigh": 50.08,
-  "fiftyTwoWeekLow": 36.56,
+  "fiftyTwoWeekLow": 36.8,
   "financialCurrency": "EUR",
-  "forwardPE": 9.7064,
+  "forwardPE": 9.3461,
   "freeCashflow": 7648249856,
   "grossMargins": 0.1793,
   "industry": "Farm & Heavy Construction Machinery",
   "longBusinessSummary": "Daimler Truck Holding AG manufactures and sells light, medium- and heavy-duty trucks and buses in Europe, North America, Asia, Latin America, and internationally. The company operates through five segments: Trucks North America, Mercedes-Benz Trucks, Trucks Asia, Daimler Buses, and Financial Services. It offers light, medium, and heavy-duty trucks; city and intercity buses, coaches, and bus chassis; industrial engines; and special vehicles used in various sector, as well as new and used commercial vehicles. The company also provides various financial services, such as rental, leasing, and financing for vehicles; and charging infrastructure, insurance brokerage, payment, and integrated services for zero emission vehicles. In addition, it offers connectivity solutions under the Detroit Connect, Truckonnect, TruckLive, OMNIplus ON, Mercedes-Benz Uptime, and Fleetboard brand names; and aftersales services, as well as sells spare parts. It provides trucks and buses under the Mercedes-Benz,…",
   "longName": "Daimler Truck Holding AG",
-  "marketCap": 34382979072,
+  "marketCap": 33731672064,
   "numberOfAnalystOpinions": 18,
   "operatingCashflow": 3251000064,
   "operatingMargins": 0.0744,
   "payoutRatio": 1.0383,
-  "priceToBook": 1.4694,
+  "priceToBook": 1.4415,
   "profitMargins": 0.0602,
   "quickRatio": 1.161,
   "quoteType": "EQUITY",
@@ -52,7 +52,7 @@
   "targetMeanPrice": 50.6444,
   "totalCash": 11153999872,
   "totalDebt": 29069000704,
-  "trailingPE": 25.2222
+  "trailingPE": 24.0757
  },
  "v": 3
 }

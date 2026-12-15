@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-08",
+ "aggiornato": "2026-12-15",
  "dati": {
   "beta": 1.187,
   "bilancio_annuale": {
@@ -13,22 +13,22 @@
   "country": "United States",
   "currency": "USD",
   "debito_netto": -61472047104,
-  "dividendYield": 2.75,
+  "dividendYield": 2.89,
   "earningsGrowth": -0.125,
   "fiftyTwoWeekHigh": 65.23,
-  "fiftyTwoWeekLow": 45.96,
+  "fiftyTwoWeekLow": 43.625,
   "financialCurrency": "USD",
-  "forwardPE": 8.9984,
+  "forwardPE": 8.5479,
   "grossMargins": 0.0,
   "industry": "Banks - Diversified",
   "longBusinessSummary": "Bank of America Corporation, through its subsidiaries, provides various financial products and services for individual consumers, small and middle-market businesses, institutional investors, large corporations, and governments worldwide. It operates through four segments: Consumer Banking, Global Wealth & Investment Management (GWIM), Global Banking, and Global Markets. The Consumer Banking segment offers traditional and money market savings accounts, certificates of deposit and IRAs, checking accounts, and investment accounts and products; credit and debit cards; residential mortgages and home equity loans; and direct and indirect loans. The GWIM segment provides investment management, brokerage, banking, and trust and retirement products and services; wealth management solutions; and customized solutions, including specialty asset management services. The Global Banking segment offers lending products and services, including commercial loans, leases, commitment facilities, trade…",
   "longName": "Bank of America Corporation",
-  "marketCap": 321135738880,
+  "marketCap": 305058250752,
   "numberOfAnalystOpinions": 23,
   "operatingCashflow": 41369001984,
   "operatingMargins": 0.3531,
   "payoutRatio": 0.2762,
-  "priceToBook": 1.1856,
+  "priceToBook": 1.1262,
   "profitMargins": 0.2806,
   "quoteType": "EQUITY",
   "recommendationKey": "buy",
@@ -39,7 +39,7 @@
   "targetMeanPrice": 61.587,
   "totalCash": 820671021056,
   "totalDebt": 759198973952,
-  "trailingPE": 11.1074
+  "trailingPE": 10.5513
  },
  "v": 3
 }

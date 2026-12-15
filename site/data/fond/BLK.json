@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-08",
+ "aggiornato": "2026-12-15",
  "dati": {
   "beta": 1.361,
   "bilancio_annuale": {
@@ -22,25 +22,25 @@
   "debito_netto": -1194999808,
   "debito_netto_su_ebitda": -0.1,
   "debtToEquity": 22.11,
-  "dividendYield": 2.02,
+  "dividendYield": 2.14,
   "earningsGrowth": 0.254,
   "ebitda": 12001999872,
-  "enterpriseToEbitda": 15.295,
+  "enterpriseToEbitda": 14.5,
   "fiftyTwoWeekHigh": 1242.12,
   "fiftyTwoWeekLow": 917.39,
   "financialCurrency": "USD",
-  "forwardPE": 17.5258,
+  "forwardPE": 16.4174,
   "freeCashflow": 8455499776,
   "grossMargins": 0.4828,
   "industry": "Asset Management",
   "longBusinessSummary": "BlackRock, Inc. is a publicly owned investment manager. The firm primarily provides its services to institutional, intermediary, and individual investors including corporate, public, union, and industry pension plans, insurance companies, third-party mutual funds, endowments, public institutions, governments, foundations, charities, sovereign wealth funds, corporations, official institutions, and banks. It also provides global risk management and advisory services. The firm manages separate client-focused equity, fixed income, and balanced portfolios. It also launches and manages open-end and closed-end mutual funds, offshore funds, unit trusts, and alternative investment vehicles including structured funds. The firm launches equity, fixed income, balanced, and real estate mutual funds. It also launches equity, fixed income, balanced, currency, commodity, and multi-asset exchange traded funds. The firm also launches and manages hedge funds. It invests in the public equity, fixed…",
   "longName": "BlackRock, Inc.",
-  "marketCap": 175282929664,
+  "marketCap": 163863330816,
   "numberOfAnalystOpinions": 18,
   "operatingCashflow": 5230000128,
   "operatingMargins": 0.3673,
   "payoutRatio": 0.51,
-  "priceToBook": 3.0189,
+  "priceToBook": 2.8222,
   "profitMargins": 0.2422,
   "quickRatio": 2.055,
   "quoteType": "EQUITY",
@@ -49,10 +49,10 @@
   "returnOnEquity": 0.1161,
   "revenueGrowth": 0.191,
   "sector": "Financial Services",
-  "targetMeanPrice": 1373.3889,
+  "targetMeanPrice": 1380.3334,
   "totalCash": 16179999744,
   "totalDebt": 14984999936,
-  "trailingPE": 25.8443
+  "trailingPE": 24.1605
  },
  "v": 3
 }

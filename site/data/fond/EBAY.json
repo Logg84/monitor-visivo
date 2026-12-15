@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-08",
+ "aggiornato": "2026-12-15",
  "dati": {
   "beta": 1.295,
   "bilancio_annuale": {
@@ -22,25 +22,25 @@
   "debito_netto": 5233999872,
   "debito_netto_su_ebitda": 1.65,
   "debtToEquity": 163.395,
-  "dividendYield": 1.13,
+  "dividendYield": 1.2,
   "earningsGrowth": -0.181,
   "ebitda": 3180000000,
-  "enterpriseToEbitda": 16.765,
+  "enterpriseToEbitda": 15.94,
   "fiftyTwoWeekHigh": 127.74,
   "fiftyTwoWeekLow": 78.03,
   "financialCurrency": "USD",
-  "forwardPE": 15.7002,
+  "forwardPE": 14.5577,
   "freeCashflow": 1703500032,
   "grossMargins": 0.7217,
   "industry": "Internet Retail",
   "longBusinessSummary": "eBay Inc., together with its subsidiaries, operates marketplace platforms that connect buyers and sellers in the United States, the United Kingdom, China, Germany, and internationally. Its marketplace platform includes its online marketplace at ebay.com, off-platform businesses, and the eBay suite of mobile apps. The company's platforms enable users to list, sell, buy, and pay various products. The company was founded in 1995 and is headquartered in San Jose, California.",
   "longName": "eBay Inc.",
-  "marketCap": 47477850112,
+  "marketCap": 44018528256,
   "numberOfAnalystOpinions": 27,
   "operatingCashflow": 3048999936,
   "operatingMargins": 0.2155,
   "payoutRatio": 0.2664,
-  "priceToBook": 10.7859,
+  "priceToBook": 10.0,
   "profitMargins": 0.1694,
   "quickRatio": 0.678,
   "quoteType": "EQUITY",
@@ -52,7 +52,7 @@
   "targetMeanPrice": 127.2593,
   "totalCash": 1975000064,
   "totalDebt": 7208999936,
-  "trailingPE": 23.6135
+  "trailingPE": 21.893
  },
  "v": 3
 }

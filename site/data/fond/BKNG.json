@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-08",
+ "aggiornato": "2026-12-15",
  "dati": {
   "beta": 1.138,
   "bilancio_annuale": {
@@ -21,25 +21,25 @@
   "currentRatio": 1.115,
   "debito_netto": 4990000128,
   "debito_netto_su_ebitda": 0.51,
-  "dividendYield": 1.13,
+  "dividendYield": 1.11,
   "earningsGrowth": 0.068,
   "ebitda": 9831999488,
-  "enterpriseToEbitda": 11.755,
+  "enterpriseToEbitda": 11.96,
   "fiftyTwoWeekHigh": 220.806,
   "fiftyTwoWeekLow": 143.55,
   "financialCurrency": "USD",
-  "forwardPE": 12.3509,
+  "forwardPE": 11.9583,
   "freeCashflow": 7609124864,
   "grossMargins": 0.8718,
   "industry": "Travel Services",
   "longBusinessSummary": "Booking Holdings Inc., together with its subsidiaries, provides online and traditional travel and restaurant reservations and related services in the United States, the Netherlands, the United Kingdom, and internationally. The company operates Booking.com, which offers online accommodation reservations; and Priceline, which provides discount travel reservations services, as well as online accommodation, flight, rental car reservation services, vacation packages, cruises, activity, and affiliate programs. It also operates Agoda that offers online accommodation reservation, flight, ground transportation, and attractions. In addition, the company operates KAYAK, an online meta-search service that allows consumers to search and compare travel itineraries and prices; and OpenTable for booking online restaurant reservations, as well as reservation management services to restaurants. Further, it offers travel-related insurance products, payment facilitation, and restaurant management…",
   "longName": "Booking Holdings Inc.",
-  "marketCap": 112536879104,
+  "marketCap": 108959662080,
   "numberOfAnalystOpinions": 35,
   "operatingCashflow": 9560999936,
   "operatingMargins": 0.3285,
   "payoutRatio": 0.1784,
-  "priceToBook": -10.8473,
+  "priceToBook": -10.5025,
   "profitMargins": 0.2552,
   "quickRatio": 1.039,
   "quoteType": "EQUITY",
@@ -50,7 +50,7 @@
   "targetMeanPrice": 214.4857,
   "totalCash": 15813999616,
   "totalDebt": 20803999744,
-  "trailingPE": 16.4121
+  "trailingPE": 15.8905
  },
  "v": 3
 }

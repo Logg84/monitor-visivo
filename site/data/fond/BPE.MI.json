@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-08",
+ "aggiornato": "2026-12-15",
  "dati": {
   "beta": 0.693,
   "bilancio_annuale": {
@@ -13,21 +13,21 @@
   "country": "Italy",
   "currency": "EUR",
   "debito_netto": 14932636672,
-  "dividendYield": 7.25,
+  "dividendYield": 7.34,
   "earningsGrowth": 0.018,
   "fiftyTwoWeekHigh": 15.1,
   "fiftyTwoWeekLow": 10.085,
   "financialCurrency": "EUR",
-  "forwardPE": 9.2988,
+  "forwardPE": 9.0341,
   "grossMargins": 0.0,
   "industry": "Banks - Regional",
   "longBusinessSummary": "BPER Banca SpA engages in the provision of banking products and services for individuals, and businesses and professionals in Italy and internationally. It offers current and saving accounts, loans, mortgages, insurance and social security, and digital banking and related services; cards; and investments and savings products and services. The company also provides financing and leasing, collection and payment, import and export, liquidity and investment management, digital, and other services. In addition, it offers wealth management services comprising portfolio management, consultancy, financial advice, and wealth advisory services; insurance investment products; and funds and SICAVs. The company was founded in 1867 and is headquartered in Modena, Italy.",
   "longName": "BPER Banca SpA",
-  "marketCap": 25309485056,
+  "marketCap": 24589078528,
   "numberOfAnalystOpinions": 12,
   "operatingMargins": 0.5727,
   "payoutRatio": 0.5885,
-  "priceToBook": 1.346,
+  "priceToBook": 1.3077,
   "profitMargins": 0.3241,
   "quoteType": "EQUITY",
   "recommendationKey": "buy",
@@ -38,7 +38,7 @@
   "targetMeanPrice": 15.6583,
   "totalCash": 14059193344,
   "totalDebt": 28991830016,
-  "trailingPE": 10.9161
+  "trailingPE": 10.6054
  },
  "v": 3
 }

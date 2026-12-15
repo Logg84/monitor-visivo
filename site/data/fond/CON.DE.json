@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-08",
+ "aggiornato": "2026-12-15",
  "dati": {
   "beta": 1.241,
   "bilancio_annuale": {
@@ -22,23 +22,24 @@
   "debito_netto": 5988000128,
   "debito_netto_su_ebitda": 1.72,
   "debtToEquity": 141.733,
-  "dividendYield": 3.66,
+  "dividendYield": 3.59,
   "ebitda": 3480999936,
-  "enterpriseToEbitda": 6.045,
+  "enterpriseToEbitda": 6.137,
   "fiftyTwoWeekHigh": 77.5,
   "fiftyTwoWeekLow": 55.76,
   "financialCurrency": "EUR",
-  "forwardPE": 11.1341,
+  "forwardPE": 11.2635,
   "freeCashflow": -223875008,
   "grossMargins": 0.2833,
   "industry": "Auto Parts",
   "longBusinessSummary": "Continental Aktiengesellschaft manufactures tire and develops and produces solutions for automotive manufacturers, industrial, and end customers worldwide. It provides tires for cars, trucks, buses, two-wheel, and specialist vehicles, as well as digital tire monitoring and management systems; and engages in the retail of tires. The company also develops solutions for industrial applications made from rubber, metal, and textiles; hoses, conveyor belts, air springs, and drive belts; and surface materials for energy, mining, agriculture, construction, as well as interior and exterior design, and automotive sectors. The company was formerly known as Continental-Caoutchouc- und Gutta-Percha Compagnie. Continental Aktiengesellschaft was founded in 1871 and is headquartered in Hanover, Germany.",
   "longName": "Continental Aktiengesellschaft",
+  "marketCap": 15248455680,
   "numberOfAnalystOpinions": 12,
   "operatingCashflow": 1778000000,
   "operatingMargins": 0.1397,
   "payoutRatio": 0.649,
-  "priceToBook": 3.2129,
+  "priceToBook": 3.2818,
   "profitMargins": 0.0457,
   "quickRatio": 0.569,
   "quoteType": "EQUITY",
@@ -47,10 +48,10 @@
   "returnOnEquity": 0.1872,
   "revenueGrowth": -0.114,
   "sector": "Consumer Cyclical",
-  "targetMeanPrice": 80.9167,
+  "targetMeanPrice": 81.6667,
   "totalCash": 818000000,
   "totalDebt": 6806000128,
-  "trailingPE": 18.8962
+  "trailingPE": 19.4987
  },
  "v": 3
 }

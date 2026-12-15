@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-08",
+ "aggiornato": "2026-12-15",
  "dati": {
   "beta": 0.552,
   "bilancio_annuale": {
@@ -24,22 +24,22 @@
   "debtToEquity": 365.664,
   "dividendYield": 0.74,
   "ebitda": 5734837760,
-  "enterpriseToEbitda": 13.411,
+  "enterpriseToEbitda": 13.406,
   "fiftyTwoWeekHigh": 376.92,
   "fiftyTwoWeekLow": 244.82,
   "financialCurrency": "USD",
-  "forwardPE": 16.7155,
+  "forwardPE": 16.276,
   "freeCashflow": 1613417472,
   "grossMargins": 0.0409,
   "industry": "Medical Distribution",
   "longBusinessSummary": "Cencora, Inc. sources and distributes pharmaceutical products in the United States and internationally. The company's U.S. Healthcare Solutions segment distributes brand-name and generic pharmaceuticals, over-the-counter healthcare products, home healthcare supplies and equipment, and related services to acute care hospitals and health systems, independent and chain retail pharmacies, mail order pharmacies, medical clinics, long-term care and alternate site pharmacies, and other customers; distributes plasma and other blood products, injectable pharmaceuticals, vaccines, and other specialty pharmaceutical products; provides pharmacy management, staffing, and other consulting services; supply management software to retail and institutional healthcare providers; packaging solutions to institutional and retail healthcare providers; clinical trial support, product post-approval, and commercialization support services; data analytics, outcomes research, and other services for biotechnology…",
   "longName": "Cencora, Inc.",
-  "marketCap": 69176393728,
+  "marketCap": 67219288064,
   "numberOfAnalystOpinions": 12,
   "operatingCashflow": 4790167040,
   "operatingMargins": 0.0138,
   "payoutRatio": 0.1337,
-  "priceToBook": 19.8851,
+  "priceToBook": 19.3225,
   "profitMargins": 0.0103,
   "quickRatio": 0.5,
   "quoteType": "EQUITY",
@@ -48,10 +48,10 @@
   "returnOnEquity": 1.2901,
   "revenueGrowth": 0.055,
   "sector": "Healthcare",
-  "targetMeanPrice": 388.25,
+  "targetMeanPrice": 391.8333,
   "totalCash": 4880334848,
   "totalDebt": 13460982784,
-  "trailingPE": 20.2429
+  "trailingPE": 19.6702
  },
  "v": 3
 }
