@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-09",
+ "aggiornato": "2026-12-16",
  "dati": {
   "beta": 1.102,
   "bilancio_annuale": {
@@ -22,25 +22,25 @@
   "debito_netto": 4153000192,
   "debito_netto_su_ebitda": 2.42,
   "debtToEquity": 86.104,
-  "dividendYield": 3.09,
+  "dividendYield": 3.27,
   "earningsGrowth": -0.565,
   "ebitda": 1714000000,
-  "enterpriseToEbitda": 12.958,
+  "enterpriseToEbitda": 12.15,
   "fiftyTwoWeekHigh": 26.21,
-  "fiftyTwoWeekLow": 17.43,
+  "fiftyTwoWeekLow": 17.63,
   "financialCurrency": "USD",
-  "forwardPE": 21.9183,
+  "forwardPE": 20.2185,
   "freeCashflow": 1364499968,
   "grossMargins": 0.2946,
   "industry": "REIT - Hotel & Motel",
-  "longBusinessSummary": "Host Hotels & Resorts, Inc. is an S&P 500 company and is the largest lodging real estate investment trust and one of the largest owners of luxury and upper-upscale hotels. The Company currently owns 70 properties in the United States and five properties internationally totaling approximately 41,300 rooms. The Company also holds non-controlling interests in seven domestic joint ventures. Guided by a disciplined approach to capital allocation and aggressive asset management, the Company partners with premium brands such as Marriott, Ritz-Carlton, Westin, W, The Luxury Collection, Hyatt, Fairmont, 1 Hotels, Hilton, Swissôtel, ibis and Novotel, as well as independent brands. Host Hotels & Resorts, Inc. was established in 1927 and was incorporated in Maryland.",
+  "longBusinessSummary": "Host Hotels & Resorts, Inc., is the largest lodging real estate investment trust. The Company currently owns 72 properties in the United States and five properties internationally totaling approximately 41,800 rooms. The Company also holds non-controlling interests in seven domestic joint ventures. Host Hotels & Resorts, Inc. was established in 1927 and was incorporated in Maryland.",
   "longName": "Host Hotels & Resorts, Inc.",
-  "marketCap": 17822251008,
+  "marketCap": 16440088576,
   "numberOfAnalystOpinions": 20,
   "operatingCashflow": 1732999936,
   "operatingMargins": 0.1497,
   "payoutRatio": 0.5926,
-  "priceToBook": 2.7723,
+  "priceToBook": 2.5573,
   "profitMargins": 0.1497,
   "quickRatio": 5.392,
   "quoteType": "EQUITY",
@@ -52,7 +52,7 @@
   "targetMeanPrice": 26.9375,
   "totalCash": 1492000000,
   "totalDebt": 5645000192,
-  "trailingPE": 19.0074
+  "trailingPE": 17.5333
  },
  "v": 3
 }

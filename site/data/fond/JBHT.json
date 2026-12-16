@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-09",
+ "aggiornato": "2026-12-16",
  "dati": {
   "beta": 1.228,
   "bilancio_annuale": {
@@ -22,25 +22,25 @@
   "debito_netto": 1441986960,
   "debito_netto_su_ebitda": 0.86,
   "debtToEquity": 39.787,
-  "dividendYield": 0.78,
+  "dividendYield": 0.84,
   "earningsGrowth": 0.034,
   "ebitda": 1682820992,
-  "enterpriseToEbitda": 13.734,
+  "enterpriseToEbitda": 12.552,
   "fiftyTwoWeekHigh": 299.76,
-  "fiftyTwoWeekLow": 189.5,
+  "fiftyTwoWeekLow": 193.2,
   "financialCurrency": "USD",
-  "forwardPE": 23.6756,
+  "forwardPE": 21.4263,
   "freeCashflow": 841743488,
   "grossMargins": 0.1788,
   "industry": "Integrated Freight & Logistics",
   "longBusinessSummary": "J.B. Hunt Transport Services, Inc. provides surface transportation, delivery, and logistic services in the United States. It operates through five segments: Intermodal, Dedicated Contract Services, Integrated Capacity Solutions, Final Mile Services, and Truckload. The JBI segment offers intermodal freight solutions. It operates 124,838 pieces of company-owned trailing equipment; owns and maintains its chassis fleet of 104,474 units; and manages a fleet of 5,880 company-owned tractors, 308 independent contractor trucks, and 8,704 company drivers. The DCS segment designs, develops, and executes supply chain solutions that support various transportation networks. As of December 31, 2025, it operated 11,878 company-owned trucks, 761 customer-owned trucks, and a contractor trucks. It operates 26,767 owned pieces of trailing equipment and 5,218 customer-owned trailers. The ICS segment provides freight brokerage and transportation logistics solutions; flatbed, refrigerated, expedited, and…",
   "longName": "J.B. Hunt Transport Services, Inc.",
-  "marketCap": 21723688960,
+  "marketCap": 19659827200,
   "numberOfAnalystOpinions": 23,
   "operatingCashflow": 1494025984,
   "operatingMargins": 0.0721,
   "payoutRatio": 0.2525,
-  "priceToBook": 5.9785,
+  "priceToBook": 5.4105,
   "profitMargins": 0.0507,
   "quickRatio": 1.024,
   "quoteType": "EQUITY",
@@ -49,10 +49,10 @@
   "returnOnEquity": 0.1877,
   "revenueGrowth": 0.204,
   "sector": "Industrials",
-  "targetMeanPrice": 278.0435,
+  "targetMeanPrice": 277.3043,
   "totalCash": 3750000,
   "totalDebt": 1445736960,
-  "trailingPE": 32.8688
+  "trailingPE": 29.7461
  },
  "v": 3
 }

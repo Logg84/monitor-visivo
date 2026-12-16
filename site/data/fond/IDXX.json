@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-09",
+ "aggiornato": "2026-12-16",
  "dati": {
   "beta": 1.42,
   "bilancio_annuale": {
@@ -25,22 +25,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": 0.179,
   "ebitda": 1673122944,
-  "enterpriseToEbitda": 34.477,
+  "enterpriseToEbitda": 32.981,
   "fiftyTwoWeekHigh": 734.13,
   "fiftyTwoWeekLow": 500.61,
   "financialCurrency": "USD",
-  "forwardPE": 42.5901,
+  "forwardPE": 41.3825,
   "freeCashflow": 1064129600,
   "grossMargins": 0.6272,
   "industry": "Diagnostics & Research",
   "longBusinessSummary": "IDEXX Laboratories, Inc. develops, manufactures, and distributes products for the companion animal veterinary, livestock and poultry, dairy, and water testing industries in the United States and internationally. It operates through three segments: Companion Animal Group; Water Quality Products; and Livestock, Poultry and Dairy. The company offers point-of-care diagnostic solutions, blood and urine chemistry, hematology, immunoassay, urinalysis, cytology/morphology, and coagulation analyzers; and SNAP rapid assays test kits. It also provides commercial reference laboratory diagnostic and consulting services to veterinarians; veterinary consultation, telemedicine, and advisory services, including radiology, dental radiography, cardiology, internal medicine, and ultrasound consulting; Colilert, Colilert-18, and Colisure tests, which detect the presence of total coliforms and E. coli in water; Enterolert, Pseudalert, Filta-Max and Filta-Max xpress, Legiolert, Quanti-Tray products, and…",
   "longName": "IDEXX Laboratories, Inc.",
-  "marketCap": 56684351488,
+  "marketCap": 55077113856,
   "numberOfAnalystOpinions": 12,
   "operatingCashflow": 1418887040,
   "operatingMargins": 0.325,
   "payoutRatio": 0.0,
-  "priceToBook": 30.3267,
+  "priceToBook": 29.4668,
   "profitMargins": 0.2536,
   "quickRatio": 0.727,
   "quoteType": "EQUITY",
@@ -52,7 +52,7 @@
   "targetMeanPrice": 724.6667,
   "totalCash": 197536000,
   "totalDebt": 972963008,
-  "trailingPE": 48.4818
+  "trailingPE": 47.1071
  },
  "v": 3
 }

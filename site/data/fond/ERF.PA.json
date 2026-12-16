@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-09",
+ "aggiornato": "2026-12-16",
  "dati": {
   "beta": 0.865,
   "bilancio_annuale": {
@@ -22,25 +22,25 @@
   "debito_netto": 3853800128,
   "debito_netto_su_ebitda": 2.51,
   "debtToEquity": 96.122,
-  "dividendYield": 0.78,
+  "dividendYield": 0.79,
   "earningsGrowth": 0.284,
   "ebitda": 1537100032,
-  "enterpriseToEbitda": 13.036,
+  "enterpriseToEbitda": 12.776,
   "fiftyTwoWeekHigh": 93.8,
-  "fiftyTwoWeekLow": 56.74,
+  "fiftyTwoWeekLow": 56.84,
   "financialCurrency": "EUR",
-  "forwardPE": 19.3785,
+  "forwardPE": 19.2065,
   "freeCashflow": 339562496,
   "grossMargins": 0.2313,
   "industry": "Diagnostics & Research",
   "longBusinessSummary": "Eurofins Scientific SE, together with its subsidiaries, provides various analytical testing and laboratory services worldwide. It provides services, such as agroscience, including biological assessment, consumer and human, environmental safety, product chemistry, regulatory consultancy, and seed services; agro testing; assurance, including sustainability, audit, certification, quality inspection, QA-QC programme, and food and dietary supplement labelling services; biopharma, and clinical diagnostics. The company also offers consumer product testing, which include sustainability, testing, certifications and approvals, expert services and regulatory, inspections, audits, consumer research and sensory evaluation, and training courses; cosmetics and personal care; and electrical and electronics laboratories services. In addition, it provides environment testing, including maritime, water, air, soil, building material, pollution, waste, fuel/oil, microplastics, and radioactivity testing;…",
   "longName": "Eurofins Scientific SE",
-  "marketCap": 15793765376,
+  "marketCap": 15649821696,
   "numberOfAnalystOpinions": 14,
   "operatingCashflow": 1486800000,
   "operatingMargins": 0.1408,
   "payoutRatio": 0.25,
-  "priceToBook": 4.4289,
+  "priceToBook": 4.3896,
   "profitMargins": 0.0717,
   "quickRatio": 0.874,
   "quoteType": "EQUITY",
@@ -49,10 +49,10 @@
   "returnOnEquity": 0.1133,
   "revenueGrowth": 0.025,
   "sector": "Healthcare",
-  "targetMeanPrice": 76.8857,
+  "targetMeanPrice": 77.7429,
   "totalCash": 617800000,
   "totalDebt": 4471600128,
-  "trailingPE": 32.0694
+  "trailingPE": 31.7847
  },
  "v": 3
 }

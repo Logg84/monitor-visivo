@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-09",
+ "aggiornato": "2026-12-16",
  "dati": {
   "beta": 1.192,
   "bilancio_annuale": {
@@ -22,25 +22,25 @@
   "debito_netto": 6001999872,
   "debito_netto_su_ebitda": 2.31,
   "debtToEquity": 227.836,
-  "dividendYield": 1.23,
+  "dividendYield": 1.29,
   "earningsGrowth": 3.923,
   "ebitda": 2600000000,
-  "enterpriseToEbitda": 18.36,
+  "enterpriseToEbitda": 17.058,
   "fiftyTwoWeekHigh": 121.64,
   "fiftyTwoWeekLow": 66.22,
   "financialCurrency": "USD",
-  "forwardPE": 27.6597,
+  "forwardPE": 25.8534,
   "freeCashflow": 2137250048,
   "grossMargins": 0.7603,
   "industry": "Household & Personal Products",
   "longBusinessSummary": "The Estée Lauder Companies Inc. manufactures, markets, and sells skin care, makeup, fragrance, and hair care products worldwide. The company provides skin care products, including moisturizers, serums, cleansers, toners, eye care, body care, exfoliators, acne care and oil correctors, facial masks, and sun care products; and makeup products, such as foundations, powders, concealers and setting sprays, lipsticks, lip liners and lip glosses, mascaras, and eyeshadows and eyeliners, as well as compacts, brushes, and other makeup tools. It also offers fragrance products in various forms comprising parfum, eau de parfum, eau de toilette, eau de cologne, and body spray, as well as lotions, creams, powders, candles and soaps; and hair care products, including shampoos, conditioners, styling products, treatment, finishing sprays, and hair color products, as well as sells ancillary products and services. The company provides its products under the La Mer, Jo Malone London, TOM FORD, AERIN…",
   "longName": "The Estée Lauder Companies Inc.",
-  "marketCap": 40733188096,
+  "marketCap": 38225862656,
   "numberOfAnalystOpinions": 28,
   "operatingCashflow": 1947000064,
   "operatingMargins": 0.1186,
   "payoutRatio": 1.4,
-  "priceToBook": 10.087,
+  "priceToBook": 9.4661,
   "profitMargins": 0.0241,
   "quickRatio": 0.817,
   "quoteType": "EQUITY",
@@ -49,10 +49,10 @@
   "returnOnEquity": 0.0928,
   "revenueGrowth": 0.067,
   "sector": "Consumer Defensive",
-  "targetMeanPrice": 116.5643,
+  "targetMeanPrice": 116.6607,
   "totalCash": 3198000128,
   "totalDebt": 9200000000,
-  "trailingPE": 110.2157
+  "trailingPE": 107.6531
  },
  "v": 3
 }

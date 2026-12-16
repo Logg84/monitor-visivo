@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-09",
+ "aggiornato": "2026-12-16",
  "dati": {
   "beta": 1.057,
   "bilancio_annuale": {
@@ -22,25 +22,25 @@
   "debito_netto": -516628992,
   "debito_netto_su_ebitda": -0.36,
   "debtToEquity": 24.569,
-  "dividendYield": 0.78,
+  "dividendYield": 0.81,
   "earningsGrowth": 0.616,
   "ebitda": 1421017984,
-  "enterpriseToEbitda": 18.328,
+  "enterpriseToEbitda": 17.225,
   "fiftyTwoWeekHigh": 209.38,
   "fiftyTwoWeekLow": 129.59,
   "financialCurrency": "USD",
-  "forwardPE": 22.347,
+  "forwardPE": 20.3732,
   "freeCashflow": 788741760,
   "grossMargins": 0.1351,
   "industry": "Integrated Freight & Logistics",
   "longBusinessSummary": "Expeditors International of Washington, Inc., together with its subsidiaries, provides logistics services in the Americas, North Asia, South Asia, Europe, and Middle East, Africa, and India. The company offers airfreight services, such as air freight consolidation and forwarding; ocean freight and ocean services, including ocean freight consolidation, direct ocean forwarding, and order management; customs brokerage and other services, import, intra-continental ground transportation and delivery, and warehousing and distribution services; and customs clearance, purchase order management, vendor consolidation, time-definite transportation services, temperature-controlled transit, cargo insurance, specialized cargo monitoring and tracking, and other logistics solutions. It also provides optimization, trade compliance consulting, cargo insurance, cargo security, and solutions. In addition, it acts as a freight consolidator or as an agent for the airline that carries the shipment. Further,…",
   "longName": "Expeditors International of Washington, Inc.",
-  "marketCap": 26325665792,
+  "marketCap": 25368956928,
   "numberOfAnalystOpinions": 16,
   "operatingCashflow": 983736000,
   "operatingMargins": 0.1031,
   "payoutRatio": 0.2008,
-  "priceToBook": 11.282,
+  "priceToBook": 10.872,
   "profitMargins": 0.0786,
   "quickRatio": 1.403,
   "quoteType": "EQUITY",
@@ -49,10 +49,10 @@
   "returnOnEquity": 0.4508,
   "revenueGrowth": 0.419,
   "sector": "Industrials",
-  "targetMeanPrice": 205.5,
+  "targetMeanPrice": 206.5,
   "totalCash": 1092464000,
   "totalDebt": 575835008,
-  "trailingPE": 25.9085
+  "trailingPE": 24.967
  },
  "v": 3
 }

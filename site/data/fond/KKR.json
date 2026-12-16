@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-09",
+ "aggiornato": "2026-12-16",
  "dati": {
   "beta": 1.688,
   "bilancio_annuale": {
@@ -21,22 +21,22 @@
   "currentRatio": 0.889,
   "debito_netto": 7160815616,
   "debtToEquity": 70.52,
-  "dividendYield": 0.84,
+  "dividendYield": 0.89,
   "earningsGrowth": 0.322,
-  "fiftyTwoWeekHigh": 144.84,
+  "fiftyTwoWeekHigh": 137.28,
   "fiftyTwoWeekLow": 82.67,
   "financialCurrency": "USD",
-  "forwardPE": 12.921,
+  "forwardPE": 11.9878,
   "grossMargins": 0.5522,
   "industry": "Asset Management",
   "longBusinessSummary": "KKR & Co. Inc. is a private equity and real estate investment firm specializing in direct and fund of fund investments. It specializes in acquisitions, leveraged buyouts, management buyouts, credit special situations, growth equity, mature, mezzanine, distressed, turnaround, lower middle market, and middle market investments. The firm considers investments in all industries with a focus on software, cybersecurity, fintech, data and information, security, semiconductors, consumer electronics, internet of things (iot), internet, information services, information technology infrastructure, financial technology, network and cyber security architecture, engineering and operations, content, technology and hardware, energy and infrastructure, real estate, services industry with a focus on business services, intelligence, industry-leading franchises and companies in natural resource, containers and packaging, agriculture, airports, ports, forestry, electric utilities, textiles, apparel and…",
   "longName": "KKR & Co. Inc.",
-  "marketCap": 85281792000,
+  "marketCap": 78928584704,
   "numberOfAnalystOpinions": 22,
   "operatingCashflow": 2242878976,
   "operatingMargins": 0.2497,
   "payoutRatio": 0.2229,
-  "priceToBook": 3.004,
+  "priceToBook": 2.7802,
   "profitMargins": 0.1433,
   "quickRatio": 0.851,
   "quoteType": "EQUITY",
@@ -45,10 +45,10 @@
   "returnOnEquity": 0.0632,
   "revenueGrowth": -0.283,
   "sector": "Financial Services",
-  "targetMeanPrice": 121.7655,
+  "targetMeanPrice": 121.3109,
   "totalCash": 49256214528,
   "totalDebt": 56417030144,
-  "trailingPE": 27.2405
+  "trailingPE": 25.2111
  },
  "v": 3
 }

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-09",
+ "aggiornato": "2026-12-16",
  "dati": {
   "beta": 1.285,
   "bilancio_annuale": {
@@ -15,22 +15,22 @@
   "currentRatio": 1.606,
   "debito_netto": -213487976448,
   "debtToEquity": 756.014,
-  "dividendYield": 2.5,
+  "dividendYield": 2.57,
   "earningsGrowth": 0.388,
   "fiftyTwoWeekHigh": 1153.99,
-  "fiftyTwoWeekLow": 772.74,
+  "fiftyTwoWeekLow": 772.31,
   "financialCurrency": "USD",
-  "forwardPE": 10.977,
+  "forwardPE": 10.664,
   "grossMargins": 0.8129,
   "industry": "Capital Markets",
   "longBusinessSummary": "The Goldman Sachs Group, Inc., a financial institution, provides a range of financial services for corporations, financial institutions, governments, and individuals in the Americas, Europe, the Middle East, Africa, and Asia. It operates through three segments: Global Banking & Markets, Asset & Wealth Management, and Platform Solutions. The Global Banking & Markets segment provides financial advisory services, including strategic advisory assignments related to mergers and acquisitions, divestitures, corporate defense activities, restructurings, and spin-offs; equity and debt underwriting of public offerings and private placements; relationship lending and acquisition financing; secured lending through structured credit and asset-backed lending, such as warehouse, residential and commercial mortgage, corporate, consumer, auto, and student loans; financing through securities purchased under agreements to resell; and commodity financing through structured transactions. This segment also…",
   "longName": "The Goldman Sachs Group, Inc.",
-  "marketCap": 235423203328,
+  "marketCap": 228711333888,
   "numberOfAnalystOpinions": 21,
   "operatingCashflow": -37858000896,
   "operatingMargins": 0.395,
   "payoutRatio": 0.2588,
-  "priceToBook": 2.2244,
+  "priceToBook": 2.161,
   "profitMargins": 0.3121,
   "quickRatio": 1.432,
   "quoteType": "EQUITY",
@@ -42,7 +42,7 @@
   "targetMeanPrice": 1013.8571,
   "totalCash": 1162912989184,
   "totalDebt": 949425012736,
-  "trailingPE": 11.7356
+  "trailingPE": 11.401
  },
  "v": 3
 }

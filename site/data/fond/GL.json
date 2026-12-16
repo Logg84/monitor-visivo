@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-09",
+ "aggiornato": "2026-12-16",
  "dati": {
   "beta": 0.47,
   "bilancio_annuale": {
@@ -16,29 +16,29 @@
   "debito_netto": 3094221888,
   "debito_netto_su_ebitda": 1.87,
   "debtToEquity": 52.087,
-  "dividendYield": 0.85,
+  "dividendYield": 0.92,
   "earningsGrowth": -0.023,
   "ebitda": 1652884992,
-  "enterpriseToEbitda": 8.939,
+  "enterpriseToEbitda": 8.351,
   "fiftyTwoWeekHigh": 191.55,
-  "fiftyTwoWeekLow": 133.57,
+  "fiftyTwoWeekLow": 135.07,
   "financialCurrency": "USD",
-  "forwardPE": 9.4312,
+  "forwardPE": 8.5947,
   "freeCashflow": 1490551680,
   "grossMargins": 0.331,
   "industry": "Insurance - Life",
   "longBusinessSummary": "Globe Life Inc., through its subsidiaries, provides various life and supplemental health insurance products to lower middle- and middle-income families in the United States. It operates in three segments: Life Insurance, Supplemental Health Insurance, and Investments. The company offers whole, term, and other life insurance products, as well as life insurance for children; Medicare supplement and limited-benefit supplemental health insurance products, such as accident, cancer, critical illness, heart, intensive care, and other health products; and final expense, accidental death, mortgage protection, and hospital insurance products. It sells its products through direct-to-consumer channels, exclusive independent agents, general agency independent agents, and brokers. The company was formerly known as Torchmark Corporation and changed its name to Globe Life Inc. in August 2019. Globe Life Inc. was founded in 1900 and is headquartered in McKinney, Texas.",
   "longName": "Globe Life Inc.",
-  "marketCap": 11653176320,
+  "marketCap": 10619652096,
   "numberOfAnalystOpinions": 11,
   "operatingCashflow": 1411364992,
   "operatingMargins": 0.2583,
   "payoutRatio": 0.0843,
-  "priceToBook": 1.7753,
+  "priceToBook": 1.6178,
   "profitMargins": 0.1889,
   "quickRatio": 0.533,
   "quoteType": "EQUITY",
-  "recommendationKey": "none",
+  "recommendationKey": "buy",
   "returnOnAssets": 0.0332,
   "returnOnEquity": 0.1926,
   "revenueGrowth": 0.055,
@@ -46,7 +46,7 @@
   "targetMeanPrice": 184.8182,
   "totalCash": 353164992,
   "totalDebt": 3447386880,
-  "trailingPE": 10.3394
+  "trailingPE": 9.4413
  },
  "v": 3
 }

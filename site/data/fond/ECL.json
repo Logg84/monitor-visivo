@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-08",
+ "aggiornato": "2026-12-16",
  "dati": {
   "beta": 0.841,
   "bilancio_annuale": {
@@ -22,25 +22,25 @@
   "debito_netto": 13217099648,
   "debito_netto_su_ebitda": 3.09,
   "debtToEquity": 133.334,
-  "dividendYield": 1.07,
+  "dividendYield": 1.1,
   "earningsGrowth": -0.049,
   "ebitda": 4283200000,
-  "enterpriseToEbitda": 23.35,
+  "enterpriseToEbitda": 22.353,
   "fiftyTwoWeekHigh": 318.93,
   "fiftyTwoWeekLow": 243.15,
   "financialCurrency": "USD",
-  "forwardPE": 32.7657,
+  "forwardPE": 31.4268,
   "freeCashflow": 1440199936,
   "grossMargins": 0.4404,
   "industry": "Specialty Chemicals",
   "longBusinessSummary": "Ecolab Inc. provides water, hygiene, and infection prevention solutions and services in the United States and internationally. The company operates through four segments: Global Water, Global Institutional & Specialty, Global Pest Elimination, and Global Life Sciences. The Global Water segment offers water treatment and process applications, and cleaning and sanitizing solutions to manufacturing, food and beverage processing, transportation, chemical, primary metals and mining, power generation, global refining, petrochemical, pulp and paper industries. The Global Institutional & Specialty segment provides cleaning and sanitizing products to the foodservice, healthcare, hospitality, lodging, government, education and retail industries. The Global Pest Elimination segment provides pest elimination services to detect, prevent, and eliminate pests comprising rodents and insects in full-service and quick-service restaurants, food and beverage processors, hotels, grocery operations, and…",
   "longName": "Ecolab Inc.",
-  "marketCap": 86824411136,
+  "marketCap": 83276496896,
   "numberOfAnalystOpinions": 21,
   "operatingCashflow": 3029199872,
   "operatingMargins": 0.1847,
   "payoutRatio": 0.3973,
-  "priceToBook": 8.3294,
+  "priceToBook": 7.989,
   "profitMargins": 0.1199,
   "quickRatio": 0.775,
   "quoteType": "EQUITY",
@@ -49,10 +49,10 @@
   "returnOnEquity": 0.2077,
   "revenueGrowth": 0.127,
   "sector": "Basic Materials",
-  "targetMeanPrice": 343.5714,
+  "targetMeanPrice": 345.9524,
   "totalCash": 722300032,
   "totalDebt": 13939399680,
-  "trailingPE": 42.1184
+  "trailingPE": 40.3973
  },
  "v": 3
 }

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-09",
+ "aggiornato": "2026-12-16",
  "dati": {
   "beta": 0.163,
   "bilancio_annuale": {
@@ -25,26 +25,26 @@
   "dividendYield": 1.84,
   "earningsGrowth": 0.489,
   "ebitda": 1240999936,
-  "enterpriseToEbitda": 11.781,
+  "enterpriseToEbitda": 11.509,
   "fiftyTwoWeekHigh": 460.0,
   "fiftyTwoWeekLow": 255.36,
   "financialCurrency": "USD",
-  "forwardPE": 15.0048,
+  "forwardPE": 14.2803,
   "freeCashflow": 193375008,
   "grossMargins": 0.1272,
   "industry": "Aerospace & Defense",
   "longBusinessSummary": "Huntington Ingalls Industries, Inc. designs, builds, overhauls, and repairs military ships in the United States. It operates through three segments: Ingalls, Newport News, and Mission Technologies. The company is involved in the design and construction of non-nuclear ships comprising amphibious assault ships, surface combatants, and national security cutters for the U.S. Navy and U.S. Coast Guard. It also provides nuclear-powered ships, such as aircraft carriers and submarines, as well as refueling and overhaul, and inactivation services of nuclear-powered aircraft carriers. In addition, the company offers naval nuclear support services, including fleet services comprising design, construction, maintenance, and disposal activities for in-service the U.S. Navy nuclear ships; and maintenance services on nuclear reactor prototypes. Further, the company provides C5ISR systems and operations; application of artificial intelligence and machine learning to battlefield decisions; defensive…",
   "longName": "Huntington Ingalls Industries, Inc.",
-  "marketCap": 12136279040,
+  "marketCap": 11550309376,
   "numberOfAnalystOpinions": 12,
   "operatingCashflow": 749000000,
   "operatingMargins": 0.0683,
   "payoutRatio": 0.2973,
-  "priceToBook": 2.2098,
+  "priceToBook": 2.1031,
   "profitMargins": 0.0542,
   "quickRatio": 1.141,
   "quoteType": "EQUITY",
-  "recommendationKey": "buy",
+  "recommendationKey": "none",
   "returnOnAssets": 0.0457,
   "returnOnEquity": 0.1399,
   "revenueGrowth": 0.108,
@@ -52,7 +52,7 @@
   "targetMeanPrice": 357.6667,
   "totalCash": 387000000,
   "totalDebt": 2928999936,
-  "trailingPE": 16.5848
+  "trailingPE": 16.2118
  },
  "v": 3
 }

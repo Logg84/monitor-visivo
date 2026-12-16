@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-09",
+ "aggiornato": "2026-12-16",
  "dati": {
   "beta": 0.682,
   "bilancio_annuale": {
@@ -22,25 +22,25 @@
   "debito_netto": 7581000192,
   "debito_netto_su_ebitda": 2.11,
   "debtToEquity": 87.712,
-  "dividendYield": 0.19,
+  "dividendYield": 0.21,
   "earningsGrowth": 0.39,
   "ebitda": 3596999936,
-  "enterpriseToEbitda": 12.578,
+  "enterpriseToEbitda": 11.72,
   "fiftyTwoWeekHigh": 89.77,
   "fiftyTwoWeekLow": 58.75,
   "financialCurrency": "USD",
-  "forwardPE": 14.6421,
+  "forwardPE": 14.0445,
   "freeCashflow": 1831124992,
   "grossMargins": 0.3928,
   "industry": "Medical Devices",
   "longBusinessSummary": "GE HealthCare Technologies Inc. engages in the development, manufacture, and marketing of products, services, and complementary digital solutions used in the diagnosis, treatment, and monitoring of patients in the United States, Canada, and internationally. The company operates through four segments: Imaging, Advanced Visualization Solutions (AVS), Patient Care Solutions (PCS), and Pharmaceutical Diagnostics (PDx). The Imaging segment offers molecular imaging, computed tomography (CT) scanning, magnetic resonance (MR) imaging, X-ray systems, and women's health products. The AVS segment provides ultrasound, image guided therapies, and interventional solutions for screening, diagnosis, treatment, and monitoring of certain diseases in clinical areas, such as women's health, cardiovascular, and comprehensive care ultrasound as well as surgical visualization and guidance products. The PCS segment provides medical devices, consumables, services, and digital solutions. Its portfolio includes…",
   "longName": "GE HealthCare Technologies Inc.",
-  "marketCap": 36410658816,
-  "numberOfAnalystOpinions": 21,
+  "marketCap": 34895998976,
+  "numberOfAnalystOpinions": 23,
   "operatingCashflow": 2415000064,
   "operatingMargins": 0.1375,
   "payoutRatio": 0.0296,
-  "priceToBook": 3.135,
+  "priceToBook": 3.0046,
   "profitMargins": 0.0995,
   "quickRatio": 0.881,
   "quoteType": "EQUITY",
@@ -49,10 +49,10 @@
   "returnOnEquity": 0.2001,
   "revenueGrowth": 0.072,
   "sector": "Healthcare",
-  "targetMeanPrice": 89.2586,
+  "targetMeanPrice": 89.497,
   "totalCash": 2825999872,
   "totalDebt": 10407000064,
-  "trailingPE": 17.3183
+  "trailingPE": 16.4563
  },
  "v": 3
 }

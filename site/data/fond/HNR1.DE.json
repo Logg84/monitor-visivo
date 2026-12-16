@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-09",
+ "aggiornato": "2026-12-16",
  "dati": {
   "beta": 0.084,
   "bilancio_annuale": {
@@ -16,25 +16,25 @@
   "debito_netto": -4281299968,
   "debito_netto_su_ebitda": -1.26,
   "debtToEquity": 28.146,
-  "dividendYield": 4.18,
+  "dividendYield": 4.31,
   "earningsGrowth": 0.067,
   "ebitda": 3405199872,
-  "enterpriseToEbitda": 9.652,
+  "enterpriseToEbitda": 9.291,
   "fiftyTwoWeekHigh": 309.2,
   "fiftyTwoWeekLow": 223.4,
   "financialCurrency": "EUR",
-  "forwardPE": 12.2546,
+  "forwardPE": 11.8583,
   "freeCashflow": 4631374848,
   "grossMargins": 0.1661,
   "industry": "Insurance - Reinsurance",
   "longBusinessSummary": "Hannover Rück SE, together with its subsidiaries, provides reinsurance products and services in Germany, the United Kingdom, France, Europe, the United States, Asia, Australia, Africa, and internationally. It operates through Property & Casualty Reinsurance; and Life & Health Reinsurance segments. The company provides property and casualty reinsurance solutions for agricultural, livestock, and bloodstock; aviation and space; natural catastrophe; credit, surety, and political risks; cyber; digital; marine and upstream energy; natural catastrophes; advanced and facultative business, insurance-linked securities and structured reinsurance; and parametric solutions. It also offers risk solutions in the areas of critical illness, disability, health, longevity, long term care, and mortality. In addition, the company offers group life, retirement, lifestyle, credit life, and Takaful reinsurance products. Further, the company provides various financial solutions, including new-business…",
   "longName": "Hannover Rück SE",
-  "marketCap": 36082663424,
+  "marketCap": 34852573184,
   "numberOfAnalystOpinions": 15,
   "operatingCashflow": 6775199744,
   "operatingMargins": 0.1456,
   "payoutRatio": 0.5428,
-  "priceToBook": 2.6401,
+  "priceToBook": 2.5501,
   "profitMargins": 0.1219,
   "quickRatio": 0.163,
   "quoteType": "EQUITY",
@@ -43,10 +43,10 @@
   "returnOnEquity": 0.2136,
   "revenueGrowth": 0.022,
   "sector": "Financial Services",
-  "targetMeanPrice": 286.8,
+  "targetMeanPrice": 292.0667,
   "totalCash": 8427299840,
   "totalDebt": 4145999872,
-  "trailingPE": 12.9468
+  "trailingPE": 12.5488
  },
  "v": 3
 }

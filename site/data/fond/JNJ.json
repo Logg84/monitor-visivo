@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-09",
+ "aggiornato": "2026-12-16",
  "dati": {
   "beta": 0.204,
   "bilancio_annuale": {
@@ -22,25 +22,25 @@
   "debito_netto": 27423000576,
   "debito_netto_su_ebitda": 0.79,
   "debtToEquity": 54.767,
-  "dividendYield": 2.0,
+  "dividendYield": 2.07,
   "earningsGrowth": -0.959,
   "ebitda": 34502000640,
-  "enterpriseToEbitda": 19.483,
+  "enterpriseToEbitda": 18.634,
   "fiftyTwoWeekHigh": 290.25,
-  "fiftyTwoWeekLow": 200.18,
+  "fiftyTwoWeekLow": 200.91,
   "financialCurrency": "USD",
-  "forwardPE": 23.6333,
+  "forwardPE": 22.5318,
   "freeCashflow": 18501875712,
   "grossMargins": 0.6777,
   "industry": "Drug Manufacturers - General",
   "longBusinessSummary": "Johnson & Johnson, together with its subsidiaries, engages in the research and development, manufacture, and sale of a range of products in the healthcare field worldwide. It operates in two segments, Innovative Medicine and MedTech. The Innovative Medicine segment offers products for various therapeutic areas, such as oncology, immunology, neuroscience, pulmonary hypertension, infectious diseases, and cardiovascular and metabolism distributed through retailers, wholesalers, distributors, hospitals, and healthcare professionals for prescription use. The MedTech segment provides a portfolio of products used in the surgery, orthopedic, cardiovascular, and vision fields distributed through wholesalers, hospitals and retailers, and used in the professional fields by physicians, nurses, hospitals, eye care professionals and clinics. This segment also offers products and enabling technologies that support joint reconstruction, trauma, spine, sports related injuries, and others, as well as…",
   "longName": "Johnson & Johnson",
-  "marketCap": 641740767232,
+  "marketCap": 610253144064,
   "numberOfAnalystOpinions": 22,
   "operatingCashflow": 26158999552,
   "operatingMargins": 0.2659,
   "payoutRatio": 0.8012,
-  "priceToBook": 7.8707,
+  "priceToBook": 7.4845,
   "profitMargins": 0.162,
   "quickRatio": 0.653,
   "quoteType": "EQUITY",
@@ -49,10 +49,10 @@
   "returnOnEquity": 0.2002,
   "revenueGrowth": 0.059,
   "sector": "Healthcare",
-  "targetMeanPrice": 280.3927,
+  "targetMeanPrice": 286.12,
   "totalCash": 17227999232,
   "totalDebt": 44650999808,
-  "trailingPE": 40.4522
+  "trailingPE": 39.0601
  },
  "v": 3
 }

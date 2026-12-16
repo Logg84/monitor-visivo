@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-09",
+ "aggiornato": "2026-12-16",
  "dati": {
   "bilancio_annuale": {
    "utile_netto": {
@@ -21,37 +21,37 @@
   "debito_netto": 2844345088,
   "debito_netto_su_ebitda": 4.92,
   "debtToEquity": 166.043,
-  "dividendYield": 2.41,
+  "dividendYield": 2.57,
   "earningsGrowth": 0.221,
   "ebitda": 577603968,
-  "enterpriseToEbitda": 15.191,
+  "enterpriseToEbitda": 14.923,
   "fiftyTwoWeekHigh": 55.0,
   "fiftyTwoWeekLow": 30.5,
   "financialCurrency": "EUR",
-  "forwardPE": 7.679,
+  "forwardPE": 7.6929,
   "freeCashflow": 731955136,
   "grossMargins": 0.0837,
   "industry": "Utilities - Diversified",
   "longBusinessSummary": "Metlen Energy & Metals PLC operates as an industrial and energy company focusing on the metals and energy sectors worldwide. The company engages in the development, construction, and operation of thermal power plants; and design and construction of electricity infrastructure projects. It also develops RES and energy storage projects; manages power generation and energy plants; and retails electricity and natural gas supply. In addition, the company engages in the procurement and management of natural gas and other energy products for large B2B corporate clients; and develops large-scale energy projects for electricity production and energy transition. Further, it extracts, processes, and refines alumina, aluminium, bauxite, and various metals and minerals. Additionally, the company undertakes various infrastructure construction projects, such as roadworks, buildings, and railway and port projects, as well as solid and liquid waste management projects; and designs, constructs,…",
   "longName": "Metlen Energy & Metals PLC",
-  "marketCap": 5777201664,
+  "marketCap": 5620062208,
   "numberOfAnalystOpinions": 3,
   "operatingCashflow": 1169358976,
   "operatingMargins": 0.052,
   "payoutRatio": 0.3898,
-  "priceToBook": 1.8367,
+  "priceToBook": 1.7879,
   "profitMargins": 0.0499,
   "quickRatio": 1.507,
   "quoteType": "EQUITY",
-  "recommendationKey": "none",
+  "recommendationKey": "strong_buy",
   "returnOnAssets": 0.0206,
   "returnOnEquity": 0.1169,
   "revenueGrowth": 0.105,
   "sector": "Utilities",
-  "targetMeanPrice": 55.6667,
+  "targetMeanPrice": 55.0,
   "totalCash": 2591942912,
   "totalDebt": 5436288000,
-  "trailingPE": 16.3373
+  "trailingPE": 15.4086
  },
  "v": 3
 }

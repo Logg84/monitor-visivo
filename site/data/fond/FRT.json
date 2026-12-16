@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-09",
+ "aggiornato": "2026-12-16",
  "dati": {
   "beta": 0.932,
   "bilancio_annuale": {
@@ -22,25 +22,25 @@
   "debito_netto": 4845349072,
   "debito_netto_su_ebitda": 5.7,
   "debtToEquity": 141.6,
-  "dividendYield": 4.14,
+  "dividendYield": 4.22,
   "earningsGrowth": 0.069,
   "ebitda": 849593984,
-  "enterpriseToEbitda": 17.542,
+  "enterpriseToEbitda": 17.165,
   "fiftyTwoWeekHigh": 128.21,
-  "fiftyTwoWeekLow": 96.73,
+  "fiftyTwoWeekLow": 98.33,
   "financialCurrency": "USD",
-  "forwardPE": 35.2117,
+  "forwardPE": 33.8381,
   "freeCashflow": 436163744,
   "grossMargins": 0.6828,
   "industry": "REIT - Retail",
   "longBusinessSummary": "Federal Realty Investment Trust is a recognized leader in the ownership, operation and redevelopment of high-quality retail-based properties located primarily in major coastal markets and select underserved regions with strong economic and demographic fundamentals. Federal Realty's mission is to deliver long-term, sustainable growth through investing in communities where retail demand exceeds supply. This includes a portfolio of open-air shopping centers and mixed-use destinationssuch as Santana Row, Pike & Rose, and Assembly Row, which together reflect the company's ability to create distinctive, high-performing environments that serve as vibrant destinations for their communities. Federal Realty's 103 properties include approximately 3,700 tenants in 28.8 million commercial square feet, and approximately 2,700 residential units. Federal Realty has increased its quarterly dividends to its shareholders for 59 consecutive years, the longest record in the REIT industry. Federal Realty…",
   "longName": "Federal Realty Investment Trust",
-  "marketCap": 9684717568,
+  "marketCap": 9326409728,
   "numberOfAnalystOpinions": 19,
   "operatingCashflow": 651868992,
   "operatingMargins": 0.3452,
   "payoutRatio": 0.91,
-  "priceToBook": 3.1236,
+  "priceToBook": 3.008,
   "profitMargins": 0.3259,
   "quickRatio": 0.317,
   "quoteType": "EQUITY",
@@ -49,10 +49,10 @@
   "returnOnEquity": 0.1294,
   "revenueGrowth": 0.053,
   "sector": "Real Estate",
-  "targetMeanPrice": 127.579,
+  "targetMeanPrice": 127.4737,
   "totalCash": 121630000,
   "totalDebt": 4966979072,
-  "trailingPE": 22.38
+  "trailingPE": 21.9024
  },
  "v": 3
 }

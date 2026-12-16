@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-09",
+ "aggiornato": "2026-12-16",
  "dati": {
   "beta": 0.461,
   "bilancio_annuale": {
@@ -22,25 +22,25 @@
   "debito_netto": 16203799840,
   "debito_netto_su_ebitda": 5.39,
   "debtToEquity": 146.623,
-  "dividendYield": 3.32,
+  "dividendYield": 3.55,
   "earningsGrowth": 0.276,
   "ebitda": 3006400000,
-  "enterpriseToEbitda": 12.145,
+  "enterpriseToEbitda": 11.69,
   "fiftyTwoWeekHigh": 89.7,
   "fiftyTwoWeekLow": 71.41,
   "financialCurrency": "USD",
-  "forwardPE": 18.6708,
+  "forwardPE": 17.6178,
   "freeCashflow": -1466024960,
   "grossMargins": 0.5295,
   "industry": "Utilities - Regulated Electric",
   "longBusinessSummary": "Evergy, Inc., together with its subsidiaries, engages in the generation, transmission, distribution, and sale of electricity in the United States. The company generates electricity through coal, landfill gas, uranium, and natural gas and oil sources, as well as solar, wind, and other renewable sources. It serves residences, commercial firms, industrials, municipalities, and other electric utilities. The company was incorporated in 2017 and is headquartered in Kansas City, Missouri.",
   "longName": "Evergy, Inc.",
-  "marketCap": 20040083456,
+  "marketCap": 18909810688,
   "numberOfAnalystOpinions": 14,
   "operatingCashflow": 2033200000,
   "operatingMargins": 0.2725,
   "payoutRatio": 0.6192,
-  "priceToBook": 1.8203,
+  "priceToBook": 1.7176,
   "profitMargins": 0.1667,
   "quickRatio": 0.126,
   "quoteType": "EQUITY",
@@ -52,7 +52,7 @@
   "targetMeanPrice": 92.6786,
   "totalCash": 18700000,
   "totalDebt": 16222499840,
-  "trailingPE": 19.2045
+  "trailingPE": 18.1213
  },
  "v": 3
 }

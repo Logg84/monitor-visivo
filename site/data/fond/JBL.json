@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-09",
+ "aggiornato": "2026-12-16",
  "dati": {
   "beta": 1.366,
   "bilancio_annuale": {
@@ -25,34 +25,34 @@
   "dividendYield": 0.14,
   "earningsGrowth": 0.888,
   "ebitda": 2512999936,
-  "enterpriseToEbitda": 10.703,
+  "enterpriseToEbitda": 10.771,
   "fiftyTwoWeekHigh": 428.93,
   "fiftyTwoWeekLow": 206.76,
   "financialCurrency": "USD",
-  "forwardPE": 10.8349,
+  "forwardPE": 12.8417,
   "freeCashflow": 1282875008,
   "grossMargins": 0.0923,
   "industry": "Electronic Components",
   "longBusinessSummary": "Jabil Inc. provides engineering, manufacturing, and supply chain solutions worldwide. It operates in three segments: Regulated Industries, Intelligent Infrastructure, and Connected Living and Digital Commerce. The company offers electronic hardware, and embedded software design services for analog, digital, radio frequency, power, sensor, and optical component applications; creates, develops, and connects concepts and specifications that optimize the function, value, and appearance of products for both consumers and manufacturing partners; design of plastic and metal components, enclosures, sub-assemblies, and systems, with advanced modeling and analysis of electronic, electro-mechanical, and optical assemblies; detail design, environmental applications, thermal and tooling management; develop solutions for virtual and/or augmented reality, light detection and ranging, 3D sensing, projection, and imaging; delivering PCBA design with CAD tools; and electrical and mechanical assemblies.…",
   "longName": "Jabil Inc.",
-  "marketCap": 24733437952,
+  "marketCap": 29501294592,
   "numberOfAnalystOpinions": 9,
   "operatingCashflow": 2002000000,
   "operatingMargins": 0.051,
   "payoutRatio": 0.0328,
-  "priceToBook": 15.5574,
+  "priceToBook": 18.6165,
   "profitMargins": 0.029,
   "quickRatio": 0.441,
   "quoteType": "EQUITY",
-  "recommendationKey": "none",
+  "recommendationKey": "strong_buy",
   "returnOnAssets": 0.0498,
   "returnOnEquity": 0.6637,
   "revenueGrowth": 0.286,
   "sector": "Technology",
-  "targetMeanPrice": 406.1111,
+  "targetMeanPrice": 389.4444,
   "totalCash": 1739000064,
   "totalDebt": 4338999808,
-  "trailingPE": 24.6855
+  "trailingPE": 28.9738
  },
  "v": 3
 }

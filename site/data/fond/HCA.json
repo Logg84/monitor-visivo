@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-09",
+ "aggiornato": "2026-12-16",
  "dati": {
   "beta": 1.08,
   "bilancio_annuale": {
@@ -21,25 +21,25 @@
   "currentRatio": 0.82,
   "debito_netto": 51406998336,
   "debito_netto_su_ebitda": 3.26,
-  "dividendYield": 0.66,
+  "dividendYield": 0.65,
   "earningsGrowth": 0.045,
   "ebitda": 15790999552,
-  "enterpriseToEbitda": 9.651,
+  "enterpriseToEbitda": 9.697,
   "fiftyTwoWeekHigh": 556.52,
   "fiftyTwoWeekLow": 353.99,
   "financialCurrency": "USD",
-  "forwardPE": 15.2362,
+  "forwardPE": 15.3297,
   "freeCashflow": 3943249920,
   "grossMargins": 0.4276,
   "industry": "Medical Care Facilities",
   "longBusinessSummary": "HCA Healthcare, Inc., through its subsidiaries, provides health care services in the United States. The company owns, manages, and operates hospitals, ASCs, freestanding emergency care facilities, urgent care facilities, walk-in clinics, diagnostic and imaging centers, radiation and oncology therapy centers, as well as rehabilitation and physical therapy centers, physician practices, home health agencies, hospices, outpatient physical therapy providers, home and community-based services providers, and various other facilities. Its general and acute care hospitals offer medical and surgical services, including inpatient care, intensive care, cardiac care, diagnostic services, and emergency services; and outpatient services, such as outpatient surgery, laboratory, radiology, respiratory therapy, cardiology, and physical therapy. The company was formerly known as HCA Holdings, Inc. HCA Healthcare, Inc. was founded in 1968 and is headquartered in Nashville, Tennessee.",
   "longName": "HCA Healthcare, Inc.",
-  "marketCap": 99443269632,
+  "marketCap": 100053237760,
   "numberOfAnalystOpinions": 22,
   "operatingCashflow": 11169000448,
   "operatingMargins": 0.1531,
   "payoutRatio": 0.1015,
-  "priceToBook": -12.4292,
+  "priceToBook": -12.5054,
   "profitMargins": 0.0861,
   "quickRatio": 0.633,
   "quoteType": "EQUITY",
@@ -47,10 +47,10 @@
   "returnOnAssets": 0.1223,
   "revenueGrowth": 0.036,
   "sector": "Healthcare",
-  "targetMeanPrice": 487.5,
+  "targetMeanPrice": 489.1363,
   "totalCash": 1019000000,
   "totalDebt": 52425998336,
-  "trailingPE": 16.0719
+  "trailingPE": 16.1978
  },
  "v": 3
 }

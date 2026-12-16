@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-09",
+ "aggiornato": "2026-12-16",
  "dati": {
   "beta": 0.726,
   "bilancio_annuale": {
@@ -22,25 +22,25 @@
   "debito_netto": 6793000448,
   "debito_netto_su_ebitda": 4.39,
   "debtToEquity": 144.091,
-  "dividendYield": 3.6,
+  "dividendYield": 2.68,
   "earningsGrowth": -0.52,
   "ebitda": 1548000000,
-  "enterpriseToEbitda": 33.769,
+  "enterpriseToEbitda": 33.956,
   "fiftyTwoWeekHigh": 74.79,
   "fiftyTwoWeekLow": 48.0,
   "financialCurrency": "EUR",
-  "forwardPE": 43.386,
+  "forwardPE": 43.2525,
   "freeCashflow": 889625024,
   "grossMargins": 0.8714,
   "industry": "Engineering & Construction",
   "longBusinessSummary": "Ferrovial N.V., together with its subsidiaries, engages in the development, construction, and operation of highways and airports in the United States, Poland, Spain, the United Kingdom, Canada, and internationally. It operates through four segments: Construction, Highways, Airports, and Energy. The company is involved in the development, financing, and operation of toll road infrastructure and construction activities, including the design and construction of public and private works; construction of public infrastructures; and development, financing, investing, and operation of airports. It engages in the development and construction of energy transmission and renewable generation energy infrastructure, as well as rendering of services regarding energy efficiency; and operation of waste management plants. The company was founded in 1952 and is based in Amsterdam, the Netherlands.",
   "longName": "Ferrovial N.V.",
-  "marketCap": 44331843584,
+  "marketCap": 44161613824,
   "numberOfAnalystOpinions": 3,
   "operatingCashflow": 2488000000,
   "operatingMargins": 0.1145,
   "payoutRatio": 0.7124,
-  "priceToBook": 6.9284,
+  "priceToBook": 6.9071,
   "profitMargins": 0.0615,
   "quickRatio": 1.087,
   "quoteType": "EQUITY",
@@ -49,10 +49,10 @@
   "returnOnEquity": 0.1162,
   "revenueGrowth": 0.052,
   "sector": "Industrials",
-  "targetMeanPrice": 68.3099,
+  "targetMeanPrice": 66.9246,
   "totalCash": 3864000000,
   "totalDebt": 10657000448,
-  "trailingPE": 33.9396
+  "trailingPE": 33.8352
  },
  "v": 3
 }

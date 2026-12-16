@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-09",
+ "aggiornato": "2026-12-16",
  "dati": {
   "beta": 1.068,
   "bilancio_annuale": {
@@ -13,22 +13,22 @@
   "country": "United States",
   "currency": "USD",
   "debito_netto": 15177999360,
-  "dividendYield": 4.3,
+  "dividendYield": 4.66,
   "earningsGrowth": 0.244,
   "fiftyTwoWeekHigh": 24.07,
-  "fiftyTwoWeekLow": 18.67,
+  "fiftyTwoWeekLow": 17.155,
   "financialCurrency": "USD",
-  "forwardPE": 8.7237,
+  "forwardPE": 7.9988,
   "grossMargins": 0.0,
   "industry": "Banks - Regional",
   "longBusinessSummary": "KeyCorp operates as the holding company for KeyBank National Association that provides various retail and commercial banking products and services in the United States. It operates in two segments, Consumer Bank and Commercial Bank. The company offers various deposits and investment products; personal finance and financial wellness, lending, student loan refinancing, mortgage and home equity, credit card, treasury, and business advisory; commercial leasing, investment management, consumer finance; and wealth management and investment services for institutional, non-profit, and high-net-worth clients. It also provides lending, cash management, equipment financing, and commercial mortgage loans; and capital market products and services, such as syndicated finance, debt and equity underwriting, fixed income and equity sales and trading, derivatives, foreign exchange, mergers and acquisition, other advisory services, and public finance to large corporate and institutional clients. In…",
   "longName": "KeyCorp",
-  "marketCap": 20042496000,
+  "marketCap": 18384607232,
   "numberOfAnalystOpinions": 20,
   "operatingCashflow": 1636999936,
   "operatingMargins": 0.3553,
   "payoutRatio": 0.4505,
-  "priceToBook": 1.2685,
+  "priceToBook": 1.1635,
   "profitMargins": 0.2799,
   "quoteType": "EQUITY",
   "recommendationKey": "buy",
@@ -39,7 +39,7 @@
   "targetMeanPrice": 24.895,
   "totalCash": 2807000064,
   "totalDebt": 17984999424,
-  "trailingPE": 10.3152
+  "trailingPE": 9.6722
  },
  "v": 3
 }

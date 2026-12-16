@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-09",
+ "aggiornato": "2026-12-16",
  "dati": {
   "beta": 0.777,
   "bilancio_annuale": {
@@ -24,22 +24,22 @@
   "debtToEquity": 0.663,
   "dividendYield": 0.0,
   "ebitda": 2035372032,
-  "enterpriseToEbitda": 9.826,
+  "enterpriseToEbitda": 9.892,
   "fiftyTwoWeekHigh": 132.6,
   "fiftyTwoWeekLow": 89.25,
   "financialCurrency": "USD",
-  "forwardPE": 13.7152,
+  "forwardPE": 13.4243,
   "freeCashflow": 1286754432,
   "grossMargins": 0.5602,
   "industry": "Biotechnology",
   "longBusinessSummary": "Incyte Corporation, a biopharmaceutical company, engages in the discovery, development, and commercialization of therapeutics in the United States, Europe, Canada, and Japan. The company offers JAKAFI for the treatment of myelofibrosis (MF), polycythemia vera, and steroid-refractory acute graft-versus-host disease; ICLUSIG, a kinase inhibitor to treat chronic myeloid leukemia and Philadelphia-chromosome positive acute lymphoblastic leukemia; MONJUVI/MINJUVI for the treatment of diffuse large B-cell lymphoma and Follicular Lymphoma; NIKTIMVO for the treatment of chronic graft-versus-host disease. It also provides INCA033989 for the treatment of essential thrombocythemia and MF; INCA035784 for the treatment of anti-mutant calreticulin and myeloproliferative neoplasms (MPNs); INCB160058 for the treatment of MPNs; PEMAZYRE, a selective fibroblast growth factor receptor kinase inhibitor for the treatment of unresectable biliary tract cancer, metastatic cholangiocarcinoma, and…",
   "longName": "Incyte Corporation",
-  "marketCap": 24215302144,
+  "marketCap": 23701643264,
   "numberOfAnalystOpinions": 25,
   "operatingCashflow": 744992000,
   "operatingMargins": 0.3222,
   "payoutRatio": 0.0,
-  "priceToBook": 4.2949,
+  "priceToBook": 4.2038,
   "profitMargins": 0.0671,
   "quickRatio": 3.541,
   "quoteType": "EQUITY",
@@ -48,10 +48,10 @@
   "returnOnEquity": 0.0784,
   "revenueGrowth": 0.14,
   "sector": "Healthcare",
-  "targetMeanPrice": 133.56,
+  "targetMeanPrice": 134.88,
   "totalCash": 3854572032,
   "totalDebt": 37412000,
-  "trailingPE": 62.199
+  "trailingPE": 59.3265
  },
  "v": 3
 }

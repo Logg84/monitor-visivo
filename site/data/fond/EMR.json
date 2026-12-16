@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-09",
+ "aggiornato": "2026-12-16",
  "dati": {
   "beta": 1.202,
   "bilancio_annuale": {
@@ -22,25 +22,25 @@
   "debito_netto": 11063000192,
   "debito_netto_su_ebitda": 1.82,
   "debtToEquity": 62.001,
-  "dividendYield": 1.46,
+  "dividendYield": 1.54,
   "earningsGrowth": 0.238,
   "ebitda": 6086000128,
-  "enterpriseToEbitda": 16.421,
+  "enterpriseToEbitda": 15.371,
   "fiftyTwoWeekHigh": 172.29,
   "fiftyTwoWeekLow": 122.64,
   "financialCurrency": "USD",
-  "forwardPE": 20.0808,
+  "forwardPE": 19.4964,
   "freeCashflow": 3711624960,
   "grossMargins": 0.5272,
   "industry": "Specialty Industrial Machinery",
   "longBusinessSummary": "Emerson Electric Co., an automation company, provides various solutions in the Americas, Asia, the Middle East, Africa, and Europe. It operates through five segments: Control Systems & Software; Test & Measurement; Sensors; Final Control; and Safety & Productivity. The Control Systems & Software segment provides automation systems, intelligent software, and industrial AI solutions for industrial organizations under the DeltaV and Ovation brands, as well as Aspentech's asset optimization software; and programmable automation controllers. The Test & Measurement segment offers intelligent test platforms, modular hardware, and software which enables customers to connect data and automation, optimize testing processes, and assist in reliable performance. The Sensors segment delivers sensing and measurement solutions that provide real-time data to monitor critical parameters, optimize operations, and support performance. This segment's portfolio includes secure, wireless, and non-intrusive…",
   "longName": "Emerson Electric Co.",
-  "marketCap": 88576958464,
+  "marketCap": 86154870784,
   "numberOfAnalystOpinions": 27,
   "operatingCashflow": 3977999872,
   "operatingMargins": 0.2482,
   "payoutRatio": 0.4635,
-  "priceToBook": 4.3386,
+  "priceToBook": 4.2166,
   "profitMargins": 0.1418,
   "quickRatio": 0.658,
   "quoteType": "EQUITY",
@@ -52,7 +52,7 @@
   "targetMeanPrice": 182.9626,
   "totalCash": 1806000000,
   "totalDebt": 12869000192,
-  "trailingPE": 33.7077
+  "trailingPE": 32.7599
  },
  "v": 3
 }

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-09",
+ "aggiornato": "2026-12-16",
  "dati": {
   "beta": 1.013,
   "bilancio_annuale": {
@@ -25,22 +25,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": 0.387,
   "ebitda": 2753799936,
-  "enterpriseToEbitda": 47.7,
+  "enterpriseToEbitda": 44.243,
   "fiftyTwoWeekHigh": 197.13,
   "fiftyTwoWeekLow": 73.55,
   "financialCurrency": "USD",
-  "forwardPE": 45.0631,
+  "forwardPE": 44.6325,
   "freeCashflow": 2487812608,
   "grossMargins": 0.7975,
   "industry": "Software - Infrastructure",
   "longBusinessSummary": "Fortinet, Inc. provides cybersecurity and convergence of networking and security solutions worldwide. The company offers FortiOS, a unified operating system designed to address cybersecurity threats; FortiASIC application-specific integrated circuit (ASIC)-based security processing units; FortiCloud, a private cloud software as a service platform; FortiAI, which provides a dual-layered defense across the Fortinet Security Fabric; FortiEndpoint, which converges secure connectivity, endpoint protection, and capabilities into a single agent; and OT Security, which protect the engineered systems that underpin infrastructure and supply chains. It also provides secure networking solutions that focus on the convergence of networking and security; network firewall solutions comprising FortiGate data centers, hyperscale, and distributed firewalls; wireless local area network solutions; and secure connectivity solutions. In addition, the company offers the Fortinet Unified Secure Access Service…",
   "longName": "Fortinet, Inc.",
-  "marketCap": 129169317888,
+  "marketCap": 127935012864,
   "numberOfAnalystOpinions": 37,
   "operatingCashflow": 3686899968,
   "operatingMargins": 0.3291,
   "payoutRatio": 0.0,
-  "priceToBook": 57.473,
+  "priceToBook": 56.9238,
   "profitMargins": 0.2896,
   "quickRatio": 1.23,
   "quoteType": "EQUITY",
@@ -49,10 +49,10 @@
   "returnOnEquity": 1.5308,
   "revenueGrowth": 0.205,
   "sector": "Technology",
-  "targetMeanPrice": 149.1424,
+  "targetMeanPrice": 150.8992,
   "totalCash": 4799000064,
   "totalDebt": 560499968,
-  "trailingPE": 57.4543
+  "trailingPE": 54.5862
  },
  "v": 3
 }

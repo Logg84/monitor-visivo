@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-09",
+ "aggiornato": "2026-12-16",
  "dati": {
   "beta": 0.601,
   "bilancio_annuale": {
@@ -25,21 +25,21 @@
   "dividendYield": 0.93,
   "earningsGrowth": 0.667,
   "ebitda": 4433999872,
-  "enterpriseToEbitda": 6.792,
+  "enterpriseToEbitda": 6.621,
   "fiftyTwoWeekHigh": 68.175,
   "fiftyTwoWeekLow": 44.08,
   "financialCurrency": "USD",
-  "forwardPE": 13.3725,
+  "forwardPE": 12.9255,
   "freeCashflow": 1195124992,
   "grossMargins": 0.3822,
   "industry": "Entertainment",
   "longBusinessSummary": "Fox Corporation operates as a news, sports, and entertainment company in the United States. It operates in two segments, Cable Network Programming and Television. The Cable Network Programming segment produces and licenses news and sports content for distribution through traditional cable television systems, direct broadcast satellite operators, telecommunication companies, virtual multi-channel video programming distributors, and other digital platforms. The Television segment produces, acquires, markets, and distributes programming through the FOX broadcast network; advertising-supported video-on-demand service Tubi; and operates full power broadcast television stations, including duopolies and other digital platforms. This segment also produces content for third parties. It also engages in the consumer finance marketplace; and provision of television and film production services along with office space, studio operation services, and all operations of the facility. Fox Corporation…",
   "longName": "Fox Corporation",
-  "marketCap": 26877186048,
+  "marketCap": 25978748928,
   "operatingCashflow": 2716000000,
   "operatingMargins": 0.223,
   "payoutRatio": 0.1213,
-  "priceToBook": 2.1558,
+  "priceToBook": 2.0837,
   "profitMargins": 0.113,
   "quickRatio": 3.373,
   "quoteType": "EQUITY",
@@ -50,7 +50,7 @@
   "sector": "Communication Services",
   "totalCash": 4536000000,
   "totalDebt": 7578999808,
-  "trailingPE": 13.275
+  "trailingPE": 13.1043
  },
  "v": 3
 }

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-09",
+ "aggiornato": "2026-12-16",
  "dati": {
   "beta": 0.305,
   "bilancio_annuale": {
@@ -25,22 +25,22 @@
   "dividendYield": 1.71,
   "earningsGrowth": 0.157,
   "ebitda": 6819999744,
-  "enterpriseToEbitda": 15.593,
+  "enterpriseToEbitda": 15.068,
   "fiftyTwoWeekHigh": 400.0,
   "fiftyTwoWeekLow": 306.77,
   "financialCurrency": "USD",
-  "forwardPE": 20.0017,
+  "forwardPE": 18.909,
   "freeCashflow": 4552500224,
   "grossMargins": 0.1542,
   "industry": "Aerospace & Defense",
   "longBusinessSummary": "General Dynamics Corporation operates as an aerospace and defense company worldwide. It operates through four segments: Aerospace, Marine Systems, Combat Systems, and Technologies. The Aerospace segment produces and sells business jets; and offers aircraft maintenance and repair, management, aircraft-on-ground support, customer support and custom completion services, modifications, upgrades, and lifecycle sustainment support services. The Marine Systems segment designs and builds nuclear-powered submarines, surface combatants, and auxiliary ships for the United States Navy and Jones Act ships for commercial customers, as well as provides maintenance, modernization, and lifecycle support services for navy ships; offers and program management, planning, engineering, and design support services for submarine construction programs. The Combat Systems segment manufactures land combat solutions, such as wheeled and tracked combat vehicles, Stryker wheeled combat vehicles, piranha vehicles,…",
   "longName": "General Dynamics Corporation",
-  "marketCap": 102528286720,
+  "marketCap": 97004912640,
   "numberOfAnalystOpinions": 22,
   "operatingCashflow": 7294000128,
   "operatingMargins": 0.1039,
   "payoutRatio": 0.369,
-  "priceToBook": 3.7511,
+  "priceToBook": 3.549,
   "profitMargins": 0.0824,
   "quickRatio": 0.84,
   "quoteType": "EQUITY",
@@ -49,10 +49,10 @@
   "returnOnEquity": 0.1801,
   "revenueGrowth": 0.129,
   "sector": "Industrials",
-  "targetMeanPrice": 418.8718,
+  "targetMeanPrice": 415.2354,
   "totalCash": 4387999744,
   "totalDebt": 9029999616,
-  "trailingPE": 22.0721
+  "trailingPE": 21.6645
  },
  "v": 3
 }

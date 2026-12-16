@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-09",
+ "aggiornato": "2026-12-16",
  "dati": {
   "beta": 0.522,
   "bilancio_annuale": {
@@ -22,25 +22,25 @@
   "debito_netto": 42543001408,
   "debito_netto_su_ebitda": 5.26,
   "debtToEquity": 219.575,
-  "dividendYield": 5.49,
+  "dividendYield": 5.92,
   "earningsGrowth": -0.134,
   "ebitda": 8088999936,
-  "enterpriseToEbitda": 8.481,
+  "enterpriseToEbitda": 8.476,
   "fiftyTwoWeekHigh": 81.62,
   "fiftyTwoWeekLow": 51.1,
   "financialCurrency": "USD",
-  "forwardPE": 9.808,
+  "forwardPE": 9.6362,
   "freeCashflow": -176124992,
   "grossMargins": 0.5944,
   "industry": "Utilities - Regulated Electric",
   "longBusinessSummary": "Edison International, through its subsidiaries, engages in the generation and distribution of electric power. The company supplies and delivers through its electrical infrastructure to an approximately 50,000 square-mile area of southern, central, and coastal California. It serves residential, commercial, industrial, public authorities, agricultural, street lighting, and other sectors. The company's distribution network consists of approximately 13,000 circuit-miles of lines ranging from 55 kV to 500 kV and approximately 80 transmission substations; and approximately 38,000 circuit-miles of overhead lines, approximately 32,000 circuit-miles of underground lines, and approximately 730 distribution substations. Edison International was founded in 1886 and is based in Rosemead, California.",
   "longName": "Edison International",
-  "marketCap": 24522489856,
+  "marketCap": 24064593920,
   "numberOfAnalystOpinions": 14,
   "operatingCashflow": 6965000192,
   "operatingMargins": 0.2815,
   "payoutRatio": 0.373,
-  "priceToBook": 1.3772,
+  "priceToBook": 1.3515,
   "profitMargins": 0.196,
   "quickRatio": 0.392,
   "quoteType": "EQUITY",
@@ -49,10 +49,10 @@
   "returnOnEquity": 0.1876,
   "revenueGrowth": -0.15,
   "sector": "Utilities",
-  "targetMeanPrice": 64.25,
+  "targetMeanPrice": 63.8214,
   "totalCash": 171000000,
   "totalDebt": 42714001408,
-  "trailingPE": 6.7726
+  "trailingPE": 6.6461
  },
  "v": 3
 }

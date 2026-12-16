@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-09",
+ "aggiornato": "2026-12-16",
  "dati": {
   "beta": 1.259,
   "bilancio_annuale": {
@@ -22,25 +22,25 @@
   "debito_netto": 6634000384,
   "debito_netto_su_ebitda": 1.49,
   "debtToEquity": 64.187,
-  "dividendYield": 1.05,
+  "dividendYield": 1.12,
   "earningsGrowth": 0.56,
   "ebitda": 4463000064,
-  "enterpriseToEbitda": 22.248,
+  "enterpriseToEbitda": 20.764,
   "fiftyTwoWeekHigh": 271.78,
   "fiftyTwoWeekLow": 83.95,
   "financialCurrency": "USD",
-  "forwardPE": 23.8421,
+  "forwardPE": 23.2005,
   "freeCashflow": 870124992,
   "grossMargins": 0.3648,
   "industry": "Electronic Components",
   "longBusinessSummary": "Corning Incorporated operates in optical communications, display, specialty materials, automotive, and life sciences businesses in the United States, Canada, Mexico, Japan, Taiwan, China, South Korea, Germany, and internationally. The company provides optical fibers and cables; and hardware and equipment products, such as cable assemblies, fiber optic hardware and connectors, optical components and couplers, closures, network interface devices, and other accessories for the telecommunications industry, businesses, governments, and individuals. It also offers glass substrates for flat panel displays, including liquid crystal displays and organic light-emitting diodes that are used in televisions, notebook computers, desktop monitors, tablets, and handheld devices. In addition, it manufactures products that offer material formulations for glass, glass ceramics, crystals, precision metrology instruments, and software, as well as glass wafers and substrates, tinted sunglasses, and…",
   "longName": "Corning Incorporated",
-  "marketCap": 93470629888,
+  "marketCap": 90955333632,
   "numberOfAnalystOpinions": 18,
   "operatingCashflow": 4192000000,
   "operatingMargins": 0.1677,
   "payoutRatio": 0.4534,
-  "priceToBook": 7.1913,
+  "priceToBook": 6.9978,
   "profitMargins": 0.1213,
   "quickRatio": 0.92,
   "quoteType": "EQUITY",
@@ -49,10 +49,10 @@
   "returnOnEquity": 0.1787,
   "revenueGrowth": 0.184,
   "sector": "Technology",
-  "targetMeanPrice": 171.8889,
+  "targetMeanPrice": 169.9444,
   "totalCash": 2536999936,
   "totalDebt": 9171000320,
-  "trailingPE": 44.1098
+  "trailingPE": 42.0677
  },
  "v": 3
 }

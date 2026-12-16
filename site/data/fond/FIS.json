@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-09",
+ "aggiornato": "2026-12-16",
  "dati": {
   "beta": 0.934,
   "bilancio_annuale": {
@@ -22,25 +22,25 @@
   "debito_netto": 20106000128,
   "debito_netto_su_ebitda": 5.43,
   "debtToEquity": 128.433,
-  "dividendYield": 6.83,
+  "dividendYield": 7.65,
   "earningsGrowth": 0.38,
   "ebitda": 3703000064,
-  "enterpriseToEbitda": 8.937,
+  "enterpriseToEbitda": 8.639,
   "fiftyTwoWeekHigh": 68.37,
-  "fiftyTwoWeekLow": 24.4475,
+  "fiftyTwoWeekLow": 22.41,
   "financialCurrency": "USD",
-  "forwardPE": 4.5813,
+  "forwardPE": 4.3009,
   "freeCashflow": 2316499968,
   "grossMargins": 0.3573,
   "industry": "Information Technology Services",
   "longBusinessSummary": "Fidelity National Information Services, Inc. provides solutions to financial institutions, businesses, and developers worldwide. The company operates through Banking Solutions, Capital Market Solutions, and Corporate and Other segments. It provides core processing and ancillary applications; mobile and online banking; fraud, risk management, and compliance; card and retail payment; electronic funds transfer and network; wealth and retirement; and item processing and output solutions. The company also offers trading and assets, lending, leveraged and syndicated loan markets, and treasury and risk solutions. Fidelity National Information Services, Inc. was founded in 1968 and is headquartered in Jacksonville, Florida.",
   "longName": "Fidelity National Information Services, Inc.",
-  "marketCap": 12732114944,
+  "marketCap": 11845506048,
   "numberOfAnalystOpinions": 23,
   "operatingCashflow": 2940999936,
   "operatingMargins": 0.2146,
   "payoutRatio": 0.2571,
-  "priceToBook": 0.7854,
+  "priceToBook": 0.7307,
   "profitMargins": 0.2677,
   "quickRatio": 0.393,
   "quoteType": "EQUITY",
@@ -49,10 +49,10 @@
   "returnOnEquity": 0.2304,
   "revenueGrowth": 0.271,
   "sector": "Technology",
-  "targetMeanPrice": 34.4783,
+  "targetMeanPrice": 34.2609,
   "totalCash": 740000000,
   "totalDebt": 20846000128,
-  "trailingPE": 3.6921
+  "trailingPE": 3.4299
  },
  "v": 3
 }

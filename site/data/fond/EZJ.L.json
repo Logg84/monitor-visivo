@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-09",
+ "aggiornato": "2026-12-16",
  "dati": {
   "beta": 1.599,
   "bilancio_annuale": {
@@ -22,25 +22,25 @@
   "debito_netto": -268000000,
   "debito_netto_su_ebitda": -0.79,
   "debtToEquity": 71.797,
-  "dividendYield": 1.9,
+  "dividendYield": 1.89,
   "earningsGrowth": -0.497,
   "ebitda": 341000000,
-  "enterpriseToEbitda": 14.395,
-  "fiftyTwoWeekHigh": 696.0,
+  "enterpriseToEbitda": 14.456,
+  "fiftyTwoWeekHigh": 700.0,
   "fiftyTwoWeekLow": 332.6,
   "financialCurrency": "GBP",
-  "forwardPE": 11.3745,
+  "forwardPE": 12.5516,
   "freeCashflow": -939625024,
   "grossMargins": 0.3204,
   "industry": "Airlines",
   "longBusinessSummary": "easyJet plc operates as a low-cost airline carrier in Europe. The company engages in the development of building projects; financing and insurance business; and tour operator activities, as well as provides holiday packages. It also offers heavy base maintenance and air transport services. easyJet plc was founded in 1995 and is headquartered in Luton, the United Kingdom.",
   "longName": "easyJet plc",
-  "marketCap": 5180356608,
+  "marketCap": 5201287168,
   "numberOfAnalystOpinions": 14,
   "operatingCashflow": 1312999936,
   "operatingMargins": 0.0062,
   "payoutRatio": 0.2438,
-  "priceToBook": 1.3083,
+  "priceToBook": 1.3136,
   "profitMargins": 0.0019,
   "quickRatio": 0.805,
   "quoteType": "EQUITY",
@@ -49,10 +49,10 @@
   "returnOnEquity": 0.0054,
   "revenueGrowth": 0.032,
   "sector": "Industrials",
-  "targetMeanPrice": 670.071,
+  "targetMeanPrice": 671.786,
   "totalCash": 3108999936,
   "totalDebt": 2840999936,
-  "trailingPE": 231.0
+  "trailingPE": 231.9333
  },
  "v": 3
 }

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-09",
+ "aggiornato": "2026-12-16",
  "dati": {
   "beta": 0.832,
   "bilancio_annuale": {
@@ -13,21 +13,21 @@
   "country": "Italy",
   "currency": "EUR",
   "debito_netto": -24135000064,
-  "dividendYield": 7.72,
+  "dividendYield": 8.04,
   "earningsGrowth": 0.128,
   "fiftyTwoWeekHigh": 6.937,
   "fiftyTwoWeekLow": 4.8135,
   "financialCurrency": "EUR",
-  "forwardPE": 8.8842,
+  "forwardPE": 8.3055,
   "grossMargins": 0.0,
   "industry": "Banks - Regional",
   "longBusinessSummary": "Intesa Sanpaolo S.p.A. engages in the provision of various financial products and services in Italy, Central/Eastern Europe, the Middle East, and North Africa. It operates through six segments: Banca dei Territori, IMI Corporate & Investment Banking, International Banks, Asset Management, Private Banking, and Insurance. The company offers lending and deposit products; private and commercial banking, corporate and transaction banking, structured finance, investment banking, public finance, and capital market services; life and non-life insurance and pension products; asset and wealth management services; private investments; and bancassurance products. It also provides industrial loans, leases, and factoring services, as well as digital banking services. The company serves individuals, small and medium-sized businesses, non-profit customers, corporates and financial institutions, public administration, private clients and high net worth individuals, and other customers. Intesa Sanpaolo…",
   "longName": "Intesa Sanpaolo S.p.A.",
-  "marketCap": 100398678016,
+  "marketCap": 93858840576,
   "numberOfAnalystOpinions": 13,
   "operatingMargins": 0.6018,
   "payoutRatio": 0.6596,
-  "priceToBook": 1.4773,
+  "priceToBook": 1.3811,
   "profitMargins": 0.3752,
   "quoteType": "EQUITY",
   "recommendationKey": "buy",
@@ -38,7 +38,7 @@
   "targetMeanPrice": 7.4977,
   "totalCash": 129829003264,
   "totalDebt": 105694003200,
-  "trailingPE": 10.1807
+  "trailingPE": 9.5175
  },
  "v": 3
 }

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-09",
+ "aggiornato": "2026-12-16",
  "dati": {
   "beta": 1.195,
   "bilancio_annuale": {
@@ -22,25 +22,25 @@
   "debito_netto": -129800064,
   "debito_netto_su_ebitda": -0.04,
   "debtToEquity": 18.276,
-  "dividendYield": 3.9,
+  "dividendYield": 4.11,
   "earningsGrowth": 0.265,
   "ebitda": 2928399872,
-  "enterpriseToEbitda": 3.176,
+  "enterpriseToEbitda": 2.933,
   "fiftyTwoWeekHigh": 5410.0,
   "fiftyTwoWeekLow": 3067.0,
   "financialCurrency": "USD",
-  "forwardPE": 8.0184,
+  "forwardPE": 7.3923,
   "freeCashflow": 1709162496,
   "grossMargins": 0.6411,
   "industry": "Gold",
   "longBusinessSummary": "Endeavour Mining plc, together with its subsidiaries, operates as a gold mining company in West Africa. The company also explores gold, copper, and silver. The company's projects include Houndé, Mana, Ity, Lafigué, Sabodala-Massawa, Kalana, and Assafou mines. It primarily holds a portfolio of projects in Burkina Faso, Côte d'Ivoire, Senegal, and Mali. Endeavour Mining plc is headquartered in London, the United Kingdom.",
   "longName": "Endeavour Mining plc",
-  "marketCap": 9051188224,
+  "marketCap": 8344401920,
   "numberOfAnalystOpinions": 11,
   "operatingCashflow": 2070400000,
   "operatingMargins": 0.4245,
   "payoutRatio": 0.4958,
-  "priceToBook": 3.3884,
+  "priceToBook": 3.1238,
   "profitMargins": 0.1787,
   "quickRatio": 1.0,
   "quoteType": "EQUITY",
@@ -49,10 +49,10 @@
   "returnOnEquity": 0.3089,
   "revenueGrowth": 0.218,
   "sector": "Basic Materials",
-  "targetMeanPrice": 4832.426,
+  "targetMeanPrice": 4876.9004,
   "totalCash": 849100032,
   "totalDebt": 719299968,
-  "trailingPE": 14.0485
+  "trailingPE": 12.9515
  },
  "v": 3
 }
