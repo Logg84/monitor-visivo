@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-10",
+ "aggiornato": "2026-12-17",
  "dati": {
   "beta": 0.262,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 43004000000.0,
+    "2023": 45754000000.0,
+    "2024": 47061000000.0,
+    "2025": 47941000000.0
+   },
    "utile_netto": {
     "2022": 9542000000.0,
     "2023": 10714000000.0,
@@ -22,25 +28,25 @@
   "debito_netto": 25882997760,
   "debito_netto_su_ebitda": 1.48,
   "debtToEquity": 107.449,
-  "dividendYield": 2.18,
+  "dividendYield": 2.28,
   "earningsGrowth": 0.083,
   "ebitda": 17443999744,
-  "enterpriseToEbitda": 25.302,
+  "enterpriseToEbitda": 24.577,
   "fiftyTwoWeekHigh": 100.56,
   "fiftyTwoWeekLow": 67.27,
   "financialCurrency": "USD",
-  "forwardPE": 26.9354,
+  "forwardPE": 26.259,
   "freeCashflow": 4349000192,
   "grossMargins": 0.6232,
   "industry": "Beverages - Non-Alcoholic",
   "longBusinessSummary": "The Coca-Cola Company, a beverage company, manufactures and sells various nonalcoholic beverages in the United States and internationally. The company provides Trademark Coca-Cola, sparkling soft drinks and flavors; water, sports, coffee, and tea; juice, value-added dairy, and plant-based beverages; and emerging beverages. It also offers beverage concentrates and syrups, as well as fountain syrups to fountain retailers comprising restaurants and convenience stores. The company sells its products under the Coca-Cola, Diet Coke/Coca-Cola Light, Coca-Cola Zero Sugar, caffeine free Diet Coke, Cherry Coke, Fanta, Sprite, Simply, Fanta Orange, Fanta Zero Orange, Fanta Zero Sugar, Fanta Apple, Sprite Zero Sugar, Simply Orange, Simply Apple, Simply Grapefruit, Fresca, Schweppes, Thums Up, Aquarius, Ayataka, BODYARMOR, Ciel, Costa, Crystal, Dasani, Fuze Tea, Georgia, glacéau smartwater, glacéau vitaminwater, Gold Peak, I LOHAS, Powerade, Topo Chico, Core Power, Del Valle, fairlife, innocent,…",
   "longName": "The Coca-Cola Company",
-  "marketCap": 409455067136,
+  "marketCap": 399173517312,
   "numberOfAnalystOpinions": 25,
   "operatingCashflow": 16227000320,
   "operatingMargins": 0.3217,
   "payoutRatio": 0.6195,
-  "priceToBook": 10.9566,
+  "priceToBook": 10.6815,
   "profitMargins": 0.2865,
   "quickRatio": 0.833,
   "quoteType": "EQUITY",
@@ -49,10 +55,10 @@
   "returnOnEquity": 0.4059,
   "revenueGrowth": 0.074,
   "sector": "Consumer Defensive",
-  "targetMeanPrice": 100.64,
+  "targetMeanPrice": 100.8,
   "totalCash": 16595000320,
   "totalDebt": 42477998080,
-  "trailingPE": 27.912
+  "trailingPE": 27.2111
  },
  "v": 3
 }

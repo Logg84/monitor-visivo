@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-10",
+ "aggiornato": "2026-12-17",
  "dati": {
   "beta": 1.194,
   "bilancio_annuale": {
+   "ricavi": {
+    "2023": 791000000.0,
+    "2024": 824000000.0,
+    "2025": 842000000.0,
+    "2026": 892000000.0
+   },
    "utile_netto": {
     "2023": -619000000.0,
     "2024": -319000000.0,
@@ -22,25 +28,25 @@
   "debito_netto": 4596999808,
   "debito_netto_su_ebitda": 10.13,
   "debtToEquity": 70.079,
-  "dividendYield": 8.72,
+  "dividendYield": 8.51,
   "earningsGrowth": 1.523,
   "ebitda": 454000000,
-  "enterpriseToEbitda": 21.464,
+  "enterpriseToEbitda": 21.855,
   "fiftyTwoWeekHigh": 726.0,
   "fiftyTwoWeekLow": 525.0,
   "financialCurrency": "GBP",
-  "forwardPE": 12.5557,
+  "forwardPE": 12.989,
   "freeCashflow": 414249984,
   "grossMargins": 0.5985,
   "industry": "REIT - Diversified",
   "longBusinessSummary": "Land Securities Group Plc identify and shape places that create opportunities, enhance quality of life, and bring joy to the people connected to them. This is how the firm created the leading portfolio of urban places in UK and one of the largest real estate companies in Europe. The firm's 11 billion pounds portfolio is built around premium workplaces, is the country pre-eminent retail platform, and a residential pipeline that will redefine urban life. The firm honed this ability over 80 years. Spotting the opportunities, building the partnerships, and continually adapting to shape the places that meet the needs of a changing world. Land Securities Group Plc was incorporated in 1995 in United Kingdom.",
   "longName": "Land Securities Group Plc",
-  "marketCap": 5762223104,
+  "marketCap": 5961063424,
   "numberOfAnalystOpinions": 17,
   "operatingCashflow": 300000000,
   "operatingMargins": 0.5011,
   "payoutRatio": 0.6271,
-  "priceToBook": 0.7783,
+  "priceToBook": 0.8052,
   "profitMargins": 0.542,
   "quickRatio": 0.398,
   "quoteType": "EQUITY",
@@ -52,7 +58,7 @@
   "targetMeanPrice": 747.471,
   "totalCash": 38000000,
   "totalDebt": 4634999808,
-  "trailingPE": 10.5379
+  "trailingPE": 10.9015
  },
  "v": 3
 }

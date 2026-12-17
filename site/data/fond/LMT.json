@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-10",
+ "aggiornato": "2026-12-17",
  "dati": {
   "beta": 0.099,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 65984000000.0,
+    "2023": 67571000000.0,
+    "2024": 71043000000.0,
+    "2025": 75048000000.0
+   },
    "utile_netto": {
     "2022": 5732000000.0,
     "2023": 6920000000.0,
@@ -22,25 +28,25 @@
   "debito_netto": 14537999872,
   "debito_netto_su_ebitda": 1.47,
   "debtToEquity": 203.697,
-  "dividendYield": 2.31,
+  "dividendYield": 2.49,
   "earningsGrowth": 0.147,
   "ebitda": 9857999872,
-  "enterpriseToEbitda": 16.046,
+  "enterpriseToEbitda": 15.026,
   "fiftyTwoWeekHigh": 692.0,
-  "fiftyTwoWeekLow": 462.25,
+  "fiftyTwoWeekLow": 464.88,
   "financialCurrency": "USD",
-  "forwardPE": 18.5502,
+  "forwardPE": 17.4792,
   "freeCashflow": 5645499904,
   "grossMargins": 0.1173,
   "industry": "Aerospace & Defense",
   "longBusinessSummary": "Lockheed Martin Corporation, an aerospace and defense company, engages in the research, design, development, manufacture, integration, and sustainment of technology systems, products, and services in the United States, Europe, Asia, the Middle East, and internationally. The company operates through four segments: Aeronautics; Missiles and Fire Control (MFC); Rotary and Mission Systems (RMS); and Space. The Aeronautics segment offers combat and air mobility aircraft, unmanned air vehicles, and related technologies. The MFC segment provides air and missile defense systems; tactical missiles and precision strike weapon systems; logistics; fire control systems; mission operations support, readiness, engineering support, and integration services; and ground vehicles. The RMS segment offers military and commercial helicopters, surface ships, sea- and land-based missile defense systems, radar and laser systems, sea- and air-based mission and combat systems, command and control mission…",
   "longName": "Lockheed Martin Corporation",
-  "marketCap": 142841708544,
+  "marketCap": 134594863104,
   "numberOfAnalystOpinions": 24,
   "operatingCashflow": 10112000000,
   "operatingMargins": 0.1083,
   "payoutRatio": 0.4901,
-  "priceToBook": 14.1331,
+  "priceToBook": 13.3171,
   "profitMargins": 0.0823,
   "quickRatio": 1.058,
   "quoteType": "EQUITY",
@@ -49,10 +55,10 @@
   "returnOnEquity": 0.8019,
   "revenueGrowth": 0.113,
   "sector": "Industrials",
-  "targetMeanPrice": 665.9167,
+  "targetMeanPrice": 660.125,
   "totalCash": 5960000000,
   "totalDebt": 20497999872,
-  "trailingPE": 21.9975
+  "trailingPE": 20.6907
  },
  "v": 3
 }

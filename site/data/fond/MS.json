@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-10",
+ "aggiornato": "2026-12-17",
  "dati": {
   "beta": 1.231,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 53668000000.0,
+    "2023": 54143000000.0,
+    "2024": 61761000000.0,
+    "2025": 70645000000.0
+   },
    "utile_netto": {
     "2022": 11029000000.0,
     "2023": 9087000000.0,
@@ -15,22 +21,22 @@
   "currentRatio": 2.124,
   "debito_netto": -187925987328,
   "debtToEquity": 489.762,
-  "dividendYield": 2.73,
+  "dividendYield": 2.85,
   "earningsGrowth": 0.082,
   "fiftyTwoWeekHigh": 232.25,
   "fiftyTwoWeekLow": 152.8,
   "financialCurrency": "USD",
-  "forwardPE": 11.9056,
+  "forwardPE": 12.3174,
   "grossMargins": 0.8731,
   "industry": "Capital Markets",
   "longBusinessSummary": "Morgan Stanley, a financial holding company, provides various financial products and services to corporations, governments, financial institutions, and individuals in the Americas, Asia, Europe, the Middle East, and Africa. It operates through Institutional Securities, Wealth Management, and Investment Management segments. The company offers capital raising and financial advisory services, including services related to the underwriting of debt, equity securities, and other products, as well as advice on mergers and acquisitions, restructurings, and project finance. It also provides equity and fixed income products comprising sales, financing, prime brokerage, and market-making services; Asia wealth management; business-related investments services; originating corporate and commercial real estate loans, secured lending facilities, and extending securities-based and other financing; and research activities. In addition, the company offers financial advisor-led brokerage, investment…",
   "longName": "Morgan Stanley",
-  "marketCap": 253791420416,
+  "marketCap": 262278758400,
   "numberOfAnalystOpinions": 22,
   "operatingCashflow": -58278998016,
   "operatingMargins": 0.402,
   "payoutRatio": 0.3291,
-  "priceToBook": 2.3672,
+  "priceToBook": 2.4464,
   "profitMargins": 0.2563,
   "quickRatio": 1.726,
   "quoteType": "EQUITY",
@@ -42,7 +48,7 @@
   "targetMeanPrice": 209.8182,
   "totalCash": 767412011008,
   "totalDebt": 579486023680,
-  "trailingPE": 12.8763
+  "trailingPE": 13.3069
  },
  "v": 3
 }

@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-10",
+ "aggiornato": "2026-12-17",
  "dati": {
   "beta": 3.713,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 499264000.0,
+    "2023": 496261000.0,
+    "2024": 463456000.0,
+    "2025": 477233000.0
+   },
    "utile_netto": {
     "2022": -1469797000.0,
     "2023": 429121000.0,
@@ -25,22 +31,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": 4.315,
   "ebitda": -5445264896,
-  "enterpriseToEbitda": -7.995,
+  "enterpriseToEbitda": -6.717,
   "fiftyTwoWeekHigh": 197.0,
-  "fiftyTwoWeekLow": 60.95,
+  "fiftyTwoWeekLow": 51.65,
   "financialCurrency": "USD",
-  "forwardPE": 3.7314,
+  "forwardPE": 3.4107,
   "freeCashflow": -3240532992,
   "grossMargins": 0.6784,
   "industry": "Software - Application",
   "longBusinessSummary": "Strategy Inc, together with its subsidiaries, operates as a bitcoin treasury company in the United States, Europe, the Middle East, Africa, and internationally. It offers investors varying degrees of economic exposure to Bitcoin by offering a range of securities, including equity and fixed income instruments. The company also provides AI-powered enterprise analytics software, including Strategy One, which provides non-technical users with the ability to directly access novel and actionable insights for decision-making. In addition, the company provides Strategy Mosaic, a universal intelligence layer that offers enterprises with consistent definitions and governance across data sources, regardless of where that data resides or which tools access it. The company was formerly known as MicroStrategy Incorporated and changed its name to Strategy Inc in August 2025. The company was incorporated in 1989 and is headquartered in Tysons Corner, Virginia.",
   "longName": "Strategy Inc",
-  "marketCap": 27667326976,
+  "marketCap": 25615204352,
   "numberOfAnalystOpinions": 15,
   "operatingCashflow": -7362000,
   "operatingMargins": -11.0013,
   "payoutRatio": 0.0,
-  "priceToBook": 0.4896,
+  "priceToBook": 0.4475,
   "profitMargins": 0.0,
   "quickRatio": 4.005,
   "quoteType": "EQUITY",
@@ -49,7 +55,7 @@
   "returnOnEquity": -0.2159,
   "revenueGrowth": -0.025,
   "sector": "Technology",
-  "targetMeanPrice": 229.6,
+  "targetMeanPrice": 224.2667,
   "totalCash": 5905912832,
   "totalDebt": 6776226816
  },

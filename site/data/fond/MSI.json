@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-10",
+ "aggiornato": "2026-12-17",
  "dati": {
   "beta": 0.825,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 9112000000.0,
+    "2023": 9978000000.0,
+    "2024": 10817000000.0,
+    "2025": 11682000000.0
+   },
    "utile_netto": {
     "2022": 1363000000.0,
     "2023": 1709000000.0,
@@ -22,25 +28,25 @@
   "debito_netto": 9890999936,
   "debito_netto_su_ebitda": 2.7,
   "debtToEquity": 345.593,
-  "dividendYield": 0.97,
+  "dividendYield": 0.99,
   "earningsGrowth": -0.081,
   "ebitda": 3663000064,
-  "enterpriseToEbitda": 27.553,
+  "enterpriseToEbitda": 27.18,
   "fiftyTwoWeekHigh": 574.52,
-  "fiftyTwoWeekLow": 359.36,
+  "fiftyTwoWeekLow": 368.76,
   "financialCurrency": "USD",
-  "forwardPE": 27.8611,
+  "forwardPE": 28.2862,
   "freeCashflow": 1906000000,
   "grossMargins": 0.5175,
   "industry": "Communication Equipment",
   "longBusinessSummary": "Motorola Solutions, Inc. provides public safety, government, defense, and enterprise security solutions in the United States, the United Kingdom, Canada, and internationally. It operates in two segments, Products and Systems Integration, and Software and Services. The Products and Systems Integration segment offers a portfolio of infrastructure, devices, accessories, and the implementation and integration of systems, devices, software, and applications for government, including defense, public safety, and enterprise customers who operate private communications systems and video security solutions, as well as manage a mobile workforce. This segment also provides mission critical networks, and video security and access control technologies, including two-way portable and vehicle-mounted radios, video cameras, and accessories; communications network core and central processing software, base stations, consoles, and repeaters; and video analytics, network video management hardware and…",
   "longName": "Motorola Solutions, Inc.",
-  "marketCap": 90050781184,
+  "marketCap": 91424702464,
   "numberOfAnalystOpinions": 10,
   "operatingCashflow": 2838000128,
   "operatingMargins": 0.2443,
   "payoutRatio": 0.3894,
-  "priceToBook": 29.3712,
+  "priceToBook": 29.8193,
   "profitMargins": 0.1654,
   "quickRatio": 0.778,
   "quoteType": "EQUITY",
@@ -49,10 +55,10 @@
   "returnOnEquity": 0.7698,
   "revenueGrowth": 0.122,
   "sector": "Technology",
-  "targetMeanPrice": 553.7,
+  "targetMeanPrice": 563.7,
   "totalCash": 774000000,
   "totalDebt": 10664999936,
-  "trailingPE": 44.0307
+  "trailingPE": 44.4867
  },
  "v": 3
 }

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-10",
+ "aggiornato": "2026-12-17",
  "dati": {
   "beta": 0.929,
   "bilancio_annuale": {
@@ -22,25 +22,25 @@
   "debito_netto": 5863000064,
   "debito_netto_su_ebitda": 1.62,
   "debtToEquity": 72.152,
-  "dividendYield": 1.27,
+  "dividendYield": 1.36,
   "earningsGrowth": 0.436,
   "ebitda": 3625799936,
-  "enterpriseToEbitda": 17.717,
+  "enterpriseToEbitda": 16.584,
   "fiftyTwoWeekHigh": 139.24,
   "fiftyTwoWeekLow": 100.07,
   "financialCurrency": "USD",
-  "forwardPE": 15.4907,
+  "forwardPE": 15.0072,
   "freeCashflow": 1735624960,
   "grossMargins": 0.1421,
   "industry": "Farm & Heavy Construction Machinery",
   "longBusinessSummary": "PACCAR Inc designs, manufactures, and distributes light, medium, and heavy-duty commercial trucks in the United States, Canada, Australia, Mexico, Europe, Central and South America, and internationally. It operates through three segments: Truck, Parts, and Financial Services. The Truck segment designs, manufactures, and distributes trucks for the over-the-road and off-highway hauling of commercial and consumer goods; and diesel engine products. It sells its trucks through a network of independent dealers under the Kenworth, Peterbilt, and DAF nameplates. The Parts segment distributes aftermarket parts for trucks and related commercial vehicles. The Financial Services segment conducts full-service leasing operations under the PacLease trade name, as well as provides finance and leasing products and services to customers and dealers. This segment offers equipment financing and administrative support services for its franchisees; retail loan and leasing services for small, medium, and…",
   "longName": "PACCAR Inc",
-  "marketCap": 56204443648,
+  "marketCap": 54366941184,
   "numberOfAnalystOpinions": 16,
   "operatingCashflow": 3664600064,
   "operatingMargins": 0.1113,
   "payoutRatio": 0.2595,
-  "priceToBook": 2.6851,
+  "priceToBook": 2.5973,
   "profitMargins": 0.095,
   "quickRatio": 4.858,
   "quoteType": "EQUITY",
@@ -49,10 +49,10 @@
   "returnOnEquity": 0.1371,
   "revenueGrowth": 0.19,
   "sector": "Industrials",
-  "targetMeanPrice": 125.9137,
+  "targetMeanPrice": 125.9762,
   "totalCash": 9238200320,
   "totalDebt": 15101200384,
-  "trailingPE": 20.2947
+  "trailingPE": 19.7061
  },
  "v": 3
 }

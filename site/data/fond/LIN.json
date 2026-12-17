@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-10",
+ "aggiornato": "2026-12-17",
  "dati": {
   "beta": 0.663,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 33364000000.0,
+    "2023": 32854000000.0,
+    "2024": 33005000000.0,
+    "2025": 33986000000.0
+   },
    "utile_netto": {
     "2022": 4147000000.0,
     "2023": 6199000000.0,
@@ -22,25 +28,25 @@
   "debito_netto": 22755000064,
   "debito_netto_su_ebitda": 1.65,
   "debtToEquity": 65.135,
-  "dividendYield": 1.24,
+  "dividendYield": 1.31,
   "earningsGrowth": -0.105,
   "ebitda": 13818000384,
-  "enterpriseToEbitda": 19.036,
+  "enterpriseToEbitda": 17.971,
   "fiftyTwoWeekHigh": 548.2,
-  "fiftyTwoWeekLow": 394.87,
+  "fiftyTwoWeekLow": 417.19,
   "financialCurrency": "USD",
-  "forwardPE": 25.9586,
+  "forwardPE": 25.1667,
   "freeCashflow": 4192624896,
   "grossMargins": 0.4786,
   "industry": "Specialty Chemicals",
   "longBusinessSummary": "Linde plc operates as an industrial gas company worldwide. The company offers atmospheric gases, including oxygen, nitrogen, argon, and rare gases; and process gases, such as hydrogen, helium, carbon dioxide, carbon monoxide, electronic gases, specialty gases, and acetylene. It also engages in the design and construction of turnkey process plants for third-party customers, as well as for its gas businesses, including air separation, hydrogen, synthesis, olefin, and natural gas plants. The company serves the healthcare, chemicals and energy, manufacturing, metals and mining, food and beverage, and electronics industries. It operates in the United States, Brazil, Mexico, Canada, Germany, the United Kingdom, Eastern Europe, China, Australia, South Korea, and India. Linde plc was founded in 1879 and is based in Woking, the United Kingdom.",
   "longName": "Linde plc",
-  "marketCap": 233205383168,
+  "marketCap": 225979400192,
   "numberOfAnalystOpinions": 27,
   "operatingCashflow": 10709999616,
   "operatingMargins": 0.2757,
   "payoutRatio": 0.4183,
-  "priceToBook": 5.9156,
+  "priceToBook": 5.7323,
   "profitMargins": 0.1934,
   "quickRatio": 0.639,
   "quoteType": "EQUITY",
@@ -49,10 +55,10 @@
   "returnOnEquity": 0.1772,
   "revenueGrowth": 0.092,
   "sector": "Basic Materials",
-  "targetMeanPrice": 557.2,
+  "targetMeanPrice": 558.1259,
   "totalCash": 3947000064,
   "totalDebt": 26702000128,
-  "trailingPE": 33.5744
+  "trailingPE": 32.6853
  },
  "v": 3
 }

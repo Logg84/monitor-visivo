@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-10",
+ "aggiornato": "2026-12-17",
  "dati": {
   "beta": 1.551,
   "bilancio_annuale": {
+   "ricavi": {
+    "2023": 6362000000.0,
+    "2024": 6268000000.0,
+    "2025": 6572000000.0,
+    "2026": 6925000000.0
+   },
    "utile_netto": {
     "2023": 1274000000.0,
     "2024": 986000000.0,
@@ -22,25 +28,25 @@
   "debito_netto": -863000064,
   "debito_netto_su_ebitda": -0.39,
   "debtToEquity": 153.144,
-  "dividendYield": 1.18,
+  "dividendYield": 1.17,
   "earningsGrowth": 0.503,
   "ebitda": 2240000000,
-  "enterpriseToEbitda": 15.392,
+  "enterpriseToEbitda": 15.113,
   "fiftyTwoWeekHigh": 240.87,
   "fiftyTwoWeekLow": 93.69,
   "financialCurrency": "USD",
-  "forwardPE": 13.6856,
+  "forwardPE": 15.1108,
   "freeCashflow": 1301124992,
   "grossMargins": 0.69,
   "industry": "Software - Infrastructure",
   "longBusinessSummary": "NetApp, Inc. develops enterprise software, systems, and services to transform data infrastructures in the United States, Canada, Latin America, Europe, the Middle East, Africa, and the Asia Pacific. It operates through two segments, Hybrid Cloud and Public Cloud. The company offers data management software, such as NetApp ONTAP, ONTAP One, NetApp Snapshot, NetApp SnapCenter Backup Management, NetApp SnapMirror Data Replication, and NetApp SnapLock Data Compliance; and storage infrastructure solutions, including NetApp AFF and ASA A-Series and C-Series, NetApp AFX, NetApp Fabric Attached Storage (FAS), NetApp E/EF series, and NetApp StorageGRID. It also provides cloud storage services comprising Azure NetApp Files, Amazon FSx for NetApp ONTAP, and Google Cloud NetApp Volumes, as well as NetApp Cloud Volumes ONTAP. In addition, the company offers operational services, such as NetApp Data Infrastructure Insights and Instaclustr; and professional and support services include…",
   "longName": "NetApp, Inc.",
-  "marketCap": 33763530752,
+  "marketCap": 37279629312,
   "numberOfAnalystOpinions": 15,
   "operatingCashflow": 2224000000,
   "operatingMargins": 0.2608,
   "payoutRatio": 0.2653,
-  "priceToBook": 20.4704,
+  "priceToBook": 22.6022,
   "profitMargins": 0.1961,
   "quickRatio": 0.946,
   "quoteType": "EQUITY",
@@ -52,7 +58,7 @@
   "targetMeanPrice": 205.8,
   "totalCash": 3396000000,
   "totalDebt": 2532999936,
-  "trailingPE": 21.4863
+  "trailingPE": 24.3291
  },
  "v": 3
 }

@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-10",
+ "aggiornato": "2026-12-17",
  "dati": {
   "beta": 2.46,
   "bilancio_annuale": {
+   "ricavi": {
+    "2023": 15540000000.0,
+    "2024": 25111000000.0,
+    "2025": 37378000000.0,
+    "2026": 133188000000.0
+   },
    "utile_netto": {
     "2023": -5833000000.0,
     "2024": 778000000.0,
@@ -22,25 +28,25 @@
   "debito_netto": -38255000576,
   "debito_netto_su_ebitda": -0.35,
   "debtToEquity": 3.743,
-  "dividendYield": 0.09,
+  "dividendYield": 0.07,
   "earningsGrowth": 10.595,
   "ebitda": 108842999808,
-  "enterpriseToEbitda": 7.331,
+  "enterpriseToEbitda": 7.983,
   "fiftyTwoWeekHigh": 1255.0,
-  "fiftyTwoWeekLow": 221.69,
+  "fiftyTwoWeekLow": 245.0,
   "financialCurrency": "USD",
-  "forwardPE": 3.4862,
+  "forwardPE": 4.2195,
   "freeCashflow": 29140250624,
   "grossMargins": 0.8072,
   "industry": "Semiconductors",
   "longBusinessSummary": "Micron Technology, Inc. engages in the provision of semiconductor memory and storage products in the United States, Taiwan, Mainland China, other Asia Pacific countries, Japan, Europe, and internationally. It operates through Cloud Memory Business Unit, Core Data Center Business Unit, Mobile and Client Business Unit, and Automotive and Embedded Business Unit segments. The company provides dynamic random access memory (DRAM) products, including High-Bandwidth Memory, doublie data rate, low-power DRAM, and graphics DRAM products; NAND products comprising solid state drives, managed NAND, and multi-chip packages; and NOR products. The company sells its products under the Micron brand name and private labels through its own direct sales force, sales or representative offices, as well as through distributors, retailers, and independent sales representatives. Micron Technology, Inc. was founded in 1978 and is headquartered in Boise, Idaho.",
   "longName": "Micron Technology, Inc.",
-  "marketCap": 805542297600,
+  "marketCap": 975827828736,
   "numberOfAnalystOpinions": 45,
   "operatingCashflow": 89674997760,
   "operatingMargins": 0.7459,
   "payoutRatio": 0.0071,
-  "priceToBook": 5.8011,
+  "priceToBook": 7.0275,
   "profitMargins": 0.638,
   "quickRatio": 2.898,
   "quoteType": "EQUITY",
@@ -49,10 +55,10 @@
   "returnOnEquity": 0.8826,
   "revenueGrowth": 3.793,
   "sector": "Technology",
-  "targetMeanPrice": 1450.5778,
+  "targetMeanPrice": 1394.5778,
   "totalCash": 43434000384,
   "totalDebt": 5178999808,
-  "trailingPE": 8.5939
+  "trailingPE": 11.5675
  },
  "v": 3
 }

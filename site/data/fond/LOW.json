@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-10",
+ "aggiornato": "2026-12-17",
  "dati": {
   "beta": 0.756,
   "bilancio_annuale": {
+   "ricavi": {
+    "2023": 97059000000.0,
+    "2024": 86377000000.0,
+    "2025": 83674000000.0,
+    "2026": 86286000000.0
+   },
    "utile_netto": {
     "2023": 6437000000.0,
     "2024": 7726000000.0,
@@ -21,25 +27,25 @@
   "currentRatio": 1.117,
   "debito_netto": 38287997952,
   "debito_netto_su_ebitda": 3.01,
-  "dividendYield": 2.17,
+  "dividendYield": 2.32,
   "earningsGrowth": 0.034,
   "ebitda": 12707000320,
-  "enterpriseToEbitda": 13.396,
+  "enterpriseToEbitda": 12.528,
   "fiftyTwoWeekHigh": 293.06,
   "fiftyTwoWeekLow": 178.45,
   "financialCurrency": "USD",
-  "forwardPE": 18.0592,
-  "freeCashflow": 6567499776,
+  "forwardPE": 17.0928,
+  "freeCashflow": 6155500032,
   "grossMargins": 0.3244,
   "industry": "Home Improvement Retail",
   "longBusinessSummary": "Lowe's Companies, Inc., together with its subsidiaries, operates as a home improvement retailer in the United States and Canada. It provides a line of products for construction, maintenance, repair, remodeling, and decorating. The company also offers home improvement products, such as appliances, seasonal and outdoor living, lumber, lawn and garden, kitchens and bath, hardware, building materials, millwork, paint, rough plumbing, tools, electrical, flooring, and décor. In addition, it provides installation services through independent contractors in various product categories; and extended protection plans and repair services. Further, the company provides design, distribution, and installation services for interior surface finishes to home builders and property managers. It sells its national brand-name merchandise and private brand products to professional customers, individual homeowners, and renters. The company serves its products through Lowes.com website, mobile applications,…",
   "longName": "Lowe's Companies, Inc.",
-  "marketCap": 128137740288,
+  "marketCap": 120984379392,
   "numberOfAnalystOpinions": 33,
   "operatingCashflow": 10257000448,
   "operatingMargins": 0.1094,
   "payoutRatio": 0.4111,
-  "priceToBook": -19.9956,
+  "priceToBook": -18.8794,
   "profitMargins": 0.0725,
   "quickRatio": 0.23,
   "quoteType": "EQUITY",
@@ -47,10 +53,10 @@
   "returnOnAssets": 0.1148,
   "revenueGrowth": 0.093,
   "sector": "Consumer Cyclical",
-  "targetMeanPrice": 250.0909,
+  "targetMeanPrice": 250.0606,
   "totalCash": 3735000064,
   "totalDebt": 42022998016,
-  "trailingPE": 18.7666
+  "trailingPE": 18.0906
  },
  "v": 3
 }

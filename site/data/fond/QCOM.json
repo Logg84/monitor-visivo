@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-10",
+ "aggiornato": "2026-12-17",
  "dati": {
   "beta": 1.728,
   "bilancio_annuale": {
+   "ricavi": {
+    "2023": 35820000000.0,
+    "2024": 38962000000.0,
+    "2025": 44284000000.0,
+    "2026": 43120000000.0
+   },
    "utile_netto": {
     "2023": 7232000000.0,
     "2024": 10142000000.0,
@@ -22,24 +28,24 @@
   "debito_netto": 8311000576,
   "debito_netto_su_ebitda": 0.78,
   "debtToEquity": 52.604,
-  "dividendYield": 2.35,
+  "dividendYield": 2.34,
   "ebitda": 10620000256,
-  "enterpriseToEbitda": 17.001,
+  "enterpriseToEbitda": 16.622,
   "fiftyTwoWeekHigh": 259.92,
   "fiftyTwoWeekLow": 121.99,
   "financialCurrency": "USD",
-  "forwardPE": 12.5142,
+  "forwardPE": 13.8359,
   "freeCashflow": 9107125248,
   "grossMargins": 0.531,
   "industry": "Semiconductors",
   "longBusinessSummary": "QUALCOMM Incorporated engages in the development and commercialization of foundational technologies for the wireless industry in China, the United States, South Korea, and internationally. It operates through three segments: Qualcomm CDMA Technologies (QCT); Qualcomm Technology Licensing (QTL); and Qualcomm Strategic Initiatives (QSI). The QCT segment develops and supplies integrated circuits and system software with connectivity and computing technologies for use in mobile devices; automotive systems for connectivity, digital cockpit, and ADAS/AD; and IoT, including personal AI and compute devices and industrial, networking, and robotics products. The QTL segment grants licenses or provides rights to use portions of its intellectual property portfolio, which include various patent rights useful in the manufacture and sale of wireless products comprising products implementing LTE, and/or OFDMA-based 5G products and derivatives; and grants licenses to use cellular standard-essential…",
   "longName": "QUALCOMM Incorporated",
-  "marketCap": 162597208064,
+  "marketCap": 179770687488,
   "numberOfAnalystOpinions": 28,
   "operatingCashflow": 11144999936,
   "operatingMargins": 0.2085,
   "payoutRatio": 0.285,
-  "priceToBook": 5.3584,
+  "priceToBook": 5.9244,
   "profitMargins": 0.316,
   "quickRatio": 0.992,
   "quoteType": "EQUITY",
@@ -51,7 +57,7 @@
   "targetMeanPrice": 185.4286,
   "totalCash": 7680999936,
   "totalDebt": 15992000512,
-  "trailingPE": 11.6444
+  "trailingPE": 13.2291
  },
  "v": 3
 }

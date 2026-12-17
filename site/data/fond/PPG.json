@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-10",
+ "aggiornato": "2026-12-17",
  "dati": {
   "beta": 0.96,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 15614000000.0,
+    "2023": 16242000000.0,
+    "2024": 15845000000.0,
+    "2025": 15875000000.0
+   },
    "utile_netto": {
     "2022": 1026000000.0,
     "2023": 1270000000.0,
@@ -22,37 +28,37 @@
   "debito_netto": 5831999872,
   "debito_netto_su_ebitda": 2.11,
   "debtToEquity": 86.615,
-  "dividendYield": 2.41,
+  "dividendYield": 2.61,
   "earningsGrowth": 0.011,
   "ebitda": 2758000128,
-  "enterpriseToEbitda": 12.029,
+  "enterpriseToEbitda": 11.233,
   "fiftyTwoWeekHigh": 133.43,
   "fiftyTwoWeekLow": 96.06,
   "financialCurrency": "USD",
-  "forwardPE": 13.6279,
+  "forwardPE": 13.1492,
   "freeCashflow": 1097374976,
   "grossMargins": 0.4118,
   "industry": "Specialty Chemicals",
   "longBusinessSummary": "PPG Industries, Inc. manufactures and distributes paints, coatings, and specialty materials in the United States, Canada, the Asia Pacific, Latin America, Europe, the Middle East, and Africa. It operates through three segments: Global Architectural Coatings, Performance Coatings, and Industrial Coatings. The Global Architectural Coatings segment supplies a variety of decorative coatings, adhesives, sealants, and finishes, as well as paint strippers, stains, and related chemicals. Its Performance Coatings segment offers aerospace coatings, automotive refinishing coatings, protective and marine coatings, and traffic solutions comprising paints, thermoplastics, raised pavement markers, and other technologies for pavement marking. The Industrial Coatings segment provides automotive OEM coatings, industrial coatings, and packaging coatings, as well as specialty products, such as optical monomers and coatings, low-friction coatings, and other specialty products. The company delivers its…",
   "longName": "PPG Industries, Inc.",
-  "marketCap": 26097125376,
+  "marketCap": 25180391424,
   "numberOfAnalystOpinions": 22,
   "operatingCashflow": 2044999936,
   "operatingMargins": 0.1332,
   "payoutRatio": 0.4031,
-  "priceToBook": 3.0753,
+  "priceToBook": 2.9673,
   "profitMargins": 0.0941,
   "quickRatio": 1.053,
   "quoteType": "EQUITY",
-  "recommendationKey": "none",
+  "recommendationKey": "buy",
   "returnOnAssets": 0.0622,
   "returnOnEquity": 0.1949,
   "revenueGrowth": 0.066,
   "sector": "Basic Materials",
-  "targetMeanPrice": 130.1363,
+  "targetMeanPrice": 130.8637,
   "totalCash": 1642000000,
   "totalDebt": 7473999872,
-  "trailingPE": 16.454
+  "trailingPE": 16.0098
  },
  "v": 3
 }
