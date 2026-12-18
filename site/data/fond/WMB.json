@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-11",
+ "aggiornato": "2026-12-18",
  "dati": {
   "beta": 0.656,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 10965000000.0,
+    "2023": 10907000000.0,
+    "2024": 10503000000.0,
+    "2025": 11950000000.0
+   },
    "utile_netto": {
     "2022": 2049000000.0,
     "2023": 3179000000.0,
@@ -22,25 +28,25 @@
   "debito_netto": 32178000128,
   "debito_netto_su_ebitda": 4.58,
   "debtToEquity": 157.877,
-  "dividendYield": 2.95,
+  "dividendYield": 2.98,
   "earningsGrowth": 0.059,
   "ebitda": 7032999936,
-  "enterpriseToEbitda": 18.053,
+  "enterpriseToEbitda": 17.909,
   "fiftyTwoWeekHigh": 80.08,
-  "fiftyTwoWeekLow": 58.09,
+  "fiftyTwoWeekLow": 58.22,
   "financialCurrency": "USD",
-  "forwardPE": 27.0807,
+  "forwardPE": 28.5175,
   "freeCashflow": -2855875072,
   "grossMargins": 0.6305,
   "industry": "Oil & Gas Midstream",
   "longBusinessSummary": "The Williams Companies, Inc., together with its subsidiaries, operates as an energy infrastructure company primarily in the United States. It operates through Transmission, Power & Gulf, Northeast G&P, West, and Gas & NGL Marketing Services segments. The Transmission, Power & Gulf segment comprises Transco, NWP, and Mountain West interstate natural gas pipelines, and their related natural gas storage facilities, as well as natural gas gathering and processing; and crude oil production handling and transportation assets in the Gulf Coast region. The Northeast G&P segment engages in the midstream gathering, processing, and fractionation activities in the Marcellus Shale region primarily in Pennsylvania and New York, and the Utica Shale region of eastern Ohio. The West segment consists of gas gathering, processing, and treating operations in the Rocky Mountain region of Colorado and Wyoming, the Barnett Shale region of north-central Texas, the Eagle Ford Shale region of South Texas, the…",
   "longName": "The Williams Companies, Inc.",
-  "marketCap": 85813895168,
+  "marketCap": 90152099840,
   "numberOfAnalystOpinions": 24,
   "operatingCashflow": 6060000256,
   "operatingMargins": 0.3663,
   "payoutRatio": 0.8169,
-  "priceToBook": 5.4702,
+  "priceToBook": 5.7467,
   "profitMargins": 0.2466,
   "quickRatio": 0.588,
   "quoteType": "EQUITY",
@@ -49,10 +55,10 @@
   "returnOnEquity": 0.1831,
   "revenueGrowth": 0.123,
   "sector": "Energy",
-  "targetMeanPrice": 87.2083,
+  "targetMeanPrice": 87.3333,
   "totalCash": 1756000000,
   "totalDebt": 33934000128,
-  "trailingPE": 26.7082
+  "trailingPE": 28.3898
  },
  "v": 3
 }

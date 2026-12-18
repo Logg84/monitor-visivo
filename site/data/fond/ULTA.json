@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-11",
+ "aggiornato": "2026-12-18",
  "dati": {
   "beta": 0.826,
   "bilancio_annuale": {
+   "ricavi": {
+    "2023": 10208580000.0,
+    "2024": 11207303000.0,
+    "2025": 11295654000.0,
+    "2026": 12392820000.0
+   },
    "utile_netto": {
     "2023": 1242408000.0,
     "2024": 1291005000.0,
@@ -25,22 +31,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": 0.148,
   "ebitda": 1976659968,
-  "enterpriseToEbitda": 14.898,
+  "enterpriseToEbitda": 14.551,
   "fiftyTwoWeekHigh": 714.97,
   "fiftyTwoWeekLow": 443.6,
   "financialCurrency": "USD",
-  "forwardPE": 19.821,
+  "forwardPE": 19.5993,
   "freeCashflow": 972890624,
   "grossMargins": 0.4306,
   "industry": "Specialty Retail",
   "longBusinessSummary": "Ulta Beauty, Inc. operates as a specialty beauty retailer in the United States, Mexico, and Kuwait. The company offers branded and private label beauty products, including cosmetics, fragrance, haircare, skincare, bath and body products, professional hair products, and salon styling tools through its Ulta Beauty stores, shop-in-shops, Ulta.com website, and its mobile applications. It also provides wellness products. The company was formerly known as ULTA Salon, Cosmetics & Fragrance, Inc. and changed its name to Ulta Beauty, Inc. in January 2017. Ulta Beauty, Inc. was incorporated in 1990 and is based in Bolingbrook, Illinois.",
   "longName": "Ulta Beauty, Inc.",
-  "marketCap": 26746861568,
+  "marketCap": 26676746240,
   "numberOfAnalystOpinions": 25,
   "operatingCashflow": 1690669056,
   "operatingMargins": 0.1252,
   "payoutRatio": 0.0,
-  "priceToBook": 10.3144,
+  "priceToBook": 10.5793,
   "profitMargins": 0.0934,
   "quickRatio": 0.181,
   "quoteType": "EQUITY",
@@ -49,10 +55,10 @@
   "returnOnEquity": 0.4767,
   "revenueGrowth": 0.078,
   "sector": "Consumer Cyclical",
-  "targetMeanPrice": 696.2,
+  "targetMeanPrice": 696.8,
   "totalCash": 238775008,
   "totalDebt": 2961416960,
-  "trailingPE": 23.2157
+  "trailingPE": 22.5149
  },
  "v": 3
 }

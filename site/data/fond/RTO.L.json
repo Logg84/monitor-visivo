@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-11",
+ "aggiornato": "2026-12-18",
  "dati": {
   "beta": 0.424,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 4577386675.674,
+    "2023": 6385000000.0,
+    "2024": 6617000000.0,
+    "2025": 6908000000.0
+   },
    "utile_netto": {
     "2022": 280766298.3626,
     "2023": 474000000.0,
@@ -22,25 +28,25 @@
   "debito_netto": 3669000192,
   "debito_netto_su_ebitda": 2.93,
   "debtToEquity": 111.353,
-  "dividendYield": 2.41,
+  "dividendYield": 2.53,
   "earningsGrowth": 0.042,
   "ebitda": 1252000000,
-  "enterpriseToEbitda": 10.509,
+  "enterpriseToEbitda": 10.495,
   "fiftyTwoWeekHigh": 507.0,
   "fiftyTwoWeekLow": 293.5,
   "financialCurrency": "USD",
-  "forwardPE": 16.7775,
+  "forwardPE": 16.6176,
   "freeCashflow": 1050875008,
   "grossMargins": 0.1401,
   "industry": "Specialty Business Services",
   "longBusinessSummary": "Rentokil Initial plc, together with its subsidiaries, provides route-based services in North America, Europe, the United Kingdom, Asia, the Middle East, North Africa, Turkey, and Pacific. The company offers a range of pest control services for rodents, and flying and crawling insects, as well as other forms of wildlife management. It provides hygiene services, including the provision and maintenance of products, such as soap and hand sanitizer dispensers, hand dryers, air care and purification, cubicle and surface sanitizers, feminine hygiene units, toilet paper dispensers, and floor protection mats. In addition, the company engages in the supply and laundering of garments for commercial organizations. Further, the company provides a range of specialist cleaning services, such as graffiti removal, deep cleaning of kitchens and washrooms, trauma cleaning, and flood or fire damage cleaning, as well as specialist deep cleaning services. Rentokil Initial plc was founded in 1903 and is…",
   "longName": "Rentokil Initial plc",
-  "marketCap": 9511972864,
+  "marketCap": 9378273280,
   "numberOfAnalystOpinions": 20,
   "operatingCashflow": 930000000,
   "operatingMargins": 0.129,
   "payoutRatio": 0.9716,
-  "priceToBook": 2.3305,
+  "priceToBook": 2.2998,
   "profitMargins": 0.067,
   "quickRatio": 0.972,
   "quoteType": "EQUITY",
@@ -49,10 +55,10 @@
   "returnOnEquity": 0.0597,
   "revenueGrowth": 0.067,
   "sector": "Industrials",
-  "targetMeanPrice": 457.7921,
+  "targetMeanPrice": 461.5896,
   "totalCash": 2471000064,
   "totalDebt": 6140000256,
-  "trailingPE": 42.2222
+  "trailingPE": 41.6667
  },
  "v": 3
 }

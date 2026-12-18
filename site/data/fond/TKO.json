@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-11",
+ "aggiornato": "2026-12-18",
  "dati": {
   "beta": 0.619,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 1140147000.0,
+    "2023": 3224796000.0,
+    "2024": 4884241000.0,
+    "2025": 4735151000.0
+   },
    "utile_netto": {
     "2022": 387275000.0,
     "2023": 223476000.0,
@@ -22,25 +28,25 @@
   "debito_netto": 4316513856,
   "debito_netto_su_ebitda": 2.39,
   "debtToEquity": 59.727,
-  "dividendYield": 1.54,
+  "dividendYield": 1.52,
   "earningsGrowth": 1.859,
   "ebitda": 1802556032,
-  "enterpriseToEbitda": 13.497,
+  "enterpriseToEbitda": 13.584,
   "fiftyTwoWeekHigh": 226.94,
   "fiftyTwoWeekLow": 170.14,
   "financialCurrency": "USD",
-  "forwardPE": 49.0082,
+  "forwardPE": 48.6267,
   "freeCashflow": 832125504,
   "grossMargins": 0.6032,
   "industry": "Entertainment",
   "longBusinessSummary": "TKO Group Holdings, Inc. operates as a sports and entertainment company. The company operates through three segments: UFC, WWE and IMG. The UFC segment distributes programming content; ticket sales and site fees associated with the business's global live events; partnerships and marketing; and consumer products licensing agreements of UFC-branded products. The WWE segment consists of media rights fees associated with the distribution of its programming content; ticket sales and site fees associated with the business's global live events; partnerships and marketing; and consumer products licensing agreements of WWE-branded products. The IMG segment specializing in media rights management and sales, multi-channel content production and distribution, brand partnerships, strategic consulting, digital services, and event management. This segment also offers hospitality business, offering ticketing, curated guest experiences, live event production and travel management services. It is also…",
   "longName": "TKO Group Holdings, Inc.",
-  "marketCap": 40463884288,
-  "numberOfAnalystOpinions": 19,
+  "marketCap": 40148922368,
+  "numberOfAnalystOpinions": 18,
   "operatingCashflow": 1850560000,
   "operatingMargins": 0.2388,
   "payoutRatio": 0.8418,
-  "priceToBook": 4.6452,
+  "priceToBook": 4.6091,
   "profitMargins": 0.0518,
   "quickRatio": 0.747,
   "quoteType": "EQUITY",
@@ -49,10 +55,10 @@
   "returnOnEquity": 0.0939,
   "revenueGrowth": 0.215,
   "sector": "Communication Services",
-  "targetMeanPrice": 231.3158,
+  "targetMeanPrice": 233.6667,
   "totalCash": 630937024,
   "totalDebt": 4947450880,
-  "trailingPE": 57.3663
+  "trailingPE": 56.617
  },
  "v": 3
 }

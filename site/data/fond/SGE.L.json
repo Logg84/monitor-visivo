@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-11",
+ "aggiornato": "2026-12-18",
  "dati": {
   "beta": 0.374,
   "bilancio_annuale": {
+   "ricavi": {
+    "2023": 2184000000.0,
+    "2024": 2332000000.0,
+    "2025": 2513000000.0,
+    "2026": 2783000000.0
+   },
    "utile_netto": {
     "2022": 260000000.0,
     "2023": 211000000.0,
@@ -22,25 +28,25 @@
   "debito_netto": 1582000000,
   "debito_netto_su_ebitda": 2.36,
   "debtToEquity": 492.875,
-  "dividendYield": 1.89,
+  "dividendYield": 1.95,
   "earningsGrowth": 0.162,
   "ebitda": 669000000,
-  "enterpriseToEbitda": 17.865,
+  "enterpriseToEbitda": 18.0,
   "fiftyTwoWeekHigh": 1208.0,
   "fiftyTwoWeekLow": 771.66,
   "financialCurrency": "GBP",
-  "forwardPE": 17.3282,
+  "forwardPE": 17.5948,
   "freeCashflow": 498875008,
   "grossMargins": 0.9245,
   "industry": "Software - Application",
   "longBusinessSummary": "The Sage Group plc, together with its subsidiaries, offers technology solutions and services for small and medium businesses in the United States, the United Kingdom, France, and internationally. It offers Sage Intacct, a cloud accounting and financial management software for mid-sized and growing businesses; Sage People, an integrated HR and Payroll solution; Sage 200, a scalable management solution; Sage CRM, manage every customer relationship; Sage X3, a flexible, intuitive, and tailored business solution; Sage Accounting, a cloud software for managing invoicing, cash flow, tax, and more, from anywhere, ideal for small businesses; Sage Payroll for start-ups and small businesses manage their payroll; and Sage HR for small and mid-sized businesses for record management, leave management, staff scheduling, and expenses services. The company also provides Sage 50 accounts, that manage accounting, inventory, and payments, as well as Sage 50 payroll. Additionally, it offers Sage…",
   "longName": "The Sage Group plc",
-  "marketCap": 10289902592,
+  "marketCap": 10461026304,
   "numberOfAnalystOpinions": 19,
   "operatingCashflow": 592000000,
   "operatingMargins": 0.2285,
   "payoutRatio": 0.5244,
-  "priceToBook": 25.2766,
+  "priceToBook": 25.6969,
   "profitMargins": 0.1441,
   "quickRatio": 0.559,
   "quoteType": "EQUITY",
@@ -49,10 +55,10 @@
   "returnOnEquity": 0.7116,
   "revenueGrowth": 0.117,
   "sector": "Technology",
-  "targetMeanPrice": 1271.842,
+  "targetMeanPrice": 1278.158,
   "totalCash": 424000000,
   "totalDebt": 2006000000,
-  "trailingPE": 26.5698
+  "trailingPE": 27.0116
  },
  "v": 3
 }

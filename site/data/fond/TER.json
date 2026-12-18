@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-11",
+ "aggiornato": "2026-12-18",
  "dati": {
   "beta": 1.777,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 3155045000.0,
+    "2023": 2676298000.0,
+    "2024": 2819880000.0,
+    "2025": 3190024000.0
+   },
    "utile_netto": {
     "2022": 715501000.0,
     "2023": 448752000.0,
@@ -22,25 +28,25 @@
   "debito_netto": -329473984,
   "debito_netto_su_ebitda": -0.19,
   "debtToEquity": 3.669,
-  "dividendYield": 0.25,
+  "dividendYield": 0.2,
   "earningsGrowth": 1.893,
   "ebitda": 1764819968,
-  "enterpriseToEbitda": 18.546,
+  "enterpriseToEbitda": 22.417,
   "fiftyTwoWeekHigh": 487.91,
-  "fiftyTwoWeekLow": 182.16,
+  "fiftyTwoWeekLow": 190.91,
   "financialCurrency": "USD",
-  "forwardPE": 18.5661,
+  "forwardPE": 20.3919,
   "freeCashflow": 600952640,
   "grossMargins": 0.5932,
   "industry": "Semiconductor Equipment & Materials",
   "longBusinessSummary": "Teradyne, Inc. engages in the design, development, manufacture, and sale of automated test systems and robotics products in the United States, Asia Pacific, Europe, the Middle East, and Africa. The company operates through Semiconductor Test, Robotics, and Other segments. The Semiconductor Test segment offers products and services for wafer level and device package testing, and system level testing of semiconductor devices in automotive, industrial, communications, consumer, smartphones, cloud, computer and electronic game, and other applications. This segment also provides FLEX test platform systems; J750 test system to address the volume semiconductor devices, including microcontrollers; Magnum platform that tests memory devices, such as flash memory and DRAM; and ETS platform for semiconductor manufacturers, and assembly and test subcontractors in the analog/mixed signal markets. It serves integrated device manufacturers that integrate the fabrication of silicon wafers into their…",
   "longName": "Teradyne, Inc.",
-  "marketCap": 35248287744,
+  "marketCap": 38325501952,
   "numberOfAnalystOpinions": 16,
   "operatingCashflow": 1329513984,
   "operatingMargins": 0.3251,
   "payoutRatio": 0.0586,
-  "priceToBook": 9.5592,
+  "priceToBook": 10.3938,
   "profitMargins": 0.2746,
   "quickRatio": 1.176,
   "quoteType": "EQUITY",
@@ -49,10 +55,10 @@
   "returnOnEquity": 0.4272,
   "revenueGrowth": 0.698,
   "sector": "Technology",
-  "targetMeanPrice": 394.0,
+  "targetMeanPrice": 376.8125,
   "totalCash": 466588992,
   "totalDebt": 137115008,
-  "trailingPE": 25.9506
+  "trailingPE": 28.2161
  },
  "v": 3
 }

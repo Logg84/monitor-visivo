@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-11",
+ "aggiornato": "2026-12-18",
  "dati": {
   "beta": 1.207,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 34176000000.0,
+    "2023": 35902000000.0,
+    "2024": 38153000000.0,
+    "2025": 40152000000.0
+   },
    "utile_netto": {
     "2022": 3477000000.0,
     "2023": 4003000000.0,
@@ -25,22 +31,22 @@
   "dividendYield": 1.83,
   "earningsGrowth": 0.293,
   "ebitda": 8520999936,
-  "enterpriseToEbitda": 17.027,
+  "enterpriseToEbitda": 17.099,
   "fiftyTwoWeekHigh": 312.3,
   "fiftyTwoWeekLow": 215.5,
   "financialCurrency": "EUR",
-  "forwardPE": 17.9922,
+  "forwardPE": 18.3126,
   "freeCashflow": 5374750208,
   "grossMargins": 0.4212,
   "industry": "Specialty Industrial Machinery",
   "longBusinessSummary": "Schneider Electric S.E. engages in the energy management and industrial automation businesses worldwide. The company offers inverters, mounting frames, solar panels, other solar equipment, wind farm microgrid, and others; building management systems; power metering systems for buildings; smart monitoring and regulation of electricity or heat in buildings, such as thermostats and controls for lighting systems; cooling systems; insulating products; UPS; transmission and distribution wiring devices for wiring electrical circuits; low voltage electrical products, equipment, and systems; medium voltage switchgears and control gears; demand response and load shifting equipment, systems, and services; communication, software and control equipment, products, systems, and services for energy; and variable speed drives. It also provides modernization and maintenance services for rail transport infrastructure, zero-emissions road transport, infrastructure required for operating urban transport,…",
   "longName": "Schneider Electric S.E.",
-  "marketCap": 132805091328,
+  "marketCap": 135606681600,
   "numberOfAnalystOpinions": 23,
   "operatingCashflow": 7240000000,
   "operatingMargins": 0.1792,
   "payoutRatio": 0.5048,
-  "priceToBook": 5.195,
+  "priceToBook": 5.3054,
   "profitMargins": 0.1127,
   "quickRatio": 0.807,
   "quoteType": "EQUITY",
@@ -49,10 +55,10 @@
   "returnOnEquity": 0.1862,
   "revenueGrowth": 0.098,
   "sector": "Industrials",
-  "targetMeanPrice": 318.2239,
+  "targetMeanPrice": 315.1804,
   "totalCash": 4518000128,
   "totalDebt": 20809000960,
-  "trailingPE": 27.1635
+  "trailingPE": 27.7404
  },
  "v": 3
 }

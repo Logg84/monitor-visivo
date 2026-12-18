@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-11",
+ "aggiornato": "2026-12-18",
  "dati": {
   "beta": 1.82,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 11642000000.0,
+    "2023": 14332000000.0,
+    "2024": 15345000000.0,
+    "2025": 16099000000.0
+   },
    "utile_netto": {
     "2022": 2105000000.0,
     "2023": 2424000000.0,
@@ -22,25 +28,25 @@
   "debito_netto": 15713999808,
   "debito_netto_su_ebitda": 3.12,
   "debtToEquity": 163.662,
-  "dividendYield": 0.75,
+  "dividendYield": 0.74,
   "earningsGrowth": 0.354,
   "ebitda": 5040999936,
-  "enterpriseToEbitda": 15.999,
+  "enterpriseToEbitda": 16.284,
   "fiftyTwoWeekHigh": 1202.12,
   "fiftyTwoWeekLow": 701.59,
   "financialCurrency": "USD",
-  "forwardPE": 17.0285,
+  "forwardPE": 17.7832,
   "freeCashflow": 2115000064,
   "grossMargins": 0.3919,
   "industry": "Rental & Leasing Services",
   "longBusinessSummary": "United Rentals, Inc., through its subsidiaries, operates as an equipment rental company in the United States, Canada, Europe, Australia, and New Zealand. It operates through two segments, General Rentals and Specialty. The General Rentals segment rents general construction and industrial equipment, such as backhoes, skid-steer loaders, forklifts, earthmoving equipment, and material handling equipment; aerial work platforms, including boom and scissor lifts; and general tools and light equipment comprising pressure washers, water pumps, and power tools for construction and industrial companies, manufacturers, utilities, municipalities, homeowners, and government entities. The specialty segment rents trench safety equipment consists of trench shields, aluminum hydraulic shoring systems, slide rails, crossing plates, construction lasers, and line testing equipment for underground work; power and heating, ventilating, and air conditioning equipment, such as portable diesel generators,…",
   "longName": "United Rentals, Inc.",
-  "marketCap": 65437163520,
+  "marketCap": 68337336320,
   "numberOfAnalystOpinions": 21,
   "operatingCashflow": 6190000128,
   "operatingMargins": 0.2625,
   "payoutRatio": 0.1695,
-  "priceToBook": 6.7577,
+  "priceToBook": 7.0572,
   "profitMargins": 0.1633,
   "quickRatio": 0.649,
   "quoteType": "EQUITY",
@@ -49,10 +55,10 @@
   "returnOnEquity": 0.3056,
   "revenueGrowth": 0.157,
   "sector": "Industrials",
-  "targetMeanPrice": 1298.0476,
+  "targetMeanPrice": 1297.4286,
   "totalCash": 153000000,
   "totalDebt": 15866999808,
-  "trailingPE": 23.4285
+  "trailingPE": 24.4669
  },
  "v": 3
 }

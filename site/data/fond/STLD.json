@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-11",
+ "aggiornato": "2026-12-18",
  "dati": {
   "beta": 1.476,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 22260774000.0,
+    "2023": 18795316000.0,
+    "2024": 17540390000.0,
+    "2025": 18176581000.0
+   },
    "utile_netto": {
     "2022": 3862674000.0,
     "2023": 2450882000.0,
@@ -22,25 +28,25 @@
   "debito_netto": 3484269120,
   "debito_netto_su_ebitda": 1.09,
   "debtToEquity": 45.123,
-  "dividendYield": 1.0,
+  "dividendYield": 1.04,
   "earningsGrowth": 0.92,
   "ebitda": 3209409024,
-  "enterpriseToEbitda": 10.502,
+  "enterpriseToEbitda": 10.142,
   "fiftyTwoWeekHigh": 288.74,
   "fiftyTwoWeekLow": 162.16,
   "financialCurrency": "USD",
-  "forwardPE": 8.751,
+  "forwardPE": 8.966,
   "freeCashflow": 429926752,
   "grossMargins": 0.159,
   "industry": "Steel",
   "longBusinessSummary": "Steel Dynamics, Inc., together with its subsidiaries, operates as a steel producer and metal recycler in the United States. It operates through four segments: Steel Operations, Metals Recycling Operations, Steel Fabrication Operations, and Aluminum Operations. The Steel Operations segment offers hot rolled, cold rolled, and coated steel products; parallel flange beams and channel sections, large unequal leg angles, and reinforcing steel bars, standard strength carbon, intermediate alloy hardness, and premium grade rail products; engineered special-bar-quality products, merchant-bar-quality products, and other engineered round steel bars; channels, angles, flats, merchant rounds, and reinforcing steel bars; and specialty shapes and light structural steel products. This segment also engages in turning, polishing, straightening, chamfering, precision saw-cutting, and heat treating of bar products. Its products are used in construction, automotive, manufacturing, transportation, heavy and…",
   "longName": "Steel Dynamics, Inc.",
-  "marketCap": 29706389504,
+  "marketCap": 30435962880,
   "numberOfAnalystOpinions": 14,
   "operatingCashflow": 1694758016,
   "operatingMargins": 0.115,
   "payoutRatio": 0.1544,
-  "priceToBook": 3.0232,
+  "priceToBook": 3.0975,
   "profitMargins": 0.0882,
   "quickRatio": 1.324,
   "quoteType": "EQUITY",
@@ -49,10 +55,10 @@
   "returnOnEquity": 0.2081,
   "revenueGrowth": 0.348,
   "sector": "Basic Materials",
-  "targetMeanPrice": 270.4607,
+  "targetMeanPrice": 267.675,
   "totalCash": 928558016,
   "totalDebt": 4412827136,
-  "trailingPE": 15.2245
+  "trailingPE": 15.8058
  },
  "v": 3
 }

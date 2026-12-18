@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-11",
+ "aggiornato": "2026-12-18",
  "dati": {
   "beta": 0.773,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 20929800000.0,
+    "2023": 16060300000.0,
+    "2024": 16381500000.0,
+    "2025": 17028300000.0
+   },
    "utile_netto": {
     "2022": 1195500000.0,
     "2023": 1345900000.0,
@@ -22,25 +28,25 @@
   "debito_netto": 19701899456,
   "debito_netto_su_ebitda": 3.38,
   "debtToEquity": 501.048,
-  "dividendYield": 1.63,
+  "dividendYield": 1.67,
   "earningsGrowth": 0.382,
   "ebitda": 5824000000,
-  "enterpriseToEbitda": 14.74,
+  "enterpriseToEbitda": 14.42,
   "fiftyTwoWeekHigh": 316.71,
   "fiftyTwoWeekLow": 173.57,
   "financialCurrency": "USD",
-  "forwardPE": 23.562,
+  "forwardPE": 25.6244,
   "freeCashflow": 162124992,
   "grossMargins": 0.4182,
   "industry": "Oil & Gas Midstream",
   "longBusinessSummary": "Targa Resources Corp., together with its subsidiaries, owns, operates, acquires, and develops a portfolio of complementary domestic infrastructure assets in North America. It operates in two segments, Gathering and Processing, and Logistics and Transportation. The company is involved in gathering, compressing, treating, processing, transporting, and selling natural gas; storing, fractionating, treating, transporting, and selling natural gas liquids (NGL) and NGL products, including services to liquefied petroleum gas exporters; and gathering, storing, terminaling, purchasing, and selling crude oil. It is involved in the purchase and resale of NGL products; and sale of propane, as well as provision of related logistics services to multi-state retailers, independent retailers, and other end-users. In addition, the company offers NGL balancing services; and transportation services to refineries and petrochemical companies in the Gulf Coast area, as well as purchases, markets, and resells…",
   "longName": "Targa Resources Corp.",
-  "marketCap": 62370541568,
+  "marketCap": 65553195008,
   "numberOfAnalystOpinions": 18,
   "operatingCashflow": 5051400192,
   "operatingMargins": 0.2251,
   "payoutRatio": 0.3982,
-  "priceToBook": 16.3474,
+  "priceToBook": 17.1816,
   "profitMargins": 0.1346,
   "quickRatio": 0.593,
   "quoteType": "EQUITY",
@@ -49,10 +55,10 @@
   "returnOnEquity": 0.7342,
   "revenueGrowth": 0.349,
   "sector": "Energy",
-  "targetMeanPrice": 342.2222,
+  "targetMeanPrice": 342.1667,
   "totalCash": 142600000,
   "totalDebt": 19844499456,
-  "trailingPE": 25.7363
+  "trailingPE": 27.0496
  },
  "v": 3
 }

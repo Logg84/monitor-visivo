@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-11",
+ "aggiornato": "2026-12-18",
  "dati": {
   "beta": 0.587,
   "bilancio_annuale": {
@@ -15,32 +15,32 @@
   "debito_netto": 2690000128,
   "debito_netto_su_ebitda": 0.8,
   "debtToEquity": 40.819,
-  "dividendYield": 4.06,
+  "dividendYield": 4.07,
   "earningsGrowth": -0.053,
   "ebitda": 3352499968,
-  "enterpriseToEbitda": 6.521,
+  "enterpriseToEbitda": 6.609,
   "fiftyTwoWeekHigh": 29.44,
   "fiftyTwoWeekLow": 18.3,
   "financialCurrency": "EUR",
-  "forwardPE": 12.1886,
+  "forwardPE": 13.0131,
   "grossMargins": 0.2178,
   "industry": "Insurance - Property & Casualty",
   "longBusinessSummary": "Unipol Assicurazioni S.p.A., together with its subsidiaries, provides insurance products and services primarily in Italy. The company operates through Non-Life Insurance Business, Life Insurance Business, Banking Associates Business, and Other Business segments. It offers risk cover solutions for vehicles, sports craft, and travel; home and condominiums; work related to businesses, traders, professionals, and legal protection; accident and health protection; and investments and welfare. The company also provides life insurance products; bancassurance; and reinsurance services. In addition, it is involved in the operation and management of real estate properties; operation of hotels, residences, and resorts through leases, franchises, and management; agricultural, wine, healthcare facilities, and port facilities; and supplies of anti-theft systems, as well as provision of vehicle and glass repair services; mobile payments, telematics, and response services to assistance request; and…",
   "longName": "Unipol Assicurazioni S.p.A.",
-  "marketCap": 18955677696,
-  "numberOfAnalystOpinions": 6,
+  "marketCap": 20246433792,
+  "numberOfAnalystOpinions": 7,
   "operatingMargins": 0.2047,
   "payoutRatio": 0.4686,
-  "priceToBook": 1.8352,
+  "priceToBook": 1.9602,
   "profitMargins": 0.1458,
   "quoteType": "EQUITY",
-  "recommendationKey": "none",
+  "recommendationKey": "strong_buy",
   "revenueGrowth": 0.057,
   "sector": "Financial Services",
-  "targetMeanPrice": 31.5,
+  "targetMeanPrice": 31.5714,
   "totalCash": 2132000000,
   "totalDebt": 4822000128,
-  "trailingPE": 11.0776
+  "trailingPE": 11.8319
  },
  "v": 3
 }

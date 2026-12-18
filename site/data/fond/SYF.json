@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-11",
+ "aggiornato": "2026-12-18",
  "dati": {
   "beta": 1.413,
   "bilancio_annuale": {
@@ -13,22 +13,22 @@
   "country": "United States",
   "currency": "USD",
   "debito_netto": 1124000768,
-  "dividendYield": 2.15,
+  "dividendYield": 2.2,
   "earningsGrowth": -0.063,
   "fiftyTwoWeekHigh": 88.77,
-  "fiftyTwoWeekLow": 62.46,
+  "fiftyTwoWeekLow": 58.81,
   "financialCurrency": "USD",
-  "forwardPE": 5.9661,
+  "forwardPE": 5.9727,
   "grossMargins": 0.0,
   "industry": "Credit Services",
   "longBusinessSummary": "Synchrony Financial, together with its subsidiaries, operates as a consumer financial services company in the United States. The company provides credit products, such as credit cards, commercial credit products, and consumer installment loans. It also offers private label credit cards, dual and general purpose co-branded cards, short- and long-term installment loans, and consumer banking products; and deposit products, including certificates of deposit, individual retirement accounts, money market accounts, savings accounts, and sweep and affinity deposits, as well as accepts deposits through third-party firms. In addition, the company provides debt cancellation products to its credit card customers through online and mobile channels; and healthcare payments and financing solutions under the CareCredit and Walgreens brands; payments and financing solutions in the apparel, specialty retail, outdoor, music, and luxury industries, such as American Eagle, Dick's Sporting Goods, Guitar…",
   "longName": "Synchrony Financial",
-  "marketCap": 19453462528,
+  "marketCap": 19475261440,
   "numberOfAnalystOpinions": 24,
   "operatingCashflow": 9555000320,
   "operatingMargins": 0.4799,
   "payoutRatio": 0.1294,
-  "priceToBook": 1.3096,
+  "priceToBook": 1.3111,
   "profitMargins": 0.3407,
   "quoteType": "EQUITY",
   "recommendationKey": "buy",
@@ -39,7 +39,7 @@
   "targetMeanPrice": 85.375,
   "totalCash": 15900999680,
   "totalDebt": 17025000448,
-  "trailingPE": 6.5209
+  "trailingPE": 6.5282
  },
  "v": 3
 }

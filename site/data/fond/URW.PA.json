@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-11",
+ "aggiornato": "2026-12-18",
  "dati": {
   "beta": 1.355,
   "bilancio_annuale": {
@@ -25,22 +25,22 @@
   "dividendYield": 4.77,
   "earningsGrowth": 0.432,
   "ebitda": 2311099904,
-  "enterpriseToEbitda": 16.678,
+  "enterpriseToEbitda": 16.731,
   "fiftyTwoWeekHigh": 106.65,
   "fiftyTwoWeekLow": 85.98,
   "financialCurrency": "EUR",
-  "forwardPE": 10.0664,
+  "forwardPE": 10.1259,
   "freeCashflow": 1122775040,
   "grossMargins": 0.7043,
   "industry": "REIT - Retail",
   "longBusinessSummary": "Unibail-Rodamco-Westfield (URW) operates vibrant retail-anchored destinations in many of the world's best cities and urban areas. This powerful network attracts over 900 million customer visits annually, supports the growth of major retailers, and makes a significant social and economic contribution to local communities. This network includes 65 owned shopping centres in the US and Europe that represent around 88% of the Group's 49.5 Bn euros asset portfolio  with 41 centres operating under the iconic Westfield brand. URW also has partners who operate Westfield-branded destinations in fast-growing new markets. Unibail-Rodamco-Westfield SE was incorporated in July 23rd, 1968 in France.",
   "longName": "Unibail-Rodamco-Westfield SE",
-  "marketCap": 13685964800,
+  "marketCap": 13769242624,
   "numberOfAnalystOpinions": 15,
   "operatingCashflow": 2096199936,
   "operatingMargins": 0.6469,
   "payoutRatio": 0.4167,
-  "priceToBook": 0.8332,
+  "priceToBook": 0.8381,
   "profitMargins": 0.4462,
   "quickRatio": 0.753,
   "quoteType": "EQUITY",
@@ -49,10 +49,10 @@
   "returnOnEquity": 0.0863,
   "revenueGrowth": -0.004,
   "sector": "Real Estate",
-  "targetMeanPrice": 110.1533,
+  "targetMeanPrice": 110.5533,
   "totalCash": 2835699968,
   "totalDebt": 23777300480,
-  "trailingPE": 8.7667
+  "trailingPE": 8.8185
  },
  "v": 3
 }

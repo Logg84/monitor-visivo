@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-11",
+ "aggiornato": "2026-12-18",
  "dati": {
   "beta": 1.13,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 2971956000.0,
+    "2023": 2956416000.0,
+    "2024": 2958387000.0,
+    "2025": 3165286000.0
+   },
    "utile_netto": {
     "2022": 707755000.0,
     "2023": 642234000.0,
@@ -25,22 +31,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": -0.67,
   "ebitda": 1758048000,
-  "enterpriseToEbitda": 28.306,
+  "enterpriseToEbitda": 29.882,
   "fiftyTwoWeekHigh": 492.17,
   "fiftyTwoWeekLow": 282.77,
   "financialCurrency": "USD",
-  "forwardPE": 27.9182,
+  "forwardPE": 29.28,
   "freeCashflow": -169077632,
   "grossMargins": 0.5544,
   "industry": "Diagnostics & Research",
   "longBusinessSummary": "Waters Corporation provides analytical workflow solutions in Asia, the Americas, and Europe. The company operates through two segments, Waters and TA. The company designs, manufactures, sells, and services liquid chromatography, as well as mass spectrometry (MS) technology systems and supports products, including chromatography columns, and other consumable products. It also designs, manufactures, sells, and services thermal analysis, rheometry, and calorimetry instruments for use in predicting the suitability and stability of fine chemicals, pharmaceuticals, water, polymers, metals, and viscous liquids for various industrial, consumer goods, and healthcare products, as well as for life science research; and develops and supplies software-based products that interface with its instruments, as well as other manufacturers' instruments. In addition, the company offers MS technology, which is used in drug discovery and development comprising clinical trial testing, the analysis of…",
   "longName": "Waters Corporation",
-  "marketCap": 45288054784,
+  "marketCap": 47500464128,
   "numberOfAnalystOpinions": 24,
   "operatingCashflow": 479555008,
   "operatingMargins": 0.1598,
   "payoutRatio": 0.0,
-  "priceToBook": 2.9613,
+  "priceToBook": 3.106,
   "profitMargins": 0.0176,
   "quickRatio": 0.944,
   "quoteType": "EQUITY",
@@ -49,10 +55,10 @@
   "returnOnEquity": 0.0112,
   "revenueGrowth": 1.209,
   "sector": "Healthcare",
-  "targetMeanPrice": 509.6521,
+  "targetMeanPrice": 516.9437,
   "totalCash": 593000000,
   "totalDebt": 5514999808,
-  "trailingPE": 192.795
+  "trailingPE": 202.2134
  },
  "v": 3
 }

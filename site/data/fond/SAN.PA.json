@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-11",
+ "aggiornato": "2026-12-18",
  "dati": {
   "beta": 0.175,
   "bilancio_annuale": {
@@ -22,25 +22,25 @@
   "debito_netto": 13878999040,
   "debito_netto_su_ebitda": 0.94,
   "debtToEquity": 27.095,
-  "dividendYield": 4.17,
+  "dividendYield": 4.27,
   "earningsGrowth": 0.094,
   "ebitda": 14773000192,
-  "enterpriseToEbitda": 8.868,
+  "enterpriseToEbitda": 8.798,
   "fiftyTwoWeekHigh": 102.36,
   "fiftyTwoWeekLow": 69.75,
   "financialCurrency": "EUR",
-  "forwardPE": 10.3779,
+  "forwardPE": 10.3489,
   "freeCashflow": 8273750016,
   "grossMargins": 0.7429,
   "industry": "Drug Manufacturers - General",
   "longBusinessSummary": "Sanofi engages in the research, development, manufacture, and marketing of therapeutic solutions in Finland and Germany. It provides immunology and inflammation, rare diseases neurology, oncology, and other vaccines. It also offers poliomyelitis, pertussis, and haemophilus influenzae type b (Hib) pediatric vaccines; respiratory syncytial virus protection; hexavalent combination vaccines that includes hepatitis A, typhoid, yellow fever, and rabies vaccines; and Fluzone, a flu vaccine. It has a collaboration and license agreement with Exscientia to develop small-molecule for oncology and immunology; ABL Bio, Inc. to develop ABL301 for treatment of alpha-synucleinopathies; and Innate Pharma SA for cell engager program targeting B7-H3. Further, it has a collaboration agreements with Atomwise to use ATOMNET platform and Insilico Medicine to use Pharma.AI, a medicine's AI platform; Kymera Therapeutics, Inc. to develop and commercialize protein degrader therapies targeting IRAK4 in patients…",
   "longName": "Sanofi",
-  "marketCap": 118055624704,
+  "marketCap": 116379959296,
   "numberOfAnalystOpinions": 21,
   "operatingCashflow": 11959000064,
   "operatingMargins": 0.2228,
   "payoutRatio": 1.1978,
-  "priceToBook": 1.6191,
+  "priceToBook": 1.5958,
   "profitMargins": 0.0819,
   "quickRatio": 0.211,
   "quoteType": "EQUITY",
@@ -52,7 +52,7 @@
   "targetMeanPrice": 110.2667,
   "totalCash": 5966000128,
   "totalDebt": 19844999168,
-  "trailingPE": 28.4191
+  "trailingPE": 28.1744
  },
  "v": 3
 }

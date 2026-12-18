@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-11",
+ "aggiornato": "2026-12-18",
  "dati": {
   "beta": 0.953,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 42885000000.0,
+    "2023": 45351000000.0,
+    "2024": 44692000000.0,
+    "2025": 44396000000.0
+   },
    "utile_netto": {
     "2022": 716000000.0,
     "2023": 937000000.0,
@@ -22,25 +28,25 @@
   "debito_netto": 24271000576,
   "debito_netto_su_ebitda": 4.21,
   "debtToEquity": 250.259,
-  "dividendYield": 4.12,
+  "dividendYield": 4.21,
   "earningsGrowth": 0.056,
   "ebitda": 5768999936,
-  "enterpriseToEbitda": 9.236,
+  "enterpriseToEbitda": 9.18,
   "fiftyTwoWeekHigh": 37.66,
   "fiftyTwoWeekLow": 28.78,
   "financialCurrency": "EUR",
-  "forwardPE": 13.668,
+  "forwardPE": 13.7169,
   "freeCashflow": 2206125056,
   "grossMargins": 0.1786,
   "industry": "Waste Management",
   "longBusinessSummary": "Veolia Environnement SA designs and provides water, waste, and energy management solutions. It operates through France and Hazardous Waste Europe; Europe; Americas, Asia Pacific, Africa Middle-East; Water Technologies; and Other segments. The company is involved in resource management; production, treatment, distribution, and delivery of drinking and industrial process water; customer relationship management; collection, treatment, and recycling of wastewater; provision of organic matter, salts, metals, complex molecules, and energy; design and construction of water treatment and network infrastructure; and sale of water treatment equipment, technologies, and facilities. It also provides waste collection, product and waste material recovery, and waste-to-energy processing, including sale of recycled products; material recovery of organic waste; dismantling and remediation; hazardous waste processing and treatment; urban cleaning; and industrial maintenance and cleaning services. In…",
   "longName": "Veolia Environnement SA",
-  "marketCap": 26322653184,
+  "marketCap": 26249453568,
   "numberOfAnalystOpinions": 18,
   "operatingCashflow": 5184999936,
   "operatingMargins": 0.0787,
   "payoutRatio": 0.8721,
-  "priceToBook": 3.6905,
+  "priceToBook": 3.6802,
   "profitMargins": 0.0279,
   "quickRatio": 0.75,
   "quoteType": "EQUITY",
@@ -52,7 +58,7 @@
   "targetMeanPrice": 38.3222,
   "totalCash": 9509000192,
   "totalDebt": 33780000768,
-  "trailingPE": 20.7861
+  "trailingPE": 20.6092
  },
  "v": 3
 }
