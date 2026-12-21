@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-14",
+ "aggiornato": "2026-12-21",
  "dati": {
   "beta": 1.42,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 6488400000.0,
+    "2023": 6460500000.0,
+    "2024": 7093600000.0,
+    "2025": 7314800000.0
+   },
    "utile_netto": {
     "2022": 1557900000.0,
     "2023": 1788700000.0,
@@ -22,25 +28,25 @@
   "debito_netto": -2932499904,
   "debito_netto_su_ebitda": -0.96,
   "debtToEquity": 6.674,
-  "dividendYield": 5.41,
+  "dividendYield": 5.54,
   "earningsGrowth": -0.028,
   "ebitda": 3050899968,
-  "enterpriseToEbitda": 6.172,
+  "enterpriseToEbitda": 6.028,
   "fiftyTwoWeekHigh": 122.0,
   "fiftyTwoWeekLow": 85.22,
   "financialCurrency": "USD",
-  "forwardPE": 9.4892,
+  "forwardPE": 9.5436,
   "freeCashflow": 2093425024,
   "grossMargins": 0.5225,
   "industry": "Asset Management",
   "longBusinessSummary": "T. Rowe Price Group, Inc. is a publicly owned investment manager. The firm provides its services to individuals, institutional investors, retirement plans, financial intermediaries, and institutions. It launches and manages equity and fixed income mutual funds. The firm invests in the public equity and fixed income markets across the globe. It employs fundamental and quantitative analysis with a bottom-up approach. The firm utilizes in-house and external research to make its investments. It employs socially responsible investing with a focus on environmental, social, and governance issues. It makes investment in late-stage venture capital transactions and usually invests between $3 million and $5 million. The firm was previously known as T. Rowe Group, Inc. and T. Rowe Price Associates, Inc. T. Rowe Price Group, Inc. was founded in 1937 and is based in Baltimore, Maryland, with additional offices in North America, Europe, Asia, Australia.",
   "longName": "T. Rowe Price Group, Inc.",
-  "marketCap": 20246765568,
+  "marketCap": 20056903680,
   "numberOfAnalystOpinions": 14,
   "operatingCashflow": 1866200064,
   "operatingMargins": 0.342,
   "payoutRatio": 0.5233,
-  "priceToBook": 1.7806,
+  "priceToBook": 1.7639,
   "profitMargins": 0.284,
   "quickRatio": 3.614,
   "quoteType": "EQUITY",
@@ -49,10 +55,10 @@
   "returnOnEquity": 0.182,
   "revenueGrowth": 0.059,
   "sector": "Financial Services",
-  "targetMeanPrice": 103.7857,
+  "targetMeanPrice": 100.9286,
   "totalCash": 3774299904,
   "totalDebt": 841800000,
-  "trailingPE": 9.6063
+  "trailingPE": 9.4874
  },
  "v": 3
 }

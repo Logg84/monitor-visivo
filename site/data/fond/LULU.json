@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-14",
+ "aggiornato": "2026-12-21",
  "dati": {
   "beta": 0.843,
   "bilancio_annuale": {
+   "ricavi": {
+    "2023": 8110518000.0,
+    "2024": 9619278000.0,
+    "2025": 10588126000.0,
+    "2026": 11102600000.0
+   },
    "utile_netto": {
     "2023": 854800000.0,
     "2024": 1550190000.0,
@@ -25,22 +31,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": -0.328,
   "ebitda": 2146940032,
-  "enterpriseToEbitda": 5.283,
-  "fiftyTwoWeekHigh": 225.98,
-  "fiftyTwoWeekLow": 90.38,
+  "enterpriseToEbitda": 5.031,
+  "fiftyTwoWeekHigh": 217.22,
+  "fiftyTwoWeekLow": 87.81,
   "financialCurrency": "USD",
-  "forwardPE": 12.1838,
+  "forwardPE": 11.9796,
   "freeCashflow": 1069660480,
   "grossMargins": 0.5443,
   "industry": "Apparel Retail",
   "longBusinessSummary": "lululemon athletica inc., together with its subsidiaries, designs, distributes, and retails technical athletic apparel, footwear, and accessories for women and men under the lululemon brand in the United States, Canada, Mexico, China, Hong Kong, Taiwan, Macau, Greece, and internationally. It offers pants, shorts, tops, and jackets for athletic activities, such as yoga, running, training, and other activities. The company also provides fitness-inspired accessories. It sells its products through company-operated stores; seasonal stores, pop-ups, university campus retailers, and yoga and fitness studios; outlets; Like New, a re-commerce program; and its e-commerce website. The company was founded in 1998 and is based in Vancouver, Canada.",
   "longName": "lululemon athletica inc.",
-  "marketCap": 10098926592,
-  "numberOfAnalystOpinions": 29,
+  "marketCap": 9706106880,
+  "numberOfAnalystOpinions": 28,
   "operatingCashflow": 1918350976,
   "operatingMargins": 0.1462,
   "payoutRatio": 0.0,
-  "priceToBook": 2.1657,
+  "priceToBook": 2.0814,
   "profitMargins": 0.1198,
   "quickRatio": 0.71,
   "quoteType": "EQUITY",
@@ -49,10 +55,10 @@
   "returnOnEquity": 0.2826,
   "revenueGrowth": -0.087,
   "sector": "Consumer Cyclical",
-  "targetMeanPrice": 96.6862,
+  "targetMeanPrice": 94.9964,
   "totalCash": 1159872000,
   "totalDebt": 2177518080,
-  "trailingPE": 8.2741
+  "trailingPE": 8.1027
  },
  "v": 3
 }

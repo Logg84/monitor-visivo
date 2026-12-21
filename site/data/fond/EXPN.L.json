@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-14",
+ "aggiornato": "2026-12-21",
  "dati": {
   "beta": 0.862,
   "bilancio_annuale": {
+   "ricavi": {
+    "2023": 6619000000.0,
+    "2024": 7097000000.0,
+    "2025": 7523000000.0,
+    "2026": 8445000000.0
+   },
    "utile_netto": {
     "2023": 770000000.0,
     "2024": 1199000000.0,
@@ -22,25 +28,25 @@
   "debito_netto": 6007999808,
   "debito_netto_su_ebitda": 2.23,
   "debtToEquity": 117.796,
-  "dividendYield": 1.63,
+  "dividendYield": 1.67,
   "earningsGrowth": 0.107,
   "ebitda": 2688999936,
-  "enterpriseToEbitda": 12.7,
+  "enterpriseToEbitda": 12.704,
   "fiftyTwoWeekHigh": 3510.0,
   "fiftyTwoWeekLow": 2203.0,
   "financialCurrency": "USD",
-  "forwardPE": 18.8309,
+  "forwardPE": 18.8368,
   "freeCashflow": 1022249984,
   "grossMargins": 0.417,
   "industry": "Consulting Services",
   "longBusinessSummary": "Experian plc, together with its subsidiaries, operates as a data and technology company in North America, Latin America, the United Kingdom, Ireland, Europe, the Middle East, Africa, and the Asia Pacific. It operates through two segments: Business-to-Business and Consumer Services. The company provides data, software, and AI-enabled analytics integrate directly into client workflows to support decisioning, risk management, fraud prevention and customer engagement at scale; credit information, affordability insights, identity protection and personalized offers. It serves its customers in financial service, health, automotive, and marketing services. The company was formerly known as Experian Group Limited and changed its name to Experian plc in July 2008. Experian plc was founded in 1826 and is headquartered in Dublin, Ireland.",
   "longName": "Experian plc",
-  "marketCap": 27919824896,
+  "marketCap": 27920123904,
   "numberOfAnalystOpinions": 18,
   "operatingCashflow": 2440000000,
   "operatingMargins": 0.2546,
   "payoutRatio": 0.4038,
-  "priceToBook": 7.122,
+  "priceToBook": 7.1242,
   "profitMargins": 0.1767,
   "quickRatio": 1.187,
   "quoteType": "EQUITY",
@@ -49,10 +55,10 @@
   "returnOnEquity": 0.2906,
   "revenueGrowth": 0.093,
   "sector": "Industrials",
-  "targetMeanPrice": 3804.505,
+  "targetMeanPrice": 3826.4563,
   "totalCash": 267000000,
   "totalDebt": 6274999808,
-  "trailingPE": 24.9453
+  "trailingPE": 24.5692
  },
  "v": 3
 }

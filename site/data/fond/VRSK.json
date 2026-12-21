@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-14",
+ "aggiornato": "2026-12-21",
  "dati": {
   "beta": 0.649,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 2497000000.0,
+    "2023": 2681400000.0,
+    "2024": 2881700000.0,
+    "2025": 3072700000.0
+   },
    "utile_netto": {
     "2022": 954300000.0,
     "2023": 614400000.0,
@@ -21,25 +27,25 @@
   "currentRatio": 1.069,
   "debito_netto": 4075200256,
   "debito_netto_su_ebitda": 2.65,
-  "dividendYield": 0.95,
+  "dividendYield": 0.98,
   "earningsGrowth": 0.054,
   "ebitda": 1536800000,
-  "enterpriseToEbitda": 20.269,
+  "enterpriseToEbitda": 19.924,
   "fiftyTwoWeekHigh": 226.39,
   "fiftyTwoWeekLow": 155.94,
   "financialCurrency": "USD",
-  "forwardPE": 24.3453,
+  "forwardPE": 23.7535,
   "freeCashflow": 936612480,
   "grossMargins": 0.7017,
   "industry": "Consulting Services",
   "longBusinessSummary": "Verisk Analytics, Inc. engages in the provision of data analytics and technology solutions to the insurance industry in the United States and internationally. The company offers underwriting solutions, including forms, rules, and loss costs services that provides policy language, prospective loss costs, policy writing and rating rules, and underwriting solutions for risk selection and segmentation, pricing, and workflow optimization; underwriting data and analytics solutions, which provides property and auto specific rating, and underwriting information solutions; catastrophe modelling and risk solutions; life insurance solutions for transforming current workflows in life insurance underwriting, claim insights, policy administration, unclaimed property/equity, compliance and fraud detection, and actuarial and portfolio modelling; specialty business solutions, which provides full end-to-end management of insurance and reinsurance business; and international underwriting solutions. It…",
   "longName": "Verisk Analytics, Inc.",
-  "marketCap": 27176194048,
+  "marketCap": 26515519488,
   "numberOfAnalystOpinions": 18,
   "operatingCashflow": 1366899968,
   "operatingMargins": 0.4497,
   "payoutRatio": 0.2955,
-  "priceToBook": -24.3999,
+  "priceToBook": -23.8067,
   "profitMargins": 0.2768,
   "quickRatio": 0.952,
   "quoteType": "EQUITY",
@@ -50,7 +56,7 @@
   "targetMeanPrice": 235.6356,
   "totalCash": 557600000,
   "totalDebt": 4632800256,
-  "trailingPE": 32.097
+  "trailingPE": 30.988
  },
  "v": 3
 }

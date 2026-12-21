@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-14",
+ "aggiornato": "2026-12-21",
  "dati": {
   "beta": 0.483,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 3573000000.0,
+    "2023": 4257000000.0,
+    "2024": 4805000000.0,
+    "2025": 5902000000.0
+   },
    "utile_netto": {
     "2022": 672000000.0,
     "2023": 871000000.0,
@@ -22,25 +28,25 @@
   "debito_netto": 6996000000,
   "debito_netto_su_ebitda": 2.97,
   "debtToEquity": 64.241,
-  "dividendYield": 0.9,
+  "dividendYield": 0.92,
   "earningsGrowth": -0.01,
   "ebitda": 2352999936,
-  "enterpriseToEbitda": 13.285,
-  "fiftyTwoWeekHigh": 82.58,
+  "enterpriseToEbitda": 13.226,
+  "fiftyTwoWeekHigh": 81.47,
   "fiftyTwoWeekLow": 53.81,
   "financialCurrency": "USD",
-  "forwardPE": 15.2614,
+  "forwardPE": 15.3338,
   "freeCashflow": 1209750016,
   "grossMargins": 0.498,
   "industry": "Insurance Brokers",
   "longBusinessSummary": "Brown & Brown, Inc. markets and sells insurance products and services in the United States, the United Kingdom, and internationally. It operates through Retail and Specialty Distribution segments. The Retail segment provides property and casualty insurance products, employee benefits insurance products, personal insurance products, specialties insurance products, risk management strategies, loss control surveys and analysis, consulting, and claims processing services. This segment also offers non-insurance services and products through automobile and recreational vehicle dealer services businesses. It serves commercial, public and quasi-public entities, professionals, and individual customers. The Specialty Distribution segment comprises wholesale brokerage and specialty businesses. This segment offers professional liability and related package insurance products for dentistry, legal, eyecare, financial services, physicians, and real estate title professionals, as well as…",
   "longName": "Brown & Brown, Inc.",
-  "marketCap": 24027758592,
+  "marketCap": 24150482944,
   "numberOfAnalystOpinions": 18,
   "operatingCashflow": 1584000000,
   "operatingMargins": 0.2684,
   "payoutRatio": 0.2089,
-  "priceToBook": 1.8825,
+  "priceToBook": 1.8922,
   "profitMargins": 0.1787,
   "quickRatio": 0.453,
   "quoteType": "EQUITY",
@@ -49,10 +55,10 @@
   "returnOnEquity": 0.098,
   "revenueGrowth": 0.097,
   "sector": "Financial Services",
-  "targetMeanPrice": 76.4444,
+  "targetMeanPrice": 76.7222,
   "totalCash": 1099000064,
   "totalDebt": 8095000064,
-  "trailingPE": 22.9241
+  "trailingPE": 22.6118
  },
  "v": 3
 }

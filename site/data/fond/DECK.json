@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-14",
+ "aggiornato": "2026-12-21",
  "dati": {
   "beta": 1.089,
   "bilancio_annuale": {
+   "ricavi": {
+    "2023": 3627286000.0,
+    "2024": 4287763000.0,
+    "2025": 4985612000.0,
+    "2026": 5472296000.0
+   },
    "utile_netto": {
     "2023": 516822000.0,
     "2024": 759563000.0,
@@ -25,22 +31,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": 0.27,
   "ebitda": 1388444032,
-  "enterpriseToEbitda": 6.791,
+  "enterpriseToEbitda": 6.795,
   "fiftyTwoWeekHigh": 122.29,
-  "fiftyTwoWeekLow": 74.13,
+  "fiftyTwoWeekLow": 71.44,
   "financialCurrency": "USD",
-  "forwardPE": 9.2948,
+  "forwardPE": 9.2654,
   "freeCashflow": 815705728,
   "grossMargins": 0.5892,
   "industry": "Footwear & Accessories",
   "longBusinessSummary": "Deckers Outdoor Corporation, together with its subsidiaries, designs, markets, and distributes footwear, apparel, and accessories for casual lifestyle use and high-performance activities in the United States and internationally. The company offers footwear, apparel, and accessories under the UGG brand; footwear, such as running, trail, hiking, fitness, and lifestyle shoes, as well as apparel and accessories under the HOKA brand; and sandals, shoes, and boots under the Teva brand name. It also provides a casual footwear fashion line under the Koolaburra brand name; and footwear products under the AHNU brand name. The company sells its products through domestic and international retailers, international distributors, and directly to its consumers through its direct-to-consumer business, which includes e-commerce websites and retail stores. Deckers Outdoor Corporation was founded in 1973 and is headquartered in Goleta, California.",
   "longName": "Deckers Outdoor Corporation",
-  "marketCap": 10152486912,
+  "marketCap": 10101765120,
   "numberOfAnalystOpinions": 23,
   "operatingCashflow": 1128460032,
   "operatingMargins": 0.2359,
   "payoutRatio": 0.0,
-  "priceToBook": 4.3793,
+  "priceToBook": 4.3574,
   "profitMargins": 0.19,
   "quickRatio": 1.778,
   "quoteType": "EQUITY",
@@ -49,10 +55,10 @@
   "returnOnEquity": 0.4427,
   "revenueGrowth": 0.035,
   "sector": "Consumer Cyclical",
-  "targetMeanPrice": 96.2,
+  "targetMeanPrice": 95.2,
   "totalCash": 1209721984,
   "totalDebt": 539520000,
-  "trailingPE": 10.0742
+  "trailingPE": 10.0238
  },
  "v": 3
 }

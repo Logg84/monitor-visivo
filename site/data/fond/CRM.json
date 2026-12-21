@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-14",
+ "aggiornato": "2026-12-21",
  "dati": {
   "beta": 1.271,
   "bilancio_annuale": {
+   "ricavi": {
+    "2023": 31352000000.0,
+    "2024": 34857000000.0,
+    "2025": 37895000000.0,
+    "2026": 41525000000.0
+   },
    "utile_netto": {
     "2023": 208000000.0,
     "2024": 4136000000.0,
@@ -22,25 +28,25 @@
   "debito_netto": 34936998912,
   "debito_netto_su_ebitda": 2.67,
   "debtToEquity": 103.174,
-  "dividendYield": 1.07,
+  "dividendYield": 1.11,
   "earningsGrowth": 0.128,
   "ebitda": 13093999616,
-  "enterpriseToEbitda": 12.671,
+  "enterpriseToEbitda": 12.253,
   "fiftyTwoWeekHigh": 269.11,
   "fiftyTwoWeekLow": 146.32,
   "financialCurrency": "USD",
-  "forwardPE": 10.2176,
+  "forwardPE": 9.6471,
   "freeCashflow": 17157874688,
   "grossMargins": 0.7725,
   "industry": "Software - Application",
   "longBusinessSummary": "Salesforce, Inc. provides customer relationship management technology services that connect companies and customers together in the United States, Europe, and the Asia Pacific. The company offers Agentforce, which enables customers to build, deploy, and manage enterprise-grade, autonomous AI agents at scale, enabling humans and agents to work together; Agentforce Sales, an integrated platform that brings together the power of humans with AI agents to help sales teams for selling, managing, and automating entire sales processes; Agentforce Service, which enables companies in every industry to bring all of their customer, employee, IT, and field service needs onto one integrated AI-powered platform; Data 360, a data engine that gives AI agents their context and serves as the foundation for how customers unify service offerings, making their data actionable for both humans and agents; Informatica, an AI-powered data management platform that enables customers to discover, integrate,…",
   "longName": "Salesforce, Inc.",
-  "marketCap": 130942001152,
-  "numberOfAnalystOpinions": 53,
+  "marketCap": 123658608640,
+  "numberOfAnalystOpinions": 54,
   "operatingCashflow": 15068000256,
   "operatingMargins": 0.2149,
   "payoutRatio": 0.1547,
-  "priceToBook": 3.1966,
+  "priceToBook": 3.0188,
   "profitMargins": 0.2121,
   "quickRatio": 0.552,
   "quoteType": "EQUITY",
@@ -49,10 +55,10 @@
   "returnOnEquity": 0.1903,
   "revenueGrowth": 0.134,
   "sector": "Technology",
-  "targetMeanPrice": 249.0836,
+  "targetMeanPrice": 244.9339,
   "totalCash": 7326000128,
   "totalDebt": 42262999040,
-  "trailingPE": 14.6613
+  "trailingPE": 13.8458
  },
  "v": 3
 }

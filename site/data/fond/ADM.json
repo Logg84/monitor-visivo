@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-14",
+ "aggiornato": "2026-12-21",
  "dati": {
   "beta": 0.653,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 101556000000.0,
+    "2023": 93935000000.0,
+    "2024": 85530000000.0,
+    "2025": 80269000000.0
+   },
    "utile_netto": {
     "2022": 4340000000.0,
     "2023": 3483000000.0,
@@ -22,25 +28,25 @@
   "debito_netto": 9306000128,
   "debito_netto_su_ebitda": 2.63,
   "debtToEquity": 41.663,
-  "dividendYield": 3.36,
+  "dividendYield": 3.37,
   "earningsGrowth": 6.71,
   "ebitda": 3540000000,
-  "enterpriseToEbitda": 11.03,
+  "enterpriseToEbitda": 10.983,
   "fiftyTwoWeekHigh": 88.75,
   "fiftyTwoWeekLow": 57.21,
   "financialCurrency": "USD",
-  "forwardPE": 10.6906,
+  "forwardPE": 10.6586,
   "freeCashflow": -1129500032,
   "grossMargins": 0.0744,
   "industry": "Farm Products",
   "longBusinessSummary": "Archer-Daniels-Midland Company provides human and animal nutrition ingredients and solutions in the United States, Switzerland, the Cayman Islands, Brazil, Mexico, Canada, the United Kingdom, Germany, and internationally. It operates in three segments: Ag Services and Oilseeds; Carbohydrate Solutions; and Nutrition. The company engages in the origination, merchandising, transportation, and storage of agricultural raw materials, as well as the crushing and processing of oilseeds, including soybeans and soft seeds, such as cottonseed, sunflower seed, canola, rapeseed, and flaxseed; produces and markets vegetable oils and oilseed protein meals used by food, feed, energy, and industrial customers; sale of crude and partially refined vegetable oils; supplies peanuts and peanut-derived ingredients; and manufactures cotton cellulose pulp. It is also involved in the grain sourcing, handling, and multimodal transportation network supporting import, export, and distribution activities;…",
   "longName": "Archer-Daniels-Midland Company",
-  "marketCap": 29254754304,
+  "marketCap": 29121495040,
   "numberOfAnalystOpinions": 10,
   "operatingCashflow": 1475000064,
   "operatingMargins": 0.0291,
   "payoutRatio": 0.4043,
-  "priceToBook": 1.2319,
+  "priceToBook": 1.2263,
   "profitMargins": 0.0295,
   "quickRatio": 0.29,
   "quoteType": "EQUITY",
@@ -52,7 +58,7 @@
   "targetMeanPrice": 76.2,
   "totalCash": 756000000,
   "totalDebt": 10062000128,
-  "trailingPE": 12.0059
+  "trailingPE": 11.998
  },
  "v": 3
 }

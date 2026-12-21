@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-14",
+ "aggiornato": "2026-12-21",
  "dati": {
   "beta": 0.917,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 100338000000.0,
+    "2023": 90958000000.0,
+    "2024": 91070000000.0,
+    "2025": 88661000000.0
+   },
    "utile_netto": {
     "2022": 11548000000.0,
     "2023": 6708000000.0,
@@ -22,25 +28,25 @@
   "debito_netto": 23683000320,
   "debito_netto_su_ebitda": 1.94,
   "debtToEquity": 203.115,
-  "dividendYield": 5.98,
+  "dividendYield": 6.01,
   "earningsGrowth": -0.116,
   "ebitda": 12177999872,
-  "enterpriseToEbitda": 9.613,
+  "enterpriseToEbitda": 9.631,
   "fiftyTwoWeekHigh": 122.41,
   "fiftyTwoWeekLow": 91.56,
   "financialCurrency": "USD",
-  "forwardPE": 13.4416,
+  "forwardPE": 13.9027,
   "freeCashflow": 6259624960,
   "grossMargins": 0.2237,
   "industry": "Integrated Freight & Logistics",
   "longBusinessSummary": "United Parcel Service, Inc., a package delivery and logistics provider, offers transportation and delivery services. It operates through two segments, U.S. Domestic Package and International Package. The U.S. Domestic Package segment offers time-definite delivery services for express letters, documents, packages and palletized freight through air and ground services. The International Package segment provides small package operations in Europe, the Middle East and Africa, Canada and Latin America, and Asia. The company offers a range of guaranteed day- and time-definite international transportation services; day-definite services; cross-border ground package delivery; contract-only, e-commerce solutions for non-urgent, and cross-border shipments; and international service for urgent and palletized shipments. It also provides international air and ocean freight forwarding, contract logistics, customs brokerage and insurance, mail services, healthcare logistics, distribution, and…",
   "longName": "United Parcel Service, Inc.",
-  "marketCap": 92461056000,
+  "marketCap": 95654068224,
   "numberOfAnalystOpinions": 26,
   "operatingCashflow": 9287999488,
   "operatingMargins": 0.0912,
   "payoutRatio": 1.264,
-  "priceToBook": 6.1632,
+  "priceToBook": 6.3761,
   "profitMargins": 0.0484,
   "quickRatio": 1.123,
   "quoteType": "EQUITY",
@@ -49,10 +55,10 @@
   "returnOnEquity": 0.2864,
   "revenueGrowth": 0.067,
   "sector": "Industrials",
-  "targetMeanPrice": 115.8846,
+  "targetMeanPrice": 115.9231,
   "totalCash": 6837000192,
   "totalDebt": 30520000512,
-  "trailingPE": 20.9229
+  "trailingPE": 21.4799
  },
  "v": 3
 }

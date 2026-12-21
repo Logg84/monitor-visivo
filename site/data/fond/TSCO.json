@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-14",
+ "aggiornato": "2026-12-21",
  "dati": {
   "beta": 0.427,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 14204717000.0,
+    "2023": 14555741000.0,
+    "2024": 14883231000.0,
+    "2025": 15524046000.0
+   },
    "utile_netto": {
     "2022": 1088712000.0,
     "2023": 1107226000.0,
@@ -22,25 +28,25 @@
   "debito_netto": 6521258144,
   "debito_netto_su_ebitda": 3.42,
   "debtToEquity": 252.586,
-  "dividendYield": 2.71,
+  "dividendYield": 2.69,
   "earningsGrowth": -0.121,
   "ebitda": 1905319040,
-  "enterpriseToEbitda": 13.06,
+  "enterpriseToEbitda": 13.074,
   "fiftyTwoWeekHigh": 56.28,
   "fiftyTwoWeekLow": 28.36,
   "financialCurrency": "USD",
-  "forwardPE": 17.1238,
+  "forwardPE": 16.8528,
   "freeCashflow": 126797000,
   "grossMargins": 0.3629,
   "industry": "Specialty Retail",
   "longBusinessSummary": "Tractor Supply Company operates as a rural lifestyle retailer in the United States. The company provides various merchandise, including livestock and equine feed and equipment, poultry, fencing, and sprayers and chemicals; companion animal products, such as food, treats, and equipment for dogs, cats, and other small animals, as well as dog wellness products; seasonal and recreation products comprising tractors and riders, lawn and garden, bird feeding, power equipment, and other recreational products; truck, tool, and hardware products, such as truck accessories, trailers, generators, lubricants, batteries, and hardware and tools; and clothing, gift, and décor products consist of clothing, footwear, toys, snacks, and decorative merchandise. It offers its products under the 4health, Paws & Claws, American Farmworks, Producer's Pride, Bit & Bridle, Red Shed, Blue Mountain, Redstone, C.E. Schmidt, Retriever, Country Lane, Ridgecut, Countyline, Royal Wing, Country Tuff, Strive, Dumor,…",
   "longName": "Tractor Supply Company",
-  "marketCap": 18274537472,
+  "marketCap": 17973764096,
   "numberOfAnalystOpinions": 28,
   "operatingCashflow": 1207452032,
   "operatingMargins": 0.087,
   "payoutRatio": 0.5108,
-  "priceToBook": 6.8788,
+  "priceToBook": 6.7656,
   "profitMargins": 0.0613,
   "quickRatio": 0.129,
   "quoteType": "EQUITY",
@@ -52,7 +58,7 @@
   "targetMeanPrice": 37.3929,
   "totalCash": 198876000,
   "totalDebt": 6720134144,
-  "trailingPE": 18.9462
+  "trailingPE": 18.7351
  },
  "v": 3
 }

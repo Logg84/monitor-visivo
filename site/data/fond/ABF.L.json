@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-14",
+ "aggiornato": "2026-12-21",
  "dati": {
   "beta": 0.854,
   "bilancio_annuale": {
+   "ricavi": {
+    "2023": 19750000000.0,
+    "2024": 20073000000.0,
+    "2025": 19459000000.0,
+    "2026": 19582000000.0
+   },
    "utile_netto": {
     "2023": 1044000000.0,
     "2024": 1455000000.0,
@@ -22,25 +28,25 @@
   "debito_netto": 2842999936,
   "debito_netto_su_ebitda": 1.31,
   "debtToEquity": 32.736,
-  "dividendYield": 3.34,
+  "dividendYield": 3.46,
   "earningsGrowth": -0.018,
   "ebitda": 2176999936,
-  "enterpriseToEbitda": 7.449,
+  "enterpriseToEbitda": 7.213,
   "fiftyTwoWeekHigh": 2187.0,
   "fiftyTwoWeekLow": 1729.45,
   "financialCurrency": "GBP",
-  "forwardPE": 11.5608,
+  "forwardPE": 11.1108,
   "freeCashflow": 628625024,
   "grossMargins": 0.0697,
   "industry": "Packaged Foods",
   "longBusinessSummary": "Associated British Foods plc engages in the food, ingredients, and retail businesses in the United Kingdom, Europe, the Americas, Africa, and the Asia Pacific. It operates through Retail, Grocery, and Ingredients segments. The Retail segment is involved in buying and merchandising clothing and accessories through the Primark and Penneys retail chains, which offer women's, men's, and kidswear, as well as beauty, homeware, and accessories. The Grocery segment offers hot beverages, sugar, vegetable oils, balsamic vinegars, bread and baked goods, cereals, international food and meat products to retail, wholesale, and foodservice businesses. The Ingredients segment manufactures yeast and bakery ingredients; specialty ingredients focused on enzymes, procession extracts, health and nutrition; and pharmaceutical delivery systems. The company was incorporated in 1934 and is headquartered in London, the United Kingdom. Associated British Foods plc operates as a subsidiary of Wittington…",
   "longName": "Associated British Foods plc",
-  "marketCap": 13211139072,
+  "marketCap": 12696964096,
   "numberOfAnalystOpinions": 18,
   "operatingCashflow": 2483000064,
   "operatingMargins": 0.0743,
   "payoutRatio": 0.4776,
-  "priceToBook": 1.1382,
+  "priceToBook": 1.0939,
   "profitMargins": 0.0475,
   "quickRatio": 0.639,
   "quoteType": "EQUITY",
@@ -52,7 +58,7 @@
   "targetMeanPrice": 1811.1111,
   "totalCash": 1010000000,
   "totalDebt": 3852999936,
-  "trailingPE": 14.3068
+  "trailingPE": 13.75
  },
  "v": 3
 }

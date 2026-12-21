@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-14",
+ "aggiornato": "2026-12-21",
  "dati": {
   "beta": 1.601,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 4381310000.0,
+    "2023": 5860200000.0,
+    "2024": 7003100000.0,
+    "2025": 9005700000.0
+   },
    "utile_netto": {
     "2022": 1352446000.0,
     "2023": 2087300000.0,
@@ -24,22 +30,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": 0.821,
   "ebitda": 5304200192,
-  "enterpriseToEbitda": 42.444,
-  "fiftyTwoWeekHigh": 217.41,
+  "enterpriseToEbitda": 51.171,
+  "fiftyTwoWeekHigh": 231.83,
   "fiftyTwoWeekLow": 115.42,
   "financialCurrency": "USD",
-  "forwardPE": 31.345,
+  "forwardPE": 38.0284,
   "freeCashflow": 3001337600,
   "grossMargins": 0.6288,
   "industry": "Computer Hardware",
   "longBusinessSummary": "Arista Networks, Inc. engages in the development, marketing, and sale of data-driven, client to cloud networking solutions for AI, data center, campus, and routing environments in the Americas, Europe, the Middle East, Africa, and the Asia-Pacific. Its cloud networking solutions consist of Extensible Operating System (EOS), a publish-subscribe state-sharing networking operating system offered in combination with a set of network applications. The company offers data center, cloud and AI networking, cognitive adjacencies, and cognitive network software and services. It also provides post contract customer support services, such as technical support, hardware repair and replacement parts beyond standard warranty, bug fixes, patches, and upgrade services. The company serves a range of industries comprising internet companies, cloud service providers, financial services organizations, government agencies, media and entertainment, healthcare, oil and gas, education, manufacturing,…",
   "longName": "Arista Networks, Inc.",
-  "marketCap": 239073624064,
+  "marketCap": 291429023744,
   "numberOfAnalystOpinions": 29,
   "operatingCashflow": 5239300096,
   "operatingMargins": 0.4383,
   "payoutRatio": 0.0,
-  "priceToBook": 14.536,
+  "priceToBook": 17.7193,
   "profitMargins": 0.3997,
   "quickRatio": 2.482,
   "quoteType": "EQUITY",
@@ -48,10 +54,10 @@
   "returnOnEquity": 0.3352,
   "revenueGrowth": 0.585,
   "sector": "Technology",
-  "targetMeanPrice": 249.3018,
+  "targetMeanPrice": 249.6466,
   "totalCash": 14359000064,
   "totalDebt": 0,
-  "trailingPE": 50.7319
+  "trailingPE": 60.0703
  },
  "v": 3
 }

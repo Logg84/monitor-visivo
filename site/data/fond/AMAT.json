@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-14",
+ "aggiornato": "2026-12-21",
  "dati": {
   "beta": 1.711,
   "bilancio_annuale": {
+   "ricavi": {
+    "2023": 26517000000.0,
+    "2024": 27176000000.0,
+    "2025": 28368000000.0,
+    "2026": 34446000000.0
+   },
    "utile_netto": {
     "2022": 6525000000.0,
     "2023": 6856000000.0,
@@ -22,25 +28,25 @@
   "debito_netto": -2032000000,
   "debito_netto_su_ebitda": -0.17,
   "debtToEquity": 27.99,
-  "dividendYield": 0.68,
+  "dividendYield": 0.65,
   "earningsGrowth": 0.433,
   "ebitda": 11918999552,
-  "enterpriseToEbitda": 20.293,
+  "enterpriseToEbitda": 21.508,
   "fiftyTwoWeekHigh": 739.67,
-  "fiftyTwoWeekLow": 246.92,
+  "fiftyTwoWeekLow": 255.96,
   "financialCurrency": "USD",
-  "forwardPE": 11.9408,
+  "forwardPE": 12.8149,
   "freeCashflow": 2394249984,
   "grossMargins": 0.4999,
   "industry": "Semiconductor Equipment & Materials",
   "longBusinessSummary": "Applied Materials, Inc. provides materials engineering solutions, equipment, services, and software to the semiconductor and related industries in the United States, China, Korea, Taiwan, Japan, Southeast Asia, Europe, and internationally. The company operates through Semiconductor Systems and Applied Global Services (AGS) segments. The Semiconductor Systems segment includes semiconductor capital equipment to enable materials engineering steps, including etch, rapid thermal processing, deposition, chemical mechanical planarization, metrology and inspection, wafer packaging, and ion implantation. The AGS segment offers integrated solutions to optimize equipment and fab performance and productivity comprising spares, upgrades, services, and 200 millimeter and other equipment and factory automation software for semiconductor and other products. It serves manufacturers of semiconductor wafers and chips, and other electronic devices. Applied Materials, Inc. was incorporated in 1967 and is…",
   "longName": "Applied Materials, Inc.",
-  "marketCap": 235912708096,
+  "marketCap": 250109771776,
   "numberOfAnalystOpinions": 35,
   "operatingCashflow": 8867999744,
   "operatingMargins": 0.3294,
   "payoutRatio": 0.1569,
-  "priceToBook": 8.9956,
+  "priceToBook": 9.6154,
   "profitMargins": 0.2929,
   "quickRatio": 1.584,
   "quoteType": "EQUITY",
@@ -49,10 +55,10 @@
   "returnOnEquity": 0.4337,
   "revenueGrowth": 0.531,
   "sector": "Technology",
-  "targetMeanPrice": 549.5429,
+  "targetMeanPrice": 539.6857,
   "totalCash": 9338999808,
   "totalDebt": 7306999808,
-  "trailingPE": 23.5555
+  "trailingPE": 25.0394
  },
  "v": 3
 }

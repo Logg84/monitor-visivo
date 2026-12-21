@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-14",
+ "aggiornato": "2026-12-21",
  "dati": {
   "beta": 1.268,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 5122200000.0,
+    "2023": 5265200000.0,
+    "2024": 5681100000.0,
+    "2025": 6074500000.0
+   },
    "utile_netto": {
     "2022": 696200000.0,
     "2023": 545300000.0,
@@ -22,25 +28,25 @@
   "debito_netto": 5013800032,
   "debito_netto_su_ebitda": 2.47,
   "debtToEquity": 112.843,
-  "dividendYield": 1.27,
+  "dividendYield": 1.35,
   "earningsGrowth": 0.388,
   "ebitda": 2026599936,
-  "enterpriseToEbitda": 12.696,
+  "enterpriseToEbitda": 12.222,
   "fiftyTwoWeekHigh": 228.67,
   "fiftyTwoWeekLow": 137.01,
   "financialCurrency": "USD",
-  "forwardPE": 17.8547,
+  "forwardPE": 17.8327,
   "freeCashflow": 944600000,
   "grossMargins": 0.5518,
   "industry": "Consulting Services",
   "longBusinessSummary": "Equifax Inc. operates as a data, analytics, and technology company. The company operates through three segments: Workforce Solutions, U.S. Information Solutions (USIS), and International. The Workforce Solutions segment offers services that enables customers to verify income, employment, educational history, criminal justice data, healthcare professional licensure, and sanctions of people in the United States; and employer customers with services that assist them in complying with and automating certain payroll-related and human resource management processes throughout the entire cycle of the employment relationship. The U.S. Information Solutions segment provides consumer and commercial information services, such as credit information and credit scoring, credit modeling and portfolio analytics, locate, fraud detection and prevention, identity verification, and other consulting services; mortgage services; financial marketing services; identity management services; and credit…",
   "longName": "Equifax Inc.",
-  "marketCap": 20064935936,
+  "marketCap": 19731435520,
   "numberOfAnalystOpinions": 20,
   "operatingCashflow": 1612899968,
   "operatingMargins": 0.1923,
   "payoutRatio": 0.3528,
-  "priceToBook": 4.4892,
+  "priceToBook": 4.4146,
   "profitMargins": 0.1127,
   "quickRatio": 0.93,
   "quoteType": "EQUITY",
@@ -49,10 +55,10 @@
   "returnOnEquity": 0.1544,
   "revenueGrowth": 0.096,
   "sector": "Industrials",
-  "targetMeanPrice": 206.8,
+  "targetMeanPrice": 206.65,
   "totalCash": 192900000,
   "totalDebt": 5206700032,
-  "trailingPE": 27.746
+  "trailingPE": 27.0658
  },
  "v": 3
 }

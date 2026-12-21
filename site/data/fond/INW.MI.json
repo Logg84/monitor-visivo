@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-14",
+ "aggiornato": "2026-12-21",
  "dati": {
   "beta": 0.821,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 852991000.0,
+    "2023": 960288000.0,
+    "2024": 1036036000.0,
+    "2025": 1077163000.0
+   },
    "utile_netto": {
     "2022": 293339000.0,
     "2023": 339497000.0,
@@ -22,25 +28,25 @@
   "debito_netto": 5314749112,
   "debito_netto_su_ebitda": 7.01,
   "debtToEquity": 168.085,
-  "dividendYield": 7.19,
+  "dividendYield": 7.23,
   "earningsGrowth": -0.09,
   "ebitda": 758305984,
-  "enterpriseToEbitda": 16.483,
+  "enterpriseToEbitda": 16.637,
   "fiftyTwoWeekHigh": 9.09,
   "fiftyTwoWeekLow": 5.975,
   "financialCurrency": "EUR",
-  "forwardPE": 22.4701,
+  "forwardPE": 23.0258,
   "freeCashflow": 500129376,
   "grossMargins": 0.9215,
   "industry": "Real Estate Services",
   "longBusinessSummary": "Infrastrutture Wireless Italiane S.p.A. operates in the electronic communications infrastructure sector in Italy. The company builds and manages digital and shared infrastructure elements, that hosts logic, the radio equipment of mobile, fixed wireless access (FWA), and IoT markets. Its infrastructure includes integrated ecosystem of tower infrastructure, such as towers, poles, masts, related technology systems, gateways, IoT sensors, fibre, and land; smart infrastructure comprising distributed antenna systems (DAS) antennas, small cells, and repeaters; and real estate infrastructure, including land and production of renewable energy. In addition, the company provides indoor and outdoor coverage services through small cells and distributed antenna system to operators and owners of public and private buildings multi-operator infrastructures, as well as in the tests technologies to support operators; and hosting and connectivity services. It serves mobile network operators; fixed…",
   "longName": "Infrastrutture Wireless Italiane S.p.A.",
-  "marketCap": 6989790720,
-  "numberOfAnalystOpinions": 17,
+  "marketCap": 7071014912,
+  "numberOfAnalystOpinions": 14,
   "operatingCashflow": 778408000,
   "operatingMargins": 0.5228,
   "payoutRatio": 1.4808,
-  "priceToBook": 2.2436,
+  "priceToBook": 2.2697,
   "profitMargins": 0.3054,
   "quickRatio": 0.399,
   "quoteType": "EQUITY",
@@ -49,10 +55,10 @@
   "returnOnEquity": 0.0956,
   "revenueGrowth": -0.009,
   "sector": "Real Estate",
-  "targetMeanPrice": 7.8647,
+  "targetMeanPrice": 8.1357,
   "totalCash": 103005000,
   "totalDebt": 5417754112,
-  "trailingPE": 21.5139
+  "trailingPE": 21.1757
  },
  "v": 3
 }

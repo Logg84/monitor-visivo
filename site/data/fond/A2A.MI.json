@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-14",
+ "aggiornato": "2026-12-21",
  "dati": {
   "beta": 0.795,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 23156000000.0,
+    "2023": 14758000000.0,
+    "2024": 12857000000.0,
+    "2025": 14063000000.0
+   },
    "utile_netto": {
     "2022": 401000000.0,
     "2023": 659000000.0,
@@ -22,24 +28,24 @@
   "debito_netto": 6064999936,
   "debito_netto_su_ebitda": 2.91,
   "debtToEquity": 118.56,
-  "dividendYield": 4.79,
+  "dividendYield": 4.67,
   "ebitda": 2087000064,
-  "enterpriseToEbitda": 6.44,
+  "enterpriseToEbitda": 6.365,
   "fiftyTwoWeekHigh": 2.618,
-  "fiftyTwoWeekLow": 2.129,
+  "fiftyTwoWeekLow": 2.054,
   "financialCurrency": "EUR",
-  "forwardPE": 10.6639,
+  "forwardPE": 10.8053,
   "freeCashflow": -218000000,
   "grossMargins": 0.1476,
   "industry": "Utilities - Diversified",
   "longBusinessSummary": "A2A S.p.A. engages in the production, sale, and distribution of gas and electricity, and district heating in Italy and internationally. It generates electricity through hydroelectric, thermoelectric, photovoltaic, and wind plants; and sells and distributes gas. The company also engages in the production and sale of heat produced through district heating networks; waste management activities, including collection and street sweeping, treatment, disposal, and recovery of materials and energy; and the construction and management of integrated waste disposal plants and systems. In addition, it offers integrated water cycle management services; and technical consultancy services relating to energy efficiency certificates. Further, the company is involved in the management of public lighting systems and street lights, and water purification and sewer activities, as well as offers garbage collection, street sweeping, video surveillance, energy efficiency, and electric mobility services. A2A…",
   "longName": "A2A S.p.A.",
-  "marketCap": 6822600192,
+  "marketCap": 6747591680,
   "numberOfAnalystOpinions": 8,
   "operatingCashflow": 1452000000,
   "operatingMargins": 0.0644,
   "payoutRatio": 0.4747,
-  "priceToBook": 1.3198,
+  "priceToBook": 1.3053,
   "profitMargins": 0.0372,
   "quickRatio": 0.529,
   "quoteType": "EQUITY",
@@ -50,7 +56,7 @@
   "targetMeanPrice": 2.6375,
   "totalCash": 1639000064,
   "totalDebt": 7704000000,
-  "trailingPE": 9.9227
+  "trailingPE": 9.8136
  },
  "v": 3
 }

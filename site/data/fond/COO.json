@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-14",
+ "aggiornato": "2026-12-21",
  "dati": {
   "beta": 0.798,
   "bilancio_annuale": {
+   "ricavi": {
+    "2023": 3593200000.0,
+    "2024": 3895400000.0,
+    "2025": 4092400000.0,
+    "2026": 4246300000.0
+   },
    "utile_netto": {
     "2022": 385800000.0,
     "2023": 294200000.0,
@@ -25,22 +31,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": 0.394,
   "ebitda": 971900032,
-  "enterpriseToEbitda": 14.737,
+  "enterpriseToEbitda": 14.215,
   "fiftyTwoWeekHigh": 85.04,
   "fiftyTwoWeekLow": 51.01,
   "financialCurrency": "USD",
-  "forwardPE": 12.1834,
+  "forwardPE": 11.8538,
   "freeCashflow": 240912496,
   "grossMargins": 0.6727,
   "industry": "Medical Instruments & Supplies",
   "longBusinessSummary": "The Cooper Companies, Inc., together with its subsidiaries, develops, manufactures, and markets contact lens wearers. The company operates in two segments, CooperVision and CooperSurgical. The CooperVision segment offers spherical, toric, and multifocal contact lenses that address vision challenges, such as astigmatism, presbyopia, and myopia. Its CooperSurgical segment focuses on family and women's health care, which provides fertility products and services, medical devices, and contraception, as well as cryostorage, such as cord blood and cord tissue storage. This segment offers Paragard, a hormone-free intrauterine device; and fertility consumables and equipment, donor gamete services, and genomic services, including genetic testing. The company sells its products to distributors, group purchasing organizations, eye care and health care professionals, including independent practices, corporate retailers, hospitals and clinics, and authorized resellers. The Cooper Companies, Inc.…",
   "longName": "The Cooper Companies, Inc.",
-  "marketCap": 11190676480,
+  "marketCap": 10857409536,
   "numberOfAnalystOpinions": 15,
   "operatingCashflow": 769800000,
   "operatingMargins": 0.1395,
   "payoutRatio": 0.0,
-  "priceToBook": 1.3504,
+  "priceToBook": 1.3102,
   "profitMargins": 0.1405,
   "quickRatio": 0.572,
   "quoteType": "EQUITY",
@@ -52,7 +58,7 @@
   "targetMeanPrice": 65.7333,
   "totalCash": 118300000,
   "totalDebt": 3068300032,
-  "trailingPE": 19.4058
+  "trailingPE": 18.767
  },
  "v": 3
 }

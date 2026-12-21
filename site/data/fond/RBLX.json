@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-14",
+ "aggiornato": "2026-12-21",
  "dati": {
   "beta": 1.404,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 2225052000.0,
+    "2023": 2799274000.0,
+    "2024": 3601979000.0,
+    "2025": 4890551000.0
+   },
    "utile_netto": {
     "2022": -924366000.0,
     "2023": -1151946000.0,
@@ -23,21 +29,21 @@
   "debito_netto_su_ebitda": 1.67,
   "dividendYield": 0.0,
   "ebitda": -769521984,
-  "enterpriseToEbitda": -64.87,
+  "enterpriseToEbitda": -65.121,
   "fiftyTwoWeekHigh": 91.09,
   "fiftyTwoWeekLow": 33.88,
   "financialCurrency": "USD",
-  "forwardPE": -56.1051,
+  "forwardPE": -62.1374,
   "freeCashflow": 1713751680,
   "grossMargins": 0.2731,
   "industry": "Electronic Gaming & Multimedia",
   "longBusinessSummary": "Roblox Corporation operates an immersive platform for connection and communication in the United States and internationally. It offers Roblox Client, an application that allows users to explore immersive experience; Roblox Studio, a free toolset that allows developers and creators to build, publish, and operate immersive experiences and other content; and Roblox Cloud, which provides services and infrastructure that power the platform. Roblox Corporation was incorporated in 2004 and is headquartered in San Mateo, California.",
   "longName": "Roblox Corporation",
-  "marketCap": 50457792512,
+  "marketCap": 55882899456,
   "numberOfAnalystOpinions": 35,
   "operatingCashflow": 1949357952,
   "operatingMargins": -0.1739,
-  "priceToBook": -70500.0,
+  "priceToBook": -78080.0,
   "profitMargins": -0.1648,
   "quickRatio": 0.628,
   "quoteType": "EQUITY",
@@ -46,7 +52,7 @@
   "returnOnEquity": -5.3993,
   "revenueGrowth": 0.156,
   "sector": "Communication Services",
-  "targetMeanPrice": 55.6611,
+  "targetMeanPrice": 57.4611,
   "totalCash": 3196000000,
   "totalDebt": 1910000000
  },

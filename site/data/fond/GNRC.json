@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-14",
+ "aggiornato": "2026-12-21",
  "dati": {
   "beta": 1.784,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 4564737000.0,
+    "2023": 4022667000.0,
+    "2024": 4295834000.0,
+    "2025": 4209147000.0
+   },
    "utile_netto": {
     "2022": 350267000.0,
     "2023": 203089000.0,
@@ -25,26 +31,26 @@
   "dividendYield": 0.0,
   "earningsGrowth": 0.634,
   "ebitda": 621225024,
-  "enterpriseToEbitda": 21.169,
+  "enterpriseToEbitda": 23.741,
   "fiftyTwoWeekHigh": 296.44,
-  "fiftyTwoWeekLow": 134.8,
+  "fiftyTwoWeekLow": 136.25,
   "financialCurrency": "USD",
-  "forwardPE": 14.4685,
+  "forwardPE": 16.1839,
   "freeCashflow": 335098368,
   "grossMargins": 0.3818,
   "industry": "Specialty Industrial Machinery",
   "longBusinessSummary": "Generac Holdings Inc. designs, manufactures, and distributes energy technology products and solutions worldwide. The company offers residential automatic standby generators, automatic transfer switch, air-cooled engine home standby generators, and liquid-cooled engine generators; Mobile Link, a remote monitoring system for home standby generators; propane tank monitoring solution; and smart home solutions, such as smart thermostats and a suite of home monitoring products. It also provides smart home energy management devices and sensors for heating and cooling system; smart doorbell cameras; and portable and inverter generators; multiple portable battery solutions; manual transfer switches; outdoor power equipment, including trimmers, field and brush mowers, log splitters, stump grinders, chipper shredders, lawn and leaf vacuums, and pressure washers and water pumps; and home energy storage systems. In addition, the company offers commercial and industrial products comprising…",
   "longName": "Generac Holdings Inc.",
-  "marketCap": 12043191296,
+  "marketCap": 13474852864,
   "numberOfAnalystOpinions": 18,
   "operatingCashflow": 600744000,
   "operatingMargins": 0.0862,
   "payoutRatio": 0.0,
-  "priceToBook": 3.9982,
+  "priceToBook": 4.4735,
   "profitMargins": 0.0652,
   "quickRatio": 0.906,
   "quoteType": "EQUITY",
-  "recommendationKey": "buy",
+  "recommendationKey": "none",
   "returnOnAssets": 0.0424,
   "returnOnEquity": 0.1064,
   "revenueGrowth": 0.162,
@@ -52,7 +58,7 @@
   "targetMeanPrice": 289.2222,
   "totalCash": 396656992,
   "totalDebt": 1421377024,
-  "trailingPE": 40.2682
+  "trailingPE": 45.0552
  },
  "v": 3
 }

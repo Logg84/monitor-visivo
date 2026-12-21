@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-14",
+ "aggiornato": "2026-12-21",
  "dati": {
   "beta": 0.591,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 29934000000.0,
+    "2023": 27607600000.0,
+    "2024": 27057800000.0,
+    "2025": 26940200000.0
+   },
    "utile_netto": {
     "2022": 2758800000.0,
     "2023": 3078000000.0,
@@ -22,25 +28,25 @@
   "debito_netto": 15197699456,
   "debito_netto_su_ebitda": 1.99,
   "debtToEquity": 63.307,
-  "dividendYield": 1.82,
+  "dividendYield": 1.85,
   "earningsGrowth": 0.007,
   "ebitda": 7624500224,
-  "enterpriseToEbitda": 17.521,
+  "enterpriseToEbitda": 17.299,
   "fiftyTwoWeekHigh": 196.2,
   "fiftyTwoWeekLow": 140.7818,
   "financialCurrency": "EUR",
-  "forwardPE": 25.8114,
+  "forwardPE": 25.446,
   "freeCashflow": 243312496,
   "grossMargins": 0.646,
   "industry": "Specialty Chemicals",
   "longBusinessSummary": "L'Air Liquide S.A. provides gases, technologies, and services for the industrial and health sectors in Europe, the Americas, the Asia Pacific, the Middle East, and Africa. It operates in Gas & Services, and Engineering & Construction segments. The Gas & Services segment comprises large industries business, which offers gas and energy solutions including oxygen, nitrogen, argon, hydrogen, and carbon monoxide, as well as operates cogeneration plants to supply steam and electricity to metals, chemicals, refining, and energy industries; and industrial merchant business line provides industrial gases, equipment, hardgoods, and associated services to materials and energy, materials and chemicals, food and pharmaceuticals, technology and research, and fabrication and construction sectors. This segment also includes healthcare business, which provides medical gases, home healthcare services, medical equipment, and specialty ingredient; healthcare professionals, and hospitals; and electronic…",
   "longName": "L'Air Liquide S.A.",
-  "marketCap": 117559443456,
+  "marketCap": 115437617152,
   "numberOfAnalystOpinions": 20,
   "operatingCashflow": 5495900160,
   "operatingMargins": 0.1968,
   "payoutRatio": 0.6053,
-  "priceToBook": 4.4361,
+  "priceToBook": 4.3746,
   "profitMargins": 0.1309,
   "quickRatio": 0.585,
   "quoteType": "EQUITY",
@@ -52,7 +58,7 @@
   "targetMeanPrice": 204.775,
   "totalCash": 2061200000,
   "totalDebt": 17258899456,
-  "trailingPE": 33.3009
+  "trailingPE": 32.7217
  },
  "v": 3
 }

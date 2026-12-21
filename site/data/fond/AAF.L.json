@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-14",
+ "aggiornato": "2026-12-21",
  "dati": {
   "beta": 0.57,
   "bilancio_annuale": {
+   "ricavi": {
+    "2023": 5255000000.0,
+    "2024": 4979000000.0,
+    "2025": 4955000000.0,
+    "2026": 6415000000.0
+   },
    "utile_netto": {
     "2023": 663000000.0,
     "2024": -165000000.0,
@@ -22,25 +28,25 @@
   "debito_netto": 5794000064,
   "debito_netto_su_ebitda": 1.84,
   "debtToEquity": 184.707,
-  "dividendYield": 1.93,
+  "dividendYield": 1.9,
   "earningsGrowth": 0.198,
   "ebitda": 3156999936,
-  "enterpriseToEbitda": 5.276,
+  "enterpriseToEbitda": 5.338,
   "fiftyTwoWeekHigh": 436.2,
   "fiftyTwoWeekLow": 222.4,
   "financialCurrency": "USD",
-  "forwardPE": 11.292,
+  "forwardPE": 11.5025,
   "freeCashflow": 1227250048,
   "grossMargins": 0.6736,
   "industry": "Telecom Services",
   "longBusinessSummary": "Airtel Africa Plc, together with its subsidiaries, provides telecommunications and mobile money services in Nigeria, East Africa, and Francophone Africa. It offers pre and post-paid wireless voice, international roaming, and fixed line telephony services; data services, including 4G and 5G, home broadband, fibre, and data centers; and mobile money services, such as digital wallet payments systems, microloans, merchant, savings, insurance, international, and international money transfers. The company also provides messaging, value added, and tower sharing services, as well as infrastructure sharing, mobile commerce, and support services. The company was incorporated in 2018 and is based in London, the United Kingdom. Airtel Africa Plc is a subsidiary of Airtel Africa Mauritius Limited.",
   "longName": "Airtel Africa Plc",
-  "marketCap": 10457940992,
-  "numberOfAnalystOpinions": 7,
+  "marketCap": 10645701632,
+  "numberOfAnalystOpinions": 6,
   "operatingCashflow": 3566000128,
   "operatingMargins": 0.3358,
   "payoutRatio": 0.3433,
-  "priceToBook": 4.3034,
+  "priceToBook": 4.3836,
   "profitMargins": 0.1027,
   "quickRatio": 0.202,
   "quoteType": "EQUITY",
@@ -49,10 +55,10 @@
   "returnOnEquity": 0.2654,
   "revenueGrowth": 0.252,
   "sector": "Communication Services",
-  "targetMeanPrice": 395.9001,
+  "targetMeanPrice": 385.9408,
   "totalCash": 885000000,
   "totalDebt": 6679000064,
-  "trailingPE": 19.32
+  "trailingPE": 19.68
  },
  "v": 3
 }

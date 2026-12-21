@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-14",
+ "aggiornato": "2026-12-21",
  "dati": {
   "beta": 0.54,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 19140000000.0,
+    "2023": 18701000000.0,
+    "2024": 18927000000.0,
+    "2025": 17164000000.0
+   },
    "utile_netto": {
     "2022": 4418000000.0,
     "2023": 4659000000.0,
@@ -16,25 +22,25 @@
   "debito_netto": 7676999680,
   "debito_netto_su_ebitda": 1.67,
   "debtToEquity": 54.233,
-  "dividendYield": 2.19,
+  "dividendYield": 2.26,
   "earningsGrowth": -0.802,
   "ebitda": 4584999936,
-  "enterpriseToEbitda": 14.299,
+  "enterpriseToEbitda": 13.932,
   "fiftyTwoWeekHigh": 131.19,
   "fiftyTwoWeekLow": 105.76,
   "financialCurrency": "USD",
-  "forwardPE": 14.4724,
+  "forwardPE": 14.6942,
   "freeCashflow": 3794500096,
   "grossMargins": 0.4661,
   "industry": "Insurance - Life",
   "longBusinessSummary": "Aflac Incorporated, through its subsidiaries, provides supplemental health and life insurance products. It operates in two segments, Aflac Japan and Aflac U.S. The Aflac Japan segment offers cancer, medical, nursing care, whole life, and GIFT insurance products, as well as WAYS and child endowment, and Tsumitasu insurance products in Japan. Its Aflac U.S. segment provides accident, disability, cancer, critical illness, hospital indemnity, dental, vision, and life insurance products in the United States. The company also provides hearing, final expense, pet, Medicare supplement, supplemental dental and vision, short-term disability, and absence management insurance products, as well as cafeteria plans. It sells its products to individuals, families, and business owners through individual, independent corporate, and affiliated corporate agencies; banks; independent associates/career agents; and brokers. Aflac Incorporated was founded in 1955 and is headquartered in Columbus, Georgia.",
   "longName": "Aflac Incorporated",
-  "marketCap": 55489970176,
+  "marketCap": 56340692992,
   "numberOfAnalystOpinions": 15,
   "operatingCashflow": 2592000000,
   "operatingMargins": 0.2739,
   "payoutRatio": 0.3518,
-  "priceToBook": 1.899,
+  "priceToBook": 1.9281,
   "profitMargins": 0.2124,
   "quickRatio": 0.729,
   "quoteType": "EQUITY",
@@ -43,10 +49,10 @@
   "returnOnEquity": 0.1216,
   "revenueGrowth": -0.31,
   "sector": "Financial Services",
-  "targetMeanPrice": 121.7333,
+  "targetMeanPrice": 121.2667,
   "totalCash": 8204000256,
   "totalDebt": 15880999936,
-  "trailingPE": 16.3781
+  "trailingPE": 16.5808
  },
  "v": 3
 }

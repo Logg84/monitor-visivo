@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-14",
+ "aggiornato": "2026-12-21",
  "dati": {
   "beta": 0.889,
   "bilancio_annuale": {
+   "ricavi": {
+    "2023": 470800000.0,
+    "2024": 525700000.0,
+    "2025": 617500000.0,
+    "2026": 659700000.0
+   },
    "utile_netto": {
     "2023": 134700000.0,
     "2024": 151100000.0,
@@ -25,22 +31,22 @@
   "dividendYield": 2.81,
   "earningsGrowth": -0.006,
   "ebitda": 292300000,
-  "enterpriseToEbitda": 16.139,
+  "enterpriseToEbitda": 16.286,
   "fiftyTwoWeekHigh": 23540.0,
-  "fiftyTwoWeekLow": 14400.0,
+  "fiftyTwoWeekLow": 14150.0,
   "financialCurrency": "GBP",
-  "forwardPE": 22.4425,
+  "forwardPE": 23.9835,
   "freeCashflow": 178350000,
   "grossMargins": 0.7252,
   "industry": "Leisure",
   "longBusinessSummary": "Games Workshop Group PLC, together with its subsidiaries, engages in the design, manufacture, distribution, and sale of fantasy miniature figures and games in the United Kingdom, Continental Europe, North America, Australia, New Zealand, Asia, and internationally. The company operates in two segments, Core and Licensing. It offers games under the Warhammer 40,000; Warhammer: The Horus Heresy; Warhammer: The Old World; Warhammer: Age of Sigmar; and Necromunda and Blood Bowl brand names, as well as has a licensed property for the Lord of the Rings. The company also publishes short stories, audio dramas, full length novels, and audio books under the Black Library name. In addition, it engages in the magazine newsstand business; and grants licences to third parties for the development of video games, PC games, media, and other products. The company sells its products through its own retail stores, third party independent retailers, and online stores. The company was incorporated in 1991…",
   "longName": "Games Workshop Group PLC",
-  "marketCap": 4850563072,
+  "marketCap": 4893575680,
   "numberOfAnalystOpinions": 2,
   "operatingCashflow": 267700000,
   "operatingMargins": 0.4169,
   "payoutRatio": 0.7791,
-  "priceToBook": 14.4476,
+  "priceToBook": 14.5757,
   "profitMargins": 0.3123,
   "quickRatio": 2.775,
   "quoteType": "EQUITY",
@@ -49,10 +55,10 @@
   "returnOnEquity": 0.6687,
   "revenueGrowth": 0.03,
   "sector": "Consumer Cyclical",
-  "targetMeanPrice": 22075.0,
+  "targetMeanPrice": 21950.0,
   "totalCash": 182900000,
   "totalDebt": 56000000,
-  "trailingPE": 26.3196
+  "trailingPE": 23.74
  },
  "v": 3
 }

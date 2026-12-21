@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-14",
+ "aggiornato": "2026-12-21",
  "dati": {
   "beta": 0.113,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 51411000000.0,
+    "2023": 57094000000.0,
+    "2024": 64106000000.0,
+    "2025": 67685000000.0
+   },
    "utile_netto": {
     "2022": -1289000000.0,
     "2023": -188000000.0,
@@ -16,25 +22,25 @@
   "debito_netto": 1166000128,
   "debito_netto_su_ebitda": 0.07,
   "debtToEquity": 23.207,
-  "dividendYield": 1.72,
+  "dividendYield": 1.71,
   "earningsGrowth": -0.424,
   "ebitda": 15619000320,
-  "enterpriseToEbitda": 4.179,
+  "enterpriseToEbitda": 4.261,
   "fiftyTwoWeekHigh": 281.11,
   "fiftyTwoWeekLow": 191.13,
   "financialCurrency": "USD",
-  "forwardPE": 8.7232,
+  "forwardPE": 9.0022,
   "freeCashflow": 8845750272,
   "grossMargins": 0.3487,
   "industry": "Insurance - Property & Casualty",
   "longBusinessSummary": "The Allstate Corporation, together with its subsidiaries, provides property and casualty, and other insurance products in the United States and Canada. It operates in four segments: Allstate Protection; Run-off Property-Liability; Protection Services; and Corporate and Other. The company offers private passenger auto, homeowners, other personal lines and commercial insurance through exclusive agents, independent agents, contact centers and online under the Allstate, National General, Direct Auto and Answer Financial brands. It also provides consumer product protection plans, device and mobile data collection services, and analytic solutions using automotive telematics information, roadside assistance, and protection plans; and insurance products, such as identity protection and restoration. In addition, the company offers property and casualty insurance, as well as engages in company activities and certain non-insurance operations, including expenses associated with strategic…",
   "longName": "The Allstate Corporation",
-  "marketCap": 61812887552,
+  "marketCap": 63790010368,
   "numberOfAnalystOpinions": 22,
   "operatingCashflow": 12967999488,
   "operatingMargins": 0.217,
   "payoutRatio": 0.0962,
-  "priceToBook": 2.0521,
+  "priceToBook": 2.1178,
   "profitMargins": 0.1657,
   "quickRatio": 0.306,
   "quoteType": "EQUITY",
@@ -43,10 +49,10 @@
   "returnOnEquity": 0.3893,
   "revenueGrowth": 0.005,
   "sector": "Financial Services",
-  "targetMeanPrice": 279.5909,
+  "targetMeanPrice": 278.7273,
   "totalCash": 6328000000,
   "totalDebt": 7494000128,
-  "trailingPE": 5.6902
+  "trailingPE": 5.8469
  },
  "v": 3
 }

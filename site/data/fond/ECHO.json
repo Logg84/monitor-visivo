@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-14",
+ "aggiornato": "2026-12-21",
  "dati": {
   "beta": 1.109,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 18634246000.0,
+    "2023": 17015598000.0,
+    "2024": 15825516000.0,
+    "2025": 15004989000.0
+   },
    "utile_netto": {
     "2022": 2477720000.0,
     "2023": -1702057000.0,
@@ -24,34 +30,34 @@
   "debtToEquity": 56.961,
   "dividendYield": 0.0,
   "ebitda": 2000359040,
-  "enterpriseToEbitda": 11.573,
+  "enterpriseToEbitda": 12.722,
   "fiftyTwoWeekHigh": 147.25,
   "fiftyTwoWeekLow": 79.6,
   "financialCurrency": "USD",
-  "forwardPE": 5.4599,
+  "forwardPE": 5.9499,
   "freeCashflow": -2278972672,
   "grossMargins": 0.3249,
   "industry": "Telecom Services",
   "longBusinessSummary": "EchoStar Corporation provides pay-tv services in the United States, Mexico, Canada, South and Central America, Asia, Africa, Australia, Europe, India, and the Middle East. The Pay-TV segment offers a direct broadcast and fixed satellite, owned and leased satellites, leased fiber optic networks, in-home services, and call center operation services; digital broadcast operations, including satellite uplinking/downlinking, transmission and, other services to third-party pay-TV providers; multichannel, live-linear and on-demand streaming over-the-top Internet-based domestic, international, Latino, and Freestream video programming services; and receiver systems. Its Wireless segment provides wireless communication services and products; and a range of wireless devices. The Broadband and Satellite Services offers broadband satellite technologies, and internet products and services to consumer customers, including home and small to medium-sized businesses; managed services, equipment,…",
   "longName": "EchoStar Corporation",
-  "marketCap": 27267561472,
-  "numberOfAnalystOpinions": 10,
+  "marketCap": 29714688000,
+  "numberOfAnalystOpinions": 11,
   "operatingCashflow": -83955000,
   "operatingMargins": 0.1121,
   "payoutRatio": 0.0,
-  "priceToBook": 1.6084,
+  "priceToBook": 1.7528,
   "profitMargins": 0.8129,
   "quickRatio": 9.765,
   "quoteType": "EQUITY",
-  "recommendationKey": "none",
+  "recommendationKey": "strong_buy",
   "returnOnAssets": 0.0209,
   "returnOnEquity": 0.8235,
   "revenueGrowth": -0.688,
   "sector": "Communication Services",
-  "targetMeanPrice": 143.1,
+  "targetMeanPrice": 141.1818,
   "totalCash": 13968699392,
   "totalDebt": 9679403008,
-  "trailingPE": 3.3978
+  "trailingPE": 3.7027
  },
  "v": 3
 }

@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-14",
+ "aggiornato": "2026-12-21",
  "dati": {
   "beta": 1.97,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 6583000000.0,
+    "2023": 8635000000.0,
+    "2024": 10722000000.0,
+    "2025": 13717000000.0
+   },
    "utile_netto": {
     "2022": -1365000000.0,
     "2023": -558000000.0,
@@ -25,22 +31,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": 0.916,
   "ebitda": 1710000000,
-  "enterpriseToEbitda": 42.383,
-  "fiftyTwoWeekHigh": 239.0,
+  "enterpriseToEbitda": 42.205,
+  "fiftyTwoWeekHigh": 238.828,
   "fiftyTwoWeekLow": 143.3,
   "financialCurrency": "USD",
-  "forwardPE": 22.6054,
+  "forwardPE": 23.0197,
   "freeCashflow": 6371375104,
   "grossMargins": 0.5266,
   "industry": "Internet Retail",
   "longBusinessSummary": "DoorDash, Inc., together with its subsidiaries, operates a commerce platform that connects merchants, consumers, and dashers in the United States and internationally. The company operates DoorDash Marketplace, Wolt Marketplace, and Deliveroo Marketplace, which provide various services, such as customer acquisition, demand generation, order fulfillment, merchandising, payment processing, and customer support. It also offers consumer membership programs, DashPass, Wolt+, and Deliveroo Plus; advertising as a value-added service through its marketplaces; and white-label delivery fulfillment services, as well as services that help merchants establish online ordering, build branded mobile apps, manage reservations and in-store dining, manage consumer relationships, enable tableside order and pay, and improve customer support. The company was formerly known as Palo Alto Delivery Inc. and changed its name to DoorDash, Inc. in 2015. DoorDash, Inc. was founded in 2013 and is headquartered in…",
   "longName": "DoorDash, Inc.",
-  "marketCap": 75162312704,
+  "marketCap": 76540084224,
   "numberOfAnalystOpinions": 39,
   "operatingCashflow": 2952999936,
   "operatingMargins": 0.0618,
   "payoutRatio": 0.0,
-  "priceToBook": 7.013,
+  "priceToBook": 7.1415,
   "profitMargins": 0.0623,
   "quickRatio": 1.16,
   "quoteType": "EQUITY",
@@ -52,7 +58,7 @@
   "targetMeanPrice": 248.7144,
   "totalCash": 5982000128,
   "totalDebt": 3297999872,
-  "trailingPE": 71.5353
+  "trailingPE": 72.2469
  },
  "v": 3
 }

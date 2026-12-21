@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-14",
+ "aggiornato": "2026-12-21",
  "dati": {
   "beta": 0.199,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 58054000000.0,
+    "2023": 54318000000.0,
+    "2024": 56334000000.0,
+    "2025": 61160000000.0
+   },
    "utile_netto": {
     "2022": 11836000000.0,
     "2023": 4863000000.0,
@@ -21,25 +27,25 @@
   "currentRatio": 0.87,
   "debito_netto": 70543003648,
   "debito_netto_su_ebitda": 2.21,
-  "dividendYield": 2.38,
+  "dividendYield": 2.43,
   "earningsGrowth": 22.821,
   "ebitda": 31850999808,
-  "enterpriseToEbitda": 18.353,
+  "enterpriseToEbitda": 18.042,
   "fiftyTwoWeekHigh": 302.98,
   "fiftyTwoWeekLow": 190.75,
   "financialCurrency": "USD",
-  "forwardPE": 17.6708,
+  "forwardPE": 17.7106,
   "freeCashflow": 17693124608,
   "grossMargins": 0.7372,
   "industry": "Drug Manufacturers - General",
   "longBusinessSummary": "AbbVie Inc., a research-based biopharmaceutical company, engages in the research and development, manufacturing, commercializing, and sale of medicines and therapies worldwide. The company offers Skyrizi to treat autoimmune diseases; Rinvoq to treat inflammatory diseases; Imbruvica for the treatment of adult patients with blood cancers; Venclexta to treat blood cancers; Elahere to treat various cancer; and Epkinly to treat lymphoma; and Emrelis for the treatment of lung cancer. It also provides facial injectables, plastics and regenerative medicine, body contouring, and skincare products; botox Cosmetic for the treatment of glabellar lines, crow's feet, forehead lines, and platysma bands; Juvederm Collection to treat volume loss in the temples, undereye, cheeks, chin, lips and lower face; Vraylar to treat schizophrenia, bipolar disorder, and depressive disorder; Duodopa to treat Parkinson's disease; Ubrelvy to treat migraine; Qulipta for episodic and chronic migraine; and Vyalev for…",
   "longName": "AbbVie Inc.",
-  "marketCap": 506563428352,
-  "numberOfAnalystOpinions": 27,
+  "marketCap": 507889156096,
+  "numberOfAnalystOpinions": 28,
   "operatingCashflow": 20088999936,
   "operatingMargins": 0.3664,
   "payoutRatio": 1.1735,
-  "priceToBook": -110.5206,
+  "priceToBook": -110.8099,
   "profitMargins": 0.1567,
   "quickRatio": 0.563,
   "quoteType": "EQUITY",
@@ -47,10 +53,10 @@
   "returnOnAssets": 0.1074,
   "revenueGrowth": 0.103,
   "sector": "Healthcare",
-  "targetMeanPrice": 320.0741,
+  "targetMeanPrice": 318.6429,
   "totalCash": 10773999616,
   "totalDebt": 81317003264,
-  "trailingPE": 49.2405
+  "trailingPE": 49.3694
  },
  "v": 3
 }

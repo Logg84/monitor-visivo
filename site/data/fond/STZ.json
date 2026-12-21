@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-14",
+ "aggiornato": "2026-12-21",
  "dati": {
   "beta": 0.379,
   "bilancio_annuale": {
+   "ricavi": {
+    "2023": 9452600000.0,
+    "2024": 9961800000.0,
+    "2025": 10208700000.0,
+    "2026": 9139000000.0
+   },
    "utile_netto": {
     "2023": -71000000.0,
     "2024": 1727400000.0,
@@ -22,25 +28,25 @@
   "debito_netto": 10217200224,
   "debito_netto_su_ebitda": 2.98,
   "debtToEquity": 116.176,
-  "dividendYield": 2.87,
+  "dividendYield": 3.04,
   "earningsGrowth": 0.253,
   "ebitda": 3425900032,
-  "enterpriseToEbitda": 10.158,
+  "enterpriseToEbitda": 9.812,
   "fiftyTwoWeekHigh": 168.6,
   "fiftyTwoWeekLow": 110.6,
   "financialCurrency": "USD",
-  "forwardPE": 11.5476,
+  "forwardPE": 10.9661,
   "freeCashflow": 1118400000,
   "grossMargins": 0.5277,
   "industry": "Beverages - Brewers",
   "longBusinessSummary": "Constellation Brands, Inc., together with its subsidiaries, produces, imports, markets, and sells beer, wine, and spirits in the United States, Canada, Mexico, New Zealand, and Italy. It offers beer under the Corona Extra, Corona Familiar, Corona Sunbrew, Corona Light, Corona Non-Alcoholic, Corona Premier, Modelo Especial, Modelo Chelada, Modelo Negra, Modelo Spiked Aguas Frescas, Modelo Oro, Modelo Noche Especial, Victoria, Vicky Chamoy, and Pacifico brand names. The company also offers wine under the Sea Smoke, Schrader Cellars, Kim Crawford, Mount Veeder, Ruffino, My Favorite Neighbor, Robert Mondavi Winery, and The Prisoner Wine Company brand names; and spirits under the Casa Noble, High West, Mi CAMPO, and Nelson's Green Brier brand names. Additionally, it offers a spirit-based, ready-to-drink alcoholic beverage under the SpikedAde brand. It provides its products to wholesale distributors, retailers, and state alcohol beverage control agencies. Constellation Brands, Inc. was…",
   "longName": "Constellation Brands, Inc.",
-  "marketCap": 23691390976,
+  "marketCap": 22498359296,
   "numberOfAnalystOpinions": 23,
   "operatingCashflow": 2658299904,
   "operatingMargins": 0.3279,
   "payoutRatio": 0.3671,
-  "priceToBook": 2.7685,
+  "priceToBook": 2.6291,
   "profitMargins": 0.2089,
   "quickRatio": 0.262,
   "quoteType": "EQUITY",
@@ -49,10 +55,10 @@
   "returnOnEquity": 0.2401,
   "revenueGrowth": 0.061,
   "sector": "Consumer Defensive",
-  "targetMeanPrice": 155.2174,
+  "targetMeanPrice": 155.8696,
   "totalCash": 98500000,
   "totalDebt": 10315700224,
-  "trailingPE": 12.5673
+  "trailingPE": 11.9024
  },
  "v": 3
 }

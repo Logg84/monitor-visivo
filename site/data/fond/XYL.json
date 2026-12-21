@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-14",
+ "aggiornato": "2026-12-21",
  "dati": {
   "beta": 0.968,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 5522000000.0,
+    "2023": 7364000000.0,
+    "2024": 8562000000.0,
+    "2025": 9035000000.0
+   },
    "utile_netto": {
     "2022": 355000000.0,
     "2023": 609000000.0,
@@ -22,25 +28,25 @@
   "debito_netto": 2317999872,
   "debito_netto_su_ebitda": 1.18,
   "debtToEquity": 28.789,
-  "dividendYield": 1.79,
+  "dividendYield": 1.82,
   "earningsGrowth": 0.344,
   "ebitda": 1964999936,
-  "enterpriseToEbitda": 12.517,
+  "enterpriseToEbitda": 12.341,
   "fiftyTwoWeekHigh": 146.55,
   "fiftyTwoWeekLow": 87.4,
   "financialCurrency": "USD",
-  "forwardPE": 16.3231,
+  "forwardPE": 16.5969,
   "freeCashflow": 1210375040,
   "grossMargins": 0.3932,
   "industry": "Specialty Industrial Machinery",
   "longBusinessSummary": "Xylem Inc., together with its subsidiaries, engages in the design, manufacture, and servicing of engineered products and solutions for utility, industrial, and residential and commercial building services settings worldwide. It operates through Water Infrastructure; Applied Water; Measurement and Control Solutions; and Water Solutions and Services segments. The company offers water, wastewater, and storm water pumps and controls and systems; filtration, disinfection, and biological treatment equipment under the Flygt, Ionpure, Leopold, Neptune Benson, Sanitare, Wallace & Tiernan, and Wedeco brands; and pumps, valves, heat exchangers, controls, and dispensing equipment used for water and focuses on the residential, commercial and industrial markets under the Rule, Bell & Gossett, Flojet, Goulds Water Technology, Jabsco, and Lowara brands. It also provides smart meters, network communication devices, data analytics, test instruments, controls, sensor devices, software and managed…",
   "longName": "Xylem Inc.",
-  "marketCap": 21736333312,
+  "marketCap": 22041348096,
   "numberOfAnalystOpinions": 16,
   "operatingCashflow": 1272000000,
   "operatingMargins": 0.1551,
   "payoutRatio": 0.3747,
-  "priceToBook": 2.1256,
+  "priceToBook": 2.1554,
   "profitMargins": 0.1194,
   "quickRatio": 0.943,
   "quoteType": "EQUITY",
@@ -49,10 +55,10 @@
   "returnOnEquity": 0.0976,
   "revenueGrowth": -0.03,
   "sector": "Industrials",
-  "targetMeanPrice": 124.375,
+  "targetMeanPrice": 125.0,
   "totalCash": 708000000,
   "totalDebt": 3025999872,
-  "trailingPE": 21.0155
+  "trailingPE": 21.3104
  },
  "v": 3
 }

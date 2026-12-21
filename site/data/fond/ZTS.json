@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-14",
+ "aggiornato": "2026-12-21",
  "dati": {
   "beta": 0.658,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 8080000000.0,
+    "2023": 8544000000.0,
+    "2024": 9256000000.0,
+    "2025": 9467000000.0
+   },
    "utile_netto": {
     "2022": 2114000000.0,
     "2023": 2344000000.0,
@@ -22,25 +28,25 @@
   "debito_netto": 7724000000,
   "debito_netto_su_ebitda": 1.92,
   "debtToEquity": 280.26,
-  "dividendYield": 2.7,
+  "dividendYield": 2.8,
   "earningsGrowth": -0.118,
   "ebitda": 4032000000,
-  "enterpriseToEbitda": 10.119,
+  "enterpriseToEbitda": 10.011,
   "fiftyTwoWeekHigh": 132.49,
   "fiftyTwoWeekLow": 68.77,
   "financialCurrency": "USD",
-  "forwardPE": 12.6297,
+  "forwardPE": 12.817,
   "freeCashflow": 2053124992,
   "grossMargins": 0.7165,
   "industry": "Drug Manufacturers - Specialty & Generic",
   "longBusinessSummary": "Zoetis Inc. engages in the discovery, development, manufacture, and commercialization of medicines, vaccines, diagnostic products and services, biodevices, genetic tests, and precision animal health solutions for the animal health industry in the United States and internationally. The company commercializes products primarily across companion animals comprising dogs, cats, and horses; and species, including livestock, such as cattle, swine, poultry, fish, and sheep. It also offers parasiticides, vaccines, dermatology, anti-infectives, pain and sedation, other pharmaceutical, and animal health diagnostics. In addition, the company provides animal health diagnostics, including point-of-care diagnostic products, instruments and reagents, rapid immunoassay tests, reference laboratory kits and services, and blood glucose monitors; and other non-pharmaceutical products, which include nutritionals, as well as products and services in biodevices, genetic tests, and precision animal health. It…",
   "longName": "Zoetis Inc.",
-  "marketCap": 32651567104,
+  "marketCap": 33187903488,
   "numberOfAnalystOpinions": 13,
   "operatingCashflow": 2728000000,
   "operatingMargins": 0.3791,
   "payoutRatio": 0.3524,
-  "priceToBook": 9.9136,
+  "priceToBook": 10.0765,
   "profitMargins": 0.2641,
   "quickRatio": 1.202,
   "quoteType": "EQUITY",
@@ -52,7 +58,7 @@
   "targetMeanPrice": 90.0769,
   "totalCash": 1532999936,
   "totalDebt": 9256999936,
-  "trailingPE": 13.6667
+  "trailingPE": 13.8912
  },
  "v": 3
 }
