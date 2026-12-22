@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-15",
+ "aggiornato": "2026-12-22",
  "dati": {
   "beta": 0.546,
   "bilancio_annuale": {
+   "ricavi": {
+    "2023": 4275357000.0,
+    "2024": 4165187000.0,
+    "2025": 4702755000.0,
+    "2026": 4980252000.0
+   },
    "utile_netto": {
     "2023": 885862000.0,
     "2024": 1042895000.0,
@@ -22,25 +28,25 @@
   "debito_netto": 10854630024,
   "debito_netto_su_ebitda": 4.04,
   "debtToEquity": 70.524,
-  "dividendYield": 2.47,
+  "dividendYield": 2.51,
   "earningsGrowth": 0.092,
   "ebitda": 2686289920,
-  "enterpriseToEbitda": 14.549,
+  "enterpriseToEbitda": 14.399,
   "fiftyTwoWeekHigh": 192.51,
   "fiftyTwoWeekLow": 154.72,
   "financialCurrency": "USD",
-  "forwardPE": 16.5631,
+  "forwardPE": 16.7398,
   "freeCashflow": -2246791936,
   "grossMargins": 0.6288,
   "industry": "Utilities - Regulated Gas",
   "longBusinessSummary": "Atmos Energy Corporation, together with its subsidiaries, engages in the regulated natural gas distribution, and pipeline and storage businesses in the United States. It operates through two segments, Distribution, and Pipeline and Storage. The Distribution segment is involved in the regulated natural gas distribution and related sales operations in eight states. This segment distributes natural gas to approximately 3.4 million residential, commercial, public authority, and industrial customers; and owned 77,000 miles of underground distribution and transmission mains. The Pipeline and Storage segment engages in the pipeline and storage operations. This segment transports natural gas for third parties and manages five underground storage facilities in Texas; provides ancillary services customary to the pipeline industry, including parking arrangements, lending, and inventory sales; and owned 5,700 miles of gas transmission lines. Atmos Energy Corporation was founded in 1906 and is…",
   "longName": "Atmos Energy Corporation",
-  "marketCap": 27701788672,
+  "marketCap": 28043911168,
   "numberOfAnalystOpinions": 11,
   "operatingCashflow": 2075570048,
   "operatingMargins": 0.3788,
   "payoutRatio": 0.4711,
-  "priceToBook": 1.7927,
+  "priceToBook": 1.8149,
   "profitMargins": 0.2864,
   "quickRatio": 0.224,
   "quoteType": "EQUITY",
@@ -49,10 +55,10 @@
   "returnOnEquity": 0.0984,
   "revenueGrowth": 0.08,
   "sector": "Utilities",
-  "targetMeanPrice": 184.2727,
+  "targetMeanPrice": 183.1818,
   "totalCash": 28187000,
   "totalDebt": 10882817024,
-  "trailingPE": 19.352
+  "trailingPE": 19.4064
  },
  "v": 3
 }

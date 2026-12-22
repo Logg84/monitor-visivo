@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-15",
+ "aggiornato": "2026-12-22",
  "dati": {
   "beta": 0.603,
   "bilancio_annuale": {
@@ -25,22 +25,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": -0.078,
   "ebitda": 1828924032,
-  "enterpriseToEbitda": 3.88,
+  "enterpriseToEbitda": 3.921,
   "fiftyTwoWeekHigh": 43.62,
   "fiftyTwoWeekLow": 30.78,
   "financialCurrency": "USD",
-  "forwardPE": 7.6593,
+  "forwardPE": 8.611,
   "freeCashflow": 237180256,
   "grossMargins": 0.7365,
   "industry": "Oil & Gas E&P",
   "longBusinessSummary": "CNX Resources Corporation, an independent natural gas and midstream company, engages in the acquisition, exploration, development, and production of natural gas properties in the Appalachian Basin. The company operates in two segments, Shale and Coalbed Methane (CBM). It produces and sells pipeline quality natural gas primarily for gas wholesalers. The company owns rights to extract natural gas from shale formations in Pennsylvania, West Virginia, and Ohio, as well as rights to extract natural gas from other Shale and shallow oil and gas formations primarily in Illinois, Indiana, New York, Ohio, Pennsylvania, Virginia, and West Virginia. In addition, the company designs, builds, and operates natural gas gathering systems to move natural gas from the wellhead to interstate pipelines or other local sales points; owns or operates approximately 2,600 miles of natural gas gathering pipelines as well as various natural gas processing facilities. Further, it offers turn-key solutions for…",
   "longName": "CNX Resources Corporation",
-  "marketCap": 4595842560,
+  "marketCap": 4901565952,
   "numberOfAnalystOpinions": 13,
   "operatingCashflow": 1107607040,
   "operatingMargins": 0.6073,
   "payoutRatio": 0.0,
-  "priceToBook": 0.9574,
+  "priceToBook": 1.0211,
   "profitMargins": 0.4335,
   "quickRatio": 0.319,
   "quoteType": "EQUITY",
@@ -49,10 +49,10 @@
   "returnOnEquity": 0.2039,
   "revenueGrowth": -0.07,
   "sector": "Energy",
-  "targetMeanPrice": 37.6923,
+  "targetMeanPrice": 37.1538,
   "totalCash": 1977000,
   "totalDebt": 2428910080,
-  "trailingPE": 5.2651
+  "trailingPE": 5.7088
  },
  "v": 3
 }

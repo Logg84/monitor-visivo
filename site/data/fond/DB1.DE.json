@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-15",
+ "aggiornato": "2026-12-22",
  "dati": {
   "beta": 0.276,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 5333200000.0,
+    "2023": 6134500000.0,
+    "2024": 5972000000.0,
+    "2025": 6543000000.0
+   },
    "utile_netto": {
     "2022": 1494400000.0,
     "2023": 1724000000.0,
@@ -20,22 +26,22 @@
   "currency": "EUR",
   "currentRatio": 1.013,
   "debtToEquity": 72.225,
-  "dividendYield": 1.36,
+  "dividendYield": 1.37,
   "earningsGrowth": 0.198,
   "ebitda": 3476999936,
   "fiftyTwoWeekHigh": 333.0,
   "fiftyTwoWeekLow": 200.1,
   "financialCurrency": "EUR",
-  "forwardPE": 22.4579,
+  "forwardPE": 23.0119,
   "grossMargins": 0.8,
   "industry": "Financial Data & Stock Exchanges",
   "longBusinessSummary": "Deutsche Börse AG operates as an international exchange organization in Germany, rest of Europe, the United States, and the Asia-Pacific. The company operates through four segments: Investment Management Solutions, Trading & Clearing, Fund Services, and Securities Services. The Investment Management Solutions segment offers financial data, analytics, and software-as-a-service solutions including research, data collection, data analysis, and the provision of indices, analytics and investment management software to institutional investors, banks, and corporate clients. The Trading & Clearing segment engages in the development and operation of markets and trading systems for securities, derivatives, commodities, currencies, digital assets, and other asset classes. This segment handles settlement of transactions through clearing houses. Its Fund Services segment provides infrastructure and services for fund processing, including order routing, settlement, custody, data and distribution…",
   "longName": "Deutsche Börse AG",
-  "marketCap": 55612370944,
+  "marketCap": 56984412160,
   "numberOfAnalystOpinions": 14,
   "operatingMargins": 0.4103,
   "payoutRatio": 0.3468,
-  "priceToBook": 5.1077,
+  "priceToBook": 5.2337,
   "profitMargins": 0.2739,
   "quoteType": "EQUITY",
   "recommendationKey": "hold",
@@ -45,7 +51,7 @@
   "sector": "Financial Services",
   "targetMeanPrice": 324.2143,
   "totalDebt": 8242999808,
-  "trailingPE": 25.7721
+  "trailingPE": 26.4079
  },
  "v": 3
 }

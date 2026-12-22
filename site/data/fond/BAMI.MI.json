@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-15",
+ "aggiornato": "2026-12-22",
  "dati": {
   "beta": 0.472,
   "bilancio_annuale": {
@@ -13,32 +13,32 @@
   "country": "Italy",
   "currency": "EUR",
   "debito_netto": 9828739072,
-  "dividendYield": 7.65,
+  "dividendYield": 7.7,
   "earningsGrowth": 0.003,
   "fiftyTwoWeekHigh": 17.45,
   "fiftyTwoWeekLow": 10.94,
   "financialCurrency": "EUR",
-  "forwardPE": 9.7453,
+  "forwardPE": 10.3902,
   "grossMargins": 0.0,
   "industry": "Banks - Regional",
   "longBusinessSummary": "Banco BPM S.p.A. provides banking and financial products and services to individual, business, and corporate customers in Italy. The company operates through six segments: Commercial; Corporate and Investment Banking; Asset Management and Insurance; Other Partnerships; Finance; and Corporate Centre. It offers current account and digital services; safety deposit boxes; home, personal, property, and car and vehicle insurances; credit, telepass family, debit, payment, and prepaid cards; T3 Trading, web, and T3 mobile platforms; home and surrogacy mortgagees; long term car rental; personal loans, including salary-backed loan; calculate mortgage payments; mutual funds, insurance investment, saving, and certificate products; and supplementary pension securities comprising true life secure retirement and anima arts and crafts pension funds. The company also provides business current accounts; green and sustainable, ordinary financing, dedicated, subsidized, and condominium credit financing…",
   "longName": "Banco BPM S.p.A.",
-  "marketCap": 20247683072,
+  "marketCap": 21587494912,
   "numberOfAnalystOpinions": 14,
   "operatingMargins": 0.4669,
   "payoutRatio": 0.7874,
-  "priceToBook": 1.2766,
+  "priceToBook": 1.361,
   "profitMargins": 0.3454,
   "quoteType": "EQUITY",
-  "recommendationKey": "hold",
+  "recommendationKey": "none",
   "returnOnAssets": 0.0092,
   "returnOnEquity": 0.1236,
   "revenueGrowth": 0.024,
   "sector": "Financial Services",
-  "targetMeanPrice": 15.3214,
+  "targetMeanPrice": 15.4071,
   "totalCash": 24164646912,
   "totalDebt": 33993385984,
-  "trailingPE": 10.5078
+  "trailingPE": 10.9466
  },
  "v": 3
 }

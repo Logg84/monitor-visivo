@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-15",
+ "aggiornato": "2026-12-22",
  "dati": {
   "beta": 0.556,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 83089000000.0,
+    "2023": 84908000000.0,
+    "2024": 83454000000.0,
+    "2025": 84025000000.0
+   },
    "utile_netto": {
     "2022": 1348000000.0,
     "2023": 1659000000.0,
@@ -22,24 +28,24 @@
   "debito_netto": 16635999232,
   "debito_netto_su_ebitda": 4.63,
   "debtToEquity": 185.209,
-  "dividendYield": 7.16,
+  "dividendYield": 7.47,
   "ebitda": 3590000128,
-  "enterpriseToEbitda": 7.512,
+  "enterpriseToEbitda": 7.418,
   "fiftyTwoWeekHigh": 17.535,
   "fiftyTwoWeekLow": 12.885,
   "financialCurrency": "EUR",
-  "forwardPE": 7.4876,
+  "forwardPE": 7.3194,
   "freeCashflow": 1673124992,
   "grossMargins": 0.1781,
   "industry": "Grocery Stores",
   "longBusinessSummary": "Carrefour SA operates as a food retailer in France, Spain, Belgium, Poland, Romania, Brazil, Argentina, the Middle East, Africa, Asia, and internationally. The company operates hypermarkets, supermarkets, convenience stores, club stores, and cash and carry stores; soft discount stores; and e-commerce sites. It is also involved in the provision of financial services; banking and insurance services; property development; travel ticketing and leisure; agency; shopping mall rental; and franchise activities. Carrefour SA was founded in 1959 and is headquartered in Massy, France.",
   "longName": "Carrefour SA",
-  "marketCap": 9488607232,
+  "marketCap": 9272877056,
   "numberOfAnalystOpinions": 15,
   "operatingCashflow": 3958000128,
   "operatingMargins": 0.0257,
   "payoutRatio": 0.7462,
-  "priceToBook": 0.8577,
+  "priceToBook": 0.8382,
   "profitMargins": 0.0089,
   "quickRatio": 0.576,
   "quoteType": "EQUITY",
@@ -51,7 +57,7 @@
   "targetMeanPrice": 15.37,
   "totalCash": 5239000064,
   "totalDebt": 21874999296,
-  "trailingPE": 6.2395
+  "trailingPE": 6.0977
  },
  "v": 3
 }

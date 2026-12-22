@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-15",
+ "aggiornato": "2026-12-22",
  "dati": {
   "beta": 0.938,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 2061178000.0,
+    "2023": 2181003000.0,
+    "2024": 2700449000.0,
+    "2025": 2822512000.0
+   },
    "utile_netto": {
     "2022": 500449000.0,
     "2023": 306009000.0,
@@ -22,24 +28,24 @@
   "debito_netto": 9126512768,
   "debito_netto_su_ebitda": 5.74,
   "debtToEquity": 89.5,
-  "dividendYield": 6.1,
+  "dividendYield": 6.12,
   "ebitda": 1588985984,
-  "enterpriseToEbitda": 16.277,
+  "enterpriseToEbitda": 16.42,
   "fiftyTwoWeekHigh": 22.95,
   "fiftyTwoWeekLow": 15.7,
   "financialCurrency": "USD",
-  "forwardPE": 165.8333,
+  "forwardPE": 146.2857,
   "freeCashflow": 1613404928,
   "grossMargins": 0.5615,
   "industry": "REIT - Healthcare Facilities",
   "longBusinessSummary": "Healthpeak Properties, Inc. is a fully integrated real estate investment trust (REIT) and S&P 500 company. Healthpeak owns, operates, and develops high-quality real estate for healthcare discovery and delivery. Healthpeak Properties, Inc. is based in Denver, Colorado. Healthpeak Properties, Inc. was incorporated in 1985 in Maryland.",
   "longName": "Healthpeak Properties, Inc.",
-  "marketCap": 14447772672,
+  "marketCap": 14868864000,
   "numberOfAnalystOpinions": 19,
   "operatingCashflow": 1270524032,
   "operatingMargins": 0.1574,
   "payoutRatio": 2.2593,
-  "priceToBook": 1.7444,
+  "priceToBook": 1.7952,
   "profitMargins": 0.1232,
   "quickRatio": 1.045,
   "quoteType": "EQUITY",
@@ -51,7 +57,7 @@
   "targetMeanPrice": 22.5,
   "totalCash": 544217984,
   "totalDebt": 9670730752,
-  "trailingPE": 36.8518
+  "trailingPE": 37.2364
  },
  "v": 3
 }

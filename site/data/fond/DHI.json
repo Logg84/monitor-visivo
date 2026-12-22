@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-15",
+ "aggiornato": "2026-12-22",
  "dati": {
   "beta": 1.341,
   "bilancio_annuale": {
+   "ricavi": {
+    "2023": 35460400000.0,
+    "2024": 36801400000.0,
+    "2025": 34250400000.0,
+    "2026": 33043400000.0
+   },
    "utile_netto": {
     "2023": 4745700000.0,
     "2024": 4756400000.0,
@@ -22,25 +28,25 @@
   "debito_netto": 4118899840,
   "debito_netto_su_ebitda": 1.03,
   "debtToEquity": 26.057,
-  "dividendYield": 1.44,
+  "dividendYield": 1.51,
   "earningsGrowth": -0.125,
   "ebitda": 4009299968,
-  "enterpriseToEbitda": 10.467,
+  "enterpriseToEbitda": 9.737,
   "fiftyTwoWeekHigh": 170.79,
-  "fiftyTwoWeekLow": 130.4,
+  "fiftyTwoWeekLow": 127.78,
   "financialCurrency": "USD",
-  "forwardPE": 12.5264,
+  "forwardPE": 12.1444,
   "freeCashflow": 2339000064,
   "grossMargins": 0.2119,
   "industry": "Residential Construction",
   "longBusinessSummary": "D.R. Horton, Inc. operates as a homebuilding company in East, North, Southeast, South Central, Southwest, and Northwest regions in the United States. It engages in the acquisition and development of land; and construction and sale of residential homes in 128 markets across 38 states under the names of D.R. Horton. The company also constructs and sells single-family detached homes; and attached homes, such as townhomes and duplexes. In addition, it provides mortgage financing and title agency services; and engages in the residential lot development business. Further, the company develops, constructs, owns, leases, and sells multi-family and single-family rental properties; conducts insurance-related operations; and owns water rights and other water-related assets, as well as non-residential real estate, including ranch land and improvements. It primarily serves homebuyers. D.R. Horton, Inc. was founded in 1978 and is headquartered in Arlington, Texas.",
   "longName": "D.R. Horton, Inc.",
-  "marketCap": 35952750592,
+  "marketCap": 34744520704,
   "numberOfAnalystOpinions": 14,
   "operatingCashflow": 3507200000,
   "operatingMargins": 0.1178,
   "payoutRatio": 0.178,
-  "priceToBook": 1.5798,
+  "priceToBook": 1.5267,
   "profitMargins": 0.0874,
   "quickRatio": 0.464,
   "quoteType": "EQUITY",
@@ -49,10 +55,10 @@
   "returnOnEquity": 0.1212,
   "revenueGrowth": -0.032,
   "sector": "Consumer Cyclical",
-  "targetMeanPrice": 148.1429,
+  "targetMeanPrice": 146.7143,
   "totalCash": 2060400000,
   "totalDebt": 6179299840,
-  "trailingPE": 13.6687
+  "trailingPE": 12.8566
  },
  "v": 3
 }

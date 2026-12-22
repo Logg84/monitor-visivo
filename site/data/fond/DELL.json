@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-15",
+ "aggiornato": "2026-12-22",
  "dati": {
   "beta": 1.509,
   "bilancio_annuale": {
+   "ricavi": {
+    "2023": 102301000000.0,
+    "2024": 88425000000.0,
+    "2025": 95567000000.0,
+    "2026": 113538000000.0
+   },
    "utile_netto": {
     "2023": 2442000000.0,
     "2024": 3388000000.0,
@@ -21,25 +27,25 @@
   "currentRatio": 1.049,
   "debito_netto": 25003999232,
   "debito_netto_su_ebitda": 1.08,
-  "dividendYield": 0.84,
+  "dividendYield": 0.72,
   "earningsGrowth": 2.868,
   "ebitda": 23050000384,
-  "enterpriseToEbitda": 9.163,
+  "enterpriseToEbitda": 10.706,
   "fiftyTwoWeekHigh": 595.51,
   "fiftyTwoWeekLow": 110.22,
   "financialCurrency": "USD",
-  "forwardPE": 8.5323,
+  "forwardPE": 9.9834,
   "freeCashflow": 5141374976,
   "grossMargins": 0.2013,
   "industry": "Computer Hardware",
   "longBusinessSummary": "Dell Technologies Inc. designs, develops, manufactures, markets, sells, and supports various comprehensive and integrated solutions, products, and services in the Americas, Europe, the Middle East, Asia, and internationally. The company operates through Infrastructure Solutions Group (ISG) and Client Solutions Group (CSG) segments. The ISG segment provides modern and traditional storage solutions, including all-flash, purpose-built, hyper-converged infrastructure, software-defined storage, and general-purpose and AI-optimized servers. This segment also offers networking products and services comprising wide area network infrastructure, data center and edge networking switches, and cables and optics that help its business customers to transform and modernize their infrastructure and complementing its server and storage solutions; and software, peripherals, and services, including consulting and support, and deployment. The CSG segment provides notebooks, desktops, and workstations and…",
   "longName": "Dell Technologies Inc.",
-  "marketCap": 185999638528,
-  "numberOfAnalystOpinions": 25,
+  "marketCap": 217438142464,
+  "numberOfAnalystOpinions": 26,
   "operatingCashflow": 15438999552,
   "operatingMargins": 0.1132,
   "payoutRatio": 0.1018,
-  "priceToBook": -415.4596,
+  "priceToBook": -482.3237,
   "profitMargins": 0.0866,
   "quickRatio": 0.594,
   "quoteType": "EQUITY",
@@ -47,10 +53,10 @@
   "returnOnAssets": 0.1089,
   "revenueGrowth": 1.034,
   "sector": "Technology",
-  "targetMeanPrice": 477.24,
+  "targetMeanPrice": 474.6538,
   "totalCash": 13553000448,
   "totalDebt": 38556999680,
-  "trailingPE": 12.2858
+  "trailingPE": 14.5179
  },
  "v": 3
 }

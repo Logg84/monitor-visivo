@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-15",
+ "aggiornato": "2026-12-22",
  "dati": {
   "beta": 3.407,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 3194208000.0,
+    "2023": 3108383000.0,
+    "2024": 6564028000.0,
+    "2025": 7181325000.0
+   },
    "utile_netto": {
     "2022": -2624949000.0,
     "2023": 94871000.0,
@@ -25,22 +31,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": 0.674,
   "ebitda": 271502016,
-  "enterpriseToEbitda": 85.212,
+  "enterpriseToEbitda": 87.299,
   "fiftyTwoWeekHigh": 263.07,
-  "fiftyTwoWeekLow": 88.85,
+  "fiftyTwoWeekLow": 84.7,
   "financialCurrency": "USD",
-  "forwardPE": 36.2563,
+  "forwardPE": 38.9786,
   "freeCashflow": 3681990144,
   "grossMargins": 0.8532,
   "industry": "Financial Data & Stock Exchanges",
   "longBusinessSummary": "Coinbase Global, Inc. operates platform for crypto assets in the United States and internationally. It provides the primary financial account in the crypto economy for consumers; a brokerage platform with a pool of liquidity across the crypto marketplace for institutions; and a suite of products granting access to build onchain for developers. The company was founded in 2012 and is based in New York, New York.",
   "longName": "Coinbase Global, Inc.",
-  "marketCap": 23908139008,
+  "marketCap": 25703233536,
   "numberOfAnalystOpinions": 35,
   "operatingCashflow": 1409211008,
   "operatingMargins": 0.0012,
   "payoutRatio": 0.0,
-  "priceToBook": 1.715,
+  "priceToBook": 1.8438,
   "profitMargins": -0.1289,
   "quickRatio": 1.262,
   "quoteType": "EQUITY",
@@ -49,7 +55,7 @@
   "returnOnEquity": -0.0468,
   "revenueGrowth": -0.342,
   "sector": "Financial Services",
-  "targetMeanPrice": 177.276,
+  "targetMeanPrice": 172.3617,
   "totalCash": 8820883456,
   "totalDebt": 6885685760
  },

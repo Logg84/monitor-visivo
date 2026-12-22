@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-15",
+ "aggiornato": "2026-12-22",
  "dati": {
   "beta": 0.518,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 3792000000.0,
+    "2023": 4234000000.0,
+    "2024": 4684000000.0,
+    "2025": 5140000000.0
+   },
    "utile_netto": {
     "2022": 820000000.0,
     "2023": 944000000.0,
@@ -22,25 +28,25 @@
   "debito_netto": 16276999808,
   "debito_netto_su_ebitda": 5.49,
   "debtToEquity": 137.683,
-  "dividendYield": 2.26,
+  "dividendYield": 2.33,
   "earningsGrowth": 0.0,
   "ebitda": 2966000128,
-  "enterpriseToEbitda": 16.108,
+  "enterpriseToEbitda": 15.658,
   "fiftyTwoWeekHigh": 160.49,
   "fiftyTwoWeekLow": 120.57,
   "financialCurrency": "USD",
-  "forwardPE": 23.5226,
+  "forwardPE": 23.2226,
   "freeCashflow": -1630749952,
   "grossMargins": 0.6186,
   "industry": "Utilities - Regulated Water",
   "longBusinessSummary": "American Water Works Company, Inc., through its subsidiaries, provides water and wastewater services in the United States. It offers water and wastewater services on military installations; and undertakes contracts with municipal customers, primarily to operate and manage water and wastewater facilities, as well as offers other related services. The company also operates approximately 80 surface water treatment plants; 520 groundwater treatment plants; 170 wastewater treatment plants; 55,000 miles of transmission, distribution, and collection mains and pipes; 1,200 groundwater wells; 1,800 water and wastewater pumping stations; 1,100 treated water storage facilities; and 75 dams. In addition, it offers water and wastewater services to 14 states serving approximately 3.6 million active customers. The company serves residential customers; commercial customers, including food and beverage providers, commercial property developers and proprietors, and energy suppliers; fire service and…",
   "longName": "American Water Works Company, Inc.",
-  "marketCap": 30905024512,
+  "marketCap": 30510798848,
   "numberOfAnalystOpinions": 10,
   "operatingCashflow": 2297999872,
   "operatingMargins": 0.3767,
   "payoutRatio": 0.596,
-  "priceToBook": 2.5903,
+  "priceToBook": 2.5573,
   "profitMargins": 0.2126,
   "quickRatio": 0.289,
   "quoteType": "EQUITY",
@@ -52,7 +58,7 @@
   "targetMeanPrice": 142.8,
   "totalCash": 150000000,
   "totalDebt": 16426999808,
-  "trailingPE": 26.8547
+  "trailingPE": 26.5121
  },
  "v": 3
 }

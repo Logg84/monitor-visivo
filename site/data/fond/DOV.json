@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-15",
+ "aggiornato": "2026-12-22",
  "dati": {
   "beta": 1.087,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 7844174000.0,
+    "2023": 7684476000.0,
+    "2024": 7745909000.0,
+    "2025": 8092571000.0
+   },
    "utile_netto": {
     "2022": 1065376000.0,
     "2023": 1056828000.0,
@@ -22,25 +28,25 @@
   "debito_netto": 1571415040,
   "debito_netto_su_ebitda": 0.8,
   "debtToEquity": 42.753,
-  "dividendYield": 1.1,
+  "dividendYield": 1.07,
   "earningsGrowth": 0.129,
   "ebitda": 1959284992,
-  "enterpriseToEbitda": 13.784,
+  "enterpriseToEbitda": 14.2,
   "fiftyTwoWeekHigh": 237.54,
   "fiftyTwoWeekLow": 184.0,
   "financialCurrency": "USD",
-  "forwardPE": 15.9766,
+  "forwardPE": 16.5852,
   "freeCashflow": 863526400,
   "grossMargins": 0.4023,
   "industry": "Specialty Industrial Machinery",
   "longBusinessSummary": "Dover Corporation provides equipment and components, consumable supplies, aftermarket parts, software and digital solutions, and support services worldwide. The company's Engineered Products segment provides various equipment, component, software, solution, and services that are used in vehicle aftermarket, aerospace and defense, industrial winch and hoist, and fluid dispensing end-market. This segment offers software solutions and services used in light and heavy-duty vehicle lifts, wheel service equipment, vehicle diagnostics, and vehicle collision repair solutions; winches, hoists, bearings, drives, and electric monitoring system; and radio frequency and microwave filters and switches, and signal intelligence solutions, as well as soldering and fluid dispensing solutions. Its Clean Energy & Fueling segment offers component, equipment, and software and service solution enabling safe storage and transport of fuel, cryogenic gases, and hazardous fluids, as well as operation of retail…",
   "longName": "Dover Corporation",
-  "marketCap": 25098551296,
+  "marketCap": 26030936064,
   "numberOfAnalystOpinions": 20,
   "operatingCashflow": 1406178048,
   "operatingMargins": 0.1828,
   "payoutRatio": 0.2433,
-  "priceToBook": 3.2869,
+  "priceToBook": 3.409,
   "profitMargins": 0.136,
   "quickRatio": 1.281,
   "quoteType": "EQUITY",
@@ -49,10 +55,10 @@
   "returnOnEquity": 0.152,
   "revenueGrowth": 0.075,
   "sector": "Industrials",
-  "targetMeanPrice": 234.65,
+  "targetMeanPrice": 233.6,
   "totalCash": 1693175040,
   "totalDebt": 3264590080,
-  "trailingPE": 22.0187
+  "trailingPE": 22.8366
  },
  "v": 3
 }

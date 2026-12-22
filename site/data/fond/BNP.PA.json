@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-15",
+ "aggiornato": "2026-12-22",
  "dati": {
   "beta": 1.043,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 45430000000.0,
+    "2023": 45874000000.0,
+    "2024": 48831000000.0,
+    "2025": 51223000000.0
+   },
    "utile_netto": {
     "2022": 9848000000.0,
     "2023": 10975000000.0,
@@ -13,21 +19,21 @@
   "country": "France",
   "currency": "EUR",
   "debito_netto": -534314942464,
-  "dividendYield": 7.04,
+  "dividendYield": 7.11,
   "earningsGrowth": 0.082,
   "fiftyTwoWeekHigh": 113.82,
-  "fiftyTwoWeekLow": 78.81,
+  "fiftyTwoWeekLow": 78.83,
   "financialCurrency": "EUR",
-  "forwardPE": 6.9605,
+  "forwardPE": 7.2578,
   "grossMargins": 0.0,
   "industry": "Banks - Regional",
   "longBusinessSummary": "BNP Paribas SA provides various banking and financial products and services in Europe, the Middle East, Africa, the Americas, and the Asia Pacific. It operates through three divisions: Corporate & Institutional Banking; Commercial, Personal Banking & Services; and Investment & Protection Services. The Corporate & Institutional Banking division offers capital market, securities, financing, risk management, securities clearing, custody, consulting, transaction banking, cash management, investment banking, and financial advisory services for corporate and institutional clients. Its Commercial, Personal Banking & Services division provides financing and equipment leasing services, lending, investment, financial and non-financial services, mobility, and digital banking services, as well as current accounts, savings products, bancassurance, insurance products and services, and consumer loans. The Investment & Protection Services division provides protection, savings, investment, and real…",
   "longName": "BNP Paribas SA",
-  "marketCap": 98793439232,
+  "marketCap": 103013040128,
   "numberOfAnalystOpinions": 19,
   "operatingMargins": 0.3729,
   "payoutRatio": 0.5073,
-  "priceToBook": 0.814,
+  "priceToBook": 0.8488,
   "profitMargins": 0.2656,
   "quoteType": "EQUITY",
   "recommendationKey": "buy",
@@ -38,7 +44,7 @@
   "targetMeanPrice": 121.4979,
   "totalCash": 1264931962880,
   "totalDebt": 730617020416,
-  "trailingPE": 7.8863
+  "trailingPE": 8.2231
  },
  "v": 3
 }

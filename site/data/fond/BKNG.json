@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-15",
+ "aggiornato": "2026-12-22",
  "dati": {
   "beta": 1.138,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 17090000000.0,
+    "2023": 21365000000.0,
+    "2024": 23739000000.0,
+    "2025": 26917000000.0
+   },
    "utile_netto": {
     "2022": 3058000000.0,
     "2023": 4289000000.0,
@@ -21,25 +27,25 @@
   "currentRatio": 1.115,
   "debito_netto": 4990000128,
   "debito_netto_su_ebitda": 0.51,
-  "dividendYield": 1.11,
+  "dividendYield": 1.13,
   "earningsGrowth": 0.068,
   "ebitda": 9831999488,
-  "enterpriseToEbitda": 11.96,
-  "fiftyTwoWeekHigh": 220.806,
+  "enterpriseToEbitda": 11.948,
+  "fiftyTwoWeekHigh": 220.7536,
   "fiftyTwoWeekLow": 143.55,
   "financialCurrency": "USD",
-  "forwardPE": 11.9583,
+  "forwardPE": 12.4946,
   "freeCashflow": 7609124864,
   "grossMargins": 0.8718,
   "industry": "Travel Services",
   "longBusinessSummary": "Booking Holdings Inc., together with its subsidiaries, provides online and traditional travel and restaurant reservations and related services in the United States, the Netherlands, the United Kingdom, and internationally. The company operates Booking.com, which offers online accommodation reservations; and Priceline, which provides discount travel reservations services, as well as online accommodation, flight, rental car reservation services, vacation packages, cruises, activity, and affiliate programs. It also operates Agoda that offers online accommodation reservation, flight, ground transportation, and attractions. In addition, the company operates KAYAK, an online meta-search service that allows consumers to search and compare travel itineraries and prices; and OpenTable for booking online restaurant reservations, as well as reservation management services to restaurants. Further, it offers travel-related insurance products, payment facilitation, and restaurant management…",
   "longName": "Booking Holdings Inc.",
-  "marketCap": 108959662080,
+  "marketCap": 113659863040,
   "numberOfAnalystOpinions": 35,
   "operatingCashflow": 9560999936,
   "operatingMargins": 0.3285,
   "payoutRatio": 0.1784,
-  "priceToBook": -10.5025,
+  "priceToBook": -10.9556,
   "profitMargins": 0.2552,
   "quickRatio": 1.039,
   "quoteType": "EQUITY",
@@ -47,10 +53,10 @@
   "returnOnAssets": 0.2025,
   "revenueGrowth": -0.013,
   "sector": "Consumer Cyclical",
-  "targetMeanPrice": 214.4857,
+  "targetMeanPrice": 213.4286,
   "totalCash": 15813999616,
   "totalDebt": 20803999744,
-  "trailingPE": 15.8905
+  "trailingPE": 16.5759
  },
  "v": 3
 }

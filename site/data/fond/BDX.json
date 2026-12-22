@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-15",
+ "aggiornato": "2026-12-22",
  "dati": {
   "beta": 0.243,
   "bilancio_annuale": {
+   "ricavi": {
+    "2023": 19372000000.0,
+    "2024": 16820000000.0,
+    "2025": 18544000000.0,
+    "2026": 19457000000.0
+   },
    "utile_netto": {
     "2022": 1779000000.0,
     "2023": 1484000000.0,
@@ -22,25 +28,25 @@
   "debito_netto": 16148999872,
   "debito_netto_su_ebitda": 2.96,
   "debtToEquity": 68.398,
-  "dividendYield": 2.03,
+  "dividendYield": 2.05,
   "earningsGrowth": 0.486,
   "ebitda": 5449999872,
-  "enterpriseToEbitda": 13.329,
+  "enterpriseToEbitda": 13.272,
   "fiftyTwoWeekHigh": 222.78,
   "fiftyTwoWeekLow": 140.11,
   "financialCurrency": "USD",
-  "forwardPE": 14.2964,
+  "forwardPE": 14.6015,
   "freeCashflow": 4437000192,
   "grossMargins": 0.4736,
   "industry": "Medical Instruments & Supplies",
   "longBusinessSummary": "Becton, Dickinson and Company develops, manufactures, and sells medical supplies, devices, laboratory equipment, and diagnostic products for healthcare institutions, physicians, clinical laboratories, reference laboratories, pharmaceutical industry, and the general public worldwide. It operates through Medical Essentials, Connected Care, BioPharma Systems, and Interventional segments. The company provides peripheral intravenous (IV) and advanced peripheral catheters, central lines, acute dialysis catheters, vascular access technology, vascular care and preparation products, needle-free IV connectors and extensions sets, closed-system drug transfer devices, hazardous drug detections, hypodermic syringes and needles, anesthesia needles and trays, enteral syringes, and sharps disposal systems; IV medication safety and infusion therapy delivery systems, medication compounding workflow system, automated medication dispensing and supply management systems, informatics and analytics and…",
   "longName": "Becton, Dickinson and Company",
-  "marketCap": 55294140416,
+  "marketCap": 56635359232,
   "numberOfAnalystOpinions": 16,
   "operatingCashflow": 3440000000,
   "operatingMargins": 0.1651,
   "payoutRatio": 0.83,
-  "priceToBook": 2.2435,
+  "priceToBook": 2.2937,
   "profitMargins": 0.0588,
   "quickRatio": 0.367,
   "quoteType": "EQUITY",
@@ -52,7 +58,7 @@
   "targetMeanPrice": 228.0625,
   "totalCash": 733000000,
   "totalDebt": 16881999872,
-  "trailingPE": 40.3083
+  "trailingPE": 41.2095
  },
  "v": 3
 }

@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-15",
+ "aggiornato": "2026-12-22",
  "dati": {
   "beta": 0.696,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 5650600000.0,
+    "2023": 5867800000.0,
+    "2024": 6240900000.0,
+    "2025": 6466400000.0
+   },
    "utile_netto": {
     "2022": 466700000.0,
     "2023": 503700000.0,
@@ -22,25 +28,25 @@
   "debito_netto": 2100000000,
   "debito_netto_su_ebitda": 1.71,
   "debtToEquity": 178.527,
-  "dividendYield": 2.8,
+  "dividendYield": 2.85,
   "earningsGrowth": -0.25,
   "ebitda": 1224600064,
-  "enterpriseToEbitda": 13.687,
+  "enterpriseToEbitda": 13.473,
   "fiftyTwoWeekHigh": 33.31,
   "fiftyTwoWeekLow": 24.58,
   "financialCurrency": "EUR",
-  "forwardPE": 20.1174,
+  "forwardPE": 20.1961,
   "freeCashflow": -12262500,
   "grossMargins": 0.2938,
   "industry": "Consulting Services",
   "longBusinessSummary": "Bureau Veritas SA provides laboratory testing, inspection, and certification services. It operates through six segments: Marine & Offshore; Agri-Food & Commodities; Industry; Buildings & Infrastructure; Certification; and Consumer Products services. The company engages in inspecting, analyzing, auditing, and certifying the products, assets, and management systems of its clients in relation to regulatory or self-imposed standards, as well as issues compliance reports. It also provides technical services, including asset integrity management for marine and offshore; post accident expertise, risk assessment for the offshore industry, marine accident investigations, pre- and post salvage advice, and refloating of vessels; inspection, audit, certification, and testing services for oil and petrochemicals, metals and minerals, and agri commodities; technical control, code compliance, independent technical assistance, quality assurance/quality control, construction management, and project…",
   "longName": "Bureau Veritas SA",
-  "marketCap": 14414271488,
+  "marketCap": 14356772864,
   "numberOfAnalystOpinions": 17,
   "operatingCashflow": 986099968,
   "operatingMargins": 0.156,
   "payoutRatio": 0.8142,
-  "priceToBook": 8.7302,
+  "priceToBook": 8.6954,
   "profitMargins": 0.0746,
   "quickRatio": 1.101,
   "quoteType": "EQUITY",
@@ -49,10 +55,10 @@
   "returnOnEquity": 0.3293,
   "revenueGrowth": 0.02,
   "sector": "Industrials",
-  "targetMeanPrice": 34.6418,
+  "targetMeanPrice": 34.6712,
   "totalCash": 942099968,
   "totalDebt": 3042099968,
-  "trailingPE": 28.8407
+  "trailingPE": 28.9821
  },
  "v": 3
 }

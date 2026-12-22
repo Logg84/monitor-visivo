@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-15",
+ "aggiornato": "2026-12-22",
  "dati": {
   "beta": 0.914,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 4537158000.0,
+    "2023": 4479358000.0,
+    "2024": 4706416000.0,
+    "2025": 4939994000.0
+   },
    "utile_netto": {
     "2022": 452263000.0,
     "2023": 519118000.0,
@@ -21,25 +27,25 @@
   "currentRatio": 0.488,
   "debito_netto": 4892788224,
   "debito_netto_su_ebitda": 4.69,
-  "dividendYield": 2.17,
+  "dividendYield": 2.2,
   "earningsGrowth": 0.127,
   "ebitda": 1042630016,
-  "enterpriseToEbitda": 16.244,
-  "fiftyTwoWeekHigh": 442.35,
+  "enterpriseToEbitda": 16.234,
+  "fiftyTwoWeekHigh": 431.94,
   "fiftyTwoWeekLow": 282.0,
   "financialCurrency": "USD",
-  "forwardPE": 17.4675,
+  "forwardPE": 17.717,
   "freeCashflow": 566022976,
   "grossMargins": 0.2887,
   "industry": "Restaurants",
   "longBusinessSummary": "Domino's Pizza, Inc. operates as a pizza company worldwide. The company operates through three segments: U.S. Stores, International Franchise, and Supply Chain. It offers pizzas under the Domino's brand name through company-owned and franchised stores. The company also provides bread products, wings, boneless chicken, pastas, oven-baked sandwiches, soft drink products and desserts. In addition, it offers parmesan stuffed crust pizza; spicy chicken bacon ranch specialty pizza; and garlic, and cinnamon bread bites, as well as croissant, chocolate volcano, and chicken burst pizzas. Domino's Pizza, Inc. was founded in 1960 and is based in Ann Arbor, Michigan.",
   "longName": "Domino's Pizza, Inc.",
-  "marketCap": 11844718592,
+  "marketCap": 12011008000,
   "numberOfAnalystOpinions": 28,
   "operatingCashflow": 760406976,
   "operatingMargins": 0.195,
   "payoutRatio": 0.4248,
-  "priceToBook": -2.9947,
+  "priceToBook": -3.0367,
   "profitMargins": 0.1203,
   "quickRatio": 0.274,
   "quoteType": "EQUITY",
@@ -47,10 +53,10 @@
   "returnOnAssets": 0.3604,
   "revenueGrowth": 0.034,
   "sector": "Consumer Cyclical",
-  "targetMeanPrice": 358.8571,
+  "targetMeanPrice": 361.3571,
   "totalCash": 229035008,
   "totalDebt": 5121823232,
-  "trailingPE": 19.8383
+  "trailingPE": 19.7469
  },
  "v": 3
 }

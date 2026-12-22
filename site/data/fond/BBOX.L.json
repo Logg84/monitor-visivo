@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-15",
+ "aggiornato": "2026-12-22",
  "dati": {
   "bilancio_annuale": {
    "utile_netto": {
@@ -13,15 +13,15 @@
   "fiftyTwoWeekHigh": 175.0,
   "fiftyTwoWeekLow": 138.0,
   "financialCurrency": "GBP",
-  "forwardPE": 15.1123,
+  "forwardPE": 15.8139,
   "longName": "Tritax Big Box Ord",
-  "marketCap": 4099076864,
-  "numberOfAnalystOpinions": 13,
-  "priceToBook": 0.7543,
+  "marketCap": 4289391616,
+  "numberOfAnalystOpinions": 14,
+  "priceToBook": 0.7893,
   "quoteType": "EQUITY",
   "recommendationKey": "strong_buy",
-  "targetMeanPrice": 194.077,
-  "trailingPE": 14.0
+  "targetMeanPrice": 192.357,
+  "trailingPE": 14.65
  },
  "v": 3
 }

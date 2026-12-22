@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-15",
+ "aggiornato": "2026-12-22",
  "dati": {
   "beta": 1.326,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 17489000000.0,
+    "2023": 20051000000.0,
+    "2024": 19713000000.0,
+    "2025": 20398000000.0
+   },
    "utile_netto": {
     "2022": 594000000.0,
     "2023": 2938000000.0,
@@ -24,22 +30,22 @@
   "debtToEquity": 64.804,
   "dividendYield": 0.0,
   "ebitda": 3204999936,
-  "enterpriseToEbitda": 3.823,
+  "enterpriseToEbitda": 3.942,
   "fiftyTwoWeekHigh": 88.93,
-  "fiftyTwoWeekLow": 34.145,
+  "fiftyTwoWeekLow": 33.75,
   "financialCurrency": "USD",
-  "forwardPE": 5.6766,
+  "forwardPE": 6.1068,
   "freeCashflow": 1552000000,
   "grossMargins": 0.1904,
   "industry": "Auto Parts",
   "longBusinessSummary": "Aptiv PLC, an industrial technology company, provides hardware and software solutions to support automotive and other industries in North America, Europe, the Middle East, Africa, the Asia Pacific, and South America. It operates through three segments: Advanced Safety and User Experience, Engineered Components, and Electrical Distribution Systems. The company offers active safety, user experience and smart vehicle compute, and software products for vehicle safety and security, including intelligent sensors, compute platforms, and software tools and services. It also provides connection systems, interconnects, and cable management and protection solutions for the distribution of power, signal, and data. Aptiv PLC was incorporated in 2011 and is based in Schaffhausen, Switzerland.",
   "longName": "Aptiv PLC",
-  "marketCap": 6917035520,
+  "marketCap": 7451451392,
   "numberOfAnalystOpinions": 19,
   "operatingCashflow": 1087000064,
   "operatingMargins": 0.1079,
   "payoutRatio": 0.0,
-  "priceToBook": 0.7919,
+  "priceToBook": 0.8531,
   "profitMargins": 0.0374,
   "quickRatio": 1.203,
   "quoteType": "EQUITY",
@@ -51,7 +57,7 @@
   "targetMeanPrice": 55.5789,
   "totalCash": 670000000,
   "totalDebt": 5695000064,
-  "trailingPE": 9.5447
+  "trailingPE": 10.2821
  },
  "v": 3
 }

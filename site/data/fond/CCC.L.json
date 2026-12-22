@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-15",
+ "aggiornato": "2026-12-22",
  "dati": {
   "beta": 1.029,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 6470500000.0,
+    "2023": 6922800000.0,
+    "2024": 6964800000.0,
+    "2025": 9193900000.0
+   },
    "utile_netto": {
     "2022": 182800000.0,
     "2023": 197600000.0,
@@ -22,25 +28,25 @@
   "debito_netto": -133000000,
   "debito_netto_su_ebitda": -0.36,
   "debtToEquity": 20.489,
-  "dividendYield": 1.79,
+  "dividendYield": 1.64,
   "earningsGrowth": 1.037,
   "ebitda": 366300000,
-  "enterpriseToEbitda": 12.57,
+  "enterpriseToEbitda": 13.974,
   "fiftyTwoWeekHigh": 6045.0,
   "fiftyTwoWeekLow": 2794.0,
   "financialCurrency": "GBP",
-  "forwardPE": 14.833,
+  "forwardPE": 16.2014,
   "freeCashflow": 287937504,
   "grossMargins": 0.1077,
   "industry": "Information Technology Services",
   "longBusinessSummary": "Computacenter plc provides technology and services to corporate and public sector organizations in the United Kingdom, Germany, Western Europe, North America, and internationally. It offers procurement, specialist, software, logistical, technical, and circular technology sourcing services; IT strategy and advisory, integration, deployment, and support services; and managed services. The company also provides workplace solutions, including IT support, field and onsite support services, Productivity and Teamwork technology sourcing, modern endpoint, device lifecycle management, IT asset management, print solutions, and technology sourcing; cloud and applications solution, such as custom application, business automation, application platforms, data and AI platforms, and cloud services; infrastructure services, data center and edge platforms, relocation and migration, and operational resilience services; and software-defined (SD) wide area network service, proactive and reactive services,…",
   "longName": "Computacenter plc",
-  "marketCap": 4766766592,
+  "marketCap": 5284163072,
   "numberOfAnalystOpinions": 11,
   "operatingCashflow": 376800000,
   "operatingMargins": 0.0275,
   "payoutRatio": 0.3851,
-  "priceToBook": 4.8433,
+  "priceToBook": 5.3689,
   "profitMargins": 0.0169,
   "quickRatio": 0.751,
   "quoteType": "EQUITY",
@@ -52,7 +58,7 @@
   "targetMeanPrice": 6166.0913,
   "totalCash": 333400000,
   "totalDebt": 200400000,
-  "trailingPE": 23.4124
+  "trailingPE": 25.9536
  },
  "v": 3
 }

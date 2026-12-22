@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-15",
+ "aggiornato": "2026-12-22",
  "dati": {
   "beta": 1.878,
   "bilancio_annuale": {
+   "ricavi": {
+    "2023": 1655255000.0,
+    "2024": 1518056000.0,
+    "2025": 1443276000.0,
+    "2026": 1546890000.0
+   },
    "utile_netto": {
     "2023": -10274000.0,
     "2024": -38146000.0,
@@ -24,26 +30,26 @@
   "debtToEquity": 14.875,
   "dividendYield": 0.0,
   "ebitda": 114718000,
-  "enterpriseToEbitda": 17.361,
-  "fiftyTwoWeekHigh": 20.26,
+  "enterpriseToEbitda": 19.935,
+  "fiftyTwoWeekHigh": 21.0,
   "fiftyTwoWeekLow": 12.44,
   "financialCurrency": "USD",
-  "forwardPE": 9.1263,
+  "forwardPE": 10.3889,
   "freeCashflow": 69889376,
   "grossMargins": 0.4433,
   "industry": "Consumer Electronics",
   "longBusinessSummary": "Sonos, Inc., together with its subsidiaries, designs, develops, manufactures, and sells audio products and services in the Americas, Europe, the Middle East, Africa, and the Asia Pacific. The company offers wireless, portable, plug-in, and home theater speakers; headphones, soundbars, audio components, and accessories. It offers its products through physical stores, websites, online retailers, and custom installers. The company was formerly known as Rincon Audio, Inc. and changed its name to Sonos, Inc. in May 2004. Sonos, Inc. was incorporated in 2002 and is headquartered in Santa Barbara, California.",
   "longName": "Sonos, Inc.",
-  "marketCap": 2125763712,
+  "marketCap": 2419865088,
   "numberOfAnalystOpinions": 4,
   "operatingCashflow": 144666000,
   "operatingMargins": 0.0462,
   "payoutRatio": 0.0,
-  "priceToBook": 5.4841,
+  "priceToBook": 6.2428,
   "profitMargins": 0.0579,
   "quickRatio": 0.753,
   "quoteType": "EQUITY",
-  "recommendationKey": "strong_buy",
+  "recommendationKey": "none",
   "returnOnAssets": 0.0508,
   "returnOnEquity": 0.2412,
   "revenueGrowth": 0.196,
@@ -51,7 +57,7 @@
   "targetMeanPrice": 19.625,
   "totalCash": 227138000,
   "totalDebt": 57652000,
-  "trailingPE": 24.7534
+  "trailingPE": 27.4267
  },
  "v": 3
 }

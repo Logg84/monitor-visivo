@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-15",
+ "aggiornato": "2026-12-22",
  "dati": {
   "beta": 1.393,
   "bilancio_annuale": {
+   "ricavi": {
+    "2023": 4386549000.0,
+    "2024": 4014955000.0,
+    "2025": 4769507000.0,
+    "2026": 6466491000.0
+   },
    "utile_netto": {
     "2022": 152902000.0,
     "2023": 254827000.0,
@@ -25,22 +31,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": 10.296,
   "ebitda": 1170505984,
-  "enterpriseToEbitda": 31.101,
+  "enterpriseToEbitda": 36.381,
   "fiftyTwoWeekHigh": 637.51,
-  "fiftyTwoWeekLow": 201.7,
+  "fiftyTwoWeekLow": 216.07,
   "financialCurrency": "USD",
-  "forwardPE": 13.3743,
+  "forwardPE": 14.7983,
   "freeCashflow": 350984128,
   "grossMargins": 0.4336,
   "industry": "Communication Equipment",
   "longBusinessSummary": "Ciena Corporation, a network technology company, provides hardware, software, and services for various network operators in the Americas, Europe, the Middle East, Africa, the Asia Pacific, Japan, and India. It operates through Networking Platforms, Platform Software and Services, Blue Planet Automation Software and Services, and Global Services segments. The Networking Platforms segment consists optical networking; and routing, and switching products and services. This segment products include the 6500 Packet-Optical Platform, Waveserver modular interconnect system, the 6500 Reconfigurable Line System, and coherent pluggable transceivers; and the 3000 family of service delivery platforms and the 5000 family of service aggregation, as well as the 8100 Coherent Routing platforms and virtualization software. The Platform Software and Services segment offers navigator network control suite; and software subscription services, consulting, network migration and integration, installation and…",
   "longName": "Ciena Corporation",
-  "marketCap": 34841006080,
-  "numberOfAnalystOpinions": 20,
+  "marketCap": 38550634496,
+  "numberOfAnalystOpinions": 21,
   "operatingCashflow": 943881984,
   "operatingMargins": 0.1515,
   "payoutRatio": 0.0,
-  "priceToBook": 11.1152,
+  "priceToBook": 12.2986,
   "profitMargins": 0.1312,
   "quickRatio": 2.477,
   "quoteType": "EQUITY",
@@ -49,10 +55,10 @@
   "returnOnEquity": 0.2893,
   "revenueGrowth": 0.33,
   "sector": "Technology",
-  "targetMeanPrice": 376.3745,
+  "targetMeanPrice": 373.2138,
   "totalCash": 2348421888,
   "totalDebt": 3320052992,
-  "trailingPE": 42.3046
+  "trailingPE": 46.809
  },
  "v": 3
 }

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-15",
+ "aggiornato": "2026-12-22",
  "dati": {
   "beta": 0.973,
   "bilancio_annuale": {
@@ -22,29 +22,29 @@
   "debito_netto": -212502016,
   "debito_netto_su_ebitda": -0.31,
   "debtToEquity": 12.492,
-  "dividendYield": 5.62,
+  "dividendYield": 5.68,
   "earningsGrowth": -0.097,
   "ebitda": 690785024,
-  "enterpriseToEbitda": 6.94,
+  "enterpriseToEbitda": 7.011,
   "fiftyTwoWeekHigh": 40.39,
   "fiftyTwoWeekLow": 30.74,
   "financialCurrency": "EUR",
-  "forwardPE": 8.9234,
+  "forwardPE": 9.5467,
   "freeCashflow": 95920624,
   "grossMargins": 0.5995,
   "industry": "Asset Management",
   "longBusinessSummary": "Azimut Holding S.p.A. provides asset management and advisory solutions in Italy, Europe, the Middle East, the Americas, and the Asia-Pacific. It offers public and private markets, discretionary portfolio management, and token and digital asset solutions; advisory services; corporate investment banking and fintech solutions; mutual funds harmonized with the UCITS directive; alternative investment funds and open pension funds; and individual management of investment portfolios on behalf of third parties. The company also provides private insurance, unit linked insurance plans, and optional coverage; and pensions for individuals and companies. Azimut Holding S.p.A. was incorporated in 1990 and is headquartered in Milan, Italy.",
   "longName": "Azimut Holding S.p.A.",
-  "marketCap": 4672307712,
+  "marketCap": 4998661632,
   "numberOfAnalystOpinions": 8,
   "operatingCashflow": 834867968,
   "operatingMargins": 0.4303,
   "payoutRatio": 0.5525,
-  "priceToBook": 2.41,
+  "priceToBook": 2.5784,
   "profitMargins": 0.325,
   "quickRatio": 3.8,
   "quoteType": "EQUITY",
-  "recommendationKey": "buy",
+  "recommendationKey": "none",
   "returnOnAssets": 0.039,
   "returnOnEquity": 0.2739,
   "revenueGrowth": 0.011,
@@ -52,7 +52,7 @@
   "targetMeanPrice": 42.4875,
   "totalCash": 464423008,
   "totalDebt": 251920992,
-  "trailingPE": 9.4917
+  "trailingPE": 10.1547
  },
  "v": 3
 }

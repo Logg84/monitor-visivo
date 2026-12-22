@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-15",
+ "aggiornato": "2026-12-22",
  "dati": {
   "beta": 0.883,
   "bilancio_annuale": {
@@ -13,21 +13,21 @@
   "country": "United Kingdom",
   "currency": "GBp",
   "debito_netto": -5697961984,
-  "dividendYield": 2.86,
+  "dividendYield": 2.9,
   "earningsGrowth": 0.178,
   "fiftyTwoWeekHigh": 538.3,
   "fiftyTwoWeekLow": 361.35,
   "financialCurrency": "GBP",
-  "forwardPE": 6.1807,
+  "forwardPE": 6.4618,
   "grossMargins": 0.0,
   "industry": "Banks - Diversified",
   "longBusinessSummary": "Barclays PLC provides various financial services in the United Kingdom, Europe, the Americas, Africa, the Middle East, and Asia. The company operates through Barclays UK; Barclays UK Corporate Bank; Barclays Private Bank and Wealth Management; Barclays Investment Bank; and Barclays US Consumer Bank segments. It offers financial services, such as current accounts, savings accounts, mortgages and unsecured lending, such as credit cards and loans retail banking, wholesale banking, investment banking, wealth management, and investment management services, as well as lending products. In addition, the company engages in securities dealing activities and issuing of credit cards. The company was formerly known as Barclays Bank public limited company and changed its name to Barclays PLC in January 1985. Barclays PLC was founded in 1690 and is headquartered in London, the United Kingdom.",
   "longName": "Barclays PLC",
-  "marketCap": 51006685184,
+  "marketCap": 53326376960,
   "numberOfAnalystOpinions": 18,
   "operatingMargins": 0.3704,
   "payoutRatio": 0.2298,
-  "priceToBook": 0.8116,
+  "priceToBook": 0.8485,
   "profitMargins": 0.2822,
   "quoteType": "EQUITY",
   "recommendationKey": "buy",
@@ -38,7 +38,7 @@
   "targetMeanPrice": 565.056,
   "totalCash": 790296985600,
   "totalDebt": 784599023616,
-  "trailingPE": 7.718
+  "trailingPE": 7.9108
  },
  "v": 3
 }

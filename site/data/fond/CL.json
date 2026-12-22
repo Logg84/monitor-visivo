@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-15",
+ "aggiornato": "2026-12-22",
  "dati": {
   "beta": 0.293,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 17967000000.0,
+    "2023": 19457000000.0,
+    "2024": 20101000000.0,
+    "2025": 20382000000.0
+   },
    "utile_netto": {
     "2022": 1785000000.0,
     "2023": 2300000000.0,
@@ -22,25 +28,25 @@
   "debito_netto": 6103999744,
   "debito_netto_su_ebitda": 1.21,
   "debtToEquity": 1205.625,
-  "dividendYield": 2.21,
+  "dividendYield": 2.25,
   "earningsGrowth": 0.033,
   "ebitda": 5040999936,
-  "enterpriseToEbitda": 16.402,
+  "enterpriseToEbitda": 16.187,
   "fiftyTwoWeekHigh": 101.81,
   "fiftyTwoWeekLow": 75.96,
   "financialCurrency": "USD",
-  "forwardPE": 23.1192,
+  "forwardPE": 23.2691,
   "freeCashflow": 3373499904,
   "grossMargins": 0.6064,
   "industry": "Household & Personal Products",
   "longBusinessSummary": "Colgate-Palmolive Company, together with its subsidiaries, manufactures and sells consumer products in the United States and internationally. It operates through two segments: Oral, Personal and Home Care; and Pet Nutrition. The Oral, Personal and Home Care segment offers toothpaste, toothbrushes, mouthwash, bar and liquid hand soaps, shower gels, shampoos, conditioners, deodorants and antiperspirants, skin health products, dishwashing detergents, fabric conditioners, household cleaners, and other related items. This segment markets and sells its products under the Colgate, Palmolive, Darlie, elmex, hello, meridol, Sorriso, Tom's of Maine, EltaMD, Filorga, Irish Spring, Lady Speed Stick, PCA SKIN, Protex, Sanex, Softsoap, Speed Stick, Ajax, Axion, Fabuloso, Murphy, Soupline, and Suavitel brands to a range of traditional and eCommerce retailers, wholesalers, and distributors, as well as dentists and skin health professionals. It also offers pharmaceutical products for dentists and…",
   "longName": "Colgate-Palmolive Company",
-  "marketCap": 75310768128,
+  "marketCap": 75604893696,
   "numberOfAnalystOpinions": 20,
   "operatingCashflow": 4366000128,
   "operatingMargins": 0.2066,
   "payoutRatio": 0.8171,
-  "priceToBook": 261.7127,
+  "priceToBook": 262.7348,
   "profitMargins": 0.0964,
   "quickRatio": 0.529,
   "quoteType": "EQUITY",
@@ -49,10 +55,10 @@
   "returnOnEquity": 2.3174,
   "revenueGrowth": 0.046,
   "sector": "Consumer Defensive",
-  "targetMeanPrice": 102.05,
+  "targetMeanPrice": 102.35,
   "totalCash": 1612000000,
   "totalDebt": 7715999744,
-  "trailingPE": 36.8638
+  "trailingPE": 37.0078
  },
  "v": 3
 }

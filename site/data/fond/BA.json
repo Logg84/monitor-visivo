@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-15",
+ "aggiornato": "2026-12-22",
  "dati": {
   "beta": 1.315,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 66608000000.0,
+    "2023": 77794000000.0,
+    "2024": 66517000000.0,
+    "2025": 89463000000.0
+   },
    "utile_netto": {
     "2022": -4935000000.0,
     "2023": -2222000000.0,
@@ -24,22 +30,22 @@
   "debtToEquity": 738.525,
   "dividendYield": 0.0,
   "ebitda": 2012000000,
-  "enterpriseToEbitda": 73.363,
+  "enterpriseToEbitda": 77.306,
   "fiftyTwoWeekHigh": 254.35,
-  "fiftyTwoWeekLow": 149.62,
+  "fiftyTwoWeekLow": 147.97,
   "financialCurrency": "USD",
-  "forwardPE": 72.5592,
+  "forwardPE": 77.8017,
   "freeCashflow": 4723874816,
   "grossMargins": 0.0945,
   "industry": "Aerospace & Defense",
   "longBusinessSummary": "The Boeing Company, together with its subsidiaries, designs, develops, manufactures, sells, services, and supports commercial jetliners, military aircraft, satellites, missile defense, human space flight and launch systems, and services worldwide. The company operates through three segments: Commercial Airplanes; Defense, Space & Security; and Global Services. The Commercial Airplanes segment develops, produces, and markets commercial jet aircraft for passenger and cargo requirements. The Defense, Space & Security segment engages in the research, development, production, and modification of manned and unmanned military aircraft and weapons systems; strategic defense and intelligence systems, which include strategic missile and defense systems, command, control, communications, computers, intelligence, surveillance and reconnaissance, cyber and information solutions, and intelligence systems; and satellite systems, such as government and commercial satellites, and space exploration.…",
   "longName": "The Boeing Company",
-  "marketCap": 119002202112,
-  "numberOfAnalystOpinions": 27,
+  "marketCap": 127600287744,
+  "numberOfAnalystOpinions": 28,
   "operatingCashflow": 4012000000,
   "operatingMargins": -0.0029,
   "payoutRatio": 0.0,
-  "priceToBook": 18.1804,
+  "priceToBook": 19.4939,
   "profitMargins": 0.0807,
   "quickRatio": 0.306,
   "quoteType": "EQUITY",
@@ -47,10 +53,10 @@
   "returnOnAssets": -0.0011,
   "revenueGrowth": 0.039,
   "sector": "Industrials",
-  "targetMeanPrice": 233.0741,
+  "targetMeanPrice": 230.1071,
   "totalCash": 20671000576,
   "totalDebt": 48462000128,
-  "trailingPE": 15.4974
+  "trailingPE": 16.6171
  },
  "v": 3
 }

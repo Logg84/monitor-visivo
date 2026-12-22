@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-15",
+ "aggiornato": "2026-12-22",
  "dati": {
   "beta": 0.91,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 2089300000.0,
+    "2023": 1694500000.0,
+    "2024": 1628100000.0,
+    "2025": 1699400000.0
+   },
    "utile_netto": {
     "2022": 649300000.0,
     "2023": 171000000.0,
@@ -22,25 +28,24 @@
   "debito_netto": 577900000,
   "debito_netto_su_ebitda": 2.36,
   "debtToEquity": 35.787,
-  "dividendYield": 2.77,
+  "dividendYield": 2.73,
   "earningsGrowth": 0.285,
   "ebitda": 244800000,
-  "enterpriseToEbitda": 25.398,
-  "fiftyTwoWeekHigh": 4100.0,
+  "enterpriseToEbitda": 25.563,
+  "fiftyTwoWeekHigh": 4118.0,
   "fiftyTwoWeekLow": 2488.0,
   "financialCurrency": "GBP",
-  "forwardPE": 22.7243,
+  "forwardPE": 22.8052,
   "freeCashflow": 80200000,
   "grossMargins": 0.4369,
   "industry": "Specialty Chemicals",
   "longBusinessSummary": "Croda International Plc engages in the consumer care, life science, and industrial specialty businesses in Europe, the Middle East, Africa, North America, Asia, and Latin America. The company offers consumer care products across beauty care, beauty actives, and home care products, as well as fragrances and flavours. It also provides biologics drug delivery, crop protection, and seed coating systems and enhancement technologies to improve germination. In addition, the company offers industrial specialties, including phase change materials; surfactants, such as emulsifiers, dispersants, wetting agents, detergents, and polymerics; and formulated textile and spin finishes. Croda International Plc was incorporated in 1925 and is headquartered in Goole, the United Kingdom.",
   "longName": "Croda International Plc",
-  "marketCap": 5625726976,
   "numberOfAnalystOpinions": 14,
   "operatingCashflow": 280300000,
   "operatingMargins": 0.0728,
   "payoutRatio": 1.9508,
-  "priceToBook": 2.5888,
+  "priceToBook": 2.5978,
   "profitMargins": 0.0461,
   "quickRatio": 1.563,
   "quoteType": "EQUITY",
@@ -49,10 +54,10 @@
   "returnOnEquity": 0.0368,
   "revenueGrowth": 0.029,
   "sector": "Basic Materials",
-  "targetMeanPrice": 4062.714,
+  "targetMeanPrice": 4085.5708,
   "totalCash": 205300000,
   "totalDebt": 783200000,
-  "trailingPE": 70.8246
+  "trailingPE": 71.0702
  },
  "v": 3
 }

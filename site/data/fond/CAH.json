@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-15",
+ "aggiornato": "2026-12-22",
  "dati": {
   "beta": 0.484,
   "bilancio_annuale": {
+   "ricavi": {
+    "2023": 204979000000.0,
+    "2024": 226827000000.0,
+    "2025": 222578000000.0,
+    "2026": 254248000000.0
+   },
    "utile_netto": {
     "2023": 330000000.0,
     "2024": 852000000.0,
@@ -24,22 +30,22 @@
   "dividendYield": 0.78,
   "earningsGrowth": 0.266,
   "ebitda": 4387999744,
-  "enterpriseToEbitda": 14.805,
+  "enterpriseToEbitda": 15.077,
   "fiftyTwoWeekHigh": 286.29,
   "fiftyTwoWeekLow": 180.45,
   "financialCurrency": "USD",
-  "forwardPE": 18.2726,
+  "forwardPE": 19.0665,
   "freeCashflow": 5021125120,
   "grossMargins": 0.039,
   "industry": "Medical Distribution",
   "longBusinessSummary": "Cardinal Health, Inc. operates as a healthcare services and products company in the United States and internationally. It operates in two segments: Pharmaceutical and Specialty Solutions, and Global Medical Products and Distribution. The company offers customized solutions for hospitals, healthcare systems, pharmacies, ambulatory surgery centers, clinical laboratories, physician offices, and patients in the home. It distributes branded and generic pharmaceutical, specialty pharmaceutical, and over-the-counter healthcare and consumer products. The company also provides services to pharmaceutical manufacturers and healthcare providers for specialty pharmaceutical products; pharmacy management services to hospitals; operates pharmacies, including pharmacies in community health centers; and repackages generic pharmaceuticals and over-the-counter healthcare products. In addition, it manufactures, sources, and distributes Cardinal Health branded medical, surgical, and laboratory products…",
   "longName": "Cardinal Health, Inc.",
-  "marketCap": 60994654208,
+  "marketCap": 63655034880,
   "numberOfAnalystOpinions": 15,
   "operatingCashflow": 5599000064,
   "operatingMargins": 0.0133,
   "payoutRatio": 0.2656,
-  "priceToBook": -20.2385,
+  "priceToBook": -21.1213,
   "profitMargins": 0.007,
   "quickRatio": 0.428,
   "quoteType": "EQUITY",
@@ -47,10 +53,10 @@
   "returnOnAssets": 0.0372,
   "revenueGrowth": 0.055,
   "sector": "Healthcare",
-  "targetMeanPrice": 301.1333,
+  "targetMeanPrice": 301.2,
   "totalCash": 5264000000,
   "totalDebt": 8814999552,
-  "trailingPE": 34.1384
+  "trailingPE": 35.6274
  },
  "v": 3
 }

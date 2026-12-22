@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-15",
+ "aggiornato": "2026-12-22",
  "dati": {
   "beta": 0.603,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 10057000000.0,
+    "2023": 10360000000.0,
+    "2024": 10636000000.0,
+    "2025": 11244000000.0
+   },
    "utile_netto": {
     "2022": -2433000000.0,
     "2023": 2656000000.0,
@@ -24,22 +30,22 @@
   "debtToEquity": 136.015,
   "dividendYield": 0.16,
   "ebitda": 1832999936,
-  "enterpriseToEbitda": 10.893,
+  "enterpriseToEbitda": 10.983,
   "fiftyTwoWeekHigh": 30.0,
   "fiftyTwoWeekLow": 15.73,
   "financialCurrency": "USD",
-  "forwardPE": 12.525,
+  "forwardPE": 12.8477,
   "freeCashflow": 1222499968,
   "grossMargins": 0.3337,
   "industry": "Medical Instruments & Supplies",
   "longBusinessSummary": "Baxter International Inc., through its subsidiaries, provides a portfolio of healthcare products in the United States. The company operates through three segments: Medical Products & Therapies, Healthcare Systems & Technologies, and Pharmaceuticals. It offers sterile intravenous (IV) solutions; infusion systems and devices; parenteral nutrition therapies; inhaled anesthetics; generic injectable pharmaceuticals; surgical hemostat and sealant products; advanced surgical equipment; smart bed systems; patient monitoring and diagnostic technologies; and respiratory health devices, as well as advanced equipment for the surgical space comprising operating room integration technologies, precision positioning devices, and other accessories. The company also provides specialty injectable pharmaceuticals, inhaled anesthetics, and drug compounding services. Its products are used in hospitals, nursing homes, rehabilitation centers, ambulatory surgery centers, doctors' offices, kidney dialysis…",
   "longName": "Baxter International Inc.",
-  "marketCap": 13254461440,
+  "marketCap": 13595911168,
   "numberOfAnalystOpinions": 13,
   "operatingCashflow": 1640000000,
   "operatingMargins": 0.0756,
   "payoutRatio": 1.5467,
-  "priceToBook": 2.0385,
+  "priceToBook": 2.091,
   "profitMargins": -0.0623,
   "quickRatio": 1.003,
   "quoteType": "EQUITY",

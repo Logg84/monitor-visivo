@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-15",
+ "aggiornato": "2026-12-22",
  "dati": {
   "beta": 0.436,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 9321000000.0,
+    "2023": 8696000000.0,
+    "2024": 8643000000.0,
+    "2025": 9357000000.0
+   },
    "utile_netto": {
     "2022": 1057000000.0,
     "2023": 917000000.0,
@@ -22,25 +28,25 @@
   "debito_netto": 24346000064,
   "debito_netto_su_ebitda": 5.98,
   "debtToEquity": 212.085,
-  "dividendYield": 2.51,
+  "dividendYield": 2.54,
   "earningsGrowth": 0.114,
   "ebitda": 4072999936,
-  "enterpriseToEbitda": 12.456,
+  "enterpriseToEbitda": 12.468,
   "fiftyTwoWeekHigh": 45.26,
   "fiftyTwoWeekLow": 36.37,
   "financialCurrency": "USD",
-  "forwardPE": 18.7173,
+  "forwardPE": 19.2005,
   "freeCashflow": -4986250240,
   "grossMargins": 0.4839,
   "industry": "Utilities - Regulated Electric",
   "longBusinessSummary": "CenterPoint Energy, Inc. operates as a public utility holding company in the United States. The company operates through Electric; Natural Gas; and Corporate and Other segments. The Electric segment provides electric transmission and distribution services to electric customers and electric generation assets, as well as optimizes assets in the wholesale power market in Indiana Electric's service territory. The Natural Gas segment engages in the intrastate natural gas sales, and natural gas transportation and distribution for residential, commercial, and industrial customers in Indiana, Minnesota, Ohio, and Texas; permanent pipeline connections through interconnects with various interstate and intrastate pipeline companies; and provides home appliance maintenance and repair services to customers in Minnesota and home repair protection plans to natural gas customers in Indiana, Mississippi, Ohio, and Texas through a third party. As of December 31, 2025, it served approximately 2,859,313…",
   "longName": "CenterPoint Energy, Inc.",
-  "marketCap": 25931849728,
+  "marketCap": 26601359360,
   "numberOfAnalystOpinions": 19,
   "operatingCashflow": 2824999936,
   "operatingMargins": 0.2425,
   "payoutRatio": 0.5287,
-  "priceToBook": 2.2084,
+  "priceToBook": 2.2654,
   "profitMargins": 0.1176,
   "quickRatio": 0.367,
   "quoteType": "EQUITY",
@@ -49,10 +55,10 @@
   "returnOnEquity": 0.1014,
   "revenueGrowth": 0.102,
   "sector": "Utilities",
-  "targetMeanPrice": 44.1842,
+  "targetMeanPrice": 44.2895,
   "totalCash": 557000000,
   "totalDebt": 24903000064,
-  "trailingPE": 22.4828
+  "trailingPE": 23.0632
  },
  "v": 3
 }

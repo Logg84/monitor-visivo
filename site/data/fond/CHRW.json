@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-15",
+ "aggiornato": "2026-12-22",
  "dati": {
   "beta": 0.886,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 24696625000.0,
+    "2023": 17596443000.0,
+    "2024": 17724956000.0,
+    "2025": 16232763000.0
+   },
    "utile_netto": {
     "2022": 940524000.0,
     "2023": 325129000.0,
@@ -22,25 +28,25 @@
   "debito_netto": 1959254048,
   "debito_netto_su_ebitda": 1.95,
   "debtToEquity": 136.28,
-  "dividendYield": 1.79,
+  "dividendYield": 1.76,
   "earningsGrowth": 0.246,
   "ebitda": 1003177984,
-  "enterpriseToEbitda": 18.482,
+  "enterpriseToEbitda": 18.613,
   "fiftyTwoWeekHigh": 210.33,
   "fiftyTwoWeekLow": 122.21,
   "financialCurrency": "USD",
-  "forwardPE": 18.3005,
+  "forwardPE": 19.3642,
   "freeCashflow": 379530240,
   "grossMargins": 0.0834,
   "industry": "Integrated Freight & Logistics",
   "longBusinessSummary": "C.H. Robinson Worldwide, Inc., together with its subsidiaries, provides freight transportation and related logistics and supply chain services in the United States and internationally. It operates in two segments, North American Surface Transportation and Global Forwarding. The company offers transportation and logistics services, such as truckload; less than truckload transportation brokerage services, which include the shipment of single or multiple pallets of freight; intermodal transportation that comprises the shipment service of freight in containers or trailers by a combination of truck and rail; and non-vessel operating common carrier and freight forwarding services, as well as organizes indirect air carrier and freight forwarder providing door-to-door services. It also provides customs brokerage services; and other logistics services, such as fee-based managed, warehousing, supply chain consulting and optimization services, and other services. In addition, the company is…",
   "longName": "C.H. Robinson Worldwide, Inc.",
-  "marketCap": 15812844544,
+  "marketCap": 16862550016,
   "numberOfAnalystOpinions": 23,
   "operatingCashflow": 534008000,
   "operatingMargins": 0.0527,
   "payoutRatio": 0.4524,
-  "priceToBook": 10.0073,
+  "priceToBook": 10.6717,
   "profitMargins": 0.0367,
   "quickRatio": 1.307,
   "quoteType": "EQUITY",
@@ -52,7 +58,7 @@
   "targetMeanPrice": 179.6087,
   "totalCash": 193132000,
   "totalDebt": 2152386048,
-  "trailingPE": 24.4758
+  "trailingPE": 26.1005
  },
  "v": 3
 }

@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-15",
+ "aggiornato": "2026-12-22",
  "dati": {
   "beta": 1.272,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 12623000000.0,
+    "2023": 12554700000.0,
+    "2024": 15222700000.0,
+    "2025": 23094700000.0
+   },
    "utile_netto": {
     "2022": 1902300000.0,
     "2023": 1928000000.0,
@@ -22,25 +28,25 @@
   "debito_netto": 12569400832,
   "debito_netto_su_ebitda": 1.15,
   "debtToEquity": 103.47,
-  "dividendYield": 0.82,
+  "dividendYield": 0.78,
   "earningsGrowth": 0.612,
   "ebitda": 10917799936,
-  "enterpriseToEbitda": 17.619,
+  "enterpriseToEbitda": 19.08,
   "fiftyTwoWeekHigh": 89.93,
   "fiftyTwoWeekLow": 59.005,
   "financialCurrency": "USD",
-  "forwardPE": 19.2078,
+  "forwardPE": 21.0573,
   "freeCashflow": 4296674816,
   "grossMargins": 0.3921,
   "industry": "Electronic Components",
   "longBusinessSummary": "Amphenol Corporation, together with its subsidiaries, designs, manufactures, and markets electrical, electronic, and fiber optic connectors in the United States, China, and internationally. It operates through three segments: Communications Solutions, Harsh Environment Solutions, and Interconnect and Sensor Systems. The company offers connectors and connector systems, including high speed, radio frequency, power, fiber optic and other interconnect products; busbars and power distribution systems; power interconnect products; and other products. It also provides value-add products, such as backplane interconnect systems, cable assemblies and harnesses, and cable management products; and other products comprising flexible and rigid printed circuit boards, hinges, other mechanical, and production related products. In addition, the company offers consumer device, network infrastructure, and other antennas; coaxial, power, and specialty cables; and sensors and sensor-based products. It…",
   "longName": "Amphenol Corporation",
-  "marketCap": 173811302400,
+  "marketCap": 191367757824,
   "numberOfAnalystOpinions": 19,
   "operatingCashflow": 6479399936,
   "operatingMargins": 0.2873,
   "payoutRatio": 0.2174,
-  "priceToBook": 10.147,
+  "priceToBook": 11.172,
   "profitMargins": 0.1795,
   "quickRatio": 1.303,
   "quoteType": "EQUITY",
@@ -49,10 +55,10 @@
   "returnOnEquity": 0.4008,
   "revenueGrowth": 0.651,
   "sector": "Technology",
-  "targetMeanPrice": 105.1053,
+  "targetMeanPrice": 105.2105,
   "totalCash": 5301400064,
   "totalDebt": 17870800896,
-  "trailingPE": 30.4719
+  "trailingPE": 33.5498
  },
  "v": 3
 }

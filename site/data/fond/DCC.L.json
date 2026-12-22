@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-15",
+ "aggiornato": "2026-12-22",
  "dati": {
   "beta": 0.695,
   "bilancio_annuale": {
+   "ricavi": {
+    "2023": 22204846000.0,
+    "2024": 18854051000.0,
+    "2025": 15904204000.0,
+    "2026": 15441862000.0
+   },
    "utile_netto": {
     "2023": 334022000.0,
     "2024": 326255000.0,
@@ -22,24 +28,24 @@
   "debito_netto": 1330497024,
   "debito_netto_su_ebitda": 1.68,
   "debtToEquity": 103.858,
-  "dividendYield": 3.35,
+  "dividendYield": 3.34,
   "ebitda": 789942976,
-  "enterpriseToEbitda": 8.816,
+  "enterpriseToEbitda": 8.827,
   "fiftyTwoWeekHigh": 6740.0,
   "fiftyTwoWeekLow": 4188.0,
   "financialCurrency": "GBP",
-  "forwardPE": 11.9646,
+  "forwardPE": 11.9831,
   "freeCashflow": 518366368,
   "grossMargins": 0.1425,
   "industry": "Oil & Gas Refining & Marketing",
   "longBusinessSummary": "DCC Energy plc engages in the sales, marketing, and distribution of carbon energy solutions in the Republic of Ireland, the United Kingdom, France, the United States, and internationally. The company operates in two segments, DCC Energy and DCC Technology. It sells transport and commercial fuels, heating oils and related products, liquid gas, refrigerants, electricity, natural gas; sells and distributes biofuels and biogas to commercial, industrial, and domestic customers; designs, sells, installs, and maintains on-site solar and energy systems for power customers, as well as provides energy efficiency solutions; owns or operates service stations (gas stations) for vehicles and trucks; and provides fleet payment, digital parking, and telematic services. The company also offers Pro Tech, which bring professional technologies together to enhance audio and visual experiences; Info Tech to make faster connections happen; and Life Tech that provides technology to improve lifestyle quality.…",
   "longName": "DCC Energy plc",
-  "marketCap": 5529832448,
+  "marketCap": 5538379776,
   "numberOfAnalystOpinions": 6,
   "operatingCashflow": 781155968,
   "operatingMargins": 0.0324,
   "payoutRatio": 0.6483,
-  "priceToBook": 2.9673,
+  "priceToBook": 2.9719,
   "profitMargins": -0.0043,
   "quickRatio": 0.649,
   "quoteType": "EQUITY",
@@ -51,7 +57,7 @@
   "targetMeanPrice": 6490.333,
   "totalCash": 715164032,
   "totalDebt": 2045661056,
-  "trailingPE": 18.1742
+  "trailingPE": 18.2022
  },
  "v": 3
 }

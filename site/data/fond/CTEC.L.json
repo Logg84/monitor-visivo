@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-15",
+ "aggiornato": "2026-12-22",
  "dati": {
   "beta": 0.677,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 2072500000.0,
+    "2023": 2142400000.0,
+    "2024": 2289000000.0,
+    "2025": 2439000000.0
+   },
    "utile_netto": {
     "2022": 62900000.0,
     "2023": 130300000.0,
@@ -22,25 +28,25 @@
   "debito_netto": 1648999936,
   "debito_netto_su_ebitda": 2.83,
   "debtToEquity": 121.833,
-  "dividendYield": 1.92,
+  "dividendYield": 1.93,
   "earningsGrowth": -0.471,
   "ebitda": 582000000,
-  "enterpriseToEbitda": 12.609,
-  "fiftyTwoWeekHigh": 295.0,
+  "enterpriseToEbitda": 12.615,
+  "fiftyTwoWeekHigh": 295.6,
   "fiftyTwoWeekLow": 193.0,
   "financialCurrency": "USD",
-  "forwardPE": 16.9671,
+  "forwardPE": 17.0604,
   "freeCashflow": 182775008,
   "grossMargins": 0.56,
   "industry": "Medical Instruments & Supplies",
   "longBusinessSummary": "Convatec Group PLC engages in the development, manufacturing, and sale of medical products, services and technologies for the management of chronic conditions in Europe, North America, and internationally. The company offers advanced wound care products for the management of acute and chronic wounds resulting from various conditions, such as diabetes, and acute conditions resulting from traumatic injury and burns. It also provides ostomy care solutions, including devices, accessories, and services for people with a stoma resulting from colorectal cancer, bladder cancer, inflammatory bowel disease, and trauma. In addition, the company offers continence care products and services for people with urinary continence issues related to spinal cord injuries, neurological disease, prostate enlargement or other causes. Further, it provides infusion care solutions comprising disposable infusion sets for diabetes insulin pumps, or for use in continuous infusion treatments for conditions such as…",
   "longName": "Convatec Group PLC",
-  "marketCap": 5520366592,
+  "marketCap": 5562072576,
   "numberOfAnalystOpinions": 20,
   "operatingCashflow": 388000000,
   "operatingMargins": 0.163,
   "payoutRatio": 1.1649,
-  "priceToBook": 5.3357,
+  "priceToBook": 5.376,
   "profitMargins": 0.0498,
   "quickRatio": 1.064,
   "quoteType": "EQUITY",
@@ -49,10 +55,10 @@
   "returnOnEquity": 0.0765,
   "revenueGrowth": 0.044,
   "sector": "Healthcare",
-  "targetMeanPrice": 326.3901,
+  "targetMeanPrice": 328.4986,
   "totalCash": 92000000,
   "totalDebt": 1740999936,
-  "trailingPE": 58.24
+  "trailingPE": 58.68
  },
  "v": 3
 }

@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-15",
+ "aggiornato": "2026-12-22",
  "dati": {
   "beta": 1.009,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 3753900000.0,
+    "2023": 3852800000.0,
+    "2024": 3818100000.0,
+    "2025": 3830200000.0
+   },
    "utile_netto": {
     "2022": 235700000.0,
     "2023": 556600000.0,
@@ -22,25 +28,25 @@
   "debito_netto": 480500000,
   "debito_netto_su_ebitda": 0.61,
   "debtToEquity": 39.219,
-  "dividendYield": 2.4,
+  "dividendYield": 2.51,
   "earningsGrowth": -0.011,
   "ebitda": 785699968,
-  "enterpriseToEbitda": 11.442,
+  "enterpriseToEbitda": 10.947,
   "fiftyTwoWeekHigh": 81.87,
   "fiftyTwoWeekLow": 54.16,
   "financialCurrency": "USD",
-  "forwardPE": 16.1169,
+  "forwardPE": 16.1566,
   "freeCashflow": 430500000,
   "grossMargins": 0.3862,
   "industry": "Specialty Industrial Machinery",
   "longBusinessSummary": "A. O. Smith Corporation manufactures and markets residential and commercial gas and electric water heaters, boilers, heat pumps, tanks, and water treatment products in North America, China, Europe, and India. The company offers water heaters for residences, restaurants, hotels, office buildings, laundries, car washes, and small businesses; boilers for hospitals, schools, hotels, homes, apartments, and condominiums, and other large commercial buildings; and water treatment products comprising point-of-entry water softeners, well water solutions, and whole-home water filtration products, and point-of-use carbon and reverse osmosis products for residences, restaurants, hotels, and offices. It also provides commercial water treatment and filtration products; expansion tanks, commercial solar water heating systems, swimming pool and spa heaters, and related products and parts; and electric wall-hung, gas tankless, combi-boiler, and heat pump and solar water heaters. The company offers its…",
   "longName": "A. O. Smith Corporation",
-  "marketCap": 8181977088,
+  "marketCap": 8202126336,
   "numberOfAnalystOpinions": 10,
   "operatingCashflow": 612499968,
   "operatingMargins": 0.1817,
   "payoutRatio": 0.4022,
-  "priceToBook": 4.4879,
+  "priceToBook": 4.499,
   "profitMargins": 0.1301,
   "quickRatio": 0.983,
   "quoteType": "EQUITY",
@@ -52,7 +58,7 @@
   "targetMeanPrice": 66.7,
   "totalCash": 234500000,
   "totalDebt": 715000000,
-  "trailingPE": 17.014
+  "trailingPE": 17.2975
  },
  "v": 3
 }
