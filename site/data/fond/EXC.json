@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-16",
+ "aggiornato": "2026-12-23",
  "dati": {
   "beta": 0.334,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 19078000000.0,
+    "2023": 21727000000.0,
+    "2024": 23028000000.0,
+    "2025": 24258000000.0
+   },
    "utile_netto": {
     "2022": 2170000000.0,
     "2023": 2328000000.0,
@@ -25,22 +31,22 @@
   "dividendYield": 3.88,
   "earningsGrowth": -0.186,
   "ebitda": 8332000256,
-  "enterpriseToEbitda": 11.524,
+  "enterpriseToEbitda": 11.626,
   "fiftyTwoWeekHigh": 50.65,
   "fiftyTwoWeekLow": 39.73,
   "financialCurrency": "USD",
-  "forwardPE": 14.1513,
+  "forwardPE": 14.457,
   "freeCashflow": -3289125120,
   "grossMargins": 0.415,
   "industry": "Utilities - Regulated Electric",
   "longBusinessSummary": "Exelon Corporation, a utility services holding company, engages in the energy distribution and transmission businesses in the United States. The company is involved in the purchase and regulated retail sale of electricity and natural gas; transmission and distribution of electricity; and distribution of natural gas to retail customers. It serves residential, commercial, industrial, and public authorities and electric railroads customers. Exelon Corporation was incorporated in 1999 and is headquartered in Chicago, Illinois.",
   "longName": "Exelon Corporation",
-  "marketCap": 44283232256,
+  "marketCap": 45214633984,
   "numberOfAnalystOpinions": 17,
   "operatingCashflow": 6648000000,
   "operatingMargins": 0.198,
   "payoutRatio": 0.6484,
-  "priceToBook": 1.4696,
+  "priceToBook": 1.5005,
   "profitMargins": 0.1017,
   "quickRatio": 0.682,
   "quoteType": "EQUITY",
@@ -49,10 +55,10 @@
   "returnOnEquity": 0.0906,
   "revenueGrowth": 0.092,
   "sector": "Utilities",
-  "targetMeanPrice": 48.1765,
+  "targetMeanPrice": 47.8235,
   "totalCash": 1468999936,
   "totalDebt": 53192998912,
-  "trailingPE": 16.913
+  "trailingPE": 17.0
  },
  "v": 3
 }

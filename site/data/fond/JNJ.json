@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-16",
+ "aggiornato": "2026-12-23",
  "dati": {
   "beta": 0.204,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 79990000000.0,
+    "2023": 85159000000.0,
+    "2024": 88821000000.0,
+    "2025": 94193000000.0
+   },
    "utile_netto": {
     "2022": 17941000000.0,
     "2023": 35153000000.0,
@@ -22,25 +28,25 @@
   "debito_netto": 27423000576,
   "debito_netto_su_ebitda": 0.79,
   "debtToEquity": 54.767,
-  "dividendYield": 2.07,
+  "dividendYield": 2.12,
   "earningsGrowth": -0.959,
   "ebitda": 34502000640,
-  "enterpriseToEbitda": 18.634,
+  "enterpriseToEbitda": 18.546,
   "fiftyTwoWeekHigh": 290.25,
   "fiftyTwoWeekLow": 200.91,
   "financialCurrency": "USD",
-  "forwardPE": 22.5318,
+  "forwardPE": 22.7806,
   "freeCashflow": 18501875712,
   "grossMargins": 0.6777,
   "industry": "Drug Manufacturers - General",
   "longBusinessSummary": "Johnson & Johnson, together with its subsidiaries, engages in the research and development, manufacture, and sale of a range of products in the healthcare field worldwide. It operates in two segments, Innovative Medicine and MedTech. The Innovative Medicine segment offers products for various therapeutic areas, such as oncology, immunology, neuroscience, pulmonary hypertension, infectious diseases, and cardiovascular and metabolism distributed through retailers, wholesalers, distributors, hospitals, and healthcare professionals for prescription use. The MedTech segment provides a portfolio of products used in the surgery, orthopedic, cardiovascular, and vision fields distributed through wholesalers, hospitals and retailers, and used in the professional fields by physicians, nurses, hospitals, eye care professionals and clinics. This segment also offers products and enabling technologies that support joint reconstruction, trauma, spine, sports related injuries, and others, as well as…",
   "longName": "Johnson & Johnson",
-  "marketCap": 610253144064,
+  "marketCap": 616680718336,
   "numberOfAnalystOpinions": 22,
   "operatingCashflow": 26158999552,
   "operatingMargins": 0.2659,
   "payoutRatio": 0.8012,
-  "priceToBook": 7.4845,
+  "priceToBook": 7.5633,
   "profitMargins": 0.162,
   "quickRatio": 0.653,
   "quoteType": "EQUITY",
@@ -49,10 +55,10 @@
   "returnOnEquity": 0.2002,
   "revenueGrowth": 0.059,
   "sector": "Healthcare",
-  "targetMeanPrice": 286.12,
+  "targetMeanPrice": 285.7563,
   "totalCash": 17227999232,
   "totalDebt": 44650999808,
-  "trailingPE": 39.0601
+  "trailingPE": 38.8725
  },
  "v": 3
 }

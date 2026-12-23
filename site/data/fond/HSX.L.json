@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-16",
+ "aggiornato": "2026-12-23",
  "dati": {
   "beta": 0.354,
   "bilancio_annuale": {
@@ -16,25 +16,25 @@
   "debito_netto": -246500032,
   "debito_netto_su_ebitda": -0.32,
   "debtToEquity": 21.378,
-  "dividendYield": 1.96,
+  "dividendYield": 1.91,
   "earningsGrowth": 0.22,
   "ebitda": 767000000,
-  "enterpriseToEbitda": 8.089,
-  "fiftyTwoWeekHigh": 2048.0,
+  "enterpriseToEbitda": 8.339,
+  "fiftyTwoWeekHigh": 2088.0,
   "fiftyTwoWeekLow": 1364.0,
   "financialCurrency": "USD",
-  "forwardPE": 13.1723,
+  "forwardPE": 13.5648,
   "freeCashflow": 448912512,
   "grossMargins": 0.2418,
   "industry": "Insurance - Property & Casualty",
   "longBusinessSummary": "Hiscox Ltd, through its subsidiaries, provides insurance and reinsurance services in the United Kingdom, Europe, the United States, and internationally. It operates through Hiscox Retail, Hiscox London Market, and Hiscox Re segments. The company offers commercial insurance, such as emerging professions, media and tech, and small business insurance; and personal lines, including high-value homes and fine art, as well as artwork, antiques, classic cars, jewelry, collectables, and other assets through brokers, partners, and direct-to-consumers. It also provides property insurance; marine, specialty, cyber, and energy insurance; casualty insurance; terrorism, kidnap, and ransom insurance; and other specialty insurance products. In addition, the company offers property and casualty reinsurance services, as well as investment services. Hiscox Ltd was founded in 1901 and is headquartered in Pembroke, Bermuda.",
   "longName": "Hiscox Ltd",
-  "marketCap": 6300404736,
+  "marketCap": 6488103424,
   "numberOfAnalystOpinions": 13,
   "operatingCashflow": 735800000,
   "operatingMargins": 0.1841,
   "payoutRatio": 0.2657,
-  "priceToBook": 2.185,
+  "priceToBook": 2.2501,
   "profitMargins": 0.1557,
   "quickRatio": 34.757,
   "quoteType": "EQUITY",
@@ -43,10 +43,10 @@
   "returnOnEquity": 0.1651,
   "revenueGrowth": 0.05,
   "sector": "Financial Services",
-  "targetMeanPrice": 2156.1733,
+  "targetMeanPrice": 2162.6077,
   "totalCash": 1091900032,
   "totalDebt": 845400000,
-  "trailingPE": 14.2837
+  "trailingPE": 14.6056
  },
  "v": 3
 }

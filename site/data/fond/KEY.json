@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-16",
+ "aggiornato": "2026-12-23",
  "dati": {
   "beta": 1.068,
   "bilancio_annuale": {
@@ -13,22 +13,22 @@
   "country": "United States",
   "currency": "USD",
   "debito_netto": 15177999360,
-  "dividendYield": 4.66,
+  "dividendYield": 4.61,
   "earningsGrowth": 0.244,
   "fiftyTwoWeekHigh": 24.07,
-  "fiftyTwoWeekLow": 17.155,
+  "fiftyTwoWeekLow": 17.16,
   "financialCurrency": "USD",
-  "forwardPE": 7.9988,
+  "forwardPE": 8.2482,
   "grossMargins": 0.0,
   "industry": "Banks - Regional",
   "longBusinessSummary": "KeyCorp operates as the holding company for KeyBank National Association that provides various retail and commercial banking products and services in the United States. It operates in two segments, Consumer Bank and Commercial Bank. The company offers various deposits and investment products; personal finance and financial wellness, lending, student loan refinancing, mortgage and home equity, credit card, treasury, and business advisory; commercial leasing, investment management, consumer finance; and wealth management and investment services for institutional, non-profit, and high-net-worth clients. It also provides lending, cash management, equipment financing, and commercial mortgage loans; and capital market products and services, such as syndicated finance, debt and equity underwriting, fixed income and equity sales and trading, derivatives, foreign exchange, mergers and acquisition, other advisory services, and public finance to large corporate and institutional clients. In…",
   "longName": "KeyCorp",
-  "marketCap": 18384607232,
+  "marketCap": 19060434944,
   "numberOfAnalystOpinions": 20,
   "operatingCashflow": 1636999936,
   "operatingMargins": 0.3553,
   "payoutRatio": 0.4505,
-  "priceToBook": 1.1635,
+  "priceToBook": 1.2063,
   "profitMargins": 0.2799,
   "quoteType": "EQUITY",
   "recommendationKey": "buy",
@@ -36,10 +36,10 @@
   "returnOnEquity": 0.1117,
   "revenueGrowth": 0.115,
   "sector": "Financial Services",
-  "targetMeanPrice": 24.895,
+  "targetMeanPrice": 24.245,
   "totalCash": 2807000064,
   "totalDebt": 17984999424,
-  "trailingPE": 9.6722
+  "trailingPE": 9.9724
  },
  "v": 3
 }

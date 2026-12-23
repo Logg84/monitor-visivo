@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-16",
+ "aggiornato": "2026-12-23",
  "dati": {
   "beta": 0.819,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 1418774000.0,
+    "2023": 1426876000.0,
+    "2024": 1568510000.0,
+    "2025": 1748427000.0
+   },
    "utile_netto": {
     "2022": 437827000.0,
     "2023": 513567000.0,
@@ -22,25 +28,24 @@
   "debito_netto": 1507400064,
   "debito_netto_su_ebitda": 1.21,
   "debtToEquity": 60.139,
-  "dividendYield": 1.81,
+  "dividendYield": 1.82,
   "earningsGrowth": 0.301,
   "ebitda": 1240946048,
-  "enterpriseToEbitda": 15.727,
-  "fiftyTwoWeekHigh": 180.0,
+  "enterpriseToEbitda": 15.939,
+  "fiftyTwoWeekHigh": 180.1,
   "fiftyTwoWeekLow": 110.0,
   "financialCurrency": "EUR",
-  "forwardPE": 18.8154,
+  "forwardPE": 19.279,
   "freeCashflow": 700344128,
   "grossMargins": 1.0,
   "industry": "Financial Data & Stock Exchanges",
   "longBusinessSummary": "Euronext N.V., together with its subsidiaries, operates securities and derivatives exchanges in the Netherlands, France, Italy, Belgium, Portugal, Ireland, the United States, Norway, Denmark, and internationally. The company offers a range of exchange and corporate services, including security listings, cash and derivatives trading, and market data dissemination. It also provides listing venues and cash equities trading venues; and various marketplaces comprising multilateral trading facilities for investors, broker-dealers, and other market participants to meet directly to buy and sell cash equities, fixed income securities, and exchange traded products. In addition, the company offers options contracts based on the blue-chip equities listed on Euronext; commodity derivatives, such as milling wheat futures contracts; and post-trade services, as well as distributes and sells real-time, historic, and reference data to data vendors, and financial institutions and individual investors.…",
   "longName": "Euronext N.V.",
-  "marketCap": 17634052096,
   "numberOfAnalystOpinions": 18,
   "operatingCashflow": 979059968,
   "operatingMargins": 0.5483,
   "payoutRatio": 0.4344,
-  "priceToBook": 3.6943,
+  "priceToBook": 3.7612,
   "profitMargins": 0.362,
   "quickRatio": 0.005,
   "quoteType": "EQUITY",
@@ -52,7 +57,7 @@
   "targetMeanPrice": 183.8889,
   "totalCash": 1529500032,
   "totalDebt": 3036900096,
-  "trailingPE": 24.153
+  "trailingPE": 24.4565
  },
  "v": 3
 }

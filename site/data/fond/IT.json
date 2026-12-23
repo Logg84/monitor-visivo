@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-16",
+ "aggiornato": "2026-12-23",
  "dati": {
   "beta": 0.968,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 5475846000.0,
+    "2023": 5906956000.0,
+    "2024": 6267411000.0,
+    "2025": 6497226000.0
+   },
    "utile_netto": {
     "2022": 807799000.0,
     "2023": 882466000.0,
@@ -24,22 +30,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": 6.128,
   "ebitda": 1420947968,
-  "enterpriseToEbitda": 8.684,
-  "fiftyTwoWeekHigh": 256.9,
+  "enterpriseToEbitda": 8.829,
+  "fiftyTwoWeekHigh": 255.64,
   "fiftyTwoWeekLow": 124.25,
   "financialCurrency": "USD",
-  "forwardPE": 10.387,
+  "forwardPE": 10.3183,
   "freeCashflow": 1067743104,
   "grossMargins": 0.7018,
   "industry": "Information Technology Services",
   "longBusinessSummary": "Gartner, Inc. provides business and technology insights to support decision-making and performance on an organization's mission-critical priorities in the United States, Canada, Europe, the Middle East, Africa, and internationally. It operates through three segments: Insights, Conferences, and Consulting. The Insights segment delivers insights through subscription services, such as access to published content, data and benchmarks, and direct access to a network of business and technology experts. The Conferences segment enables executives and teams to learn, share, and network through its Symposium/Xpo series and peer-driven sessions, as well as through its conferences focused on specific business roles and topics. The Consulting segment provides technology-driven strategic initiatives, including custom analysis and on-the-ground support to senior executives. This segment also offers actionable solutions for IT-related priorities, including IT cost optimization, digital…",
   "longName": "Gartner, Inc.",
-  "marketCap": 10886580224,
+  "marketCap": 10803311616,
   "numberOfAnalystOpinions": 13,
   "operatingCashflow": 1378304000,
   "operatingMargins": 0.2026,
   "payoutRatio": 0.0,
-  "priceToBook": -316.6606,
+  "priceToBook": -314.2385,
   "profitMargins": 0.1481,
   "quickRatio": 0.774,
   "quoteType": "EQUITY",
@@ -51,7 +57,7 @@
   "targetMeanPrice": 197.9231,
   "totalCash": 1633137024,
   "totalDebt": 3313460992,
-  "trailingPE": 12.8791
+  "trailingPE": 12.1461
  },
  "v": 3
 }

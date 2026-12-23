@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-16",
+ "aggiornato": "2026-12-23",
  "dati": {
   "beta": 1.065,
   "bilancio_annuale": {
+   "ricavi": {
+    "2023": 13059000000.0,
+    "2024": 12980000000.0,
+    "2025": 12784000000.0,
+    "2026": 12945000000.0
+   },
    "utile_netto": {
     "2023": 471000000.0,
     "2024": 345000000.0,
@@ -22,25 +28,25 @@
   "debito_netto": 1930000128,
   "debito_netto_su_ebitda": 1.85,
   "debtToEquity": 38.318,
-  "dividendYield": 3.4,
+  "dividendYield": 3.51,
   "earningsGrowth": 0.288,
   "ebitda": 1044000000,
-  "enterpriseToEbitda": 7.686,
+  "enterpriseToEbitda": 7.498,
   "fiftyTwoWeekHigh": 393.9,
   "fiftyTwoWeekLow": 266.4,
   "financialCurrency": "GBP",
-  "forwardPE": 12.5138,
+  "forwardPE": 12.1113,
   "freeCashflow": 611124992,
   "grossMargins": 0.3843,
   "industry": "Home Improvement Retail",
   "longBusinessSummary": "Kingfisher plc, together with its subsidiaries, supplies home improvement products and services in the United Kingdom, Ireland, France, Poland, and internationally. The company operates retail stores under the B&Q, Castorama, Brico Dépôt, Screwfix, TradePoint, and Koçtas brand names. It sells its products to consumers and trade professionals through stores and e-commerce channels. Kingfisher plc was incorporated in 1982 and is based in London, the United Kingdom.",
   "longName": "Kingfisher plc",
-  "marketCap": 5892930048,
+  "marketCap": 5701140480,
   "numberOfAnalystOpinions": 18,
   "operatingCashflow": 1231000064,
   "operatingMargins": 0.0537,
   "payoutRatio": 0.7045,
-  "priceToBook": 0.997,
+  "priceToBook": 0.9649,
   "profitMargins": 0.0229,
   "quickRatio": 0.273,
   "quoteType": "EQUITY",
@@ -52,7 +58,7 @@
   "targetMeanPrice": 354.778,
   "totalCash": 412000000,
   "totalDebt": 2342000128,
-  "trailingPE": 20.1889
+  "trailingPE": 19.5389
  },
  "v": 3
 }

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-16",
+ "aggiornato": "2026-12-23",
  "dati": {
   "bilancio_annuale": {
    "utile_netto": {
@@ -14,11 +14,11 @@
   "fiftyTwoWeekLow": 292.71,
   "financialCurrency": "GBP",
   "longName": "F&C Investment Trust Ord",
-  "marketCap": 5960547840,
-  "priceToBook": 0.888,
+  "marketCap": 6266500608,
+  "priceToBook": 0.9336,
   "quoteType": "EQUITY",
   "recommendationKey": "none",
-  "trailingPE": 4.2553
+  "trailingPE": 4.4737
  },
  "v": 3
 }

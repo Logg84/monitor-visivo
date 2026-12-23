@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-16",
+ "aggiornato": "2026-12-23",
  "dati": {
   "beta": 0.974,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 4091300000.0,
+    "2023": 4254100000.0,
+    "2024": 4573200000.0,
+    "2025": 4951100000.0
+   },
    "utile_netto": {
     "2022": 352200000.0,
     "2023": 1374800000.0,
@@ -24,22 +30,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": 0.377,
   "ebitda": 1426599936,
-  "enterpriseToEbitda": 10.408,
-  "fiftyTwoWeekHigh": 127.945,
+  "enterpriseToEbitda": 10.799,
+  "fiftyTwoWeekHigh": 127.61,
   "fiftyTwoWeekLow": 71.59,
   "financialCurrency": "USD",
-  "forwardPE": 8.921,
+  "forwardPE": 9.0298,
   "freeCashflow": 1213387520,
   "grossMargins": 0.6375,
   "industry": "Software - Infrastructure",
   "longBusinessSummary": "GoDaddy Inc. engages in the design and development of cloud-based products in the United States and internationally. It operates in two segments: Applications and Commerce (A&C), and Core Platform (Core). The A&C segment offers applications products, including Websites + Marketing, a mobile-optimized online tool that enables customers to build websites and e-commerce enabled online stores; and Managed WordPress, a streamlined and optimized website building that allows customers to build and manage a WordPress site; marketing tools and services, such as GoDaddy Studio and search engine optimization designed to help businesses acquire and engage customers and create content; and digital marketing services include email marketing, reputation management, and development of brand guides. This segment also offers Microsoft 365 that connects to customers' domains; email service plans with a multi-feature web interface; email backup, encryption, archiving, and other advanced e-mail security…",
   "longName": "GoDaddy Inc.",
-  "marketCap": 11564220416,
+  "marketCap": 11705344000,
   "numberOfAnalystOpinions": 16,
   "operatingCashflow": 1772300032,
   "operatingMargins": 0.2605,
   "payoutRatio": 0.0,
-  "priceToBook": -89.5242,
+  "priceToBook": -90.6167,
   "profitMargins": 0.1856,
   "quickRatio": 0.398,
   "quoteType": "EQUITY",
@@ -50,7 +56,7 @@
   "targetMeanPrice": 117.4375,
   "totalCash": 1164899968,
   "totalDebt": 3841999872,
-  "trailingPE": 13.7497
+  "trailingPE": 14.1472
  },
  "v": 3
 }

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-16",
+ "aggiornato": "2026-12-23",
  "dati": {
   "beta": 0.571,
   "bilancio_annuale": {
@@ -13,21 +13,21 @@
   "country": "United Kingdom",
   "currency": "GBp",
   "debito_netto": -336293003264,
-  "dividendYield": 2.53,
+  "dividendYield": 2.57,
   "earningsGrowth": 0.464,
   "fiftyTwoWeekHigh": 1610.0,
   "fiftyTwoWeekLow": 1119.0,
   "financialCurrency": "USD",
-  "forwardPE": 8.283,
+  "forwardPE": 8.7378,
   "grossMargins": 0.0,
   "industry": "Banks - Diversified",
   "longBusinessSummary": "HSBC Holdings plc engages in the provision of banking and financial products and services worldwide. It operates through four segments: Hong Kong, UK, Corporate and Institutional Banking, and International Wealth and Premier Banking. The Hong Kong segment is involved in the retail banking and wealth and commercial banking of HSBC Hong Kong and Hang Seng Bank. The UK segment engages in UK retail banking and wealth, as well as first direct and M&S Bank, UK Commercial Banking, and HSBC Innovation Bank. The Corporate and Institutional Banking segment is involved in transaction banking and capital markets. The International Wealth and Premier Banking segment is involved in the business comprising premier banking outside of Hong Kong and the UK, its private bank, asset management, and insurance businesses. The company was founded in 1865 and is headquartered in London, the United Kingdom.",
   "longName": "HSBC Holdings plc",
-  "marketCap": 197088722944,
+  "marketCap": 207877554176,
   "numberOfAnalystOpinions": 17,
   "operatingMargins": 0.4904,
   "payoutRatio": 0.5334,
-  "priceToBook": 1.5254,
+  "priceToBook": 1.6092,
   "profitMargins": 0.4116,
   "quoteType": "EQUITY",
   "recommendationKey": "buy",
@@ -35,10 +35,10 @@
   "returnOnEquity": 0.1422,
   "revenueGrowth": 0.06,
   "sector": "Financial Services",
-  "targetMeanPrice": 1543.791,
+  "targetMeanPrice": 1543.2249,
   "totalCash": 1188199006208,
   "totalDebt": 851906002944,
-  "trailingPE": 10.1281
+  "trailingPE": 10.5913
  },
  "v": 3
 }

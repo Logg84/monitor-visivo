@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-16",
+ "aggiornato": "2026-12-23",
  "dati": {
   "beta": 0.816,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 9636000000.0,
+    "2023": 9903000000.0,
+    "2024": 11761000000.0,
+    "2025": 12640000000.0
+   },
    "utile_netto": {
     "2022": 1446000000.0,
     "2023": 2368000000.0,
@@ -25,22 +31,22 @@
   "dividendYield": 1.17,
   "earningsGrowth": 0.176,
   "ebitda": 7001999872,
-  "enterpriseToEbitda": 17.308,
+  "enterpriseToEbitda": 17.578,
   "fiftyTwoWeekHigh": 184.95,
   "fiftyTwoWeekLow": 121.79,
   "financialCurrency": "USD",
-  "forwardPE": 19.4679,
+  "forwardPE": 20.1788,
   "freeCashflow": 299375008,
   "grossMargins": 1.0,
   "industry": "Financial Data & Stock Exchanges",
   "longBusinessSummary": "Intercontinental Exchange, Inc., together with its subsidiaries, provides technology and data to financial institutions, corporations, and government entities in the United States, the United Kingdom, the European Union, Canada, Asia Pacific, and the Middle East. It operates through three segments: Exchanges, Fixed Income and Data Services, and Mortgage Technology. The Exchanges segment operates regulated marketplace technology for the listing, trading, and clearing of an array of derivatives contracts and financial securities, such as commodities, interest rates, foreign exchange and equities, and corporate and exchange-traded funds, as well as data and connectivity services related to its exchanges and clearing houses. The Fixed Income and Data Services segment provides fixed income pricing, reference data, indices, analytics, and execution services, as well as global CDS clearing and multi-asset class data delivery technology. The Mortgage Technology segment offers a technology…",
   "longName": "Intercontinental Exchange, Inc.",
-  "marketCap": 97012236288,
+  "marketCap": 100739817472,
   "numberOfAnalystOpinions": 15,
   "operatingCashflow": 5760999936,
   "operatingMargins": 0.5323,
   "payoutRatio": 0.2779,
-  "priceToBook": 3.2397,
+  "priceToBook": 3.3642,
   "profitMargins": 0.3814,
   "quickRatio": 0.023,
   "quoteType": "EQUITY",
@@ -49,10 +55,10 @@
   "returnOnEquity": 0.144,
   "revenueGrowth": 0.147,
   "sector": "Financial Services",
-  "targetMeanPrice": 201.5333,
+  "targetMeanPrice": 201.8667,
   "totalCash": 936000000,
   "totalDebt": 23989000192,
-  "trailingPE": 23.9105
+  "trailingPE": 24.3595
  },
  "v": 3
 }

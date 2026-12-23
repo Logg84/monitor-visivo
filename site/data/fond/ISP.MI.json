@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-16",
+ "aggiornato": "2026-12-23",
  "dati": {
   "beta": 0.832,
   "bilancio_annuale": {
@@ -13,21 +13,21 @@
   "country": "Italy",
   "currency": "EUR",
   "debito_netto": -24135000064,
-  "dividendYield": 8.04,
+  "dividendYield": 7.77,
   "earningsGrowth": 0.128,
   "fiftyTwoWeekHigh": 6.937,
   "fiftyTwoWeekLow": 4.8135,
   "financialCurrency": "EUR",
-  "forwardPE": 8.3055,
+  "forwardPE": 8.8567,
   "grossMargins": 0.0,
   "industry": "Banks - Regional",
   "longBusinessSummary": "Intesa Sanpaolo S.p.A. engages in the provision of various financial products and services in Italy, Central/Eastern Europe, the Middle East, and North Africa. It operates through six segments: Banca dei Territori, IMI Corporate & Investment Banking, International Banks, Asset Management, Private Banking, and Insurance. The company offers lending and deposit products; private and commercial banking, corporate and transaction banking, structured finance, investment banking, public finance, and capital market services; life and non-life insurance and pension products; asset and wealth management services; private investments; and bancassurance products. It also provides industrial loans, leases, and factoring services, as well as digital banking services. The company serves individuals, small and medium-sized businesses, non-profit customers, corporates and financial institutions, public administration, private clients and high net worth individuals, and other customers. Intesa Sanpaolo…",
   "longName": "Intesa Sanpaolo S.p.A.",
-  "marketCap": 93858840576,
+  "marketCap": 100087250944,
   "numberOfAnalystOpinions": 13,
   "operatingMargins": 0.6018,
   "payoutRatio": 0.6596,
-  "priceToBook": 1.3811,
+  "priceToBook": 1.4728,
   "profitMargins": 0.3752,
   "quoteType": "EQUITY",
   "recommendationKey": "buy",
@@ -35,10 +35,10 @@
   "returnOnEquity": 0.1469,
   "revenueGrowth": 0.055,
   "sector": "Financial Services",
-  "targetMeanPrice": 7.4977,
+  "targetMeanPrice": 7.4823,
   "totalCash": 129829003264,
   "totalDebt": 105694003200,
-  "trailingPE": 9.5175
+  "trailingPE": 10.1491
  },
  "v": 3
 }

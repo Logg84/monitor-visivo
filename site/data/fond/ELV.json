@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-16",
+ "aggiornato": "2026-12-23",
  "dati": {
   "beta": 0.643,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 156595000000.0,
+    "2023": 171340000000.0,
+    "2024": 177011000000.0,
+    "2025": 199125000000.0
+   },
    "utile_netto": {
     "2022": 5894000000.0,
     "2023": 5987000000.0,
@@ -16,25 +22,25 @@
   "debito_netto": -7089000448,
   "debito_netto_su_ebitda": -0.81,
   "debtToEquity": 68.663,
-  "dividendYield": 1.89,
+  "dividendYield": 1.87,
   "earningsGrowth": 0.179,
   "ebitda": 8712999936,
-  "enterpriseToEbitda": 8.035,
+  "enterpriseToEbitda": 8.646,
   "fiftyTwoWeekHigh": 450.69,
   "fiftyTwoWeekLow": 274.84,
   "financialCurrency": "USD",
-  "forwardPE": 11.8069,
+  "forwardPE": 12.6591,
   "freeCashflow": 7987125248,
   "grossMargins": 0.2643,
   "industry": "Healthcare Plans",
   "longBusinessSummary": "Elevance Health, Inc., together with its subsidiaries, operates as a health benefits company in the United States. The company operates in four segments: Health Benefits, CarelonRx, Carelon Services, and Corporate & Other. It offers a variety of health plans and services to individual, employer group risk-based and fee-based, BlueCard, Medicare, Medicaid, and FEP members; health products; a broad array of fee-based administrative managed care services; and specialty and other insurance products and services, such as stop loss, dental, vision, and supplemental health insurance benefits. The company also operates in the pharmacy services business; and markets and offers pharmacy services, including home delivery and specialty pharmacies, claims adjudication, formulary management, pharmacy networks, rebate administration, a prescription drug database, and member services, as well as infusion services and injectable therapies through ambulatory infusion centers. In addition, it provides…",
   "longName": "Elevance Health, Inc.",
-  "marketCap": 77259423744,
+  "marketCap": 82835824640,
   "numberOfAnalystOpinions": 21,
   "operatingCashflow": 7596000256,
   "operatingMargins": 0.0398,
   "payoutRatio": 0.2917,
-  "priceToBook": 1.7296,
+  "priceToBook": 1.8544,
   "profitMargins": 0.0255,
   "quickRatio": 1.335,
   "quoteType": "EQUITY",
@@ -46,7 +52,7 @@
   "targetMeanPrice": 482.3809,
   "totalCash": 37845999616,
   "totalDebt": 30756999168,
-  "trailingPE": 15.1843
+  "trailingPE": 16.2803
  },
  "v": 3
 }

@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-16",
+ "aggiornato": "2026-12-23",
  "dati": {
   "beta": 0.769,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 5164714000.0,
+    "2023": 5373491000.0,
+    "2024": 5422129000.0,
+    "2025": 5495356000.0
+   },
    "utile_netto": {
     "2022": 401430000.0,
     "2023": 392765000.0,
@@ -25,22 +31,22 @@
   "dividendYield": 1.83,
   "earningsGrowth": 0.066,
   "ebitda": 761281024,
-  "enterpriseToEbitda": 14.704,
+  "enterpriseToEbitda": 15.292,
   "fiftyTwoWeekHigh": 74.45,
   "fiftyTwoWeekLow": 53.45,
   "financialCurrency": "EUR",
-  "forwardPE": 18.1296,
+  "forwardPE": 18.8491,
   "freeCashflow": 451557888,
   "grossMargins": 0.375,
   "industry": "Specialty Industrial Machinery",
   "longBusinessSummary": "GEA Group Aktiengesellschaft produces and supplies systems and components to the food, beverage, and pharmaceutical industries worldwide. The company operates through Separation & Flow Technologies; Liquid & Power Technologies; Food & Health Technologies; Farm Technologies; and Heating & Refrigeration Technologies segments. It manufactures process-related components and machinery, notably separators, decanters, homogenizers, valves, and pumps; and process solutions, including brewing systems, liquid processing and filling, concentration, fermentation, crystallization, purification, drying, powder handling, and packaging, as well as systems for carbon capture and emission control for dairy, new-food, beverage, food, chemical, and other industries. The company also prepares, marinates, and processes meat, poultry, seafood, vegan products, and snack and pasta, as well as slicing, packaging lines, freeze drying, granulators, and tablet presses for pharmaceutical industry. In addition, it…",
   "longName": "GEA Group Aktiengesellschaft",
-  "marketCap": 11308537856,
+  "marketCap": 11755997184,
   "numberOfAnalystOpinions": 17,
   "operatingCashflow": 784524992,
   "operatingMargins": 0.1127,
   "payoutRatio": 0.4779,
-  "priceToBook": 4.3973,
+  "priceToBook": 4.5713,
   "profitMargins": 0.077,
   "quickRatio": 0.656,
   "quoteType": "EQUITY",
@@ -52,7 +58,7 @@
   "targetMeanPrice": 74.5882,
   "totalCash": 389780992,
   "totalDebt": 275000000,
-  "trailingPE": 25.5515
+  "trailingPE": 26.5625
  },
  "v": 3
 }

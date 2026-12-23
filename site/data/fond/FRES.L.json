@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-16",
+ "aggiornato": "2026-12-23",
  "dati": {
   "beta": 0.779,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 2432990000.0,
+    "2023": 2705086000.0,
+    "2024": 3496385000.0,
+    "2025": 4561231000.0
+   },
    "utile_netto": {
     "2022": 271897000.0,
     "2023": 233909000.0,
@@ -22,25 +28,24 @@
   "debito_netto": -1649632960,
   "debito_netto_su_ebitda": -0.41,
   "debtToEquity": 15.394,
-  "dividendYield": 4.91,
+  "dividendYield": 4.9,
   "earningsGrowth": 2.276,
   "ebitda": 4027734016,
-  "enterpriseToEbitda": 3.783,
+  "enterpriseToEbitda": 3.889,
   "fiftyTwoWeekHigh": 4472.0,
   "fiftyTwoWeekLow": 2076.0,
   "financialCurrency": "USD",
-  "forwardPE": 11.4458,
+  "forwardPE": 11.743,
   "freeCashflow": 1999836928,
   "grossMargins": 0.6649,
   "industry": "Other Precious Metals & Mining",
   "longBusinessSummary": "Fresnillo plc mines, develops, and produces non-ferrous minerals in Mexico. It operates through seven segments: Fresnillo, Saucito, Ciénega, Herradura, Noche Buena, San Julián, and Juanicipio. The company primarily explores for silver, gold, lead, and zinc concentrates. Its projects include the Fresnillo silver mine located in the state of Zacatecas; Saucito mine situated in the state of Zacatecas; Ciénega mine located in the state of Durango; Herradura mine located in the state of Sonora; Noche Buena mine located in the state of Sonora; San Julián mine situated on the border of Chihuahua/Durango states; and Juanicipio mine located in the state of Zacatecas. The company also leases mining equipment; produces lead, silver and zinc concentrates and silver precipitates; produces gold/silver doré bars; mines projects; and provides exploration and administrative services. Fresnillo plc was founded in 1887 and is headquartered in Mexico City, Mexico. Fresnillo plc is a subsidiary of…",
   "longName": "Fresnillo plc",
-  "marketCap": 16462202880,
   "numberOfAnalystOpinions": 14,
   "operatingCashflow": 2742927872,
   "operatingMargins": 0.5938,
   "payoutRatio": 0.4134,
-  "priceToBook": 4.3054,
+  "priceToBook": 4.4172,
   "profitMargins": 0.3795,
   "quickRatio": 5.525,
   "quoteType": "EQUITY",
@@ -49,10 +54,10 @@
   "returnOnEquity": 0.5298,
   "revenueGrowth": 0.747,
   "sector": "Basic Materials",
-  "targetMeanPrice": 3160.2312,
+  "targetMeanPrice": 3091.9001,
   "totalCash": 2503113984,
   "totalDebt": 853481024,
-  "trailingPE": 9.671
+  "trailingPE": 10.0087
  },
  "v": 3
 }

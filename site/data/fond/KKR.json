@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-16",
+ "aggiornato": "2026-12-23",
  "dati": {
   "beta": 1.688,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 5704180000.0,
+    "2023": 14499312000.0,
+    "2024": 21878698000.0,
+    "2025": 19464307000.0
+   },
    "utile_netto": {
     "2022": -521664000.0,
     "2023": 3732261000.0,
@@ -21,22 +27,22 @@
   "currentRatio": 0.889,
   "debito_netto": 7160815616,
   "debtToEquity": 70.52,
-  "dividendYield": 0.89,
+  "dividendYield": 0.87,
   "earningsGrowth": 0.322,
   "fiftyTwoWeekHigh": 137.28,
   "fiftyTwoWeekLow": 82.67,
   "financialCurrency": "USD",
-  "forwardPE": 11.9878,
+  "forwardPE": 12.9681,
   "grossMargins": 0.5522,
   "industry": "Asset Management",
   "longBusinessSummary": "KKR & Co. Inc. is a private equity and real estate investment firm specializing in direct and fund of fund investments. It specializes in acquisitions, leveraged buyouts, management buyouts, credit special situations, growth equity, mature, mezzanine, distressed, turnaround, lower middle market, and middle market investments. The firm considers investments in all industries with a focus on software, cybersecurity, fintech, data and information, security, semiconductors, consumer electronics, internet of things (iot), internet, information services, information technology infrastructure, financial technology, network and cyber security architecture, engineering and operations, content, technology and hardware, energy and infrastructure, real estate, services industry with a focus on business services, intelligence, industry-leading franchises and companies in natural resource, containers and packaging, agriculture, airports, ports, forestry, electric utilities, textiles, apparel and…",
   "longName": "KKR & Co. Inc.",
-  "marketCap": 78928584704,
+  "marketCap": 85382782976,
   "numberOfAnalystOpinions": 22,
   "operatingCashflow": 2242878976,
   "operatingMargins": 0.2497,
   "payoutRatio": 0.2229,
-  "priceToBook": 2.7802,
+  "priceToBook": 3.0076,
   "profitMargins": 0.1433,
   "quickRatio": 0.851,
   "quoteType": "EQUITY",
@@ -48,7 +54,7 @@
   "targetMeanPrice": 121.3109,
   "totalCash": 49256214528,
   "totalDebt": 56417030144,
-  "trailingPE": 25.2111
+  "trailingPE": 26.4205
  },
  "v": 3
 }

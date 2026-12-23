@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-16",
+ "aggiornato": "2026-12-23",
  "dati": {
   "beta": 0.497,
   "bilancio_annuale": {
+   "ricavi": {
+    "2023": 2077702000.0,
+    "2024": 2215543000.0,
+    "2025": 2375288000.0,
+    "2026": 2544339000.0
+   },
    "utile_netto": {
     "2023": 366646000.0,
     "2024": 381816000.0,
@@ -22,25 +28,25 @@
   "debito_netto": 95351000,
   "debito_netto_su_ebitda": 0.13,
   "debtToEquity": 5.749,
-  "dividendYield": 1.59,
+  "dividendYield": 1.63,
   "earningsGrowth": 0.157,
   "ebitda": 729166016,
-  "enterpriseToEbitda": 13.978,
+  "enterpriseToEbitda": 14.863,
   "fiftyTwoWeekHigh": 193.39,
   "fiftyTwoWeekLow": 121.04,
   "financialCurrency": "USD",
-  "forwardPE": 18.5866,
+  "forwardPE": 19.499,
   "freeCashflow": 403928256,
   "grossMargins": 0.4407,
   "industry": "Information Technology Services",
   "longBusinessSummary": "Jack Henry & Associates, Inc. operates as a financial technology company that connects people and financial institutions through technology solutions and payment processing services in the United States. It operates through four segments: Core, Payments, Complementary, and Corporate Services. The Core segment provides core information processing platforms to banks and credit unions, which consists of integrated applications required to process deposit, loan, general ledger transactions, and maintain centralized accountholder information. The Payments segment offers secure payment processing tools and services, including ATM, money movement and embedded payment capabilities, remote deposit capture processing, and risk management products and services, as well as debit and credit card processing services, and online and mobile bill pay solutions. The Complementary segment provides software, and hosted processing platforms and services comprising digital/mobile banking, treasury, online…",
   "longName": "Jack Henry & Associates, Inc.",
-  "marketCap": 10334897152,
+  "marketCap": 10857037824,
   "numberOfAnalystOpinions": 19,
   "operatingCashflow": 802622976,
   "operatingMargins": 0.2561,
   "payoutRatio": 0.331,
-  "priceToBook": 4.9293,
+  "priceToBook": 5.1783,
   "profitMargins": 0.1996,
   "quickRatio": 0.825,
   "quoteType": "EQUITY",
@@ -52,7 +58,7 @@
   "targetMeanPrice": 198.8421,
   "totalCash": 25356000,
   "totalDebt": 120707000,
-  "trailingPE": 20.3915
+  "trailingPE": 21.4217
  },
  "v": 3
 }

@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-16",
+ "aggiornato": "2026-12-23",
  "dati": {
   "beta": 0.873,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 4860286000.0,
+    "2023": 5228252000.0,
+    "2024": 6296903000.0,
+    "2025": 7245519000.0
+   },
    "utile_netto": {
     "2022": 973585000.0,
     "2023": 1289636000.0,
@@ -22,29 +28,29 @@
   "debito_netto": -2114980864,
   "debito_netto_su_ebitda": -0.88,
   "debtToEquity": 2.351,
-  "dividendYield": 1.52,
+  "dividendYield": 1.54,
   "earningsGrowth": 0.346,
   "ebitda": 2414437888,
-  "enterpriseToEbitda": 20.755,
+  "enterpriseToEbitda": 21.301,
   "fiftyTwoWeekHigh": 314.28,
   "fiftyTwoWeekLow": 197.61,
   "financialCurrency": "USD",
-  "forwardPE": 23.8312,
+  "forwardPE": 24.5456,
   "freeCashflow": 832715392,
   "grossMargins": 0.6044,
   "industry": "Scientific & Technical Instruments",
   "longBusinessSummary": "Garmin Ltd. designs, develops, manufactures, markets, and distributes a diverse range of GPS-enabled products and navigation, communications, sensor-based, and information products and services worldwide. It offers running; cycling products; smartwatch devices; scales and monitors; and sports timing and performance analysis; Garmin Connect and Garmin Connect Mobile, which are web and mobile platforms where users can track and analyze their fitness, activities and workouts, and wellness data; and Connect IQ, which enables third parties to create applications that run on Garmin devices. It also provides adventure watches; outdoor handhelds and satellite communicators; golf devices; consumer automotive; dog devices; InReach and Garmin Response; and dive devices. In addition, it designs, manufactures, and markets various aircraft avionics solutions, including integrated flight decks, electronic flight displays and instrumentation, navigation and communication products, automatic flight…",
   "longName": "Garmin Ltd.",
-  "marketCap": 52646281216,
+  "marketCap": 54224453632,
   "numberOfAnalystOpinions": 8,
   "operatingCashflow": 1887184000,
   "operatingMargins": 0.2814,
   "payoutRatio": 0.3746,
-  "priceToBook": 5.5147,
+  "priceToBook": 5.68,
   "profitMargins": 0.2558,
   "quickRatio": 1.644,
   "quoteType": "EQUITY",
-  "recommendationKey": "hold",
+  "recommendationKey": "buy",
   "returnOnAssets": 0.1232,
   "returnOnEquity": 0.2238,
   "revenueGrowth": 0.122,
@@ -52,7 +58,7 @@
   "targetMeanPrice": 300.75,
   "totalCash": 2339471872,
   "totalDebt": 224491008,
-  "trailingPE": 26.7067
+  "trailingPE": 27.0577
  },
  "v": 3
 }

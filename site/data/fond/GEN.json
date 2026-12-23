@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-16",
+ "aggiornato": "2026-12-23",
  "dati": {
   "beta": 1.213,
   "bilancio_annuale": {
+   "ricavi": {
+    "2023": 3317000000.0,
+    "2024": 3800000000.0,
+    "2025": 3935000000.0,
+    "2026": 5000000000.0
+   },
    "utile_netto": {
     "2023": 1334000000.0,
     "2024": 607000000.0,
@@ -22,25 +28,25 @@
   "debito_netto": 7532999744,
   "debito_netto_su_ebitda": 3.02,
   "debtToEquity": 296.096,
-  "dividendYield": 1.61,
+  "dividendYield": 1.62,
   "earningsGrowth": 1.286,
   "ebitda": 2496999936,
-  "enterpriseToEbitda": 10.297,
+  "enterpriseToEbitda": 10.736,
   "fiftyTwoWeekHigh": 33.07,
   "fiftyTwoWeekLow": 17.78,
   "financialCurrency": "USD",
-  "forwardPE": 9.1,
+  "forwardPE": 9.6573,
   "freeCashflow": 1811250048,
   "grossMargins": 0.7741,
   "industry": "Software - Infrastructure",
   "longBusinessSummary": "Gen Digital Inc. engages in the provision of cyber safety and trust-based solutions for individuals, families, and small businesses. The company offers security and performance management, identity protection, and online privacy, as well as technology platforms. It also provides restoration support services, digital reputation, and secure financial wellness. The company offers its products under the Norton, Avast, LifeLock, MoneyLion, Avira, AVG, ReputationDefender, and CCleaner brands. The company was formerly known as NortonLifeLock Inc. and changed its name to Gen Digital Inc. in November 2022. Gen Digital Inc. was founded in 1982 and is headquartered in Tempe, Arizona.",
   "longName": "Gen Digital Inc.",
-  "marketCap": 18017796096,
+  "marketCap": 19121289216,
   "numberOfAnalystOpinions": 10,
   "operatingCashflow": 1780000000,
   "operatingMargins": 0.4323,
   "payoutRatio": 0.2538,
-  "priceToBook": 6.5707,
+  "priceToBook": 6.9732,
   "profitMargins": 0.2307,
   "quickRatio": 0.238,
   "quoteType": "EQUITY",
@@ -49,10 +55,10 @@
   "returnOnEquity": 0.464,
   "revenueGrowth": 0.122,
   "sector": "Technology",
-  "targetMeanPrice": 32.875,
+  "targetMeanPrice": 33.075,
   "totalCash": 583000000,
   "totalDebt": 8115999744,
-  "trailingPE": 15.5744
+  "trailingPE": 16.2778
  },
  "v": 3
 }

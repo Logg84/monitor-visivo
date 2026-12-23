@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-16",
+ "aggiornato": "2026-12-23",
  "dati": {
   "beta": 1.165,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 20752000000.0,
+    "2023": 23196000000.0,
+    "2024": 24878000000.0,
+    "2025": 27448000000.0
+   },
    "utile_netto": {
     "2022": 2462000000.0,
     "2023": 3218000000.0,
@@ -22,25 +28,25 @@
   "debito_netto": 20103999360,
   "debito_netto_su_ebitda": 2.85,
   "debtToEquity": 99.52,
-  "dividendYield": 1.39,
+  "dividendYield": 1.33,
   "earningsGrowth": 0.07,
   "ebitda": 7057999872,
-  "enterpriseToEbitda": 19.717,
+  "enterpriseToEbitda": 20.989,
   "fiftyTwoWeekHigh": 478.0,
   "fiftyTwoWeekLow": 301.43,
   "financialCurrency": "USD",
-  "forwardPE": 19.2085,
+  "forwardPE": 20.531,
   "freeCashflow": 3034749952,
   "grossMargins": 0.3515,
   "industry": "Specialty Industrial Machinery",
   "longBusinessSummary": "Eaton Corporation plc operates as a power management company in the United States, Canada, Latin America, Europe, and the Asia Pacific. It operates through Electrical Americas, Electrical Global, Aerospace, Vehicle, and eMobility segments. The company offers electrical and industrial components, power distribution and assemblies, residential products, single- and three-phase power quality and connectivity products, wiring devices, circuit protection products, utility power distribution products, and power reliability equipment; and hazardous duty electrical equipment, emergency lighting, fire detection, intrinsically safe explosion-proof instrumentation, and structural support systems. It also provides pumps, motors, hydraulic power units, hoses and fittings, and electro-hydraulic pumps; valves, cylinders, electronic controls, electromechanical actuators, sensors, aircraft flap and slat systems, and nose wheel steering systems; hose and thermoplastic tubing products, fittings,…",
   "longName": "Eaton Corporation plc",
-  "marketCap": 122470735872,
+  "marketCap": 130493267968,
   "numberOfAnalystOpinions": 26,
   "operatingCashflow": 4908000256,
   "operatingMargins": 0.1772,
   "payoutRatio": 0.4336,
-  "priceToBook": 5.8386,
+  "priceToBook": 6.2211,
   "profitMargins": 0.1218,
   "quickRatio": 0.702,
   "quoteType": "EQUITY",
@@ -49,10 +55,10 @@
   "returnOnEquity": 0.1955,
   "revenueGrowth": 0.28,
   "sector": "Industrials",
-  "targetMeanPrice": 452.6538,
+  "targetMeanPrice": 436.4615,
   "totalCash": 818000000,
   "totalDebt": 20921999360,
-  "trailingPE": 32.6335
+  "trailingPE": 34.3446
  },
  "v": 3
 }

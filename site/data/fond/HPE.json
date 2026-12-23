@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-16",
+ "aggiornato": "2026-12-23",
  "dati": {
   "beta": 1.52,
   "bilancio_annuale": {
+   "ricavi": {
+    "2023": 29135000000.0,
+    "2024": 30127000000.0,
+    "2025": 34296000000.0,
+    "2026": 46739000000.0
+   },
    "utile_netto": {
     "2022": 868000000.0,
     "2023": 2025000000.0,
@@ -22,25 +28,25 @@
   "debito_netto": 14808999936,
   "debito_netto_su_ebitda": 1.72,
   "debtToEquity": 74.443,
-  "dividendYield": 1.64,
+  "dividendYield": 1.44,
   "earningsGrowth": 10.472,
   "ebitda": 8631000064,
-  "enterpriseToEbitda": 8.213,
+  "enterpriseToEbitda": 9.109,
   "fiftyTwoWeekHigh": 73.56,
   "fiftyTwoWeekLow": 19.84,
   "financialCurrency": "USD",
-  "forwardPE": 7.4267,
+  "forwardPE": 8.3574,
   "freeCashflow": 3741125120,
   "grossMargins": 0.3796,
   "industry": "Communication Equipment",
   "longBusinessSummary": "Hewlett Packard Enterprise Company, together with its subsidiaries, develops intelligent solutions in the United States, the Americas, Europe, the Middle East, Africa, the Asia Pacific, Japan, and internationally. It operates in five segments: Server, Hybrid Cloud, Networking, Financial Services, and Corporate Investments and Other. The company offers general-purpose servers, workload-optimized servers, and integrated systems, including HPE ProLiant Rack and Tower servers; HPE Synergy; HPE Scale Up servers; HPE Edgeline servers; HPE Cray EX; HPE Cray XD; and HPE NonStop. It also provides cloud-native and hybrid solutions, such as HPE Alletra Storage; HPE InfoSight; HPE CloudPhysics; and HPE GreenLake. In addition, the company develops and sells networking and security products and services comprising hardware products, which include Wi-Fi and private cellular access points, MX and PTX routers, and gateways, as well as QFX, EX, and CX switches; software products, such as Mist and Aruba…",
   "longName": "Hewlett Packard Enterprise Company",
-  "marketCap": 58270269440,
+  "marketCap": 65613164544,
   "numberOfAnalystOpinions": 21,
   "operatingCashflow": 6566000128,
   "operatingMargins": 0.1107,
   "payoutRatio": 0.1857,
-  "priceToBook": 2.1185,
+  "priceToBook": 2.3855,
   "profitMargins": 0.0948,
   "quickRatio": 0.463,
   "quoteType": "EQUITY",
@@ -49,10 +55,10 @@
   "returnOnEquity": 0.1693,
   "revenueGrowth": 0.503,
   "sector": "Technology",
-  "targetMeanPrice": 64.3924,
+  "targetMeanPrice": 63.8109,
   "totalCash": 5752999936,
   "totalDebt": 20561999872,
-  "trailingPE": 14.4495
+  "trailingPE": 16.2704
  },
  "v": 3
 }

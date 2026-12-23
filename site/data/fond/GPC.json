@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-16",
+ "aggiornato": "2026-12-23",
  "dati": {
   "beta": 0.646,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 22095973000.0,
+    "2023": 23090610000.0,
+    "2024": 23486569000.0,
+    "2025": 24300141000.0
+   },
    "utile_netto": {
     "2022": 1182701000.0,
     "2023": 1316524000.0,
@@ -22,25 +28,25 @@
   "debito_netto": 6060987776,
   "debito_netto_su_ebitda": 2.94,
   "debtToEquity": 146.475,
-  "dividendYield": 3.6,
+  "dividendYield": 3.67,
   "earningsGrowth": 0.0,
   "ebitda": 2062473984,
-  "enterpriseToEbitda": 10.54,
+  "enterpriseToEbitda": 10.742,
   "fiftyTwoWeekHigh": 151.57,
   "fiftyTwoWeekLow": 90.78,
   "financialCurrency": "USD",
-  "forwardPE": 13.8251,
+  "forwardPE": 14.5553,
   "freeCashflow": 915274112,
   "grossMargins": 0.3774,
   "industry": "Auto Parts",
   "longBusinessSummary": "Genuine Parts Company distributes automotive and industrial replacement parts. The company operates in three segments: North America Automotive Parts Group, International Automotive Parts Group, and Industrial Parts Group. It distributes automotive replacement parts, accessories, tools, equipment, and related solutions for hybrid and electric vehicles, trucks, buses, motorcycles, farm equipment, and heavy-duty equipment. The company also offers replacement parts, including brakes, batteries, filters, engine components, and fluids; specialized services, such as paint mixing, hydraulic hose assembly, battery testing, and key cutting; and accessories and specialty equipment for automotive and heavy-duty vehicles, as well as tools and diagnostic devices for repair and maintenance. In addition, it provides independent repair shops and auto care centers under the NAPA brand, and offers technical expertise and training programs to customers. Further, the company provides bearings, seals, and…",
   "longName": "Genuine Parts Company",
-  "marketCap": 15522185216,
+  "marketCap": 16328693760,
   "numberOfAnalystOpinions": 10,
   "operatingCashflow": 1196720000,
   "operatingMargins": 0.0587,
   "payoutRatio": 16.2212,
-  "priceToBook": 3.3389,
+  "priceToBook": 3.5124,
   "profitMargins": 0.0012,
   "quickRatio": 0.452,
   "quoteType": "EQUITY",
@@ -49,10 +55,10 @@
   "returnOnEquity": 0.0066,
   "revenueGrowth": 0.042,
   "sector": "Consumer Cyclical",
-  "targetMeanPrice": 138.6,
+  "targetMeanPrice": 138.1,
   "totalCash": 763150976,
   "totalDebt": 6824138752,
-  "trailingPE": 450.36
+  "trailingPE": 455.5385
  },
  "v": 3
 }

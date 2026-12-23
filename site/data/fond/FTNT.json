@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-16",
+ "aggiornato": "2026-12-23",
  "dati": {
   "beta": 1.013,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 4417400000.0,
+    "2023": 5304800000.0,
+    "2024": 5955800000.0,
+    "2025": 6799600000.0
+   },
    "utile_netto": {
     "2022": 857300000.0,
     "2023": 1147800000.0,
@@ -25,22 +31,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": 0.387,
   "ebitda": 2753799936,
-  "enterpriseToEbitda": 44.243,
-  "fiftyTwoWeekHigh": 197.13,
+  "enterpriseToEbitda": 50.948,
+  "fiftyTwoWeekHigh": 200.8517,
   "fiftyTwoWeekLow": 73.55,
   "financialCurrency": "USD",
-  "forwardPE": 44.6325,
+  "forwardPE": 51.1122,
   "freeCashflow": 2487812608,
   "grossMargins": 0.7975,
   "industry": "Software - Infrastructure",
   "longBusinessSummary": "Fortinet, Inc. provides cybersecurity and convergence of networking and security solutions worldwide. The company offers FortiOS, a unified operating system designed to address cybersecurity threats; FortiASIC application-specific integrated circuit (ASIC)-based security processing units; FortiCloud, a private cloud software as a service platform; FortiAI, which provides a dual-layered defense across the Fortinet Security Fabric; FortiEndpoint, which converges secure connectivity, endpoint protection, and capabilities into a single agent; and OT Security, which protect the engineered systems that underpin infrastructure and supply chains. It also provides secure networking solutions that focus on the convergence of networking and security; network firewall solutions comprising FortiGate data centers, hyperscale, and distributed firewalls; wireless local area network solutions; and secure connectivity solutions. In addition, the company offers the Fortinet Unified Secure Access Service…",
   "longName": "Fortinet, Inc.",
-  "marketCap": 127935012864,
+  "marketCap": 146508480512,
   "numberOfAnalystOpinions": 37,
   "operatingCashflow": 3686899968,
   "operatingMargins": 0.3291,
   "payoutRatio": 0.0,
-  "priceToBook": 56.9238,
+  "priceToBook": 65.188,
   "profitMargins": 0.2896,
   "quickRatio": 1.23,
   "quoteType": "EQUITY",
@@ -49,10 +55,10 @@
   "returnOnEquity": 1.5308,
   "revenueGrowth": 0.205,
   "sector": "Technology",
-  "targetMeanPrice": 150.8992,
+  "targetMeanPrice": 154.5208,
   "totalCash": 4799000064,
   "totalDebt": 560499968,
-  "trailingPE": 54.5862
+  "trailingPE": 65.1667
  },
  "v": 3
 }

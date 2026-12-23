@@ -1,7 +1,13 @@
 {
- "aggiornato": "2026-12-16",
+ "aggiornato": "2026-12-23",
  "dati": {
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 17737000000.0,
+    "2023": 19093000000.0,
+    "2024": 20456000000.0,
+    "2025": 21193000000.0
+   },
    "utile_netto": {
     "2022": 2530000000.0,
     "2023": 3068000000.0,
@@ -18,14 +24,14 @@
   "currency": "USD",
   "fiftyTwoWeekHigh": 70.41,
   "fiftyTwoWeekLow": 43.87,
-  "forwardPE": 5.9236,
+  "forwardPE": 6.3741,
   "longName": "Fiserv, Inc.",
-  "marketCap": 25070088192,
+  "marketCap": 26910973952,
   "numberOfAnalystOpinions": 29,
-  "priceToBook": 1.1881,
+  "priceToBook": 1.2753,
   "quoteType": "EQUITY",
   "recommendationKey": "hold",
-  "targetMeanPrice": 65.4855
+  "targetMeanPrice": 64.8303
  },
  "v": 3
 }

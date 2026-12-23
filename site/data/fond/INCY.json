@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-16",
+ "aggiornato": "2026-12-23",
  "dati": {
   "beta": 0.777,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 3394635000.0,
+    "2023": 3695649000.0,
+    "2024": 4241217000.0,
+    "2025": 5141242000.0
+   },
    "utile_netto": {
     "2022": 340660000.0,
     "2023": 597599000.0,
@@ -24,22 +30,22 @@
   "debtToEquity": 0.663,
   "dividendYield": 0.0,
   "ebitda": 2035372032,
-  "enterpriseToEbitda": 9.892,
+  "enterpriseToEbitda": 9.547,
   "fiftyTwoWeekHigh": 132.6,
   "fiftyTwoWeekLow": 89.25,
   "financialCurrency": "USD",
-  "forwardPE": 13.4243,
+  "forwardPE": 13.1934,
   "freeCashflow": 1286754432,
   "grossMargins": 0.5602,
   "industry": "Biotechnology",
   "longBusinessSummary": "Incyte Corporation, a biopharmaceutical company, engages in the discovery, development, and commercialization of therapeutics in the United States, Europe, Canada, and Japan. The company offers JAKAFI for the treatment of myelofibrosis (MF), polycythemia vera, and steroid-refractory acute graft-versus-host disease; ICLUSIG, a kinase inhibitor to treat chronic myeloid leukemia and Philadelphia-chromosome positive acute lymphoblastic leukemia; MONJUVI/MINJUVI for the treatment of diffuse large B-cell lymphoma and Follicular Lymphoma; NIKTIMVO for the treatment of chronic graft-versus-host disease. It also provides INCA033989 for the treatment of essential thrombocythemia and MF; INCA035784 for the treatment of anti-mutant calreticulin and myeloproliferative neoplasms (MPNs); INCB160058 for the treatment of MPNs; PEMAZYRE, a selective fibroblast growth factor receptor kinase inhibitor for the treatment of unresectable biliary tract cancer, metastatic cholangiocarcinoma, and…",
   "longName": "Incyte Corporation",
-  "marketCap": 23701643264,
+  "marketCap": 23293976576,
   "numberOfAnalystOpinions": 25,
   "operatingCashflow": 744992000,
   "operatingMargins": 0.3222,
   "payoutRatio": 0.0,
-  "priceToBook": 4.2038,
+  "priceToBook": 4.1314,
   "profitMargins": 0.0671,
   "quickRatio": 3.541,
   "quoteType": "EQUITY",
@@ -48,10 +54,10 @@
   "returnOnEquity": 0.0784,
   "revenueGrowth": 0.14,
   "sector": "Healthcare",
-  "targetMeanPrice": 134.88,
+  "targetMeanPrice": 135.16,
   "totalCash": 3854572032,
   "totalDebt": 37412000,
-  "trailingPE": 59.3265
+  "trailingPE": 57.4271
  },
  "v": 3
 }

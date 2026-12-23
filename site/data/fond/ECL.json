@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-16",
+ "aggiornato": "2026-12-23",
  "dati": {
   "beta": 0.841,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 14187800000.0,
+    "2023": 15320200000.0,
+    "2024": 15741400000.0,
+    "2025": 16081200000.0
+   },
    "utile_netto": {
     "2022": 1091700000.0,
     "2023": 1372300000.0,
@@ -22,25 +28,25 @@
   "debito_netto": 13217099648,
   "debito_netto_su_ebitda": 3.09,
   "debtToEquity": 133.334,
-  "dividendYield": 1.1,
+  "dividendYield": 1.11,
   "earningsGrowth": -0.049,
   "ebitda": 4283200000,
-  "enterpriseToEbitda": 22.353,
+  "enterpriseToEbitda": 22.919,
   "fiftyTwoWeekHigh": 318.93,
   "fiftyTwoWeekLow": 243.15,
   "financialCurrency": "USD",
-  "forwardPE": 31.4268,
+  "forwardPE": 32.2599,
   "freeCashflow": 1440199936,
   "grossMargins": 0.4404,
   "industry": "Specialty Chemicals",
   "longBusinessSummary": "Ecolab Inc. provides water, hygiene, and infection prevention solutions and services in the United States and internationally. The company operates through four segments: Global Water, Global Institutional & Specialty, Global Pest Elimination, and Global Life Sciences. The Global Water segment offers water treatment and process applications, and cleaning and sanitizing solutions to manufacturing, food and beverage processing, transportation, chemical, primary metals and mining, power generation, global refining, petrochemical, pulp and paper industries. The Global Institutional & Specialty segment provides cleaning and sanitizing products to the foodservice, healthcare, hospitality, lodging, government, education and retail industries. The Global Pest Elimination segment provides pest elimination services to detect, prevent, and eliminate pests comprising rodents and insects in full-service and quick-service restaurants, food and beverage processors, hotels, grocery operations, and…",
   "longName": "Ecolab Inc.",
-  "marketCap": 83276496896,
+  "marketCap": 85444509696,
   "numberOfAnalystOpinions": 21,
   "operatingCashflow": 3029199872,
   "operatingMargins": 0.1847,
   "payoutRatio": 0.3973,
-  "priceToBook": 7.989,
+  "priceToBook": 8.197,
   "profitMargins": 0.1199,
   "quickRatio": 0.775,
   "quoteType": "EQUITY",
@@ -49,10 +55,10 @@
   "returnOnEquity": 0.2077,
   "revenueGrowth": 0.127,
   "sector": "Basic Materials",
-  "targetMeanPrice": 345.9524,
+  "targetMeanPrice": 347.3333,
   "totalCash": 722300032,
   "totalDebt": 13939399680,
-  "trailingPE": 40.3973
+  "trailingPE": 41.449
  },
  "v": 3
 }

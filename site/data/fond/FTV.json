@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-16",
+ "aggiornato": "2026-12-23",
  "dati": {
   "beta": 0.923,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 5825700000.0,
+    "2023": 3913900000.0,
+    "2024": 4080900000.0,
+    "2025": 4159100000.0
+   },
    "utile_netto": {
     "2022": 755200000.0,
     "2023": 865800000.0,
@@ -22,25 +28,25 @@
   "debito_netto": 3222800096,
   "debito_netto_su_ebitda": 2.45,
   "debtToEquity": 60.436,
-  "dividendYield": 0.45,
+  "dividendYield": 0.44,
   "earningsGrowth": 2.475,
   "ebitda": 1313699968,
-  "enterpriseToEbitda": 16.467,
+  "enterpriseToEbitda": 17.047,
   "fiftyTwoWeekHigh": 68.94,
   "fiftyTwoWeekLow": 52.43,
   "financialCurrency": "USD",
-  "forwardPE": 18.8405,
+  "forwardPE": 19.4388,
   "freeCashflow": 982924992,
   "grossMargins": 0.6347,
   "industry": "Scientific & Technical Instruments",
   "longBusinessSummary": "Fortive Corporation designs, develops, manufactures, and markets products, software, and services in the United States, China, and internationally. It operates through Intelligent Operating Solutions and Advanced Healthcare Solutions segments. The Intelligent Operating Solutions segment provides advanced instrumentation, software, and services, including maintenance, repair, measurement and condition monitoring, facility and asset lifecycle software applications, and connected worker safety and compliance solutions for manufacturing, process industries, healthcare, utilities and power, communications and electronics, and other industries. This segment markets its products and services under the ACCRUENT, FLUKE, GORDIAN, INDUSTRIAL SCIENTIFIC, INTELEX, and SERVICECHANNEL brand names. The Advanced Healthcare Solutions segment provides critical workflow solutions comprising instrument sterilization, instrument tracking, biomedical test tools, radiation detection and safety monitoring,…",
   "longName": "Fortive Corporation",
-  "marketCap": 18680164352,
+  "marketCap": 19251642368,
   "numberOfAnalystOpinions": 14,
   "operatingCashflow": 1200099968,
   "operatingMargins": 0.1964,
   "payoutRatio": 0.1185,
-  "priceToBook": 3.1459,
+  "priceToBook": 3.2421,
   "profitMargins": 0.1483,
   "quickRatio": 0.924,
   "quoteType": "EQUITY",
@@ -49,10 +55,10 @@
   "returnOnEquity": 0.1055,
   "revenueGrowth": 0.078,
   "sector": "Technology",
-  "targetMeanPrice": 67.7857,
+  "targetMeanPrice": 67.9286,
   "totalCash": 377300000,
   "totalDebt": 3600100096,
-  "trailingPE": 30.1731
+  "trailingPE": 30.654
  },
  "v": 3
 }

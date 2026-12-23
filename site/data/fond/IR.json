@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-16",
+ "aggiornato": "2026-12-23",
  "dati": {
   "beta": 1.124,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 5916300000.0,
+    "2023": 6876100000.0,
+    "2024": 7235000000.0,
+    "2025": 7650900000.0
+   },
    "utile_netto": {
     "2022": 604700000.0,
     "2023": 778700000.0,
@@ -25,22 +31,22 @@
   "dividendYield": 0.1,
   "earningsGrowth": 1.836,
   "ebitda": 2015000064,
-  "enterpriseToEbitda": 17.196,
+  "enterpriseToEbitda": 17.823,
   "fiftyTwoWeekHigh": 100.96,
   "fiftyTwoWeekLow": 68.07,
   "financialCurrency": "USD",
-  "forwardPE": 20.8453,
+  "forwardPE": 21.5577,
   "freeCashflow": 1017662528,
   "grossMargins": 0.4256,
   "industry": "Specialty Industrial Machinery",
   "longBusinessSummary": "Ingersoll Rand Inc. provides mission-critical air, fluid, clean energy, and medical technologies services and solutions worldwide. It operates in two segments, Industrial Technologies and Services, and Precision and Science Technologies. The Industrial Technologies and Services segment designs, manufactures, markets, and services a range of air and gas compression and treatment equipment, vacuum and blower products, fluid transfer equipment, loading systems, and power tools and lifting equipment; and other specialized equipment, including aftermarket parts, consumables and services, air treatment equipment, controls, other accessories, and services under the Ingersoll Rand, Gardner Denver, Nash, CompAir, Elmo Rietschle, and other brands. The Precision and Science Technologies segment designs, manufactures, and markets diaphragm, piston, water-powered, peristaltic, gear, vane, progressive cavity, and syringe pumps; and gas boosters, hydrogen compression systems, liquid handling…",
   "longName": "Ingersoll Rand Inc.",
-  "marketCap": 31685472256,
+  "marketCap": 32726165504,
   "numberOfAnalystOpinions": 15,
   "operatingCashflow": 1642400000,
   "operatingMargins": 0.1822,
   "payoutRatio": 0.0227,
-  "priceToBook": 3.0168,
+  "priceToBook": 3.1159,
   "profitMargins": 0.172,
   "quickRatio": 1.037,
   "quoteType": "EQUITY",
@@ -49,10 +55,10 @@
   "returnOnEquity": 0.1341,
   "revenueGrowth": 0.056,
   "sector": "Industrials",
-  "targetMeanPrice": 97.2027,
+  "targetMeanPrice": 97.336,
   "totalCash": 1359600000,
   "totalDebt": 4904399872,
-  "trailingPE": 23.9159
+  "trailingPE": 24.4183
  },
  "v": 3
 }

@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-16",
+ "aggiornato": "2026-12-23",
  "dati": {
   "beta": 0.522,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 17220000000.0,
+    "2023": 16338000000.0,
+    "2024": 17599000000.0,
+    "2025": 19317000000.0
+   },
    "utile_netto": {
     "2022": 824000000.0,
     "2023": 1407000000.0,
@@ -22,25 +28,25 @@
   "debito_netto": 42543001408,
   "debito_netto_su_ebitda": 5.26,
   "debtToEquity": 219.575,
-  "dividendYield": 5.92,
+  "dividendYield": 5.87,
   "earningsGrowth": -0.134,
   "ebitda": 8088999936,
-  "enterpriseToEbitda": 8.476,
+  "enterpriseToEbitda": 8.51,
   "fiftyTwoWeekHigh": 81.62,
   "fiftyTwoWeekLow": 51.1,
   "financialCurrency": "USD",
-  "forwardPE": 9.6362,
+  "forwardPE": 9.9108,
   "freeCashflow": -176124992,
   "grossMargins": 0.5944,
   "industry": "Utilities - Regulated Electric",
   "longBusinessSummary": "Edison International, through its subsidiaries, engages in the generation and distribution of electric power. The company supplies and delivers through its electrical infrastructure to an approximately 50,000 square-mile area of southern, central, and coastal California. It serves residential, commercial, industrial, public authorities, agricultural, street lighting, and other sectors. The company's distribution network consists of approximately 13,000 circuit-miles of lines ranging from 55 kV to 500 kV and approximately 80 transmission substations; and approximately 38,000 circuit-miles of overhead lines, approximately 32,000 circuit-miles of underground lines, and approximately 730 distribution substations. Edison International was founded in 1886 and is based in Rosemead, California.",
   "longName": "Edison International",
-  "marketCap": 24064593920,
+  "marketCap": 24764905472,
   "numberOfAnalystOpinions": 14,
   "operatingCashflow": 6965000192,
   "operatingMargins": 0.2815,
   "payoutRatio": 0.373,
-  "priceToBook": 1.3515,
+  "priceToBook": 1.3908,
   "profitMargins": 0.196,
   "quickRatio": 0.392,
   "quoteType": "EQUITY",
@@ -52,7 +58,7 @@
   "targetMeanPrice": 63.8214,
   "totalCash": 171000000,
   "totalDebt": 42714001408,
-  "trailingPE": 6.6461
+  "trailingPE": 6.8541
  },
  "v": 3
 }

@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-16",
+ "aggiornato": "2026-12-23",
  "dati": {
   "beta": 1.868,
   "bilancio_annuale": {
+   "ricavi": {
+    "2023": 31119000000.0,
+    "2024": 34465000000.0,
+    "2025": 39077000000.0,
+    "2026": 44243000000.0
+   },
    "utile_netto": {
     "2023": -4532000000.0,
     "2024": 1184000000.0,
@@ -22,25 +28,25 @@
   "debito_netto": -8180999680,
   "debito_netto_su_ebitda": -1.26,
   "debtToEquity": 25.393,
-  "dividendYield": 0.56,
+  "dividendYield": 0.52,
   "earningsGrowth": 6.734,
   "ebitda": 6480000000,
-  "enterpriseToEbitda": 14.867,
+  "enterpriseToEbitda": 16.558,
   "fiftyTwoWeekHigh": 191.66,
   "fiftyTwoWeekLow": 110.92,
   "financialCurrency": "EUR",
-  "forwardPE": 13.835,
+  "forwardPE": 15.4352,
   "freeCashflow": 6508874752,
   "grossMargins": 0.2226,
   "industry": "Specialty Industrial Machinery",
   "longBusinessSummary": "Siemens Energy AG operates as an energy technology company worldwide. It operates through Gas Services, Grid Technologies, Transformation of Industry, and Siemens Gamesa segments. The company provides gas and steam turbines, generators, and heat pumps, as well as performance enhancement, maintenance, digitalization, and consulting services for central and distributed power generation; and high voltage direct current transmission systems, offshore wind farm grid connections, transformers, flexible alternating current transmission systems, high voltage substations, air and gas-insulated switchgears, circuit breakers, capacitor, digital grid solutions and components, components and cyber security, and transformers and storage solutions. It also offers electrolyzers, industrial steam turbines, industrial generators, turbo and reciprocating compressors, drive systems and solutions, batteries and fuel cells, and other systems and solutions, as well as service and digital offerings; onshore…",
   "longName": "Siemens Energy AG",
-  "marketCap": 104008523776,
+  "marketCap": 114963857408,
   "numberOfAnalystOpinions": 28,
   "operatingCashflow": 9957999616,
   "operatingMargins": 0.1154,
   "payoutRatio": 0.1602,
-  "priceToBook": 9.2818,
+  "priceToBook": 10.2802,
   "profitMargins": 0.0855,
   "quickRatio": 0.586,
   "quoteType": "EQUITY",
@@ -49,10 +55,10 @@
   "returnOnEquity": 0.3688,
   "revenueGrowth": 0.23,
   "sector": "Industrials",
-  "targetMeanPrice": 189.4246,
+  "targetMeanPrice": 189.1389,
   "totalCash": 11155999744,
   "totalDebt": 2975000064,
-  "trailingPE": 28.3295
+  "trailingPE": 31.3135
  },
  "v": 3
 }

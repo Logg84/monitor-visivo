@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-16",
+ "aggiornato": "2026-12-23",
  "dati": {
   "beta": 1.197,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 282836000000.0,
+    "2023": 307394000000.0,
+    "2024": 350018000000.0,
+    "2025": 402836000000.0
+   },
    "utile_netto": {
     "2022": 59972000000.0,
     "2023": 73795000000.0,
@@ -22,25 +28,25 @@
   "debito_netto": -114767003648,
   "debito_netto_su_ebitda": -0.62,
   "debtToEquity": 22.187,
-  "dividendYield": 0.33,
+  "dividendYield": 0.32,
   "earningsGrowth": -0.262,
   "ebitda": 185515999232,
-  "enterpriseToEbitda": 16.637,
+  "enterpriseToEbitda": 18.433,
   "fiftyTwoWeekHigh": 404.47,
-  "fiftyTwoWeekLow": 255.8254,
+  "fiftyTwoWeekLow": 255.825,
   "financialCurrency": "USD",
-  "forwardPE": 17.0024,
+  "forwardPE": 18.5409,
   "freeCashflow": -1162499968,
   "grossMargins": 0.6086,
   "industry": "Internet Content & Information",
   "longBusinessSummary": "Alphabet Inc. offers various products and platforms in the United States, Europe, the Middle East, Africa, the Asia-Pacific, Canada, and Latin America. It operates through Google Services, Google Cloud, and Other Bets segments. The Google Services segment provides products and services, including ads, Android, Chrome, devices, Gmail, Google Drive, Google Maps, Google Photos, Google Play, Search, and YouTube. It is also involved in the sale of apps and in-app purchases and digital content in Google Play and YouTube; and devices, as well as the provision of YouTube consumer subscription services, such as YouTube TV, YouTube Music and Premium, NFL Sunday Ticket, and Google One. The Google Cloud segment offers consumption-based fees and subscriptions for AI solutions, including AI infrastructure, Vertex AI platform, and Gemini enterprise. It also provides cybersecurity, and data and analytics services; Google Workspace that include cloud-based communication and collaboration tools for…",
   "longName": "Alphabet Inc.",
-  "marketCap": 3220536033280,
+  "marketCap": 3509936979968,
   "numberOfAnalystOpinions": 15,
   "operatingCashflow": 179550994432,
   "operatingMargins": 0.3332,
   "payoutRatio": 0.0449,
-  "priceToBook": 4.8831,
+  "priceToBook": 5.3219,
   "profitMargins": 0.5003,
   "quickRatio": 2.512,
   "quoteType": "EQUITY",
@@ -52,7 +58,7 @@
   "targetMeanPrice": 389.2,
   "totalCash": 265098002432,
   "totalDebt": 150330998784,
-  "trailingPE": 13.6794
+  "trailingPE": 14.7317
  },
  "v": 3
 }

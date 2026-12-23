@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-16",
+ "aggiornato": "2026-12-23",
  "dati": {
   "beta": 0.966,
   "bilancio_annuale": {
@@ -13,21 +13,21 @@
   "country": "France",
   "currency": "EUR",
   "debito_netto": -502747987968,
-  "dividendYield": 2.72,
+  "dividendYield": 2.56,
   "earningsGrowth": 0.311,
   "fiftyTwoWeekHigh": 84.82,
   "fiftyTwoWeekLow": 58.59,
   "financialCurrency": "EUR",
-  "forwardPE": 6.8469,
+  "forwardPE": 7.5038,
   "grossMargins": 0.0,
   "industry": "Banks - Regional",
   "longBusinessSummary": "Société Générale Société anonyme provides banking and financial services to individuals, corporates, and institutional clients in Europe and internationally. It operates through French Retail, Private Banking and Insurance; International Retail, Mobility and Leasing Services; and Global Banking and Investor Solutions. The company offers retail banking services, such as consumer credit, vehicle leasing and fleet management, online banking, wealth management, and equipment and vendor finance services; and insurance products, including home, vehicle, family, health, and mortgage insurance. It also provides corporate and investment banking, securities, clearing services, execution, prime brokerage, and custody services; and consumer finance, advisory and financing, and asset management and private banking services. Société Générale Société anonyme was incorporated in 1864 and is headquartered in Paris, France.",
   "longName": "Société Générale Société anonyme",
-  "marketCap": 45637545984,
+  "marketCap": 50016399360,
   "numberOfAnalystOpinions": 20,
   "operatingMargins": 0.3593,
   "payoutRatio": 0.2156,
-  "priceToBook": 0.6221,
+  "priceToBook": 0.6818,
   "profitMargins": 0.256,
   "quoteType": "EQUITY",
   "recommendationKey": "buy",
@@ -38,7 +38,7 @@
   "targetMeanPrice": 88.75,
   "totalCash": 806908002304,
   "totalDebt": 304160014336,
-  "trailingPE": 7.8135
+  "trailingPE": 8.4903
  },
  "v": 3
 }

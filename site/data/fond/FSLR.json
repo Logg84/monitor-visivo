@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-16",
+ "aggiornato": "2026-12-23",
  "dati": {
   "beta": 1.745,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 2619319000.0,
+    "2023": 3318602000.0,
+    "2024": 4206289000.0,
+    "2025": 5219376000.0
+   },
    "utile_netto": {
     "2022": -44166000.0,
     "2023": 830777000.0,
@@ -25,22 +31,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": 0.25,
   "ebitda": 2481668096,
-  "enterpriseToEbitda": 5.462,
+  "enterpriseToEbitda": 6.075,
   "fiftyTwoWeekHigh": 320.95,
   "fiftyTwoWeekLow": 134.55,
   "financialCurrency": "USD",
-  "forwardPE": 6.0597,
+  "forwardPE": 6.5238,
   "freeCashflow": 687752768,
   "grossMargins": 0.4925,
   "industry": "Solar",
   "longBusinessSummary": "First Solar, Inc., a solar technology company, provides photovoltaic (PV) solar energy solutions in the United States, France, India, Chile, and internationally. The company manufactures and sells PV solar modules with thin film semiconductor technology that provides conventional crystalline silicon PV solar modules. It also designs, manufactures, and sells cadmium telluride solar modules that convert sunlight into electricity. The company serves system developers, independent power producers, utilities, commercial and industrial companies, large corporate energy buyers, and other system owners and operators. The company was formerly known as First Solar Holdings, Inc. and changed its name to First Solar, Inc. in 2006. First Solar, Inc. was founded in 1999 and is headquartered in Phoenix, Arizona.",
   "longName": "First Solar, Inc.",
-  "marketCap": 15105400832,
+  "marketCap": 16198484992,
   "numberOfAnalystOpinions": 30,
   "operatingCashflow": 839179008,
   "operatingMargins": 0.3769,
   "payoutRatio": 0.0,
-  "priceToBook": 1.3883,
+  "priceToBook": 1.4887,
   "profitMargins": 0.3712,
   "quickRatio": 1.756,
   "quoteType": "EQUITY",
@@ -49,10 +55,10 @@
   "returnOnEquity": 0.1871,
   "revenueGrowth": -0.228,
   "sector": "Technology",
-  "targetMeanPrice": 242.2713,
+  "targetMeanPrice": 239.5713,
   "totalCash": 1624075008,
   "totalDebt": 324974016,
-  "trailingPE": 8.4307
+  "trailingPE": 8.7622
  },
  "v": 3
 }

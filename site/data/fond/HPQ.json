@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-16",
+ "aggiornato": "2026-12-23",
  "dati": {
   "beta": 1.174,
   "bilancio_annuale": {
+   "ricavi": {
+    "2023": 53718000000.0,
+    "2024": 53559000000.0,
+    "2025": 55295000000.0,
+    "2026": 60527000000.0
+   },
    "utile_netto": {
     "2022": 3132000000.0,
     "2023": 3263000000.0,
@@ -22,25 +28,25 @@
   "debito_netto": 6020999680,
   "debito_netto_su_ebitda": 1.37,
   "debtToEquity": 1975.901,
-  "dividendYield": 4.51,
+  "dividendYield": 4.28,
   "earningsGrowth": 0.005,
   "ebitda": 4407000064,
-  "enterpriseToEbitda": 6.862,
+  "enterpriseToEbitda": 7.754,
   "fiftyTwoWeekHigh": 36.23,
   "fiftyTwoWeekLow": 17.56,
   "financialCurrency": "USD",
-  "forwardPE": 8.0463,
+  "forwardPE": 9.0847,
   "freeCashflow": 2755249920,
   "grossMargins": 0.1866,
   "industry": "Computer Hardware",
   "longBusinessSummary": "HP Inc. provides personal computing, printing, 3D printing, hybrid work, gaming, and other related technologies in the United States and internationally. The company operates through three segments: Personal Systems, Printing, and Corporate Investments. The Personal Systems segment offers commercial and consumer desktops and notebooks, workstations, thin clients, retail point-of-sale systems, displays, software, hybrid systems, and endpoint security and services, as well as lifecycle services, including support and deployment, configurations, and extended warranty services. The Printing segment provides consumer and commercial printer hardware, supplies, and solutions, as well as office and home printing solutions; and focuses on graphics, 3D printing, and personalization solutions for the commercial and industrial markets. The Corporate Investments segment is involved in the business incubation and investment projects. It serves small- and medium-sized businesses, public sector, and…",
   "longName": "HP Inc.",
-  "marketCap": 25121673216,
+  "marketCap": 28363751424,
   "numberOfAnalystOpinions": 17,
   "operatingCashflow": 3976000000,
   "operatingMargins": 0.0581,
   "payoutRatio": 0.458,
-  "priceToBook": 47.8246,
+  "priceToBook": 53.9966,
   "profitMargins": 0.0401,
   "quickRatio": 0.409,
   "quoteType": "EQUITY",
@@ -52,7 +58,7 @@
   "targetMeanPrice": 27.8471,
   "totalCash": 4392000000,
   "totalDebt": 10412999680,
-  "trailingPE": 10.9077
+  "trailingPE": 11.9478
  },
  "v": 3
 }

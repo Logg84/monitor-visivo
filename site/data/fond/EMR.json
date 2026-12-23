@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-16",
+ "aggiornato": "2026-12-23",
  "dati": {
   "beta": 1.202,
   "bilancio_annuale": {
+   "ricavi": {
+    "2023": 15165000000.0,
+    "2024": 17492000000.0,
+    "2025": 18016000000.0,
+    "2026": 18982000000.0
+   },
    "utile_netto": {
     "2023": 13219000000.0,
     "2024": 1974000000.0,
@@ -22,25 +28,25 @@
   "debito_netto": 11063000192,
   "debito_netto_su_ebitda": 1.82,
   "debtToEquity": 62.001,
-  "dividendYield": 1.54,
+  "dividendYield": 1.49,
   "earningsGrowth": 0.238,
   "ebitda": 6086000128,
-  "enterpriseToEbitda": 15.371,
+  "enterpriseToEbitda": 16.413,
   "fiftyTwoWeekHigh": 172.29,
   "fiftyTwoWeekLow": 122.64,
   "financialCurrency": "USD",
-  "forwardPE": 19.4964,
+  "forwardPE": 20.3827,
   "freeCashflow": 3711624960,
   "grossMargins": 0.5272,
   "industry": "Specialty Industrial Machinery",
   "longBusinessSummary": "Emerson Electric Co., an automation company, provides various solutions in the Americas, Asia, the Middle East, Africa, and Europe. It operates through five segments: Control Systems & Software; Test & Measurement; Sensors; Final Control; and Safety & Productivity. The Control Systems & Software segment provides automation systems, intelligent software, and industrial AI solutions for industrial organizations under the DeltaV and Ovation brands, as well as Aspentech's asset optimization software; and programmable automation controllers. The Test & Measurement segment offers intelligent test platforms, modular hardware, and software which enables customers to connect data and automation, optimize testing processes, and assist in reliable performance. The Sensors segment delivers sensing and measurement solutions that provide real-time data to monitor critical parameters, optimize operations, and support performance. This segment's portfolio includes secure, wireless, and non-intrusive…",
   "longName": "Emerson Electric Co.",
-  "marketCap": 86154870784,
+  "marketCap": 90261667840,
   "numberOfAnalystOpinions": 27,
   "operatingCashflow": 3977999872,
   "operatingMargins": 0.2482,
   "payoutRatio": 0.4635,
-  "priceToBook": 4.2166,
+  "priceToBook": 4.4176,
   "profitMargins": 0.1418,
   "quickRatio": 0.658,
   "quoteType": "EQUITY",
@@ -49,10 +55,10 @@
   "returnOnEquity": 0.1312,
   "revenueGrowth": 0.071,
   "sector": "Industrials",
-  "targetMeanPrice": 182.9626,
+  "targetMeanPrice": 182.2585,
   "totalCash": 1806000000,
   "totalDebt": 12869000192,
-  "trailingPE": 32.7599
+  "trailingPE": 34.4654
  },
  "v": 3
 }

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-16",
+ "aggiornato": "2026-12-23",
  "dati": {
   "beta": 0.383,
   "bilancio_annuale": {
@@ -22,25 +22,25 @@
   "debito_netto": 4552000128,
   "debito_netto_su_ebitda": 0.68,
   "debtToEquity": 23.949,
-  "dividendYield": 2.82,
+  "dividendYield": 2.83,
   "earningsGrowth": -0.018,
   "ebitda": 6688999936,
-  "enterpriseToEbitda": 3.466,
+  "enterpriseToEbitda": 3.646,
   "fiftyTwoWeekHigh": 114.81,
-  "fiftyTwoWeekLow": 79.6475,
+  "fiftyTwoWeekLow": 79.648,
   "financialCurrency": "USD",
-  "forwardPE": 10.9339,
+  "forwardPE": 11.7726,
   "freeCashflow": 1366749952,
   "grossMargins": 0.4586,
   "industry": "Oil & Gas E&P",
   "longBusinessSummary": "Expand Energy Corporation operates as an independent natural gas production company in the United States. The company engages in acquisition, exploration, and development of properties to produce oil, natural gas, and natural gas liquids. It holds interests in the Marcellus Shale in the northern Appalachian Basin in Pennsylvania; the Marcellus and Utica Shales in Ohio and West Virginia; and the Haynesville and Bossier Shales in Louisiana and Texas. Expand Energy Corporation was formerly known as Chesapeake Energy Corporation and changed its name to Expand Energy Corporation in October 2024. The company was founded in 1989 and is based in Spring, Texas.",
   "longName": "Expand Energy Corporation",
-  "marketCap": 18522777600,
-  "numberOfAnalystOpinions": 29,
+  "marketCap": 19677564928,
+  "numberOfAnalystOpinions": 30,
   "operatingCashflow": 5631000064,
   "operatingMargins": 0.2893,
   "payoutRatio": 0.1984,
-  "priceToBook": 0.9498,
+  "priceToBook": 1.009,
   "profitMargins": 0.2126,
   "quickRatio": 0.502,
   "quoteType": "EQUITY",
@@ -49,10 +49,10 @@
   "returnOnEquity": 0.1462,
   "revenueGrowth": 0.116,
   "sector": "Energy",
-  "targetMeanPrice": 117.1034,
+  "targetMeanPrice": 115.1333,
   "totalCash": 118000000,
   "totalDebt": 4670000128,
-  "trailingPE": 6.9198
+  "trailingPE": 7.202
  },
  "v": 3
 }

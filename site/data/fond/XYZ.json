@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-16",
+ "aggiornato": "2026-12-23",
  "dati": {
   "beta": 2.52,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 17531587000.0,
+    "2023": 21915623000.0,
+    "2024": 24121053000.0,
+    "2025": 24193683000.0
+   },
    "utile_netto": {
     "2022": -540747000.0,
     "2023": 9772000.0,
@@ -25,22 +31,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": 0.238,
   "ebitda": 1575452032,
-  "enterpriseToEbitda": 27.223,
+  "enterpriseToEbitda": 28.025,
   "fiftyTwoWeekHigh": 89.395,
   "fiftyTwoWeekLow": 48.21,
   "financialCurrency": "USD",
-  "forwardPE": 13.5166,
+  "forwardPE": 13.6725,
   "freeCashflow": 837104256,
   "grossMargins": 0.477,
   "industry": "Software - Infrastructure",
   "longBusinessSummary": "Block, Inc., together with its subsidiaries, builds ecosystems focused on commerce and financial products and services in the United States and internationally. It operates through two segments: Square and Cash App. The Square segment offers managed payment services; software solutions; hardware products, such as registers, terminals, stands, and readers for contactless and chips; banking services consisting of lending, instant transfer, and checking and savings accounts; and full-service setup and support services. This segment also provides loyalty, marketing, team management, and payroll services; and gift cards. It also offers Square Handheld, a portable point-of sale device for transaction purposes. The Cash App segment offers financial tools, including peer-to-peer payments, bitcoin, and stock investment brokerage; Cash App Card, a debit card; Cash App Pay, mobile-friendly way for cash app customers to pay at merchants across online and in-person channels; direct deposit, stock…",
   "longName": "Block, Inc.",
-  "marketCap": 43985018880,
+  "marketCap": 44662083584,
   "numberOfAnalystOpinions": 45,
   "operatingCashflow": 3622580992,
   "operatingMargins": 0.0487,
   "payoutRatio": 0.0,
-  "priceToBook": 1.9201,
+  "priceToBook": 1.9496,
   "profitMargins": 0.018,
   "quickRatio": 1.139,
   "quoteType": "EQUITY",
@@ -49,10 +55,10 @@
   "returnOnEquity": 0.0202,
   "revenueGrowth": 0.099,
   "sector": "Technology",
-  "targetMeanPrice": 101.1616,
+  "targetMeanPrice": 101.2256,
   "totalCash": 8244548096,
   "totalDebt": 7535432192,
-  "trailingPE": 95.7369
+  "trailingPE": 97.2105
  },
  "v": 3
 }

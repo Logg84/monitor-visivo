@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-16",
+ "aggiornato": "2026-12-23",
  "dati": {
   "beta": 0.21,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 12060000000.0,
+    "2023": 14587000000.0,
+    "2024": 17281000000.0,
+    "2025": 17496000000.0
+   },
    "utile_netto": {
     "2022": 597000000.0,
     "2023": 2517000000.0,
@@ -15,23 +21,23 @@
   "currentRatio": 0.411,
   "debito_netto": -451999744,
   "debtToEquity": 25.189,
-  "dividendYield": 2.06,
+  "dividendYield": 2.07,
   "earningsGrowth": 0.005,
   "fiftyTwoWeekHigh": 437.77,
   "fiftyTwoWeekLow": 306.09,
   "financialCurrency": "USD",
-  "forwardPE": 6.326,
+  "forwardPE": 6.5509,
   "freeCashflow": 1621874944,
   "grossMargins": 0.1574,
   "industry": "Insurance - Reinsurance",
   "longBusinessSummary": "Everest Group, Ltd., together with subsidiaries, provides reinsurance and insurance products in the United States, Europe, and internationally. It operates in two segment, Insurance and Reinsurance. The company writes property and casualty reinsurance; treaty and facultative reinsurance products; and specialty lines of business through reinsurance brokers, as well as directly with ceding companies; and writes property and casualty insurance directly, as well as through brokers, surplus lines, and general agents. It provides reinsurance products comprising mortgage, catastrophe, marine, aviation, engineering, professional line, credit and surety, motor, agriculture/crop, and political violence reinsurance products. In addition, the company offers commercial property and casualty insurance products through wholesale and retail brokers, surplus lines brokers, and program administrators. The company was formerly known as Everest Re Group, Ltd. and changed its name to Everest Group, Ltd.…",
   "longName": "Everest Group, Ltd.",
-  "marketCap": 14244883456,
+  "marketCap": 14733480960,
   "numberOfAnalystOpinions": 16,
   "operatingCashflow": 1208000000,
   "operatingMargins": 0.1494,
   "payoutRatio": 0.1681,
-  "priceToBook": 1.0091,
+  "priceToBook": 1.0437,
   "profitMargins": 0.1168,
   "quickRatio": 0.26,
   "quoteType": "EQUITY",
@@ -40,10 +46,10 @@
   "returnOnEquity": 0.1277,
   "revenueGrowth": -0.144,
   "sector": "Financial Services",
-  "targetMeanPrice": 440.9375,
+  "targetMeanPrice": 440.6875,
   "totalCash": 4041999872,
   "totalDebt": 3590000128,
-  "trailingPE": 8.1146
+  "trailingPE": 8.2949
  },
  "v": 3
 }

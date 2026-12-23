@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-16",
+ "aggiornato": "2026-12-23",
  "dati": {
   "beta": 0.814,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 140517000000.0,
+    "2023": 95565000000.0,
+    "2024": 78947000000.0,
+    "2025": 80346000000.0
+   },
    "utile_netto": {
     "2022": 1682000000.0,
     "2023": 3438000000.0,
@@ -25,22 +31,22 @@
   "dividendYield": 4.93,
   "earningsGrowth": 0.114,
   "ebitda": 21115000832,
-  "enterpriseToEbitda": 9.553,
+  "enterpriseToEbitda": 9.583,
   "fiftyTwoWeekHigh": 10.31,
-  "fiftyTwoWeekLow": 8.584,
+  "fiftyTwoWeekLow": 8.599,
   "financialCurrency": "EUR",
-  "forwardPE": 12.918,
+  "forwardPE": 13.1174,
   "freeCashflow": -4138625024,
   "grossMargins": 0.3657,
   "industry": "Utilities - Diversified",
   "longBusinessSummary": "Enel SpA operates as an integrated operator in the electricity and gas industries worldwide. The company operates through the Thermal Generation and Trading, Enel Green Power, Enel Grids, and End-User Markets segments. It operates renewable, nuclear, wind, hydroelectric, thermal, solar, and geothermal power plants. The company also generates, distributes, transmits, and sells electricity. In addition, it provides solutions and technologies for the electrification of cities, such as smart cities and street lighting; for businesses, including energy efficiency and demand response; and for individuals, including energy efficiency solutions for houses and apartment buildings. Further, the company engages in the sale of energy commodities. The company was founded in 1962 and is headquartered in Rome, Italy.",
   "longName": "Enel SpA",
-  "marketCap": 98383216640,
+  "marketCap": 100150624256,
   "numberOfAnalystOpinions": 23,
   "operatingCashflow": 12387999744,
   "operatingMargins": 0.1773,
   "payoutRatio": 1.1136,
-  "priceToBook": 4.3457,
+  "priceToBook": 4.4163,
   "profitMargins": 0.0546,
   "quickRatio": 0.369,
   "quoteType": "EQUITY",
@@ -52,7 +58,7 @@
   "targetMeanPrice": 10.3522,
   "totalCash": 2675000064,
   "totalDebt": 77214998528,
-  "trailingPE": 22.5386
+  "trailingPE": 22.9045
  },
  "v": 3
 }

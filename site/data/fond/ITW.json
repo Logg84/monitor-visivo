@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-16",
+ "aggiornato": "2026-12-23",
  "dati": {
   "beta": 0.925,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 15932000000.0,
+    "2023": 16107000000.0,
+    "2024": 15898000000.0,
+    "2025": 16044000000.0
+   },
    "utile_netto": {
     "2022": 3034000000.0,
     "2023": 2957000000.0,
@@ -25,22 +31,22 @@
   "dividendYield": 2.54,
   "earningsGrowth": 0.068,
   "ebitda": 4871000064,
-  "enterpriseToEbitda": 17.316,
+  "enterpriseToEbitda": 17.849,
   "fiftyTwoWeekHigh": 303.16,
   "fiftyTwoWeekLow": 242.05,
   "financialCurrency": "USD",
-  "forwardPE": 21.6877,
+  "forwardPE": 22.598,
   "freeCashflow": 2306625024,
   "grossMargins": 0.4432,
   "industry": "Specialty Industrial Machinery",
   "longBusinessSummary": "Illinois Tool Works Inc. provides industrial products and equipment in North America, Europe, the Middle East, Africa, the Asia Pacific, and South America. It operates through seven segments: Automotive OEM; Food Equipment; Test & Measurement and Electronics; Welding; Polymers & Fluids; Construction Products; and Specialty Products. The Automotive OEM segment offers plastic and metal components, fasteners, and assemblies for automobiles, light trucks, and other industrial uses. The Food Equipment segment provides warewashing, cooking, refrigeration, and food processing equipment; kitchen exhaust, ventilation, and pollution control systems; and food equipment maintenance and repair services. The Test & Measurement and Electronics segment produce and sells test and measurement; and electronic manufacturing and maintenance, repair, and operations solutions. The Welding segment produces arc welding equipment, and metal arc welding consumables and related accessories. The Polymers & Fluids…",
   "longName": "Illinois Tool Works Inc.",
-  "marketCap": 76040552448,
+  "marketCap": 79232122880,
   "numberOfAnalystOpinions": 14,
   "operatingCashflow": 3262000128,
   "operatingMargins": 0.2686,
   "payoutRatio": 0.5843,
-  "priceToBook": 24.2092,
+  "priceToBook": 25.2253,
   "profitMargins": 0.1939,
   "quickRatio": 0.848,
   "quoteType": "EQUITY",
@@ -52,7 +58,7 @@
   "targetMeanPrice": 287.835,
   "totalCash": 809000000,
   "totalDebt": 9372000256,
-  "trailingPE": 24.2575
+  "trailingPE": 24.7813
  },
  "v": 3
 }

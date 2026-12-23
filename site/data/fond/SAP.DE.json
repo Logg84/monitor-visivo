@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-16",
+ "aggiornato": "2026-12-23",
  "dati": {
   "beta": 0.728,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 29520000000.0,
+    "2023": 31207000000.0,
+    "2024": 34176000000.0,
+    "2025": 36800000000.0
+   },
    "utile_netto": {
     "2022": 2284000000.0,
     "2023": 6139000000.0,
@@ -22,25 +28,25 @@
   "debito_netto": -408999936,
   "debito_netto_su_ebitda": -0.03,
   "debtToEquity": 22.789,
-  "dividendYield": 1.36,
+  "dividendYield": 1.31,
   "earningsGrowth": 0.134,
   "ebitda": 12254000128,
-  "enterpriseToEbitda": 16.877,
+  "enterpriseToEbitda": 17.811,
   "fiftyTwoWeekHigh": 219.65,
   "fiftyTwoWeekLow": 127.5,
   "financialCurrency": "EUR",
-  "forwardPE": 21.1767,
+  "forwardPE": 22.4233,
   "freeCashflow": 10038750208,
   "grossMargins": 0.7358,
   "industry": "Software - Application",
   "longBusinessSummary": "SAP SE, together with its subsidiaries, provides enterprise application and business solutions worldwide. It offers SAP Business AI; SAP S/4HANA that provides software capabilities for finance, risk and project management, procurement, manufacturing, supply chain and asset management, and research and development; SAP SuccessFactors solutions for human resources, including HR, time, payroll, talent and employee experience management, and analytics and planning; and spend management solutions that covers direct and indirect spend, travel and expense, and external workforce management. The company also provides SAP customer experience solutions; SAP Business Technology platform that enables customers and partners to build, integrate, and automate applications; and SAP Business Network, a business-to-business collaboration platform that helps digitalize key business processes across the supply chain and enables communication between trading partners. In addition, it offers SAP Signavio…",
   "longName": "SAP SE",
-  "marketCap": 206694907904,
+  "marketCap": 218975633408,
   "numberOfAnalystOpinions": 27,
   "operatingCashflow": 9882999808,
   "operatingMargins": 0.2912,
   "payoutRatio": 0.3618,
-  "priceToBook": 4.482,
+  "priceToBook": 4.7483,
   "profitMargins": 0.2041,
   "quickRatio": 0.983,
   "quoteType": "EQUITY",
@@ -52,7 +58,7 @@
   "targetMeanPrice": 243.9496,
   "totalCash": 10997000192,
   "totalDebt": 10588000256,
-  "trailingPE": 25.9161
+  "trailingPE": 27.4559
  },
  "v": 3
 }

@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-16",
+ "aggiornato": "2026-12-23",
  "dati": {
   "beta": 0.601,
   "bilancio_annuale": {
+   "ricavi": {
+    "2023": 14913000000.0,
+    "2024": 13980000000.0,
+    "2025": 16300000000.0,
+    "2026": 17126000000.0
+   },
    "utile_netto": {
     "2023": 1239000000.0,
     "2024": 1501000000.0,
@@ -22,37 +28,37 @@
   "debito_netto": 3042999808,
   "debito_netto_su_ebitda": 0.69,
   "debtToEquity": 59.88,
-  "dividendYield": 0.83,
+  "dividendYield": 0.85,
   "earningsGrowth": 0.667,
   "ebitda": 4433999872,
-  "enterpriseToEbitda": 7.324,
+  "enterpriseToEbitda": 7.684,
   "fiftyTwoWeekHigh": 76.39,
   "fiftyTwoWeekLow": 48.34,
   "financialCurrency": "USD",
-  "forwardPE": 12.9689,
+  "forwardPE": 13.6675,
   "freeCashflow": 1195124992,
   "grossMargins": 0.3822,
   "industry": "Entertainment",
   "longBusinessSummary": "Fox Corporation operates as a news, sports, and entertainment company in the United States. It operates in two segments, Cable Network Programming and Television. The Cable Network Programming segment produces and licenses news and sports content for distribution through traditional cable television systems, direct broadcast satellite operators, telecommunication companies, virtual multi-channel video programming distributors, and other digital platforms. The Television segment produces, acquires, markets, and distributes programming through the FOX broadcast network; advertising-supported video-on-demand service Tubi; and operates full power broadcast television stations, including duopolies and other digital platforms. This segment also produces content for third parties. It also engages in the consumer finance marketplace; and provision of television and film production services along with office space, studio operation services, and all operations of the facility. Fox Corporation…",
   "longName": "Fox Corporation",
-  "marketCap": 39219572736,
-  "numberOfAnalystOpinions": 20,
+  "marketCap": 41332183040,
+  "numberOfAnalystOpinions": 21,
   "operatingCashflow": 2716000000,
   "operatingMargins": 0.223,
   "payoutRatio": 0.1213,
-  "priceToBook": 2.3364,
+  "priceToBook": 2.4623,
   "profitMargins": 0.113,
   "quickRatio": 3.373,
   "quoteType": "EQUITY",
-  "recommendationKey": "none",
+  "recommendationKey": "buy",
   "returnOnAssets": 0.1091,
   "returnOnEquity": 0.1657,
   "revenueGrowth": 0.223,
   "sector": "Communication Services",
-  "targetMeanPrice": 80.4155,
+  "targetMeanPrice": 81.4757,
   "totalCash": 4536000000,
   "totalDebt": 7578999808,
-  "trailingPE": 14.6936
+  "trailingPE": 15.4851
  },
  "v": 3
 }

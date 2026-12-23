@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-16",
+ "aggiornato": "2026-12-23",
  "dati": {
   "beta": 0.37,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 12459000000.0,
+    "2023": 12870000000.0,
+    "2024": 13472000000.0,
+    "2025": 15090000000.0
+   },
    "utile_netto": {
     "2022": 406000000.0,
     "2023": 1102000000.0,
@@ -22,25 +28,25 @@
   "debito_netto": 30003999744,
   "debito_netto_su_ebitda": 5.85,
   "debtToEquity": 207.269,
-  "dividendYield": 4.19,
+  "dividendYield": 4.18,
   "earningsGrowth": 0.263,
   "ebitda": 5133000192,
-  "enterpriseToEbitda": 11.098,
+  "enterpriseToEbitda": 11.227,
   "fiftyTwoWeekHigh": 52.34,
   "fiftyTwoWeekLow": 42.67,
   "financialCurrency": "USD",
-  "forwardPE": 14.9661,
+  "forwardPE": 15.3895,
   "freeCashflow": -2547124992,
   "grossMargins": 0.6963,
   "industry": "Utilities - Regulated Electric",
   "longBusinessSummary": "FirstEnergy Corp., together with its subsidiaries, engages in the generation, distribution, and transmission of electricity in the United States. It operates through Distribution, Integrated, and Stand-Alone Transmission segments. The company owns and operates coal-fired, nuclear, hydroelectric, wind, and solar power generating facilities. The company operates 252,959 distribution line miles and 24,157 transmission line miles, including overhead pole line and underground conduit carrying primary, secondary, and street lighting circuits. The company serves customers in Ohio, Pennsylvania, New Jersey, West Virginia, Maryland, and New York. FirstEnergy Corp. was incorporated in 1996 and is headquartered in Akron, Ohio.",
   "longName": "FirstEnergy Corp.",
-  "marketCap": 25855363072,
+  "marketCap": 26586898432,
   "numberOfAnalystOpinions": 14,
   "operatingCashflow": 3193999872,
   "operatingMargins": 0.2112,
   "payoutRatio": 0.8792,
-  "priceToBook": 1.9712,
+  "priceToBook": 2.0269,
   "profitMargins": 0.0748,
   "quickRatio": 0.251,
   "quoteType": "EQUITY",
@@ -49,10 +55,10 @@
   "returnOnEquity": 0.1004,
   "revenueGrowth": 0.099,
   "sector": "Utilities",
-  "targetMeanPrice": 51.3929,
+  "targetMeanPrice": 51.6786,
   "totalCash": 48000000,
   "totalDebt": 30051999744,
-  "trailingPE": 21.5512
+  "trailingPE": 21.8413
  },
  "v": 3
 }

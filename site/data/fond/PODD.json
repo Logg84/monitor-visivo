@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-16",
+ "aggiornato": "2026-12-23",
  "dati": {
   "beta": 1.062,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 1305300000.0,
+    "2023": 1697100000.0,
+    "2024": 2071600000.0,
+    "2025": 2708100000.0
+   },
    "utile_netto": {
     "2022": 4600000.0,
     "2023": 206300000.0,
@@ -25,22 +31,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": 0.637,
   "ebitda": 693299968,
-  "enterpriseToEbitda": 14.778,
+  "enterpriseToEbitda": 14.536,
   "fiftyTwoWeekHigh": 299.8,
   "fiftyTwoWeekLow": 126.4,
   "financialCurrency": "USD",
-  "forwardPE": 17.56,
+  "forwardPE": 17.9081,
   "freeCashflow": 113512496,
   "grossMargins": 0.7188,
   "industry": "Medical Devices",
   "longBusinessSummary": "Insulet Corporation develops, manufactures, and sells insulin delivery systems for people with insulin-dependent diabetes in the United States and internationally. The company offers Omnipod platform products comprising Omnipod 5 automated insulin delivery system, which includes a proprietary AID algorithm embedded in the pod that integrates with a third-party continuous glucose monitor to obtain glucose values through wireless Bluetooth communication; Omnipod DASH insulin management system that features a Bluetooth enabled pod that is controlled by a smartphone-like personal diabetes manager with a color touch screen user interface; and the Omnipod Insulin Management System. It also provides pods for Amgen for use in the Neulasta Onpro kit, which is a delivery system to help reduce the risk of infection after intense chemotherapy. The company sells its products to end-users through the pharmacy channel; and independent distributors. Insulet Corporation was incorporated in 2000 and is…",
   "longName": "Insulet Corporation",
-  "marketCap": 9636331520,
-  "numberOfAnalystOpinions": 24,
+  "marketCap": 9840282624,
+  "numberOfAnalystOpinions": 25,
   "operatingCashflow": 509000000,
   "operatingMargins": 0.1843,
   "payoutRatio": 0.0,
-  "priceToBook": 6.1022,
+  "priceToBook": 6.2313,
   "profitMargins": 0.1344,
   "quickRatio": 1.564,
   "quoteType": "EQUITY",
@@ -49,10 +55,10 @@
   "returnOnEquity": 0.2893,
   "revenueGrowth": 0.192,
   "sector": "Healthcare",
-  "targetMeanPrice": 172.7083,
+  "targetMeanPrice": 169.16,
   "totalCash": 584400000,
   "totalDebt": 1038400000,
-  "trailingPE": 22.1547
+  "trailingPE": 23.1781
  },
  "v": 3
 }

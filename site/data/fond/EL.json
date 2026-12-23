@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-16",
+ "aggiornato": "2026-12-23",
  "dati": {
   "beta": 1.192,
   "bilancio_annuale": {
+   "ricavi": {
+    "2023": 15910000000.0,
+    "2024": 15608000000.0,
+    "2025": 14326000000.0,
+    "2026": 15049000000.0
+   },
    "utile_netto": {
     "2023": 1006000000.0,
     "2024": 390000000.0,
@@ -22,25 +28,25 @@
   "debito_netto": 6001999872,
   "debito_netto_su_ebitda": 2.31,
   "debtToEquity": 227.836,
-  "dividendYield": 1.29,
+  "dividendYield": 1.33,
   "earningsGrowth": 3.923,
   "ebitda": 2600000000,
-  "enterpriseToEbitda": 17.058,
+  "enterpriseToEbitda": 16.733,
   "fiftyTwoWeekHigh": 121.64,
   "fiftyTwoWeekLow": 66.22,
   "financialCurrency": "USD",
-  "forwardPE": 25.8534,
+  "forwardPE": 25.7048,
   "freeCashflow": 2137250048,
   "grossMargins": 0.7603,
   "industry": "Household & Personal Products",
   "longBusinessSummary": "The Estée Lauder Companies Inc. manufactures, markets, and sells skin care, makeup, fragrance, and hair care products worldwide. The company provides skin care products, including moisturizers, serums, cleansers, toners, eye care, body care, exfoliators, acne care and oil correctors, facial masks, and sun care products; and makeup products, such as foundations, powders, concealers and setting sprays, lipsticks, lip liners and lip glosses, mascaras, and eyeshadows and eyeliners, as well as compacts, brushes, and other makeup tools. It also offers fragrance products in various forms comprising parfum, eau de parfum, eau de toilette, eau de cologne, and body spray, as well as lotions, creams, powders, candles and soaps; and hair care products, including shampoos, conditioners, styling products, treatment, finishing sprays, and hair color products, as well as sells ancillary products and services. The company provides its products under the La Mer, Jo Malone London, TOM FORD, AERIN…",
   "longName": "The Estée Lauder Companies Inc.",
-  "marketCap": 38225862656,
-  "numberOfAnalystOpinions": 28,
+  "marketCap": 38030204928,
+  "numberOfAnalystOpinions": 29,
   "operatingCashflow": 1947000064,
   "operatingMargins": 0.1186,
   "payoutRatio": 1.4,
-  "priceToBook": 9.4661,
+  "priceToBook": 9.4177,
   "profitMargins": 0.0241,
   "quickRatio": 0.817,
   "quoteType": "EQUITY",
@@ -49,10 +55,10 @@
   "returnOnEquity": 0.0928,
   "revenueGrowth": 0.067,
   "sector": "Consumer Defensive",
-  "targetMeanPrice": 116.6607,
+  "targetMeanPrice": 117.7414,
   "totalCash": 3198000128,
   "totalDebt": 9200000000,
-  "trailingPE": 107.6531
+  "trailingPE": 106.0202
  },
  "v": 3
 }

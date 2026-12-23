@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-16",
+ "aggiornato": "2026-12-23",
  "dati": {
   "beta": 0.566,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 447539000.0,
+    "2023": 509114000.0,
+    "2024": 566340000.0,
+    "2025": 649561000.0
+   },
    "utile_netto": {
     "2022": 123531000.0,
     "2023": 178778000.0,
@@ -22,23 +28,23 @@
   "debito_netto": 609400000,
   "debito_netto_su_ebitda": 1.63,
   "debtToEquity": 53.786,
-  "dividendYield": 1.68,
+  "dividendYield": 1.67,
   "earningsGrowth": -0.27,
   "ebitda": 373104512,
-  "enterpriseToEbitda": 17.859,
+  "enterpriseToEbitda": 18.525,
   "fiftyTwoWeekHigh": 93.6,
   "fiftyTwoWeekLow": 62.7,
   "financialCurrency": "EUR",
-  "forwardPE": 18.3814,
+  "forwardPE": 19.1359,
   "grossMargins": 0.7554,
   "industry": "Internet Content & Information",
   "longBusinessSummary": "Scout24 SE operates ImmoScout24, a digital marketplace for the residential and commercial real estate sectors in Germany and internationally. The company operates through Professional and Private segments. It offers Pay-per-ad, for listing real estate without membership; Realtor Lead Engine (RLE) for selling real estate; Mortgage Lead Engine; CRM software solutions for real estate agents; and ESG energy performance certificates. In addition, the company provides software solutions for real estate valuations, such as viewings and expert opinions; an automated valuation model, a product for the automated valuation of real estate through application programming interfaces; provision of transaction-related documents for real estate professionals; and training courses, digital training, and education software. Further, it offers SearchPlus and SearchPlus for buying, which offers market analysis and a digital document folder; LivingPlus for digital services and legal protection; and…",
   "longName": "Scout24 SE",
-  "marketCap": 6107448320,
+  "marketCap": 6075123200,
   "numberOfAnalystOpinions": 18,
   "operatingMargins": 0.4867,
   "payoutRatio": 0.4195,
-  "priceToBook": 4.9562,
+  "priceToBook": 5.1597,
   "profitMargins": 0.3427,
   "quickRatio": 0.107,
   "quoteType": "EQUITY",
@@ -50,7 +56,7 @@
   "targetMeanPrice": 108.0167,
   "totalCash": 47600000,
   "totalDebt": 657000000,
-  "trailingPE": 19.4027
+  "trailingPE": 20.1991
  },
  "v": 3
 }

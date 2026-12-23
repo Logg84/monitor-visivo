@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-16",
+ "aggiornato": "2026-12-23",
  "dati": {
   "beta": 0.702,
   "bilancio_annuale": {
@@ -13,20 +13,20 @@
   "country": "Italy",
   "currency": "EUR",
   "debito_netto": -100069888,
-  "dividendYield": 3.84,
+  "dividendYield": 3.7,
   "fiftyTwoWeekHigh": 25.05,
   "fiftyTwoWeekLow": 17.555,
   "financialCurrency": "EUR",
-  "forwardPE": 15.8699,
+  "forwardPE": 16.7839,
   "grossMargins": 0.0,
   "industry": "Banks - Regional",
   "longBusinessSummary": "FinecoBank Banca Fineco S.p.A. provides banking, credit, trading and investment services in Italy. It offers banking services, including current account services, payment services, mortgages, overdrafts, and personal loans, as well as debit, credit, and prepaid cards; and brokerage services comprising order execution services on behalf of customers with direct access to global equity markets, as well as trading of CFDs, futures, options, bonds, ETFs, and certificates. The company also provides asset management services, such as placement and distribution services of various products, including UCITS and SICAV units, and insurance and pension products, as well as investment advisory services. In addition, it operates financial shops. The company serves through a network of personal financial advisors, and online and mobile channels. FinecoBank Banca Fineco S.p.A. was founded in 1999 and is headquartered in Reggio Emilia, Italy.",
   "longName": "FinecoBank Banca Fineco S.p.A.",
-  "marketCap": 12536175616,
+  "marketCap": 13258122240,
   "numberOfAnalystOpinions": 16,
   "operatingMargins": 0.7235,
   "payoutRatio": 0.7182,
-  "priceToBook": 4.867,
+  "priceToBook": 5.1473,
   "profitMargins": 0.4869,
   "quoteType": "EQUITY",
   "recommendationKey": "strong_buy",
@@ -37,7 +37,7 @@
   "targetMeanPrice": 27.3781,
   "totalCash": 2532943872,
   "totalDebt": 2432873984,
-  "trailingPE": 18.6273
+  "trailingPE": 19.7
  },
  "v": 3
 }

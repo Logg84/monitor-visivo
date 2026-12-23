@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-16",
+ "aggiornato": "2026-12-23",
  "dati": {
   "beta": 1.465,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 4584000000.0,
+    "2023": 4504000000.0,
+    "2024": 4372000000.0,
+    "2025": 4343000000.0
+   },
    "utile_netto": {
     "2022": -4404000000.0,
     "2023": -1161000000.0,
@@ -25,22 +31,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": 0.459,
   "ebitda": 1142000000,
-  "enterpriseToEbitda": 28.749,
+  "enterpriseToEbitda": 31.634,
   "fiftyTwoWeekHigh": 309.35,
   "fiftyTwoWeekLow": 112.65,
   "financialCurrency": "USD",
-  "forwardPE": 36.3645,
+  "forwardPE": 37.5122,
   "freeCashflow": 859000000,
   "grossMargins": 0.6768,
   "industry": "Diagnostics & Research",
   "longBusinessSummary": "Illumina, Inc. provides sequencing- and array-based solutions for genetic and genomic analysis in the Americas, Europe, Greater China, the Asia Pacific, the Middle East, and Africa. The company offers sequencing- and array-based instruments and consumables, which include reagents, flow cells, and library preparation; whole-genome sequencing kits, which sequence entire genomes of various size and complexity; and targeted resequencing kits, which sequence exomes, specific genes, and RNA or other genomic regions of interest. It also provides whole-genome sequencing, genotyping, noninvasive prenatal testing, and product support services. The company serves genomic research centers, academic institutions, government laboratories, and hospitals, as well as pharmaceutical, biotechnology, commercial molecular diagnostic laboratories, and consumer genomics companies. The company markets and distributes its products directly to customers, as well as through life-science distributors. The…",
   "longName": "Illumina, Inc.",
-  "marketCap": 33994295296,
+  "marketCap": 35064791040,
   "numberOfAnalystOpinions": 21,
   "operatingCashflow": 1230000000,
   "operatingMargins": 0.1906,
   "payoutRatio": 0.0,
-  "priceToBook": 10.8661,
+  "priceToBook": 11.2083,
   "profitMargins": 0.1972,
   "quickRatio": 1.866,
   "quoteType": "EQUITY",
@@ -49,10 +55,10 @@
   "returnOnEquity": 0.3239,
   "revenueGrowth": 0.042,
   "sector": "Healthcare",
-  "targetMeanPrice": 249.7143,
+  "targetMeanPrice": 247.3333,
   "totalCash": 1336999936,
   "totalDebt": 2312999936,
-  "trailingPE": 38.6971
+  "trailingPE": 39.9157
  },
  "v": 3
 }

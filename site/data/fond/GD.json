@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-16",
+ "aggiornato": "2026-12-23",
  "dati": {
   "beta": 0.305,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 39407000000.0,
+    "2023": 42272000000.0,
+    "2024": 47716000000.0,
+    "2025": 52550000000.0
+   },
    "utile_netto": {
     "2022": 3390000000.0,
     "2023": 3315000000.0,
@@ -22,25 +28,25 @@
   "debito_netto": 4641999872,
   "debito_netto_su_ebitda": 0.68,
   "debtToEquity": 33.087,
-  "dividendYield": 1.71,
+  "dividendYield": 1.77,
   "earningsGrowth": 0.157,
   "ebitda": 6819999744,
-  "enterpriseToEbitda": 15.068,
+  "enterpriseToEbitda": 15.648,
   "fiftyTwoWeekHigh": 400.0,
   "fiftyTwoWeekLow": 306.77,
   "financialCurrency": "USD",
-  "forwardPE": 18.909,
+  "forwardPE": 19.9725,
   "freeCashflow": 4552500224,
   "grossMargins": 0.1542,
   "industry": "Aerospace & Defense",
   "longBusinessSummary": "General Dynamics Corporation operates as an aerospace and defense company worldwide. It operates through four segments: Aerospace, Marine Systems, Combat Systems, and Technologies. The Aerospace segment produces and sells business jets; and offers aircraft maintenance and repair, management, aircraft-on-ground support, customer support and custom completion services, modifications, upgrades, and lifecycle sustainment support services. The Marine Systems segment designs and builds nuclear-powered submarines, surface combatants, and auxiliary ships for the United States Navy and Jones Act ships for commercial customers, as well as provides maintenance, modernization, and lifecycle support services for navy ships; offers and program management, planning, engineering, and design support services for submarine construction programs. The Combat Systems segment manufactures land combat solutions, such as wheeled and tracked combat vehicles, Stryker wheeled combat vehicles, piranha vehicles,…",
   "longName": "General Dynamics Corporation",
-  "marketCap": 97004912640,
+  "marketCap": 102460727296,
   "numberOfAnalystOpinions": 22,
   "operatingCashflow": 7294000128,
   "operatingMargins": 0.1039,
   "payoutRatio": 0.369,
-  "priceToBook": 3.549,
+  "priceToBook": 3.7486,
   "profitMargins": 0.0824,
   "quickRatio": 0.84,
   "quoteType": "EQUITY",
@@ -49,10 +55,10 @@
   "returnOnEquity": 0.1801,
   "revenueGrowth": 0.129,
   "sector": "Industrials",
-  "targetMeanPrice": 415.2354,
+  "targetMeanPrice": 413.2354,
   "totalCash": 4387999744,
   "totalDebt": 9029999616,
-  "trailingPE": 21.6645
+  "trailingPE": 21.829
  },
  "v": 3
 }

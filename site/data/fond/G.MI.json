@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-16",
+ "aggiornato": "2026-12-23",
  "dati": {
   "beta": 0.657,
   "bilancio_annuale": {
@@ -16,25 +16,25 @@
   "debito_netto": 33798000640,
   "debito_netto_su_ebitda": 4.18,
   "debtToEquity": 118.93,
-  "dividendYield": 3.76,
+  "dividendYield": 3.66,
   "earningsGrowth": 0.171,
   "ebitda": 8077000192,
-  "enterpriseToEbitda": 12.7,
+  "enterpriseToEbitda": 13.003,
   "fiftyTwoWeekHigh": 46.24,
   "fiftyTwoWeekLow": 32.06,
   "financialCurrency": "EUR",
-  "forwardPE": 12.7386,
+  "forwardPE": 13.392,
   "freeCashflow": 4112624896,
   "grossMargins": 0.2042,
   "industry": "Insurance - Diversified",
   "longBusinessSummary": "Assicurazioni Generali S.p.A. provides various insurance solutions under the Generali brand in the Americas, Italy, rest of Europe, Africa, the Middle East, Asia, and the Oceania. The company operates through Life, Property & Casualty, and Asset & Wealth Management segments. It offers savings, individual and family protection, and unit linked products, as well as motor third-party liability, home, property and casualty, accident, health, and commercial and industrial risks insurance products; and insurance plans for multinational companies. It also provides equity and fixed-income funds, and alternative products. The company was formerly known as Assicurazioni Generali Austro-Italiche and changed its name to Assicurazioni Generali S.p.A. in 1848. Assicurazioni Generali S.p.A. was founded in 1831 and is headquartered in Trieste, Italy.",
   "longName": "Assicurazioni Generali S.p.A.",
-  "marketCap": 65520185344,
-  "numberOfAnalystOpinions": 16,
+  "marketCap": 68880965632,
+  "numberOfAnalystOpinions": 15,
   "operatingCashflow": 22057000960,
   "operatingMargins": 0.1286,
   "payoutRatio": 0.5561,
-  "priceToBook": 2.0569,
+  "priceToBook": 2.1624,
   "profitMargins": 0.0768,
   "quickRatio": 1.928,
   "quoteType": "EQUITY",
@@ -43,10 +43,10 @@
   "returnOnEquity": 0.1514,
   "revenueGrowth": 0.054,
   "sector": "Financial Services",
-  "targetMeanPrice": 44.775,
+  "targetMeanPrice": 44.98,
   "totalCash": 7687000064,
   "totalDebt": 41485000704,
-  "trailingPE": 14.8034
+  "trailingPE": 15.5627
  },
  "v": 3
 }

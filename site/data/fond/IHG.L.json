@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-16",
+ "aggiornato": "2026-12-23",
  "dati": {
   "beta": 0.938,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 3892000000.0,
+    "2023": 4624000000.0,
+    "2024": 4923000000.0,
+    "2025": 5189000000.0
+   },
    "utile_netto": {
     "2022": 375000000.0,
     "2023": 750000000.0,
@@ -21,25 +27,25 @@
   "currentRatio": 0.664,
   "debito_netto": 3720000064,
   "debito_netto_su_ebitda": 2.89,
-  "dividendYield": 1.06,
+  "dividendYield": 1.09,
   "earningsGrowth": -0.054,
   "ebitda": 1286000000,
-  "enterpriseToEbitda": 23.005,
+  "enterpriseToEbitda": 22.964,
   "fiftyTwoWeekHigh": 185.5,
   "fiftyTwoWeekLow": 125.05,
   "financialCurrency": "USD",
-  "forwardPE": 26.5913,
+  "forwardPE": 26.5578,
   "freeCashflow": 913875008,
   "grossMargins": 0.6097,
   "industry": "Lodging",
   "longBusinessSummary": "InterContinental Hotels Group PLC owns, manages, franchises, and leases hotels in the United Kingdom, the United States, and internationally. It operates hotels under the Six Senses, Regent, InterContinental Hotels & Resorts, Vignette Collection, Kimpton Hotel, Hotel Indigo, voco, Ruby, HUALUXE, Crowne Plaza, Iberostar Beachfront Resorts, EVEN Hotels, Holiday Inn Express, Holiday Inn, Garner, avid hotels, Atwell Suites, Staybridge Suites, IHG, Holiday Inn Club Vacations, and Candlewood Suites brand names. The company also provides IHG Rewards loyalty program. InterContinental Hotels Group PLC was formerly known as Six Continents PLC and changed its name to InterContinental Hotels Group PLC in June 2003. The company was founded in 1777 and is headquartered in Windsor, United Kingdom.",
   "longName": "InterContinental Hotels Group PLC",
-  "marketCap": 24943788032,
+  "marketCap": 24881514496,
   "numberOfAnalystOpinions": 17,
   "operatingCashflow": 941000000,
   "operatingMargins": 0.2366,
   "payoutRatio": 0.3887,
-  "priceToBook": -8.6838,
+  "priceToBook": -8.6662,
   "profitMargins": 0.134,
   "quickRatio": 0.661,
   "quoteType": "EQUITY",
@@ -50,7 +56,7 @@
   "targetMeanPrice": 174.0823,
   "totalCash": 831000000,
   "totalDebt": 4551000064,
-  "trailingPE": 36.603
+  "trailingPE": 36.3742
  },
  "v": 3
 }

@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-16",
+ "aggiornato": "2026-12-23",
  "dati": {
   "beta": 0.689,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 7497689000.0,
+    "2023": 6908923000.0,
+    "2024": 5273309000.0,
+    "2025": 8644211000.0
+   },
    "utile_netto": {
     "2022": 1770965000.0,
     "2023": 1735232000.0,
@@ -22,25 +28,25 @@
   "debito_netto": 5473836936,
   "debito_netto_su_ebitda": 0.82,
   "debtToEquity": 19.134,
-  "dividendYield": 1.4,
+  "dividendYield": 1.49,
   "earningsGrowth": -0.17,
   "ebitda": 6649274880,
-  "enterpriseToEbitda": 5.722,
+  "enterpriseToEbitda": 5.911,
   "fiftyTwoWeekHigh": 68.24,
-  "fiftyTwoWeekLow": 45.43,
+  "fiftyTwoWeekLow": 45.33,
   "financialCurrency": "USD",
-  "forwardPE": 14.384,
+  "forwardPE": 15.3078,
   "freeCashflow": 2391977472,
   "grossMargins": 0.804,
   "industry": "Oil & Gas E&P",
   "longBusinessSummary": "EQT Corporation engages in the exploration, production, gathering, and transmission of hydrocarbons and natural gas. The company sells natural gas, natural gas liquids, and oil to marketers, utilities, and industrial customers located in the Appalachian Basin. It also provides marketing services and contractual pipeline capacity management services, as well as engages in risk management and hedging activities. In addition, it owns and operates propane storage and distribution terminals. The company was formerly known as Equitable Resources Inc. and changed its name to EQT Corporation in February 2009. EQT Corporation was founded in 1888 and is headquartered in Canonsburg, Pennsylvania.",
   "longName": "EQT Corporation",
-  "marketCap": 28443734016,
+  "marketCap": 30176505856,
   "numberOfAnalystOpinions": 24,
   "operatingCashflow": 6311718912,
   "operatingMargins": 0.4369,
   "payoutRatio": 0.1564,
-  "priceToBook": 1.117,
+  "priceToBook": 1.185,
   "profitMargins": 0.2901,
   "quickRatio": 0.513,
   "quoteType": "EQUITY",
@@ -49,10 +55,10 @@
   "returnOnEquity": 0.1049,
   "revenueGrowth": -0.081,
   "sector": "Energy",
-  "targetMeanPrice": 65.625,
+  "targetMeanPrice": 64.9583,
   "totalCash": 78715000,
   "totalDebt": 5552551936,
-  "trailingPE": 11.2829
+  "trailingPE": 10.9388
  },
  "v": 3
 }

@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-16",
+ "aggiornato": "2026-12-23",
  "dati": {
   "beta": 0.24,
   "bilancio_annuale": {
+   "ricavi": {
+    "2023": 12110010000.0,
+    "2024": 11920797000.0,
+    "2025": 12106160000.0,
+    "2026": 12063194000.0
+   },
    "utile_netto": {
     "2022": 999987000.0,
     "2023": 793572000.0,
@@ -22,24 +28,24 @@
   "debito_netto": 1962737984,
   "debito_netto_su_ebitda": 1.53,
   "debtToEquity": 37.915,
-  "dividendYield": 6.27,
+  "dividendYield": 6.39,
   "ebitda": 1281673984,
-  "enterpriseToEbitda": 9.596,
+  "enterpriseToEbitda": 9.385,
   "fiftyTwoWeekHigh": 26.6,
-  "fiftyTwoWeekLow": 18.11,
+  "fiftyTwoWeekLow": 17.99,
   "financialCurrency": "USD",
-  "forwardPE": 11.6254,
+  "forwardPE": 11.7591,
   "freeCashflow": 632518016,
   "grossMargins": 0.1599,
   "industry": "Packaged Foods",
   "longBusinessSummary": "Hormel Foods Corporation develops, processes, and distributes various meat, nut, and other food products to foodservice, convenience stores, and commercial customers in the United States and internationally. It operates through Retail, Foodservice, and Internatd and other items that require refrigeration, as well as shelf-stable products, such as canned luncheon meats, nut butters, snack nuts, chili, shelf-stable microwaveable meals, hash, stews, tortillas, salsas, tortilla chips, and other items that do not require refrigeration. It sells its products under the HORMEL, ALWAYS TENDER, APPLEGATE, AUSTIN BLUES, BACON 1, BLACK LABEL, BREAD READY, BURKE, CAFÉ H, CERATTI, CHI-CHI'S, COLUMBUS, COMPLEATS, CORN NUTS, CURE 81, DAN'S PRIZE, DI LUSSO, DINTY MOORE, DON MIGUEL, DOÑA MARIA, EMBASA, FAST N EASY, FIRE BRAISED, FONTANINI, HERDEZ, HORMEL GATHERINGS, HOUSE OF TSANG, JENNIE-O, JUSTIN'S, LA VICTORIA, LAYOUT, LLOYD'S, MARY KITCHEN, MR. PEANUT, NATURAL CHOICE, NUT-RITION, OLD SMOKEHOUSE,…",
   "longName": "Hormel Foods Corporation",
-  "marketCap": 10016918528,
+  "marketCap": 10182031360,
   "numberOfAnalystOpinions": 8,
   "operatingCashflow": 1118210944,
   "operatingMargins": 0.0839,
   "payoutRatio": 1.2717,
-  "priceToBook": 1.277,
+  "priceToBook": 1.2981,
   "profitMargins": 0.0419,
   "quickRatio": 1.015,
   "quoteType": "EQUITY",
@@ -48,10 +54,10 @@
   "returnOnEquity": 0.0639,
   "revenueGrowth": -0.026,
   "sector": "Consumer Defensive",
-  "targetMeanPrice": 21.0625,
+  "targetMeanPrice": 21.1875,
   "totalCash": 1035224000,
   "totalDebt": 2997961984,
-  "trailingPE": 29.3548
+  "trailingPE": 29.8387
  },
  "v": 3
 }

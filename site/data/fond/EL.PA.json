@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-16",
+ "aggiornato": "2026-12-23",
  "dati": {
   "beta": 0.563,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 24494000000.0,
+    "2023": 25395000000.0,
+    "2024": 26508000000.0,
+    "2025": 28491000000.0
+   },
    "utile_netto": {
     "2022": 2152000000.0,
     "2023": 2289000000.0,
@@ -22,25 +28,25 @@
   "debito_netto": 13384999680,
   "debito_netto_su_ebitda": 2.29,
   "debtToEquity": 38.359,
-  "dividendYield": 2.42,
+  "dividendYield": 2.56,
   "earningsGrowth": 0.123,
   "ebitda": 5853000192,
-  "enterpriseToEbitda": 15.408,
+  "enterpriseToEbitda": 14.791,
   "fiftyTwoWeekHigh": 286.1,
   "fiftyTwoWeekLow": 138.3,
   "financialCurrency": "EUR",
-  "forwardPE": 20.3551,
+  "forwardPE": 20.4795,
   "freeCashflow": 3285750016,
   "grossMargins": 0.6003,
   "industry": "Medical Instruments & Supplies",
   "longBusinessSummary": "EssilorLuxottica Société anonyme designs, manufactures, and distributes ophthalmic lenses, frames, sunglasses, and instruments and equipment in North America, the Middle East, Africa, Europe, Latin America, and the Asia-Pacific. It offers lens, eyewear, contact lenses, reading glasses under Essilor, Varilux, Crizal, Eyezen, Stellest, Xperio, Transitions, Ray-Ban, Oakley, Barberini, KODAK Lens, Nikon, Shamir Optical, eyexpert, iWear, Humanware, Optifog, Persol, Oliver Peoples, Vogue Eyewear, Arnette, Alain Mikli, Costa, Bliz, Native Eyewear and Bolon, and Foster Grant brands. The company also provides vision assessment, eye pathology diagnosis and treatment, finishing equipment, fitting parameter measurement, small tools, and consumables. In addition, it offers SPECTRALIS, a multimodal imaging platform for diagnosis and treatment; RetinAI; Espansione Group; Cellview Imaging; ANTERION, a multidisciplinary all-in-one anterior segment imaging solution for measurements; apparel, footwear…",
   "longName": "EssilorLuxottica Société anonyme",
-  "marketCap": 73524019200,
+  "marketCap": 72744779776,
   "numberOfAnalystOpinions": 23,
   "operatingCashflow": 5285000192,
   "operatingMargins": 0.1281,
   "payoutRatio": 0.7477,
-  "priceToBook": 1.8798,
+  "priceToBook": 1.8598,
   "profitMargins": 0.0852,
   "quickRatio": 0.499,
   "quoteType": "EQUITY",
@@ -49,10 +55,10 @@
   "returnOnEquity": 0.0672,
   "revenueGrowth": 0.057,
   "sector": "Healthcare",
-  "targetMeanPrice": 215.0,
+  "targetMeanPrice": 212.8696,
   "totalCash": 1931000064,
   "totalDebt": 15315999744,
-  "trailingPE": 29.9813
+  "trailingPE": 30.0568
  },
  "v": 3
 }

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-16",
+ "aggiornato": "2026-12-23",
  "dati": {
   "beta": 1.363,
   "bilancio_annuale": {
@@ -21,22 +21,22 @@
   "currentRatio": 1.099,
   "debito_netto": -94115000320,
   "debtToEquity": 154.307,
-  "dividendYield": 0.77,
+  "dividendYield": 0.75,
   "earningsGrowth": 0.169,
   "fiftyTwoWeekHigh": 98.75,
-  "fiftyTwoWeekLow": 62.1,
+  "fiftyTwoWeekLow": 63.02,
   "financialCurrency": "USD",
-  "forwardPE": 23.0431,
+  "forwardPE": 25.1345,
   "grossMargins": 0.9266,
   "industry": "Capital Markets",
   "longBusinessSummary": "Interactive Brokers Group, Inc. operates as an automated electronic broker in the United States and internationally. The company engages in the execution, clearance, and settlement of trades in stocks, options, futures, foreign exchange instruments, bonds, precious metals, and cryptocurrencies; and the company provides custody, prime brokerage, securities, and margin lending services. It also offers custody and service accounts for hedge and mutual funds, ETFs, registered investment advisors, proprietary trading groups, introducing brokers, and individual investors. In addition, the company provides trading platforms, including IBKR Trader Workstation, IBKR Desktop, IBKR Mobile, and IBKR Client Portal platform, as well as IBKR GlobalTrader mobile application, and IBKR APIs, builds custom trading applications and automates any part of the trading process. Further, it offers IBKR Pro, IBKR Lite, IBKR Universal Account, insured bank deposit sweep program, investors' marketplace, mutual…",
   "longName": "Interactive Brokers Group, Inc.",
-  "marketCap": 129747509248,
+  "marketCap": 139936464896,
   "numberOfAnalystOpinions": 16,
   "operatingCashflow": 12293999616,
   "operatingMargins": 0.7759,
   "payoutRatio": 0.1279,
-  "priceToBook": 5.5515,
+  "priceToBook": 5.9875,
   "profitMargins": 0.1668,
   "quickRatio": 1.099,
   "quoteType": "EQUITY",
@@ -45,10 +45,10 @@
   "returnOnEquity": 0.2367,
   "revenueGrowth": 0.135,
   "sector": "Financial Services",
-  "targetMeanPrice": 101.85,
+  "targetMeanPrice": 101.225,
   "totalCash": 129992998912,
   "totalDebt": 35877998592,
-  "trailingPE": 29.0649
+  "trailingPE": 30.8759
  },
  "v": 3
 }

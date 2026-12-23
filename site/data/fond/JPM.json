@@ -1,8 +1,14 @@
 {
- "aggiornato": "2026-12-16",
+ "aggiornato": "2026-12-23",
  "dati": {
   "beta": 1.026,
   "bilancio_annuale": {
+   "ricavi": {
+    "2022": 128695000000.0,
+    "2023": 158104000000.0,
+    "2024": 177556000000.0,
+    "2025": 182447000000.0
+   },
    "utile_netto": {
     "2022": 37676000000.0,
     "2023": 49552000000.0,
@@ -13,22 +19,22 @@
   "country": "United States",
   "currency": "USD",
   "debito_netto": -256258998272,
-  "dividendYield": 2.24,
+  "dividendYield": 2.19,
   "earningsGrowth": 0.099,
   "fiftyTwoWeekHigh": 366.5,
   "fiftyTwoWeekLow": 279.1,
   "financialCurrency": "USD",
-  "forwardPE": 11.3882,
+  "forwardPE": 12.0693,
   "grossMargins": 0.0,
   "industry": "Banks - Diversified",
   "longBusinessSummary": "JPMorgan Chase & Co. operates as a bank and financial holding company in the United States, rest of North America, Europe, the Middle East, Africa, the Asia Pacific, Latin America, and the Caribbean. It operates in three segments: Consumer & Community Banking, Commercial & Investment Bank, and Asset & Wealth Management. The company offers deposit, investment and lending products, and cash management; mortgage origination and servicing activities; residential mortgages and home equity loans; and credit cards, payment solutions, travel services, merchant offers, lifestyle benefits, auto loans, and leases to consumers and small businesses through bank branches, ATMs, and digital and telephone banking. It also provides investment banking, market-making, financing, custody, and securities products and services; corporate strategy and structure advisory, equity and debt market capital-raising, and loan origination and syndication services; cash and derivative instruments, risk management…",
   "longName": "JPMorgan Chase & Co.",
-  "marketCap": 775464615936,
+  "marketCap": 820556791808,
   "numberOfAnalystOpinions": 24,
   "operatingCashflow": -84158996480,
   "operatingMargins": 0.4479,
   "payoutRatio": 0.258,
-  "priceToBook": 2.2072,
+  "priceToBook": 2.3356,
   "profitMargins": 0.3459,
   "quoteType": "EQUITY",
   "recommendationKey": "buy",
@@ -36,10 +42,10 @@
   "returnOnEquity": 0.1801,
   "revenueGrowth": 0.102,
   "sector": "Financial Services",
-  "targetMeanPrice": 372.9167,
+  "targetMeanPrice": 369.9583,
   "totalCash": 1591950966784,
   "totalDebt": 1335691968512,
-  "trailingPE": 12.4048
+  "trailingPE": 12.8961
  },
  "v": 3
 }
