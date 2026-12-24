@@ -19,11 +19,11 @@ const srv = http.createServer((q, r) => {
   await p.goto("http://localhost:8771/screening.html"); await p.waitForTimeout(300);
   ok("sistema scuro: sfondo scuro", luminosita(await sfondo(p)) < 60);
   ok("sistema scuro: nessuna scelta salvata", (await p.evaluate(() => document.documentElement.dataset.tema)) === undefined);
-  ok("pulsante presente e propone il chiaro", (await p.textContent("#tema")) === "☀️" && (await p.getAttribute("#tema", "title")).includes("chiaro"));
+  ok("pulsante presente e propone il chiaro", !!(await p.$("#tema .ico-sole")) && (await p.getAttribute("#tema", "title")).includes("chiaro"));
   // 2) clic → chiaro, salvato, vale anche nelle altre pagine
   await p.click("#tema"); await p.waitForTimeout(150);
   ok("clic: data-tema=chiaro e sfondo chiaro", (await p.evaluate(() => document.documentElement.dataset.tema)) === "chiaro" && luminosita(await sfondo(p)) > 200);
-  ok("pulsante ora propone lo scuro", (await p.textContent("#tema")) === "🌙");
+  ok("pulsante ora propone lo scuro", !!(await p.$("#tema .ico-luna")));
   ok("scelta salvata nel browser", (await p.evaluate(() => localStorage.getItem("tema"))) === "chiaro");
   for (const pg of ["index", "watchlist", "macro", "settori", "report", "profilo", "richiedi"]) {
     await p.goto(`http://localhost:8771/${pg}.html`); await p.waitForTimeout(250);

@@ -46,6 +46,45 @@
     // Dal massimo: dal −25% in giù è la soglia «sconto» già usata dallo Screening.
     sconto(valore, html) { return typeof valore === "number" && valore <= -25 ? `<span class="sconto">${html}</span>` : html; },
   };
+  // Icone uniformi al posto delle emoji in pulsanti, linguette ed etichette. Il testo dei commenti e le note non si toccano.
+  const P = {
+    campana: "M6 16V11a6 6 0 0112 0v5l2 2H4zM10 21h4", fumetto: "M4 5h16v11H9l-5 4z", grafico: "M4 17l5-6 4 3 7-8M15 6h5v5", giu: "M4 7l5 6 4-3 7 8M15 18h5v-5",
+    freccia: "M5 19L19 5M10 5h9v9", scintilla: "M12 3l2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2z", lente: "M11 18a7 7 0 100-14 7 7 0 000 14zM16 16l5 5",
+    espandi: "M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5", matita: "M4 20l4-1L19 8l-3-3L5 16zM14 7l3 3", lista: "M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01",
+    occhio: "M2 12s4-7 10-7 10 7 10 7-4 7-10 7-10-7-10-7zM12 15a3 3 0 100-6 3 3 0 000 6z", persona: "M12 12a4 4 0 100-8 4 4 0 000 8zM4 21c0-4 4-6 8-6s8 2 8 6",
+    auto: "M7 7h10v10H7zM10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4", cestino: "M5 7h14M10 7V4h4v3M7 7l1 13h8l1-13", spunta: "M5 13l4 4L19 7",
+    aggiorna: "M20 11a8 8 0 10-2 6M20 4v7h-7", annulla: "M9 7L4 12l5 5M4 12h11a5 5 0 015 5", bersaglio: "M12 21a9 9 0 100-18 9 9 0 000 18zM12 16a4 4 0 100-8 4 4 0 000 8z",
+    etichetta: "M4 4h8l8 8-8 8-8-8zM8 8h.01", catena: "M10 14a4 4 0 006 0l3-3a4 4 0 00-6-6l-1 1M14 10a4 4 0 00-6 0l-3 3a4 4 0 006 6l1-1", fulmine: "M13 3L5 14h6l-1 7 8-11h-6z",
+    foglio: "M6 3h9l4 4v14H6zM14 3v5h5", avviso: "M12 4l9 16H3zM12 10v4M12 17h.01", clessidra: "M7 3h10M7 21h10M8 3c0 5 8 5 8 9s-8 4-8 9M16 3c0 5-8 5-8 9",
+    bussola: "M12 21a9 9 0 100-18 9 9 0 000 18zM15 9l-2 5-4 1 2-5z", euro: "M17 6a7 7 0 100 12M5 10h8M5 14h8", sole: "M12 16a4 4 0 100-8 4 4 0 000 8zM12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19", luna: "M20 14A8 8 0 1110 4a7 7 0 0010 10z",
+  };
+  const EMOJI = { "🔔": "campana", "💬": "fumetto", "📈": "grafico", "📉": "giu", "🚀": "freccia", "🧠": "scintilla", "🔎": "lente", "⤢": "espandi", "✎": "matita", "📋": "lista", "👀": "occhio", "👤": "persona", "👔": "persona", "🕯": "persona",
+    "🤖": "auto", "🗑": "cestino", "✔": "spunta", "🔄": "aggiorna", "↩": "annulla", "🎯": "bersaglio", "🏷": "etichetta", "🔗": "catena", "⚡": "fulmine", "📄": "foglio", "⏳": "clessidra", "🧭": "bussola", "💲": "euro", "☀": "sole", "🌙": "luna" };
+  const RE = new RegExp("(" + Object.keys(EMOJI).join("|") + ")\\uFE0F?", "g");
+  const DOVE = "button,summary,a,label,th,h3,h4,.badge,.al-tipo,.bq,.chip,.tema", FUORI = ".al-testo,textarea,option,script,style,svg";
+  function icone(radice) {
+    const w = document.createTreeWalker(radice, NodeFilter.SHOW_TEXT), nodi = [];
+    for (let n = w.currentNode; n; n = w.nextNode()) if (n.nodeType === 3) { RE.lastIndex = 0; if (RE.test(n.data) && n.parentElement && n.parentElement.closest(DOVE) && !n.parentElement.closest(FUORI)) nodi.push(n); }
+    for (const n of nodi) {
+      const pezzi = n.data.split(RE), f = document.createDocumentFragment();
+      pezzi.forEach((t, i) => {
+        if (i % 2 === 0) { if (t) f.append(t); return; }
+        const s = document.createElementNS("http://www.w3.org/2000/svg", "svg"), p = document.createElementNS("http://www.w3.org/2000/svg", "path");
+        s.setAttribute("viewBox", "0 0 24 24"); s.setAttribute("class", "ico ico-" + EMOJI[t]); s.setAttribute("aria-hidden", "true");
+        p.setAttribute("d", P[EMOJI[t]]); p.setAttribute("fill", "none"); p.setAttribute("stroke", "currentColor"); p.setAttribute("stroke-width", "2"); p.setAttribute("stroke-linecap", "round"); p.setAttribute("stroke-linejoin", "round");
+        s.append(p); f.append(s);
+      });
+      // Un pulsante di sola icona deve restare leggibile da chi usa uno screen reader.
+      const el = n.parentElement, soloIcona = !el.textContent.replace(RE, "").trim();
+      if (soloIcona && el.title && !el.getAttribute("aria-label")) el.setAttribute("aria-label", el.title);
+      n.replaceWith(f);
+    }
+  }
+  const avviaIcone = () => {
+    icone(document.body);
+    new MutationObserver((mm) => { for (const m of mm) for (const n of m.addedNodes) { const e = n.nodeType === 1 ? n : m.target; if (e && e.isConnected) icone(e); } }).observe(document.body, { childList: true, subtree: true });
+  };
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", avviaIcone); else setTimeout(avviaIcone, 0);
   const GRUPPI = [["", [["./", "Oggi"]]],
     ["Titoli", [["basi.html", "Basi di accumulo"], ["screening.html", "Screening"], ["unificato.html", "Vista unificata"]]],
     ["I miei", [["watchlist.html", "Watchlist"], ["portafoglio.html", "Portafoglio"], ["condiviso.html", "Condiviso"], ["allert.html", "Allert"]]],

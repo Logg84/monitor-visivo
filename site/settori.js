@@ -29,7 +29,7 @@
   const barre = (righe, col, titolo) => {
     const v = ordina(righe.filter((r) => n(r[col])), col, true), mx = Math.max(...v.map((r) => Math.abs(r[col])), 1);
     return `<h2>${titolo}</h2><div class="box" style="padding:8px 14px">` + v.map((r) => { const w = Math.abs(r[col]) / mx * 50, p = r[col] > 0;
-      return `<div class="bar"><span>${esc(r.Settore)}</span><div class="t"><i style="${p ? "left:50%" : `left:${50 - w}%`};width:${w}%;background:${p ? "#3FB950" : "#F85149"}"></i></div><span>${f1(r[col])}</span></div>`; }).join("") + "</div>";
+      return `<div class="bar"><span>${esc(r.Settore)}</span><div class="t"><i style="${p ? "left:50%" : `left:${50 - w}%`};width:${w}%;background:${p ? "var(--verde)" : "var(--rosso)"}"></i></div><span>${f1(r[col])}</span></div>`; }).join("") + "</div>";
   };
   const kpi = (e, v) => `<div><span>${esc(e)}</span><b>${esc(v)}</b></div>`;
   const gambe = (chiavi) => { const g = D.gambe.filter((r) => chiavi.includes(r.chiave)); if (!g.length) return `<p class="muted">Nessuna gamba disponibile.</p>`;

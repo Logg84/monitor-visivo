@@ -2,7 +2,7 @@
   "use strict";
   const $ = (id) => document.getElementById(id);
   const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-  const COL = { Espansione: "#3FB950", Reflazione: "#F0883E", Stagflazione: "#F85149", Rallentamento: "#58A6FF" };
+  const COL = { Espansione: "var(--verde)", Reflazione: "#F0883E", Stagflazione: "var(--rosso)", Rallentamento: "#58A6FF" };
   const f = (v, d = 1, segno = true) => (v === null || v === undefined ? "n/d" : (segno && v > 0 ? "+" : "") + Number(v).toFixed(d));
   let D, misura = "media", gruppo = "G";
 
@@ -31,7 +31,7 @@
     const v = [...cs].sort((a, b) => a[misura] - b[misura]), mx = Math.max(...v.map((r) => Math.abs(r[misura])), 0.01);
     h += `<div class="box">` + v.map((r) => {
       const w = Math.abs(r[misura]) / mx * 50, pos = r[misura] > 0;
-      return `<div class="bar ${r.valido ? "" : "sfum"}"><span>${esc(r.settore)} (${esc(r.etf)})</span><div class="t"><i style="${pos ? "left:50%" : `left:${50 - w}%`};width:${w}%;background:${pos ? "#3FB950" : "#F85149"}"></i></div><span>${f(r[misura])}% · ${r.mesi} mesi</span></div>`;
+      return `<div class="bar ${r.valido ? "" : "sfum"}"><span>${esc(r.settore)} (${esc(r.etf)})</span><div class="t"><i style="${pos ? "left:50%" : `left:${50 - w}%`};width:${w}%;background:${pos ? "var(--verde)" : "var(--rosso)"}"></i></div><span>${f(r[misura])}% · ${r.mesi} mesi</span></div>`;
     }).join("") + `<p class="muted" style="margin:8px 0 0">Barre sbiadite = campione sotto i ${mm} mesi (poco affidabile). Unità: % al mese${misura === "media" ? " rispetto all'S&P 500" : ""}.</p></div>`;
     const forza = D.forza || {};
     h += `<div class="tabella-wrap"><table><thead><tr><th>Settore</th><th>ETF</th><th>Rend. medio (%/mese)</th><th>vs S&amp;P 500</th><th>Mesi in positivo (%)</th><th>Mesi</th><th>Secondo il modello</th><th>Verifica storica</th><th>Forza 3 mesi vs S&amp;P (%)</th></tr></thead><tbody>` +

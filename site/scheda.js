@@ -76,8 +76,8 @@ window.Scheda = (() => {
 
   function sezioni(sc, w) {
     const g = el("div", "sezioni");
-    const sez = (t, voci) => { if (!voci.length) return; const s = el("section"); s.append(el("h4", null, t));
-      for (const [k, v] of voci) { const r = el("div"); r.append(el("span", null, k), el("b", null, v)); s.append(r); } g.append(s); };
+    const sez = (t, voci) => { if (!voci.length) return; const s = el("section"), det = el("details"); det.open = g.children.length < 2; det.append(el("summary", null, t)); s.append(det);
+      for (const [k, v] of voci) { const r = el("div"); r.append(el("span", null, k), el("b", null, v)); det.append(r); } g.append(s); };
     if (sc) {
       const x = sc.extra || {};
       for (const [t, ks] of SEZ) {
@@ -103,7 +103,7 @@ window.Scheda = (() => {
     const ov = el("div", "scheda-ov"); ov.id = "scheda-ov"; ov.setAttribute("role", "dialog"); ov.setAttribute("aria-modal", "true");
     const fin = el("div", "scheda"); ov.append(fin); document.body.append(ov); document.body.style.overflow = "hidden";
     ov.addEventListener("click", (e) => { if (e.target === ov) chiudi(); }); document.addEventListener("keydown", tasto);
-    const testa = el("div", "scheda-testa"); testa.append(el("h2", null, ticker));
+    const testa = el("div", "scheda-testa"), titolo = el("div", "scheda-titolo"); titolo.append(el("h2", null, ticker)); testa.append(titolo);
     const x = el("button", "az", "✕ Chiudi"); x.type = "button"; x.addEventListener("click", chiudi); testa.append(x); fin.append(testa);
     const corpo = el("div"); corpo.append(el("p", "nota", "Caricamento…")); fin.append(corpo);
     const d = await dati(), sc = d.scr[ticker], w = d.w[ticker], basi = d.basi[ticker] || {};
@@ -111,10 +111,15 @@ window.Scheda = (() => {
     if (!document.getElementById("scheda-ov")) return;                       // chiusa nel frattempo
     corpo.replaceChildren();
     const badge = el("div", "scheda-badge");
-    for (const tf of ["1W", "1D"]) { const b = basi[tf]; if (b) badge.append(el("span", "badge", `${tf === "1W" ? "Sett." : "Giorn."}: ${({ in_range: "in range", rallenta: "rallenta", uscito_sopra: "uscito sopra", uscito_sotto: "uscito sotto" })[b.stato] || b.stato}`)); }
-    for (const tf of ["1W", "1D"]) { const x = ritTxt(basi[tf]); if (x) badge.append(el("span", "badge", `${tf === "1W" ? "Sett." : "Giorn."}: ${x.toLowerCase()}`)); }
-    if (sc && sc.punti != null && sc.segnale && sc.segnale !== "—") badge.append(el("span", `badge b-punti${sc.punti >= 5 ? " alto" : sc.punti >= 4 ? " medio" : ""}`, `punteggio ${sc.punti}/6`));
-    if (w) badge.append(el("span", "badge", w.origin === "manual" ? "👀 watchlist 👤" : "👀 watchlist 🤖"));
+    const stati = el("div", "scheda-stati"), ex = (sc && sc.extra) || {};
+    const prezzo = nz(ex.Prezzo_live) !== null ? ex.Prezzo_live : nz(ex.Prezzo), var_ = nz(ex["Var_oggi_%"]);
+    if (prezzo !== null) titolo.append(el("span", "scheda-prezzo", fmt(prezzo)));
+    if (var_ !== null) titolo.append(el("span", var_ < 0 ? "neg" : var_ > 0 ? "pos" : "muted", `oggi ${var_ > 0 ? "+" : ""}${fmt(var_)}%`));
+    for (const tf of ["1W", "1D"]) { const b = basi[tf]; if (b) stati.append(el("span", `badge b-${b.stato}`, `${tf === "1W" ? "Sett." : "Giorn."}: ${({ in_range: "in range", rallenta: "rallenta", uscito_sopra: "uscito sopra", uscito_sotto: "uscito sotto" })[b.stato] || b.stato}`)); }
+    for (const tf of ["1W", "1D"]) { const x = ritTxt(basi[tf]); if (x) stati.append(el("span", "badge", `${tf === "1W" ? "Sett." : "Giorn."}: ${x.toLowerCase()}`)); }
+    if (sc && sc.punti != null && sc.segnale && sc.segnale !== "—") { const p = el("span", "scheda-punti"); p.innerHTML = window.Segni ? "punteggio " + window.Segni.punti(Number(sc.punti)) : ""; if (!window.Segni) p.textContent = `punteggio ${sc.punti}/6`; stati.append(p); }
+    if (w) stati.append(el("span", "badge b-manuale", w.origin === "manual" ? "👀 watchlist 👤" : "👀 watchlist 🤖"));
+    titolo.append(stati);
     const tv = el("a", "link", "📈 TradingView"); tv.href = "https://www.tradingview.com/chart/?symbol=" + encodeURIComponent(ticker); tvMappa().then((m) => { if (window.TvLink) tv.href = window.TvLink.url(ticker, m); }); tv.target = "_blank"; tv.rel = "noopener noreferrer";
     const yf = el("a", "link", "Yahoo Finance"); yf.href = "https://finance.yahoo.com/quote/" + encodeURIComponent(ticker); yf.target = "_blank"; yf.rel = "noopener noreferrer";
     badge.append(tv, yf); if (window.Ricerca) badge.append(window.Ricerca.bottone(ticker, sc && (sc.nome || (sc.extra || {}).Nome), "link")); corpo.append(badge);
@@ -159,6 +164,15 @@ window.Scheda = (() => {
       bv.addEventListener("click", () => { vista = v; salvaVista(v); applicaVista(); }); barraVista.append(bv);
     }
     corpo.append(barraVista);
+    {
+      const b = basi["1D"] || basi["1W"], dist = d.ath[ticker] && nz(d.ath[ticker].dist_ath), kpi = el("div", "scheda-kpi");
+      const voce = (t, v, cls) => { if (v === null) return; const c = el("div"); c.append(el("span", null, t), el("b", cls || null, v)); kpi.append(c); };
+      voce("Range", b ? `${fmt(b.bottom)} – ${fmt(b.top)}` : null);
+      voce("Posizione nel range", b && b.top > b.bottom && nz(b.ultimo) !== null ? Math.round((b.ultimo - b.bottom) / (b.top - b.bottom) * 100) + "%" : null);
+      voce("Dal massimo storico", nz(dist) !== null ? Math.round(dist * 100) + "%" : null, nz(dist) !== null && dist <= -0.25 ? "ambra" : "");
+      voce("RSI", nz(ex.RSI) !== null ? String(Math.round(ex.RSI)) : null);
+      if (kpi.children.length) corpo.append(kpi);
+    }
     try {
       await sintesiLib();
       const s = window.Sintesi.frasi({ basi, ath: d.ath[ticker], punti: sc && sc.punti, segnale: sc && sc.segnale });
@@ -190,22 +204,22 @@ window.Scheda = (() => {
         // top e bottom del range sempre; le altre solo se non si accavallano.
         const linee = [];
         if (b && lv.range) {
-          c.attachPrimitive(new Rettangolo(b.inizio, b.top, b.bottom, b.stato === "in_range" ? "rgba(46,166,111,.14)" : b.stato === "rallenta" ? "rgba(217,162,59,.14)" : "rgba(76,141,255,.12)"));
+          c.attachPrimitive(new Rettangolo(b.inizio, b.top, b.bottom, css(b.stato === "in_range" ? "--verde" : b.stato === "rallenta" ? "--ambra" : b.stato === "uscito_sotto" ? "--rosso" : "--accento") + "2b"));
           linee.push({ prezzo: b.top, nome: "top", colore: css("--verde"), stile: 2, fissa: true });
           linee.push({ prezzo: b.bottom, nome: "bottom", colore: css("--rosso"), stile: 2, fissa: true });
         }
-        if (lv.poc && nz(xx.Z1c) !== null && !fuoriScala(xx, "Z1c")) linee.push({ prezzo: xx.Z1c, nome: "POC", colore: "#f59e0b", stile: 0 });
-        if (lv.vwap && nz(xx.VWAP60) !== null) linee.push({ prezzo: xx.VWAP60, nome: "VWAP60", colore: "#a855f7", stile: 0 });
-        if (lv.anc) ["VWA1", "VWA2", "VWA3"].forEach((k, i) => { if (nz(xx[k]) !== null) linee.push({ prezzo: xx[k], nome: "VWAP anc." + (i + 1), colore: "#ec4899", stile: 3 }); });
-        if (lv.zone) for (const [k, col] of [["Z1", "rgba(245,158,11,.13)"], ["Z2", "rgba(245,158,11,.07)"]]) { const z = zona(xx[k]); if (z && !fuoriScala(xx, k)) c.attachPrimitive(new Rettangolo(barre[0].t, Math.max(...z), Math.min(...z), col)); }
-        if (lv.miei && w && w.levels) for (const k of ["L1", "L2", "L3"]) if (nz(w.levels[k]) !== null && w.levels[k] > 0) linee.push({ prezzo: w.levels[k], nome: k + " (mio)", colore: "#38bdf8", stile: 1 });
+        if (lv.poc && nz(xx.Z1c) !== null && !fuoriScala(xx, "Z1c")) linee.push({ prezzo: xx.Z1c, nome: "POC", colore: css("--ambra"), stile: 0 });
+        if (lv.vwap && nz(xx.VWAP60) !== null) linee.push({ prezzo: xx.VWAP60, nome: "VWAP60", colore: css("--viola"), stile: 0 });
+        if (lv.anc) ["VWA1", "VWA2", "VWA3"].forEach((k, i) => { if (nz(xx[k]) !== null) linee.push({ prezzo: xx[k], nome: "VWAP anc." + (i + 1), colore: css("--rosa"), stile: 3 }); });
+        if (lv.zone) for (const [k, col] of [["Z1", css("--ambra") + "24"], ["Z2", css("--ambra") + "14"]]) { const z = zona(xx[k]); if (z && !fuoriScala(xx, k)) c.attachPrimitive(new Rettangolo(barre[0].t, Math.max(...z), Math.min(...z), col)); }
+        if (lv.miei && w && w.levels) for (const k of ["L1", "L2", "L3"]) if (nz(w.levels[k]) !== null && w.levels[k] > 0) linee.push({ prezzo: w.levels[k], nome: k + " (mio)", colore: css("--altro"), stile: 1 });
         const visibili = [];
         for (const l of linee) {
           const y = c.priceToCoordinate(l.prezzo);
           const libera = y == null || visibili.every((g) => g.y == null || Math.abs(g.y - y) >= SOGLIA_ETICHETTE_PX);
           if (l.fissa || libera) {
             l.y = y; visibili.push(l);
-            c.createPriceLine({ price: l.prezzo, color: l.colore, lineWidth: 1, lineStyle: l.stile, axisLabelVisible: true, title: l.nome });
+            c.createPriceLine({ price: l.prezzo, color: l.colore, lineWidth: l.fissa ? 2 : 1, lineStyle: l.stile, axisLabelVisible: true, title: l.nome });
           } else {
             c.createPriceLine({ price: l.prezzo, color: l.colore, lineWidth: 1, lineStyle: l.stile, axisLabelVisible: false, title: "" });
           }

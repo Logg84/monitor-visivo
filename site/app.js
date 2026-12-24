@@ -68,7 +68,7 @@
     });
     candele.setData(barre.map((x) => ({ time: x.t, open: x.o, high: x.h, low: x.l, close: x.c })));
     const attivo = b.stato === "in_range" || b.stato === "rallenta";
-    const colore = attivo ? (b.stato === "in_range" ? "rgba(46,166,111,.14)" : "rgba(217,162,59,.14)") : "rgba(76,141,255,.12)";
+    const colore = css(attivo ? (b.stato === "in_range" ? "--verde" : "--ambra") : b.stato === "uscito_sotto" ? "--rosso" : "--accento") + "2b";
     candele.attachPrimitive(new Rettangolo(b.inizio, b.top, b.bottom, colore));
     chart.timeScale().fitContent();          // prima il range visibile, poi si misurano le Y dei livelli
     // Linee di livello: top e bottom del range tengono SEMPRE l'etichetta; le
@@ -95,7 +95,7 @@
       if (l.fissa || libera) {
         l.y = y;
         visibili.push(l);
-        candele.createPriceLine({ price: l.prezzo, color: l.colore, lineWidth: 1, lineStyle: l.stile, axisLabelVisible: true, title: l.nome });
+        candele.createPriceLine({ price: l.prezzo, color: l.colore, lineWidth: l.fissa ? 2 : 1, lineStyle: l.stile, axisLabelVisible: true, title: l.nome });
       } else {
         candele.createPriceLine({ price: l.prezzo, color: l.colore, lineWidth: 1, lineStyle: l.stile, axisLabelVisible: false, title: "" });
       }
@@ -118,15 +118,15 @@
   };
   function livelliDi(g) {
     const x = (scr[g.ticker] || {}).extra || {}, w = wl[g.ticker], o = { ...LIV_DEF, ...(g.lv || {}) }, linee = [], bande = [];
-    if (o.poc && nz(x.Z1c) !== null && !fuoriScala(x, "Z1c")) linee.push({ prezzo: x.Z1c, nome: "POC", colore: "#f59e0b", stile: 0 });
+    if (o.poc && nz(x.Z1c) !== null && !fuoriScala(x, "Z1c")) linee.push({ prezzo: x.Z1c, nome: "POC", colore: css("--ambra"), stile: 0 });
     if (o.vwap) {
-      if (nz(x.VWAP60) !== null) linee.push({ prezzo: x.VWAP60, nome: "VWAP60", colore: "#a855f7", stile: 0 });
+      if (nz(x.VWAP60) !== null) linee.push({ prezzo: x.VWAP60, nome: "VWAP60", colore: css("--viola"), stile: 0 });
     }
     if (o.anc) {
-      ["VWA1", "VWA2", "VWA3"].forEach((k, i) => { if (nz(x[k]) !== null) linee.push({ prezzo: x[k], nome: "VWAP anc." + (i + 1), colore: "#ec4899", stile: 3 }); });
+      ["VWA1", "VWA2", "VWA3"].forEach((k, i) => { if (nz(x[k]) !== null) linee.push({ prezzo: x[k], nome: "VWAP anc." + (i + 1), colore: css("--rosa"), stile: 3 }); });
     }
-    if (o.zone) for (const [k, c] of [["Z1", "rgba(245,158,11,.13)"], ["Z2", "rgba(245,158,11,.07)"]]) { const z = zona(x[k]); if (z && !fuoriScala(x, k)) bande.push({ top: Math.max(...z), bottom: Math.min(...z), colore: c }); }
-    if (o.miei && w && w.levels) for (const k of ["L1", "L2", "L3"]) if (nz(w.levels[k]) !== null && w.levels[k] > 0) linee.push({ prezzo: w.levels[k], nome: k + " (mio)", colore: "#38bdf8", stile: 1 });
+    if (o.zone) for (const [k, c] of [["Z1", css("--ambra") + "24"], ["Z2", css("--ambra") + "14"]]) { const z = zona(x[k]); if (z && !fuoriScala(x, k)) bande.push({ top: Math.max(...z), bottom: Math.min(...z), colore: c }); }
+    if (o.miei && w && w.levels) for (const k of ["L1", "L2", "L3"]) if (nz(w.levels[k]) !== null && w.levels[k] > 0) linee.push({ prezzo: w.levels[k], nome: k + " (mio)", colore: css("--altro"), stile: 1 });
     return { linee, bande };
   }
   const SEZ = [

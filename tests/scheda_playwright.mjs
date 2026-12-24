@@ -49,7 +49,7 @@ const srv = http.createServer((q, r) => {
   ok("senza serie: messaggio", (await p.textContent("#scheda-ov")).includes("Grafico non disponibile"));
   await p.click("#scheda-ov button:has-text('Aggiungi alla watchlist')"); await p.waitForTimeout(500);
   ok("promuovi in watchlist: POST add ZZZZ... ", aggiunti.length === 1 && aggiunti[0].op === "add" && aggiunti[0].ticker === "ZZZZ");
-  await p.click("text=🧠 Spiegazione AI"); await p.waitForTimeout(500);
+  await p.click("text=Spiegazione AI"); await p.waitForTimeout(500);
   ok("spiegazione AI mostrata con titoli di sezione", (await p.$$eval("#scheda-ov .scheda-ai h4", (e) => e.map((x) => x.textContent))).join() === "TECNICA,FONDAMENTALE" && (await p.textContent(".scheda-ai")).includes("sotto la media"));
   await p.mouse.click(5, 5); ok("clic fuori chiude", !(await p.$("#scheda-ov")));
   await p.goto("http://localhost:8768/watchlist.html"); await p.waitForTimeout(800);
