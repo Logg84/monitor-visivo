@@ -23,18 +23,64 @@
     }
   };
   { const s = document.createElement("script"); s.src = "cardmobile.js"; s.defer = true; document.head.append(s); }   // tabelle → card su mobile
-  const VOCI = [["./", "Basi di accumulo"], ["unificato.html", "Vista unificata"], ["screening.html", "Screening"], ["watchlist.html", "Watchlist"], ["allert.html", "Allert"],
-    ["portafoglio.html", "Portafoglio"], ["condiviso.html", "Condiviso"], ["insider.html", "Insider"], ["macro.html", "Regimi macro"],
-    ["settori.html", "Settori"], ["calendario.html", "Calendario"], ["strumenti.html", "Indici / Materie prime"], ["report.html", "Report"], ["briefing.html", "Briefing LLM"], ["backtest.html", "Backtest"], ["profilo.html", "Profilo"]];
+  // pos: 0 = limite basso del range, 1 = limite alto; fuori da 0–1 il punto esce dalla barra.
+  window.Range = { barra(pos, stato) {
+    if (typeof pos !== "number" || !Number.isFinite(pos)) return "";
+    const colore = stato === "uscito_sopra" ? "var(--accento)" : stato === "uscito_sotto" ? "var(--rosso)" : stato === "rallenta" ? "var(--ambra)" : "var(--verde)";
+    const x = pos > 1 ? 110 : pos < 0 ? -10 : Math.round(pos * 100);
+    const testo = pos > 1 ? "sopra il range" : pos < 0 ? "sotto il range" : `al ${x}% del range`;
+    return `<span class="rg" style="--c:${colore}" role="img" aria-label="Prezzo ${testo}" title="Prezzo ${testo}"><i style="left:${x}%"></i></span>`;
+  } };
+  const GRUPPI = [["", [["./", "Oggi"]]],
+    ["Titoli", [["basi.html", "Basi di accumulo"], ["screening.html", "Screening"], ["unificato.html", "Vista unificata"]]],
+    ["I miei", [["watchlist.html", "Watchlist"], ["portafoglio.html", "Portafoglio"], ["condiviso.html", "Condiviso"], ["allert.html", "Allert"]]],
+    ["Mercato", [["macro.html", "Regimi macro"], ["settori.html", "Settori"], ["strumenti.html", "Indici / Materie prime"], ["calendario.html", "Calendario"], ["insider.html", "Insider"]]],
+    ["Analisi", [["report.html", "Report"], ["briefing.html", "Briefing LLM"], ["backtest.html", "Backtest"]]],
+    ["Il mio accesso", [["profilo.html", "Profilo"]]]];
   const corrente = (location.pathname.split("/").pop() || "").replace(/\.html$/, "") || "index";
+  const nomeFile = (h) => (h === "./" ? "index" : h.replace(/\.html$/, ""));
   const nav = document.getElementById("menu"); if (!nav) return;
-  for (const [href, nome] of VOCI) {
-    const a = document.createElement("a"), nomeFile = href === "./" ? "index" : href.replace(/\.html$/, "");
-    a.href = href; a.textContent = nome; a.className = "btn" + (nomeFile === corrente ? "" : " sec");
-    if (nomeFile === corrente) a.setAttribute("aria-current", "page");
-    nav.append(a);
+  const testata = nav.parentElement;
+  document.body.append(nav);
+  const link = (href, nome, classe) => {
+    const a = document.createElement("a"); a.href = href; a.textContent = nome; if (classe) a.className = classe;
+    if (nomeFile(href) === corrente) a.setAttribute("aria-current", "page");
+    return a;
+  };
+  const el = (tag, cls, txt) => { const e = document.createElement(tag); if (cls) e.className = cls; if (txt) e.textContent = txt; return e; };
+  const marchio = el("div", "marchio");
+  marchio.innerHTML = '<svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true" fill="none"><path d="M2 5h18M2 17h18" stroke="var(--muto)" stroke-width="2" stroke-dasharray="3 2"/><path d="M3 14l4-4 3 3 4-5 5-6" stroke="var(--accento)" stroke-width="2.4"/></svg>';
+  marchio.append("basewatch");
+  nav.append(marchio);
+  for (const [titolo, voci] of GRUPPI) {
+    if (titolo) nav.append(el("p", "gr", titolo));
+    for (const [href, nome] of voci) nav.append(link(href, nome));
   }
-  { const att = nav.querySelector('[aria-current]'); if (att) nav.scrollLeft = Math.max(0, att.offsetLeft - (nav.clientWidth - att.offsetWidth) / 2); }   // la pagina corrente resta visibile
+  const gruppo = GRUPPI.find(([, voci]) => voci.some(([h]) => nomeFile(h) === corrente));
+  // Telefono: linguette delle pagine dello stesso gruppo sotto il titolo e barra fissa in basso.
+  if (gruppo && gruppo[1].length > 1) {
+    const s = el("nav", "sotto"); s.setAttribute("aria-label", gruppo[0]);
+    for (const [href, nome] of gruppo[1]) s.append(link(href, nome));
+    testata.append(s);
+    const att = s.querySelector("[aria-current]"); if (att) s.scrollLeft = Math.max(0, att.offsetLeft - (s.clientWidth - att.offsetWidth) / 2);
+  }
+  const barra = el("nav", "barra"); barra.setAttribute("aria-label", "Sezioni");
+  const icona = (d) => `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="${d}"/></svg>`;
+  for (const [href, nome, d, attiva] of [["./", "Oggi", "M3 11l9-8 9 8v10H3z", corrente === "index"], ["basi.html", "Titoli", "M3 17l5-6 4 4 8-9", gruppo && gruppo[0] === "Titoli"],
+    ["watchlist.html", "I miei", "M6 3h12v18l-6-4-6 4z", gruppo && gruppo[0] === "I miei"]]) {
+    const a = el("a"); a.href = href; a.innerHTML = icona(d) + nome; if (attiva) a.setAttribute("aria-current", "page"); barra.append(a);
+  }
+  const bm = el("button"); bm.type = "button"; bm.id = "apri-menu"; bm.innerHTML = icona("M4 6h16M4 12h16M4 18h16") + "Menu"; bm.setAttribute("aria-expanded", "false");
+  bm.addEventListener("click", () => bm.setAttribute("aria-expanded", String(nav.classList.toggle("aperto"))));
+  barra.append(bm); document.body.append(barra);
+  // Telefono: filtri e moduli di inserimento partono chiusi, il contenuto si vede subito.
+  const piega = (blocco, testo) => {
+    const b = el("button", "apri", testo); b.type = "button"; b.setAttribute("aria-expanded", "false");
+    b.addEventListener("click", () => b.setAttribute("aria-expanded", String(!blocco.classList.toggle("chiuso-mobile"))));
+    blocco.classList.add("chiuso-mobile"); blocco.before(b);
+  };
+  for (const c of document.querySelectorAll(".controlli")) piega(c, "Filtri e ricerca");
+  { const f = document.getElementById("f-add"), box = f && f.closest(".box"); if (box) piega(box, corrente === "watchlist" ? "Aggiungi un titolo" : "Aggiungi un trade"); }
   // Contatore degli allert non letti accanto alla voce «Allert» (l'ultimo visto sta nella memoria del browser; senza, nessun contatore).
   { const voce = [...nav.querySelectorAll("a")].find((x) => /allert\.html$/.test(x.getAttribute("href") || ""));
     if (voce) {
@@ -45,7 +91,7 @@
           if (!j) return;
           if (!(visto > 0)) { try { localStorage.setItem("allert_visto", String(j.max)); } catch (e) { /* ignora */ } }
           const n = visto > 0 ? j.nuovi : 0, c = j.com_nuovi || 0;   // allert nuovi + commenti altrui non letti (questi ultimi salvati sul server)
-          if ((n > 0 || c > 0) && corrente !== "allert") { const b = document.createElement("span"); b.className = "nb"; b.textContent = (n ? (n > 99 ? "99+" : String(n)) : "") + (c ? (n ? " · " : "") + "💬" + (c > 99 ? "99+" : String(c)) : ""); b.title = [n ? n + " allert non letti" : "", c ? c + " commenti non letti" : ""].filter(Boolean).join(" · "); voce.append(b); }
+          if ((n > 0 || c > 0) && corrente !== "allert") { const b = document.createElement("span"); b.className = "nb"; b.textContent = (n ? (n > 99 ? "99+" : String(n)) : "") + (c ? (n ? " · " : "") + "💬" + (c > 99 ? "99+" : String(c)) : ""); b.title = [n ? n + " allert non letti" : "", c ? c + " commenti non letti" : ""].filter(Boolean).join(" · "); voce.append(b); const miei = barra.querySelector('a[href="watchlist.html"]'); if (miei) miei.append(b.cloneNode(true)); }
         }).catch(() => {});
     } }
   // Pulsante «torna su»: compare dopo un po' di scorrimento, in basso a destra (tutte le pagine).
@@ -59,7 +105,7 @@
   fetch("/api/utenti/me", { cache: "no-store" }).then((r) => (r.ok ? r.json() : null)).then((m) => {
     if (m && m.abilitato === false) { location.replace("richiedi.html"); return; }     // verificato da Access ma non ancora abilitato
     if (!m || !m.admin) return;
-    const a = document.createElement("a"); a.href = "utenti.html"; a.textContent = "Utenti"; a.className = "btn" + (corrente === "utenti" ? "" : " sec");
+    const a = document.createElement("a"); a.href = "utenti.html"; a.textContent = "Utenti";
     if (corrente === "utenti") a.setAttribute("aria-current", "page");
     nav.append(a);
   }).catch(() => {});

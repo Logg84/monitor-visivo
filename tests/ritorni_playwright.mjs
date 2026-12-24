@@ -31,7 +31,7 @@ const srv = http.createServer((q, r) => {
   const righe = await p.$$eval("#tab tbody tr", (r) => r.map((x) => x.textContent));
   ok("unificata: filtro «con retest» tiene solo i titoli tornati sul livello", righe.length === 1 && righe[0].includes(T));
   // Galleria
-  await p.goto("http://localhost:8772/index.html"); await p.waitForTimeout(900);
+  await p.goto("http://localhost:8772/basi.html"); await p.waitForTimeout(900);
   await p.selectOption("#f-stato", "retest"); await p.waitForTimeout(400);
   const card = await p.$$eval("#griglia article.card", (c) => c.map((x) => x.textContent));
   ok("galleria: filtro retest mostra la card del titolo con badge e nota", card.some((t) => t.includes(T) && t.includes("retest 2") && t.includes("Retest: 2 (ultimo il 12/11, tenuto)")));

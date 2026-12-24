@@ -35,7 +35,7 @@ const srv = http.createServer((q, r) => {
   ok("mobile: etichetta visibile via CSS (::before)", (await p.$eval("#tab tbody tr:first-child td:nth-child(2)", (e) => getComputedStyle(e, "::before").content)).includes("Da ATH"));
   await p.screenshot({ path: path.join(out, "card-mobile-unificato.png"), fullPage: true });
   // ridisegno della tabella (filtro): le etichette tornano da sole
-  await p.selectOption("#f-mostra", "tutte"); await p.waitForTimeout(400);
+  await p.click("button.apri"); await p.selectOption("#f-mostra", "tutte"); await p.waitForTimeout(400);
   ok("mobile: dopo il filtro le righe nuove hanno ancora le etichette", (await p.$$eval("#tab tbody tr:first-child td", (td) => td.map((x) => x.dataset.label))).length === 8);
   await p.close();
 

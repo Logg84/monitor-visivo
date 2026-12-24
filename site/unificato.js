@@ -13,7 +13,8 @@
     const pos = b.pos === null || b.pos === undefined ? "" : `${Math.round(b.pos * 100)}%`;
     const quando = (b.uscito_il ? ` <span class="muted">${esc(b.uscito_il)}</span>` : "")
       + (b.stato === "uscito_sopra" && window.Ritorni.testo(b) ? `<br><span class="muted">${esc(window.Ritorni.testo(b))}</span>` : "");
-    return `<td><span class="badge b-${esc(b.stato)}">${esc(ETI[b.stato] || b.stato)}</span>${quando}</td><td>${pos}</td>`;
+    const barra = window.Range ? window.Range.barra(b.stato === "uscito_sopra" ? Math.max(b.pos ?? 2, 1.01) : b.stato === "uscito_sotto" ? Math.min(b.pos ?? -1, -0.01) : b.pos, b.stato) : "";
+    return `<td><span class="badge b-${esc(b.stato)}">${esc(ETI[b.stato] || b.stato)}</span>${quando}</td><td>${barra}${pos}</td>`;
   };
   const uscita = (r) => Object.values(r.basi).some((b) => b.stato === "uscito_sopra" || b.stato === "uscito_sotto");
   const attiva = (r) => Object.values(r.basi).some((b) => b.stato === "in_range" || b.stato === "rallenta");

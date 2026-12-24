@@ -4,62 +4,49 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Basi di accumulo</title>
+<title>Oggi · basewatch</title>
 <link rel="stylesheet" href="style.css">
 <script src="tema.js"></script>
+<style>
+  .top,.oggi{max-width:1200px}
+  .oggi{margin:0 auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 36px;align-items:start}
+  .oggi h2{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:17px;font-weight:600;margin:16px 0 2px}
+  .oggi h2 a{font-size:13px;font-weight:400}
+  .riga{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--bordo);font-size:14px}
+  .riga b{width:76px;flex:none;overflow-wrap:anywhere}
+  .riga div{flex:1;min-width:0}
+  .riga small{display:block;color:var(--muto);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .riga .dx{color:var(--muto);white-space:nowrap;font-variant-numeric:tabular-nums;min-width:38px;text-align:right}
+  .riga.nuovo b{box-shadow:inset 3px 0 0 var(--accento);padding-left:8px}
+  .vuoto2{color:var(--muto);font-size:14px;margin:8px 0}
+  .neg{color:var(--rosso)}
+  @media(max-width:899px){.oggi{grid-template-columns:minmax(0,1fr)}.riga .rg{width:64px;margin-right:8px}.riga b{width:66px}}
+</style>
 </head>
 <body>
 <header class="top">
   <div class="titolo">
-    <h1>Basi di accumulo</h1>
+    <h1 id="titolo">Oggi</h1>
     <p id="sottotitolo" class="muted">Caricamento…</p>
   </div>
-  <div id="riepilogo" class="chips"></div>
   <nav class="menu" id="menu" aria-label="Pagine"></nav>
 </header>
-
-<section class="controlli" aria-label="Filtri">
-  <label>Mostra
-    <select id="f-stato">
-      <option value="attive">Basi attive (in range + rallenta)</option>
-      <option value="in_range">Solo in range</option>
-      <option value="rallenta">Solo rallenta</option>
-      <option value="uscite">Uscite osservate</option>
-      <option value="retest">Uscite con retest (tornati sul livello)</option>
-      <option value="tutte">Tutte</option>
-    </select>
-  </label>
-  <label>Ordina per
-    <select id="f-ordine">
-      <option value="stato">Più avanzate prima</option>
-      <option value="posizione">Più vicine al bottom</option>
-      <option value="durata">Più durature</option>
-      <option value="ticker">Ticker A–Z</option>
-    </select>
-  </label>
-  <label>Cerca
-    <input id="f-cerca" type="search" placeholder="Ticker" autocomplete="off">
-  </label>
-  <span id="conteggio" class="muted"></span>
-</section>
-
-<main id="griglia" class="griglia" aria-live="polite"></main>
-
-<details class="storiche" id="storiche">
-  <summary>Già usciti alla prima vista <span id="n-storiche"></span></summary>
-  <p class="muted">Titoli che erano già usciti dal range quando il sistema li ha visti la prima volta: restano in elenco finché non rientrano nel range o riprendono a scendere. Nessun alert per questi.</p>
-  <div class="tabella-wrap"><table id="tab-storiche"></table></div>
-</details>
-
-<footer class="piede">
-  Solo informazione sui prezzi di chiusura: non è un ordine né una consulenza. Il range si congela al riconoscimento e l'alert scatta alla chiusura di barra fuori dal range.
-  Grafici: <a href="https://www.tradingview.com/" target="_blank" rel="noopener">TradingView Lightweight Charts™</a>.
-</footer>
-
+<main class="oggi">
+  <div>
+    <section><h2>Ultimi allert <a href="allert.html">Tutti gli allert</a></h2><div id="allert"></div></section>
+    <section><h2>Ultime uscite dal range <a href="unificato.html">Vista unificata</a></h2><div id="uscite"></div></section>
+  </div>
+  <div>
+    <section><h2>I tuoi titoli <a href="watchlist.html">Watchlist</a></h2><div id="miei"></div></section>
+    <section><h2>Punteggio più alto <a href="screening.html">Screening</a></h2><div id="forti"></div></section>
+  </div>
+</main>
+<footer class="piede">Riassunto delle altre pagine: prezzi di chiusura e, se presente, ultimo prezzo di giornata. Solo informazione: non è un ordine né un consiglio.</footer>
 <script src="nav.js"></script>
-<script src="vendor/lightweight-charts.standalone.production.js"></script>
-<script src="retest.js"></script>
 <script src="ricerca.js"></script>
-<script src="app.js"></script>
+<script src="scheda.js"></script>
+<script src="live.js"></script>
+<script src="comune.js"></script>
+<script src="oggi.js"></script>
 </body>
 </html>

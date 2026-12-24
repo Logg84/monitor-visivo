@@ -36,7 +36,7 @@ const srv = http.createServer((q, r) => {
   const b = await chromium.launch(), p = await b.newPage({ viewport: { width: 1400, height: 1000 } });
   p.on("pageerror", (e) => console.log("ERR", e.message));
   const ok = (n, c) => console.log((c ? "✓ " : "✗ ") + n);
-  await p.goto("http://localhost:8782/index.html"); await p.waitForTimeout(2500);   // i grafici si montano quando entrano in vista
+  await p.goto("http://localhost:8782/basi.html"); await p.waitForTimeout(2500);   // i grafici si montano quando entrano in vista
   const etichette = await p.$$eval(".grafico", (e) => e.map((x) => x.dataset.etichette || ""));
   ok("due grafici montati con l'elenco delle etichette", (await p.$$eval(".card canvas", (e) => e.length)) >= 2 && etichette.length === 2 && etichette.every((x) => x.length > 0));
   const stretta = etichette[0].split(" · "), larga = etichette[1].split(" · ");

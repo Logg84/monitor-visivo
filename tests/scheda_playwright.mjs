@@ -21,7 +21,7 @@ const srv = http.createServer((q, r) => {
   p.on("pageerror", (e) => console.log("ERR", e.message));
   const ok = (n, c) => console.log((c ? "✓ " : "✗ ") + n);
   const menu = [];
-  for (const pg of ["index", "screening", "watchlist", "insider", "macro", "settori", "strumenti"]) {
+  for (const pg of ["index", "basi", "screening", "watchlist", "insider", "macro", "settori", "strumenti"]) {
     await p.goto(`http://localhost:8768/${pg}.html`); await p.waitForTimeout(500);
     menu.push((await p.$$eval("#menu a", (e) => e.map((x) => x.textContent.trim()))).join("|"));
   }

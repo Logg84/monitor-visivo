@@ -5,7 +5,7 @@ import { createRequire } from "node:module"; const { chromium } = createRequire(
 import { COL_PORT, COL_COND } from "../src/archivio.js";
 const root = new URL("../site/", import.meta.url).pathname, out = process.argv[2] || "/tmp";
 
-const SETTORE = "Tecnologia — Semiconduttori e componenti per data center";
+const SETTORE = "Tecnologia — Semiconduttori e componenti per data center e intelligenza artificiale";
 const SEGNALE = "WATCH su ritracciamento in zona con volumi in aumento e conferma settimanale del minimo";
 const WYCKOFF = "Accumulazione primaria fase C con test di supply in corso";
 const QUALITA = "⚠️ dato fermo da 2 sedute (ultima barra 2026-11-10); 2 barre da fonte di backup (tiingo)";
