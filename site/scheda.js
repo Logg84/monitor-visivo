@@ -113,7 +113,7 @@ window.Scheda = (() => {
     const badge = el("div", "scheda-badge");
     for (const tf of ["1W", "1D"]) { const b = basi[tf]; if (b) badge.append(el("span", "badge", `${tf === "1W" ? "Sett." : "Giorn."}: ${({ in_range: "in range", rallenta: "rallenta", uscito_sopra: "uscito sopra", uscito_sotto: "uscito sotto" })[b.stato] || b.stato}`)); }
     for (const tf of ["1W", "1D"]) { const x = ritTxt(basi[tf]); if (x) badge.append(el("span", "badge", `${tf === "1W" ? "Sett." : "Giorn."}: ${x.toLowerCase()}`)); }
-    if (sc && sc.punti != null && sc.segnale && sc.segnale !== "—") badge.append(el("span", "badge", `punteggio ${sc.punti}/6`));
+    if (sc && sc.punti != null && sc.segnale && sc.segnale !== "—") badge.append(el("span", `badge b-punti${sc.punti >= 5 ? " alto" : sc.punti >= 4 ? " medio" : ""}`, `punteggio ${sc.punti}/6`));
     if (w) badge.append(el("span", "badge", w.origin === "manual" ? "👀 watchlist 👤" : "👀 watchlist 🤖"));
     const tv = el("a", "link", "📈 TradingView"); tv.href = "https://www.tradingview.com/chart/?symbol=" + encodeURIComponent(ticker); tvMappa().then((m) => { if (window.TvLink) tv.href = window.TvLink.url(ticker, m); }); tv.target = "_blank"; tv.rel = "noopener noreferrer";
     const yf = el("a", "link", "Yahoo Finance"); yf.href = "https://finance.yahoo.com/quote/" + encodeURIComponent(ticker); yf.target = "_blank"; yf.rel = "noopener noreferrer";

@@ -27,7 +27,9 @@
   .cm1.nu{border-left:3px solid var(--accento);padding-left:8px}
   .vista{display:flex;gap:8px;margin:10px 0}.vista button[aria-pressed=true]{border-color:var(--accento);font-weight:600}
   .st-rif{font-size:12px;color:var(--muto);margin-bottom:2px}.st-rif b{color:var(--testo)}
-  .t-segnale{border-color:var(--verde)}.t-range,.t-retest{border-color:var(--accento)}.t-regime,.t-settore{border-color:var(--ambra)}.t-evento{border-color:var(--grigio)}.t-insider{border-color:var(--rosso)}
+  .t-segnale{--c:var(--verde)}.t-range,.t-retest{--c:var(--accento)}.t-regime,.t-settore{--c:var(--ambra)}.t-evento{--c:var(--grigio)}.t-insider{--c:var(--rosso)}
+  .al-tipo[class*=" t-"]{color:var(--c);border-color:transparent;background:color-mix(in srgb,var(--c) 16%,transparent);font-weight:600}
+  .al:has(.t-segnale){border-left:4px solid var(--verde)}.al:has(.t-range,.t-retest){border-left:4px solid var(--accento)}.al:has(.t-regime,.t-settore){border-left:4px solid var(--ambra)}.al:has(.t-evento){border-left:4px solid var(--grigio)}.al:has(.t-insider){border-left:4px solid var(--rosso)}
 </style>
 </head>
 <body>

@@ -222,3 +222,28 @@ body{padding-left:260px;padding-right:28px}
 main.col>.come{margin-left:0;margin-right:0}
 .piu{margin-top:8px;font-size:13px}.piu summary{cursor:pointer;color:var(--accento);width:max-content}.piu .dati{margin-top:8px}
 .card.schermo .piu{flex:none}
+
+/* Colori per le informazioni che contano: stato del range, punteggio, segnale, sconto, guadagni e perdite. */
+.badge{background:color-mix(in srgb,currentColor 16%,transparent);border-color:transparent;white-space:nowrap}
+.b-manuale{background:transparent;border-color:var(--bordo)}
+.b-punti{background:transparent;border-color:var(--bordo)}
+.b-punti.alto{color:var(--verde);border-color:transparent;background:color-mix(in srgb,var(--verde) 18%,transparent)}
+.b-punti.medio{color:var(--ambra);border-color:transparent;background:color-mix(in srgb,var(--ambra) 18%,transparent)}
+.met{--c:var(--accento);display:inline-flex;gap:2px;vertical-align:middle}.met i{width:5px;height:15px;border-radius:2px;background:var(--bordo)}.met i.on{background:var(--c)}
+.met.alto{--c:var(--verde)}.met.medio{--c:var(--ambra)}
+.met-n{font-variant-numeric:tabular-nums}.met-n.alto{color:var(--verde)}.met-n.medio{color:var(--ambra)}
+.sgn,.sconto{display:inline-block;padding:1px 9px;border-radius:999px;font-weight:600;color:var(--c);background:color-mix(in srgb,var(--c) 16%,transparent)}
+.sgn-verde{--c:var(--verde)}.sgn-ambra,.sconto{--c:var(--ambra)}
+.neg,td.neg{color:var(--rosso);font-weight:600}.pos{color:var(--verde);font-weight:600}
+.ic{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:7px;margin-right:8px;vertical-align:middle;color:var(--c);background:color-mix(in srgb,var(--c) 18%,transparent)}
+.ic svg{width:15px;height:15px}.ic-segnale{--c:var(--verde)}.ic-range{--c:var(--accento)}.ic-insider{--c:var(--ambra)}.ic-altro{--c:var(--muto)}
+.pz{font-size:16px;font-weight:600;font-variant-numeric:tabular-nums}
+.sp{flex:none;display:grid;place-items:center;width:140px;height:40px}
+.sp svg{width:140px;height:40px;--c:var(--verde);overflow:visible}
+.sp .s-rallenta{--c:var(--ambra)}.sp .s-uscito_sopra{--c:var(--accento)}.sp .s-uscito_sotto{--c:var(--rosso)}
+.sp rect{fill:var(--muto);opacity:.16}
+.sp polyline{fill:none;stroke:var(--c);stroke-width:1.6;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+.sp path{stroke:var(--c);stroke-width:7;stroke-linecap:round;vector-effect:non-scaling-stroke}
+.sp .rg{width:88px;margin:0}
+@media(max-width:899px){.sp,.sp svg{width:84px}.sp svg{height:34px}.sp .rg{width:64px}.riga .met i{width:4px}.riga .ic{display:none}.riga .badge{font-size:11px;padding:1px 7px}}
+.pun{white-space:nowrap}

@@ -205,7 +205,7 @@
     }
     const pt = scr[g.ticker];
     if (pt && pt.punti != null && pt.segnale && pt.segnale !== "—") {
-      const bp = eEl("span", "badge b-punti", `punteggio ${pt.punti}/6`);
+      const bp = eEl("span", `badge b-punti${pt.punti >= 5 ? " alto" : pt.punti >= 4 ? " medio" : ""}`, `punteggio ${pt.punti}/6`);
       bp.title = `Punteggio ${pt.punti}/6${pt.segnale ? " · " + pt.segnale : ""} (strumento di lettura, nessun vantaggio dimostrato)`;
       testa.append(bp);
     }

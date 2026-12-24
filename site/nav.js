@@ -31,6 +31,21 @@
     const testo = pos > 1 ? "sopra il range" : pos < 0 ? "sotto il range" : `al ${x}% del range`;
     return `<span class="rg" style="--c:${colore}" role="img" aria-label="Prezzo ${testo}" title="Prezzo ${testo}"><i style="left:${x}%"></i></span>`;
   } };
+  // Segni visivi comuni alle pagine: punteggio a tacche, segnale colorato, sconto evidenziato. Solo estetica, nessun calcolo.
+  window.Segni = {
+    punti(p, numero = true) {
+      if (typeof p !== "number" || !Number.isFinite(p)) return "";
+      const tono = p >= 5 ? "alto" : p >= 4 ? "medio" : "";
+      return `<span class="pun"><span class="met ${tono}" role="img" aria-label="${p} punti su 6" title="${p} punti su 6">${[0, 1, 2, 3, 4, 5].map((i) => `<i${i < p ? ' class="on"' : ""}></i>`).join("")}</span>${numero ? ` <b class="met-n ${tono}">${p}/6</b>` : ""}</span>`;
+    },
+    // html: testo già reso sicuro da chi chiama.
+    segnale(testo, html) {
+      const t = String(testo || ""), c = /🟢|FORTE/i.test(t) ? "verde" : /🟡|WATCH/i.test(t) ? "ambra" : "";
+      return c ? `<span class="sgn sgn-${c}">${html}</span>` : html;
+    },
+    // Dal massimo: dal −25% in giù è la soglia «sconto» già usata dallo Screening.
+    sconto(valore, html) { return typeof valore === "number" && valore <= -25 ? `<span class="sconto">${html}</span>` : html; },
+  };
   const GRUPPI = [["", [["./", "Oggi"]]],
     ["Titoli", [["basi.html", "Basi di accumulo"], ["screening.html", "Screening"], ["unificato.html", "Vista unificata"]]],
     ["I miei", [["watchlist.html", "Watchlist"], ["portafoglio.html", "Portafoglio"], ["condiviso.html", "Condiviso"], ["allert.html", "Allert"]]],

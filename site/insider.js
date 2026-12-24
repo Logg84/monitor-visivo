@@ -62,7 +62,7 @@
       ? [r.Ticker, r.Nome, dmy(r.Data), r.gf + " g", chi(r), usd(r["Importo_$"]), (num(r.Operazioni) ?? 1) > 1 ? "×" + r.Operazioni : "", (num(r.Pianificato_10b5) ?? 0) > 0 ? "📋" : "",
         r.Cluster ? "✅" : "", r.Insider_distinti ?? "", r.Fascia, cap(r["MarketCap_$"]), num(r.Prezzo_exec) === null ? "n/d" : num(r.Prezzo_exec).toFixed(2), dd(r), r.RSI ?? "", r.Wyckoff, r.Segnale, r.Rilevanza ?? "", linkA(r.Link_EDGAR, "🔗")]
       : [r.Ticker, r.Nome, dmy(r.Data), r.gf + " g", r.Chi, r.Ins, r.Acq, usd(r.Totale), r.Clu, r.Fascia, cap(r["MarketCap_$"]), num(r.Prezzo) === null ? "n/d" : num(r.Prezzo).toFixed(2), dd(r), r.RSI ?? "", r.Wyckoff, r.Segnale, r.Rilevanza ?? "", r.Wl ? "👀" : "", linkA(r.Link_EDGAR, "🔗")];
-    const html = (v, i) => (i === 0 ? `<td><b class="tk" data-scheda="${esc(v)}">${esc(v)}</b></td>` : i === testa.length - 1 ? `<td>${v}</td>` : `<td>${esc(v)}</td>`);
+    const html = (v, i) => (/^Dal massimo/.test(testa[i]) ? `<td>${window.Segni.sconto(parseFloat(v), esc(v))}</td>` : i === 0 ? `<td><b class="tk" data-scheda="${esc(v)}">${esc(v)}</b></td>` : i === testa.length - 1 ? `<td>${v}</td>` : `<td>${esc(v)}</td>`);
     $("tab").innerHTML = `<thead><tr>${testa.map((t) => `<th>${t}</th>`).join("")}</tr></thead><tbody>` +
       (righe.length ? righe.slice(0, 600).map((r, i) => `<tr class="cl" data-t="${esc(r.Ticker)}">${cella(r).map(html).join("")}</tr>`).join("")
         : `<tr><td colspan="${testa.length}" class="vuoto">Nessuna riga con questi filtri: allarga la finestra o abbassa la soglia.</td></tr>`) + "</tbody>";
