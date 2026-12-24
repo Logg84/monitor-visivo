@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17",
+ "aggiornato": "2026-12-24",
  "dati": {
   "beta": 1.59,
   "bilancio_annuale": {
@@ -31,22 +31,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": 0.475,
   "ebitda": 15957057536,
-  "enterpriseToEbitda": 15.92,
+  "enterpriseToEbitda": 17.462,
   "fiftyTwoWeekHigh": 108.95,
   "fiftyTwoWeekLow": 56.56,
   "financialCurrency": "USD",
-  "forwardPE": 16.0959,
+  "forwardPE": 17.4516,
   "freeCashflow": 25475807232,
   "grossMargins": 0.5069,
   "industry": "Entertainment",
   "longBusinessSummary": "Netflix, Inc. provides entertainment services worldwide. The company offers television (TV) series, documentaries, feature films, games, and live programming across various genres and languages. It also provides members the ability to receive streaming content through a host of internet-connected devices, including TVs, digital video players, TV set-top boxes, and mobile devices. The company comprises a 55-acre film and television production lot in Studio City, Los Angeles. Netflix, Inc. was incorporated in 1997 and is headquartered in Los Gatos, California.",
   "longName": "Netflix, Inc.",
-  "marketCap": 248350588928,
+  "marketCap": 269333905408,
   "numberOfAnalystOpinions": 44,
   "operatingCashflow": 12307938304,
   "operatingMargins": 0.313,
   "payoutRatio": 0.0,
-  "priceToBook": 8.4801,
+  "priceToBook": 9.1966,
   "profitMargins": 0.2969,
   "quickRatio": 0.836,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 83.2409,
   "totalCash": 8222952960,
   "totalDebt": 17529788416,
-  "trailingPE": 17.4798
+  "trailingPE": 18.9566
  },
  "v": 3
 }

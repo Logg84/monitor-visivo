@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17",
+ "aggiornato": "2026-12-24",
  "dati": {
   "beta": 1.202,
   "bilancio_annuale": {
@@ -19,22 +19,22 @@
   "country": "United States",
   "currency": "USD",
   "debito_netto": 7940299776,
-  "dividendYield": 2.33,
+  "dividendYield": 2.28,
   "earningsGrowth": 0.485,
   "fiftyTwoWeekHigh": 195.78,
   "fiftyTwoWeekLow": 132.77,
   "financialCurrency": "USD",
-  "forwardPE": 11.8372,
+  "forwardPE": 12.0374,
   "grossMargins": 0.0,
   "industry": "Asset Management",
   "longBusinessSummary": "Northern Trust Corporation, a financial holding company, provides wealth management, asset servicing, asset management, and banking solutions for corporations, institutions, families, and individuals. It operates in two segments, Asset Servicing and Wealth Management. The Asset Servicing segment offers asset servicing and related services, including custody, fund administration, investment operations outsourcing, investment management, investment risk and analytics services, employee benefit services, securities lending, foreign exchange, treasury management, brokerage, transition management, banking, and cash management services. It serves corporate and public retirement funds, foundations, endowments, fund managers, insurance companies, sovereign wealth funds, and other institutional investors. The Wealth Management segment offers trust, investment management, custody, and philanthropic services; financial consulting; guardianship and estate administration; family business…",
   "longName": "Northern Trust Corporation",
-  "marketCap": 27930177536,
+  "marketCap": 28352180224,
   "numberOfAnalystOpinions": 14,
   "operatingCashflow": 1828300032,
   "operatingMargins": 0.3497,
   "payoutRatio": 0.2573,
-  "priceToBook": 2.2384,
+  "priceToBook": 2.2722,
   "profitMargins": 0.26,
   "quoteType": "EQUITY",
   "recommendationKey": "hold",
@@ -42,10 +42,10 @@
   "returnOnEquity": 0.1844,
   "revenueGrowth": 0.121,
   "sector": "Financial Services",
-  "targetMeanPrice": 180.5714,
+  "targetMeanPrice": 179.0714,
   "totalCash": 8647400448,
   "totalDebt": 16587700224,
-  "trailingPE": 12.0949
+  "trailingPE": 12.2776
  },
  "v": 3
 }

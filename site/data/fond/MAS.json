@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17",
+ "aggiornato": "2026-12-24",
  "dati": {
   "beta": 1.173,
   "bilancio_annuale": {
@@ -30,22 +30,22 @@
   "dividendYield": 1.66,
   "earningsGrowth": 0.3,
   "ebitda": 1450000000,
-  "enterpriseToEbitda": 12.412,
+  "enterpriseToEbitda": 12.478,
   "fiftyTwoWeekHigh": 88.6,
   "fiftyTwoWeekLow": 58.16,
   "financialCurrency": "USD",
-  "forwardPE": 16.3899,
+  "forwardPE": 16.5004,
   "freeCashflow": 815625024,
   "grossMargins": 0.3661,
   "industry": "Building Products & Equipment",
   "longBusinessSummary": "Masco Corporation provides home improvement and building products in North America, Europe, and internationally. The company's Plumbing Products segment offers faucets, showerheads, handheld showers, valves, bath hardware and accessories, bathing units, shower bases and enclosures, shower drains, steam shower systems, water filtration systems, and sinks and kitchen accessories; acrylic tubs, bath and shower enclosures, and shower bases and trays; spas, exercise pools, and aquatic fitness systems and saunas; brass, copper, and composite plumbing system component and other non-decorative plumbing products; water products; and thermoplastic products, extruded plastic profiles, and specialized fabrication products, as well as PEX tubing products. This segment provides its products under the DELTA, BRIZO, PEERLESS, HANSGROHE, AXOR, KRAUS, NEWPORT BRASS, GINGER, WALTEC, BRISTAN, HERITAGE, MIROLIN, HOT SPRING, CALDERA, FREEFLOW SPAS, FANTASY SPAS, AQUATERRA, LIFESMART, ENDLESS POOLS, TYLO,…",
   "longName": "Masco Corporation",
-  "marketCap": 14862497792,
+  "marketCap": 14962738176,
   "numberOfAnalystOpinions": 19,
   "operatingCashflow": 1206000000,
   "operatingMargins": 0.1694,
   "payoutRatio": 0.2755,
-  "priceToBook": -33.1756,
+  "priceToBook": -33.3993,
   "profitMargins": 0.1208,
   "quickRatio": 1.125,
   "quoteType": "EQUITY",
@@ -56,7 +56,7 @@
   "targetMeanPrice": 83.0,
   "totalCash": 610000000,
   "totalDebt": 3484999936,
-  "trailingPE": 16.7974
+  "trailingPE": 16.9107
  },
  "v": 3
 }

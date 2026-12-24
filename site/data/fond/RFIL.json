@@ -1,0 +1,64 @@
+{
+ "aggiornato": "2026-12-24",
+ "dati": {
+  "beta": 1.42,
+  "bilancio_annuale": {
+   "ricavi": {
+    "2023": 72168000.0,
+    "2024": 64857000.0,
+    "2025": 80586000.0,
+    "2026": 88517000.0
+   },
+   "utile_netto": {
+    "2022": 1448000.0,
+    "2023": -3078000.0,
+    "2024": -6599000.0,
+    "2025": 75000.0
+   },
+   "utile_operativo": {
+    "2022": 2188000.0,
+    "2023": -3797000.0,
+    "2024": -2823000.0,
+    "2025": 1785000.0
+   }
+  },
+  "country": "United States",
+  "currency": "USD",
+  "currentRatio": 2.088,
+  "debito_netto": 10623000,
+  "debito_netto_su_ebitda": 1.54,
+  "debtToEquity": 51.452,
+  "dividendYield": 0.0,
+  "earningsGrowth": 26.998,
+  "ebitda": 6917000,
+  "enterpriseToEbitda": 16.253,
+  "fiftyTwoWeekHigh": 22.3,
+  "fiftyTwoWeekLow": 5.54,
+  "financialCurrency": "USD",
+  "forwardPE": 12.0774,
+  "freeCashflow": 8048500,
+  "grossMargins": 0.3373,
+  "industry": "Electrical Equipment & Parts",
+  "longBusinessSummary": "RF Industries, Ltd. engages in the design, manufacture, and marketing of interconnect products and systems in the United States, Canada, Germany, China, and internationally. The company offers RF connectors and adapters, dividers, directional couplers and filters, coaxial cables, data cables, wire harnesses, fiber optic cables, custom cabling, and integrated systems products. It designs, manufactures, and distributes various coaxial connectors and cable assemblies that are integrated with coaxial connectors; custom and standard cable assemblies, complex hybrid fiber optic power solution cables, adapters, and electromechanical wiring harnesses for communication, computer, LAN, automotive and medical equipment; energy-efficient cooling systems and integrated small cell solutions; and related components. It designs and manufactures cable assemblies and wiring harnesses for blue chip industrial, oilfield, instrumentation, and military customers; manufactures and markets thermal control…",
+  "longName": "RF Industries, Ltd.",
+  "marketCap": 101535040,
+  "numberOfAnalystOpinions": 2,
+  "operatingCashflow": 9061000,
+  "operatingMargins": 0.0502,
+  "payoutRatio": 0.0,
+  "priceToBook": 2.6344,
+  "profitMargins": 0.0848,
+  "quickRatio": 1.366,
+  "quoteType": "EQUITY",
+  "recommendationKey": "strong_buy",
+  "returnOnAssets": 0.0368,
+  "returnOnEquity": 0.1895,
+  "revenueGrowth": 0.097,
+  "sector": "Industrials",
+  "targetMeanPrice": 13.75,
+  "totalCash": 12035000,
+  "totalDebt": 22658000,
+  "trailingPE": 40.6957
+ },
+ "v": 3
+}

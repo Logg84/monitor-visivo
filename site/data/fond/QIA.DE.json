@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17",
+ "aggiornato": "2026-12-24",
  "dati": {
   "beta": 0.555,
   "bilancio_annuale": {
@@ -31,26 +31,26 @@
   "dividendYield": 0.68,
   "earningsGrowth": -0.192,
   "ebitda": 751241984,
-  "enterpriseToEbitda": 13.565,
+  "enterpriseToEbitda": 13.599,
   "fiftyTwoWeekHigh": 47.595,
   "fiftyTwoWeekLow": 27.56,
   "financialCurrency": "USD",
-  "forwardPE": 19.462,
+  "forwardPE": 19.5156,
   "freeCashflow": 372880256,
   "grossMargins": 0.6695,
   "industry": "Diagnostics & Research",
   "longBusinessSummary": "Qiagen N.V. provides sample to insight solutions that transform biological samples into molecular insights worldwide. The company offers sample technology consumables, such as nucleic acid stabilization and purification kits for sample materials, manual and automated processing for genotyping, gene expression, and viral and bacterial analysis, as well as silica membranes and magnetic bead technologies; secondary sample technology consumables, including kits and components for purification of nucleic acids; and instruments for nucleic acid purification, quality control, and accessories. It also provides Immune response consumables, such as interferon-gamma release assay for TB testing, and assays for post-transplant testing and viral load monitoring; oncology and sexual and reproductive health consumables, inclsuing assays for prenatal testing and detection of sexually transmitted diseases and HPV; assays for analysis of genomic variants; and sample to insight instruments, including…",
   "longName": "Qiagen N.V.",
-  "marketCap": 9374942208,
+  "marketCap": 9400755200,
   "numberOfAnalystOpinions": 5,
   "operatingCashflow": 635075968,
   "operatingMargins": 0.2671,
   "payoutRatio": 0.1896,
-  "priceToBook": 3.0309,
+  "priceToBook": 3.0392,
   "profitMargins": 0.182,
   "quickRatio": 1.892,
   "quoteType": "EQUITY",
-  "recommendationKey": "hold",
+  "recommendationKey": "none",
   "returnOnAssets": 0.0565,
   "returnOnEquity": 0.1081,
   "revenueGrowth": 0.029,
@@ -58,7 +58,7 @@
   "targetMeanPrice": 44.0,
   "totalCash": 832856000,
   "totalDebt": 1648333952,
-  "trailingPE": 28.5535
+  "trailingPE": 28.6321
  },
  "v": 3
 }

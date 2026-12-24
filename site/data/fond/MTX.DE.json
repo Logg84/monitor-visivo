@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17",
+ "aggiornato": "2026-12-24",
  "dati": {
   "beta": 0.833,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 1107000064,
   "debito_netto_su_ebitda": 0.78,
   "debtToEquity": 55.567,
-  "dividendYield": 1.06,
+  "dividendYield": 1.1,
   "earningsGrowth": -0.097,
   "ebitda": 1428000000,
-  "enterpriseToEbitda": 13.393,
+  "enterpriseToEbitda": 13.291,
   "fiftyTwoWeekHigh": 404.8,
   "fiftyTwoWeekLow": 265.2,
   "financialCurrency": "EUR",
-  "forwardPE": 15.9796,
+  "forwardPE": 15.8566,
   "freeCashflow": 294624992,
   "grossMargins": 0.1803,
   "industry": "Aerospace & Defense",
   "longBusinessSummary": "MTU Aero Engines AG, together with its subsidiaries, engages in the development, manufacture, sale, and maintenance of commercial and military aircraft engines, and aero-derivative industrial gas turbines in Germany, other European countries, North America, Asia, and internationally. It operates through two segments: Original Equipment Manufacturing Business; and Maintenance, Repair, and Overhaul Business. The company offers commercial aircraft engines for wide body aircraft, narrow body, regional jets, helicopters, business jets, and turboprops; military aircraft engines for fighter jets, helicopters, and transporters; and industrial gas turbines. It also maintains, repairs, and overhauls commercial and military engines; and manufactures and markets various spare parts. The company was formerly known as MTU Aero Engines Holding AG and changed its name to MTU Aero Engines AG in May 2013. MTU Aero Engines AG was founded in 1913 and is headquartered in Munich, Germany.",
   "longName": "MTU Aero Engines AG",
-  "marketCap": 17852721152,
-  "numberOfAnalystOpinions": 21,
+  "marketCap": 17728819200,
+  "numberOfAnalystOpinions": 15,
   "operatingCashflow": 1196999936,
   "operatingMargins": 0.1208,
   "payoutRatio": 0.2087,
-  "priceToBook": 3.7455,
+  "priceToBook": 3.7195,
   "profitMargins": 0.0974,
   "quickRatio": 1.046,
   "quoteType": "EQUITY",
@@ -55,10 +55,10 @@
   "returnOnEquity": 0.2106,
   "revenueGrowth": 0.136,
   "sector": "Industrials",
-  "targetMeanPrice": 402.2381,
+  "targetMeanPrice": 406.8667,
   "totalCash": 1563000064,
   "totalDebt": 2670000128,
-  "trailingPE": 19.2116
+  "trailingPE": 19.0783
  },
  "v": 3
 }

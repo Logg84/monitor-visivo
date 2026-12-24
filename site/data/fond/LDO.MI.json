@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17",
+ "aggiornato": "2026-12-24",
  "dati": {
   "beta": 0.385,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 3370999808,
   "debito_netto_su_ebitda": 1.23,
   "debtToEquity": 39.85,
-  "dividendYield": 1.1,
+  "dividendYield": 1.03,
   "earningsGrowth": 0.809,
   "ebitda": 2729999872,
-  "enterpriseToEbitda": 13.536,
+  "enterpriseToEbitda": 14.628,
   "fiftyTwoWeekHigh": 66.26,
   "fiftyTwoWeekLow": 44.25,
   "financialCurrency": "EUR",
-  "forwardPE": 19.0677,
+  "forwardPE": 21.0266,
   "freeCashflow": 1629250048,
   "grossMargins": 0.3821,
   "industry": "Aerospace & Defense",
   "longBusinessSummary": "Leonardo S.p.a., an industrial and technological company, engages in the helicopters, defense electronics and security, cyber security and solutions, aircraft, aerostructures, and space sectors in Italy, the United Kingdom, rest of Europe, the United States of America, and internationally. It offers a range of helicopters for battlefield/personnel recovery, combat, maritime, training, VIP/executive transport, medical and rescue, energy, security, and utility services, as well as provides support and training services. The company also provides trainers, fighters, multi-mission transport, and multi-mission surveillance aircraft; command and controls, radars and sensors, optronics, communication systems, electronic warfare, avionics, defense system, and air traffic management; defense systems comprising turrets and canons, munitions, and torpedoes; and cyber security and resilience, critical communications, digitalization, and global monitoring solutions. In addition, it offers…",
   "longName": "Leonardo S.p.a.",
-  "marketCap": 32058398720,
+  "marketCap": 35351912448,
   "numberOfAnalystOpinions": 19,
   "operatingCashflow": 2380999936,
   "operatingMargins": 0.1016,
   "payoutRatio": 0.2892,
-  "priceToBook": 3.2233,
+  "priceToBook": 3.5545,
   "profitMargins": 0.0587,
   "quickRatio": 0.595,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 66.6474,
   "totalCash": 1080999936,
   "totalDebt": 4451999744,
-  "trailingPE": 25.4954
+  "trailingPE": 28.1147
  },
  "v": 3
 }

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17",
+ "aggiornato": "2026-12-24",
  "dati": {
   "beta": 2.396,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 1374300160,
   "debito_netto_su_ebitda": 0.44,
   "debtToEquity": 27.78,
-  "dividendYield": 0.15,
+  "dividendYield": 0.14,
   "earningsGrowth": -0.659,
   "ebitda": 3154099968,
-  "enterpriseToEbitda": 44.748,
+  "enterpriseToEbitda": 45.155,
   "fiftyTwoWeekHigh": 329.88,
   "fiftyTwoWeekLow": 70.69,
   "financialCurrency": "USD",
-  "forwardPE": 20.1861,
+  "forwardPE": 18.5336,
   "freeCashflow": 1574537472,
   "grossMargins": 0.5253,
   "industry": "Semiconductors",
   "longBusinessSummary": "Marvell Technology, Inc., together with its subsidiaries, provides data infrastructure semiconductor solutions and spanning the data center core to network edge in the United States, Argentina, China, India, Israel, Japan, Singapore, South Korea, Taiwan, Vietnam, and internationally. The company develops and scales system-on-a-chip architectures, integrating analog, mixed-signal, and digital signal processing functionality. It offers a portfolio of ethernet solutions, including spanning controllers, network adapters, physical transceivers, and switches; single or multiple core processors; and custom application specific integrated circuits, interconnects, fibre channel adapters, and processors. The company also provides interconnect products, including pulse amplitude modulation, coherent and coherent-lite digital signal processors (DSPs), laser drivers, trans-impedance amplifiers, silicon photonics, co-packaged optics, linear pluggable optics chipsets, data center interconnect,…",
   "longName": "Marvell Technology, Inc.",
-  "marketCap": 159012601856,
+  "marketCap": 144434774016,
   "numberOfAnalystOpinions": 38,
   "operatingCashflow": 2393499904,
   "operatingMargins": 0.18,
   "payoutRatio": 0.15,
-  "priceToBook": 10.4628,
+  "priceToBook": 7.3966,
   "profitMargins": 0.1359,
   "quickRatio": 2.237,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 254.8569,
   "totalCash": 3921999872,
   "totalDebt": 5296300032,
-  "trailingPE": 54.8711
+  "trailingPE": 101.0126
  },
  "v": 3
 }

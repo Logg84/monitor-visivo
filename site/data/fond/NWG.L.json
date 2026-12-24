@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17",
+ "aggiornato": "2026-12-24",
  "dati": {
   "beta": 0.828,
   "bilancio_annuale": {
@@ -13,21 +13,21 @@
   "country": "United Kingdom",
   "currency": "GBp",
   "debito_netto": -91725004800,
-  "dividendYield": 6.19,
+  "dividendYield": 5.86,
   "earningsGrowth": -0.026,
   "fiftyTwoWeekHigh": 788.2,
   "fiftyTwoWeekLow": 504.41,
   "financialCurrency": "GBP",
-  "forwardPE": 7.1783,
+  "forwardPE": 7.4967,
   "grossMargins": 0.0,
   "industry": "Banks - Regional",
   "longBusinessSummary": "NatWest Group plc, together with its subsidiaries, provides banking and financial products and services in the United Kingdom and internationally. It operates through the Retail Banking, Private Banking, and Commercial & Institutional segments. The Retail Banking segment offers a range of banking products and related financial services, such as current accounts, mortgages, personal unsecured lending, and personal deposits, as well as mobile and online banking services. Its Private Banking segment provides banking, lending, and wealth management products for high-net-worth individuals and their business interests. The Commercial & Institutional segment consists of customer businesses under business banking, commercial mid-market, and corporates and institutions; and offers banking operations services in the Channel Islands, Isle of Man, Gibraltar, and Luxembourg, as well as products and solutions for businesses comprising start-ups, corporates, and large institutions. The company was…",
   "longName": "NatWest Group plc",
-  "marketCap": 45199212544,
+  "marketCap": 47187730432,
   "numberOfAnalystOpinions": 19,
   "operatingMargins": 0.5065,
   "payoutRatio": 0.4723,
-  "priceToBook": 1.1779,
+  "priceToBook": 1.2297,
   "profitMargins": 0.3693,
   "quoteType": "EQUITY",
   "recommendationKey": "buy",
@@ -38,7 +38,7 @@
   "targetMeanPrice": 776.316,
   "totalCash": 232877998080,
   "totalDebt": 141152993280,
-  "trailingPE": 7.7405
+  "trailingPE": 8.0811
  },
  "v": 3
 }

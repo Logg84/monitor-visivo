@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17",
+ "aggiornato": "2026-12-24",
  "dati": {
   "beta": 0.805,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 7720000512,
   "debito_netto_su_ebitda": 1.27,
   "debtToEquity": 38.124,
-  "dividendYield": 1.46,
+  "dividendYield": 1.44,
   "earningsGrowth": -0.498,
   "ebitda": 6056000000,
-  "enterpriseToEbitda": 12.104,
+  "enterpriseToEbitda": 12.315,
   "fiftyTwoWeekHigh": 159.8,
   "fiftyTwoWeekLow": 100.7,
   "financialCurrency": "EUR",
-  "forwardPE": 16.6433,
+  "forwardPE": 16.9435,
   "freeCashflow": 2230249984,
   "grossMargins": 0.5901,
   "industry": "Drug Manufacturers - Specialty & Generic",
   "longBusinessSummary": "Merck KGaA operates as a science and technology company in Europe, North America, Latin America, Middle East and Africa, and the Asia Pacific. The Life Science segment offers products, solutions, and services to academic, research and diagnostic labs, biotech, and pharmaceutical companies, as well as the industrial sector; reagents, consumables, devices, instruments, software, and services for research, production, and testing to lab water instruments, microbiology and biomonitoring products, test assays, analytical reagents, and flow cytometry kits and instruments. This segment also provides traditional and novel therapies, such as ration devices, chromatography resins, single-use systems, process chemicals, and excipients for bioprocessing; contract development, manufacturing and testing services, which supports customers from preclinical phases to commercialization. The Healthcare segment discovers, develops, manufactures, and markets prescription drugs and biopharmaceuticals to…",
   "longName": "Merck KGaA",
-  "marketCap": 65999286272,
+  "marketCap": 67064487936,
   "numberOfAnalystOpinions": 15,
   "operatingCashflow": 4374000128,
   "operatingMargins": 0.1704,
   "payoutRatio": 0.4977,
-  "priceToBook": 2.096,
+  "priceToBook": 2.1298,
   "profitMargins": 0.0895,
   "quickRatio": 1.018,
   "quoteType": "EQUITY",
@@ -55,10 +55,10 @@
   "returnOnEquity": 0.0641,
   "revenueGrowth": 0.058,
   "sector": "Healthcare",
-  "targetMeanPrice": 167.2667,
+  "targetMeanPrice": 167.6,
   "totalCash": 4272000000,
   "totalDebt": 11992000512,
-  "trailingPE": 34.3439
+  "trailingPE": 34.8982
  },
  "v": 3
 }

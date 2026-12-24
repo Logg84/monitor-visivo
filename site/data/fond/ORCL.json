@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17",
+ "aggiornato": "2026-12-24",
  "dati": {
   "beta": 1.813,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 153115996160,
   "debito_netto_su_ebitda": 3.86,
   "debtToEquity": 229.895,
-  "dividendYield": 1.78,
+  "dividendYield": 1.67,
   "earningsGrowth": -0.248,
   "ebitda": 39654998016,
-  "enterpriseToEbitda": 12.898,
+  "enterpriseToEbitda": 13.502,
   "fiftyTwoWeekHigh": 250.25,
   "fiftyTwoWeekLow": 92.27,
   "financialCurrency": "USD",
-  "forwardPE": 11.0573,
+  "forwardPE": 11.0448,
   "freeCashflow": -53859749888,
   "grossMargins": 0.6194,
   "industry": "Software - Infrastructure",
   "longBusinessSummary": "Oracle Corporation offers products and services that build, run and support enterprise information technology frameworks worldwide. Its Oracle cloud software as a service offering includes various cloud software applications, including Oracle Fusion cloud enterprise resource planning ERP, Oracle Fusion cloud enterprise performance management EPM, Oracle Fusion cloud supply chain and manufacturing management SCM, Oracle Fusion cloud human capital management HCM, and NetSuite applications suite, Oracle Health applications, as well as Oracle Fusion Sales, Service, and Marketing. The company also offers cloud-based industry solutions for various industries; Oracle cloud license and on-premise license; and Oracle license support services. In addition, it provides cloud and license business' infrastructure technologies, such as the Oracle Database and MySQL Database; Java, a software development language; and middleware, including development tools and others. The company's cloud and…",
   "longName": "Oracle Corporation",
-  "marketCap": 376765054976,
-  "numberOfAnalystOpinions": 40,
+  "marketCap": 376859230208,
+  "numberOfAnalystOpinions": 41,
   "operatingCashflow": 51280998400,
   "operatingMargins": 0.3527,
   "payoutRatio": 0.3413,
-  "priceToBook": 4.9385,
+  "priceToBook": 4.9397,
   "profitMargins": 0.228,
   "quickRatio": 0.822,
   "quoteType": "EQUITY",
@@ -55,10 +55,10 @@
   "returnOnEquity": 0.3164,
   "revenueGrowth": 0.376,
   "sector": "Technology",
-  "targetMeanPrice": 204.359,
+  "targetMeanPrice": 204.2527,
   "totalCash": 34737999872,
   "totalDebt": 187853996032,
-  "trailingPE": 20.4795
+  "trailingPE": 20.4846
  },
  "v": 3
 }

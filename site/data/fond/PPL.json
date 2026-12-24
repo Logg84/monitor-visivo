@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17",
+ "aggiornato": "2026-12-24",
  "dati": {
   "beta": 0.56,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 20548000704,
   "debito_netto_su_ebitda": 5.31,
   "debtToEquity": 137.688,
-  "dividendYield": 3.52,
+  "dividendYield": 3.48,
   "earningsGrowth": 0.131,
   "ebitda": 3872000000,
-  "enterpriseToEbitda": 11.611,
+  "enterpriseToEbitda": 11.812,
   "fiftyTwoWeekHigh": 40.11,
   "fiftyTwoWeekLow": 31.56,
   "financialCurrency": "USD",
-  "forwardPE": 15.4801,
+  "forwardPE": 15.7916,
   "freeCashflow": -1881374976,
   "grossMargins": 0.4422,
   "industry": "Utilities - Regulated Electric",
   "longBusinessSummary": "PPL Corporation provides electricity and natural gas to approximately 3.6 million customers in the United States. It operates in three segments: Kentucky Regulated, Pennsylvania Regulated, and Rhode Island Regulated. The company engages in the transmission and distribution of electricity in eastern and central Pennsylvania; generation, transmission, distribution, and sale of electricity in Kentucky, Virginia, and Rhode Island; distribution and sale of natural gas in Kentucky and Rhode Island; sale of wholesale electricity in Kentucky; and generation of electricity from power plants in Kentucky. It generates electricity from coal, gas, hydro, and solar sources. The company was formerly known as PP&L Resources, Inc. and changed its name to PPL Corporation in 2000. PPL Corporation was founded in 1920 and is headquartered in Allentown, Pennsylvania.",
   "longName": "PPL Corporation",
-  "marketCap": 24690128896,
+  "marketCap": 25186942976,
   "numberOfAnalystOpinions": 18,
   "operatingCashflow": 2604000000,
   "operatingMargins": 0.2423,
   "payoutRatio": 0.648,
-  "priceToBook": 1.623,
+  "priceToBook": 1.6556,
   "profitMargins": 0.1362,
   "quickRatio": 0.469,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 40.4444,
   "totalCash": 393000000,
   "totalDebt": 20941000704,
-  "trailingPE": 18.8506
+  "trailingPE": 19.2299
  },
  "v": 3
 }

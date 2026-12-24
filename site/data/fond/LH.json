@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17",
+ "aggiornato": "2026-12-24",
  "dati": {
   "beta": 0.816,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 6585999808,
   "debito_netto_su_ebitda": 2.81,
   "debtToEquity": 77.255,
-  "dividendYield": 0.76,
+  "dividendYield": 0.75,
   "earningsGrowth": 0.032,
   "ebitda": 2344800000,
-  "enterpriseToEbitda": 15.965,
+  "enterpriseToEbitda": 16.019,
   "fiftyTwoWeekHigh": 388.81,
   "fiftyTwoWeekLow": 245.0,
   "financialCurrency": "USD",
-  "forwardPE": 19.4845,
+  "forwardPE": 19.449,
   "freeCashflow": 1057137472,
   "grossMargins": 0.2896,
   "industry": "Diagnostics & Research",
   "longBusinessSummary": "Labcorp Holdings Inc. provides laboratory services. It operates in Diagnostics Laboratories and Biopharma Laboratory Services segments. The company offers various tests, such as blood chemistry analyses, urinalyses, blood cell counts, thyroid tests, PAP tests, hemoglobin A1C, PSA, tests for sexually transmitted diseases, vitamin D testing, microbiology cultures and procedures, and alcohol and other substance abuse tests. It also provides specialty testing services comprising gene-based and esoteric testing; advanced tests target specific diseases; services related to anatomic pathology/oncology, cardiovascular disease, coagulation, diagnostic genetics, endocrinology, infectious disease, women's health, pharmacogenetics, parentage and donor testing, occupational testing service, medical drug monitoring services, chronic disease programs, and kidney stone prevention tests; and health and wellness services to employers and managed care organizations. In addition, it offers digital…",
   "longName": "Labcorp Holdings Inc.",
-  "marketCap": 31009468416,
+  "marketCap": 30959122432,
   "numberOfAnalystOpinions": 17,
   "operatingCashflow": 1815000064,
   "operatingMargins": 0.1118,
   "payoutRatio": 0.2361,
-  "priceToBook": 3.5048,
+  "priceToBook": 3.4991,
   "profitMargins": 0.0688,
   "quickRatio": 1.0,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 401.0,
   "totalCash": 261800000,
   "totalDebt": 6847799808,
-  "trailingPE": 31.3025
+  "trailingPE": 31.2516
  },
  "v": 3
 }

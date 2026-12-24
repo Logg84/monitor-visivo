@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17",
+ "aggiornato": "2026-12-24",
  "dati": {
   "beta": 0.692,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 7564600320,
   "debito_netto_su_ebitda": 1.82,
   "debtToEquity": 107.252,
-  "dividendYield": 3.76,
+  "dividendYield": 3.73,
   "earningsGrowth": 0.36,
   "ebitda": 4159600128,
-  "enterpriseToEbitda": 7.554,
+  "enterpriseToEbitda": 7.958,
   "fiftyTwoWeekHigh": 96.6,
   "fiftyTwoWeekLow": 66.33,
   "financialCurrency": "USD",
-  "forwardPE": 7.8237,
+  "forwardPE": 8.3304,
   "freeCashflow": 4594287616,
   "grossMargins": 0.1933,
   "industry": "Advertising Agencies",
   "longBusinessSummary": "Omnicom Group Inc., together with its subsidiaries, offers advertising, marketing, and corporate communications services. It provides a range of services in the areas of media and advertising, precision marketing, public relations, healthcare, branding and retail commerce, experiential, execution, and support. The company's services include advertising, branding, content marketing, crisis communications, customer data analytics and data-driven decision making, customer relationship management, decision sciences, digital experience design, digital transformation, e-commerce optimization, entertainment marketing, experiential marketing, field marketing, healthcare marketing and communications, in-store design, investor relations, and marketing research.Its services also comprise media planning and buying, merchandising and point of sale, mobile marketing, multi-cultural marketing, organizational communications, package design, performance marketing, product placement, promotional…",
   "longName": "Omnicom Group Inc.",
-  "marketCap": 23383025664,
+  "marketCap": 24897331200,
   "numberOfAnalystOpinions": 11,
   "operatingCashflow": 3075200000,
   "operatingMargins": 0.1449,
   "payoutRatio": 3.2323,
-  "priceToBook": 2.3499,
+  "priceToBook": 2.5021,
   "profitMargins": 0.0285,
   "quickRatio": 0.667,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 104.2727,
   "totalCash": 3796400128,
   "totalDebt": 11361000448,
-  "trailingPE": 86.5657
+  "trailingPE": 92.1717
  },
  "v": 3
 }

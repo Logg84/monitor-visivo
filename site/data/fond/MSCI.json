@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17",
+ "aggiornato": "2026-12-24",
  "dati": {
   "beta": 1.17,
   "bilancio_annuale": {
@@ -27,25 +27,25 @@
   "currentRatio": 0.825,
   "debito_netto": 6633100096,
   "debito_netto_su_ebitda": 3.29,
-  "dividendYield": 1.3,
+  "dividendYield": 1.29,
   "earningsGrowth": 0.144,
   "ebitda": 2018498944,
-  "enterpriseToEbitda": 25.685,
+  "enterpriseToEbitda": 26.454,
   "fiftyTwoWeekHigh": 681.04,
   "fiftyTwoWeekLow": 501.08,
   "financialCurrency": "USD",
-  "forwardPE": 28.1154,
+  "forwardPE": 29.1651,
   "freeCashflow": 1186027392,
   "grossMargins": 0.8289,
   "industry": "Financial Data & Stock Exchanges",
   "longBusinessSummary": "MSCI Inc., together with its subsidiaries, provides research-based data, analytics, and indexes, supported by advanced technology worldwide. The Index segment provides indexes for use in various areas of the investment process, including indexed financial products, such as ETFs, mutual funds, annuities, futures, options, structured products, and over-the-counter derivatives; performance benchmarking; portfolio construction and rebalancing; and asset allocation, as well as licenses GICS and GICS Direct. The Analytics segment offers risk management, performance attribution and portfolio management content, application, an integrated view of risk and return service, and an analysis of market, credit, liquidity, counterparty, and climate risk across asset classes; managed services, including consolidation of client portfolio data, review and reconciliation of input data and results, and customized reporting; and HedgePlatform to measure, evaluate, and monitor the risk of hedge fund…",
   "longName": "MSCI Inc.",
-  "marketCap": 45081464832,
+  "marketCap": 46764572672,
   "numberOfAnalystOpinions": 18,
   "operatingCashflow": 1614845952,
   "operatingMargins": 0.5568,
   "payoutRatio": 0.4204,
-  "priceToBook": -14.9872,
+  "priceToBook": -15.5467,
   "profitMargins": 0.4031,
   "quickRatio": 0.71,
   "quoteType": "EQUITY",
@@ -56,7 +56,7 @@
   "targetMeanPrice": 703.0555,
   "totalCash": 257400000,
   "totalDebt": 6890500096,
-  "trailingPE": 33.0629
+  "trailingPE": 34.2973
  },
  "v": 3
 }

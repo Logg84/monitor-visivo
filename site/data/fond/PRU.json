@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17",
+ "aggiornato": "2026-12-24",
  "dati": {
   "beta": 0.804,
   "bilancio_annuale": {
@@ -22,25 +22,25 @@
   "debito_netto": 16045998080,
   "debito_netto_su_ebitda": 3.04,
   "debtToEquity": 175.896,
-  "dividendYield": 5.38,
+  "dividendYield": 5.26,
   "earningsGrowth": -0.012,
   "ebitda": 5280999936,
-  "enterpriseToEbitda": 10.357,
+  "enterpriseToEbitda": 10.826,
   "fiftyTwoWeekHigh": 128.78,
   "fiftyTwoWeekLow": 91.89,
   "financialCurrency": "USD",
-  "forwardPE": 7.7074,
+  "forwardPE": 8.0502,
   "freeCashflow": 7136249856,
   "grossMargins": 0.2984,
   "industry": "Insurance - Life",
   "longBusinessSummary": "Prudential Financial, Inc., together with its subsidiaries, provides financial products and services in the United States, Japan and internationally. It operates through PGIM, Retirement Strategies, Group Insurance, Individual Life, and International Businesses segments. The PGIM segment offers investment management services and solutions related to public fixed income, public equity, real estate debt and equity, private credit and other alternatives, and multi-asset class strategies to institutional and retail clients, as well as its insurance and retirement businesses. The Retirement Strategies segment provides a range of retirement investment, and income products and services to retirement plan sponsors in the public, private, and not-for-profit sectors; group annuities and other products; international reinsurance; investment only products; and FlexGuard suite, Fixed annuities, and variable annuities, as well as develops and distributes individual variable and fixed annuity…",
   "longName": "Prudential Financial, Inc.",
-  "marketCap": 36550078464,
+  "marketCap": 38175899648,
   "numberOfAnalystOpinions": 16,
   "operatingCashflow": 10606000128,
   "operatingMargins": 0.0847,
   "payoutRatio": 0.5055,
-  "priceToBook": 1.2405,
+  "priceToBook": 1.2957,
   "profitMargins": 0.0627,
   "quickRatio": 0.717,
   "quoteType": "EQUITY",
@@ -49,10 +49,10 @@
   "returnOnEquity": 0.1185,
   "revenueGrowth": -0.192,
   "sector": "Financial Services",
-  "targetMeanPrice": 115.875,
+  "targetMeanPrice": 114.6875,
   "totalCash": 41057001472,
   "totalDebt": 57102999552,
-  "trailingPE": 9.7049
+  "trailingPE": 10.1366
  },
  "v": 3
 }

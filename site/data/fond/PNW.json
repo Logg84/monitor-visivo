@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17",
+ "aggiornato": "2026-12-24",
  "dati": {
   "beta": 0.48,
   "bilancio_annuale": {
@@ -31,22 +31,22 @@
   "dividendYield": 3.75,
   "earningsGrowth": 0.03,
   "ebitda": 2209865984,
-  "enterpriseToEbitda": 13.106,
+  "enterpriseToEbitda": 13.164,
   "fiftyTwoWeekHigh": 111.16,
   "fiftyTwoWeekLow": 86.33,
   "financialCurrency": "USD",
-  "forwardPE": 17.6418,
+  "forwardPE": 17.8222,
   "freeCashflow": -997653888,
   "grossMargins": 0.4384,
   "industry": "Utilities - Regulated Electric",
   "longBusinessSummary": "Pinnacle West Capital Corporation, through its subsidiary, provides retail and wholesale electric services in the state of Arizona. The company engages in the generation, transmission, and distribution of electricity using nuclear, gas, oil, coal, and solar generating facilities. Its transmission facilities include overhead lines and underground lines; and distribution facilities consist of overhead lines and underground primary cables. The company also owns and maintains substations, including transmission and distribution yards; and owns energy storage facilities. Pinnacle West Capital Corporation was incorporated in 1985 and is headquartered in Phoenix, Arizona.",
   "longName": "Pinnacle West Capital Corporation",
-  "marketCap": 11969831936,
+  "marketCap": 12092243968,
   "numberOfAnalystOpinions": 17,
   "operatingCashflow": 1829220992,
   "operatingMargins": 0.2094,
   "payoutRatio": 0.6842,
-  "priceToBook": 1.6004,
+  "priceToBook": 1.6168,
   "profitMargins": 0.1159,
   "quickRatio": 0.405,
   "quoteType": "EQUITY",
@@ -55,10 +55,10 @@
   "returnOnEquity": 0.0909,
   "revenueGrowth": 0.083,
   "sector": "Utilities",
-  "targetMeanPrice": 108.2059,
+  "targetMeanPrice": 107.9706,
   "totalCash": 11124000,
   "totalDebt": 16966884352,
-  "trailingPE": 18.5639
+  "trailingPE": 18.7538
  },
  "v": 3
 }

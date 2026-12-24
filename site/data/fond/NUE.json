@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17",
+ "aggiornato": "2026-12-24",
  "dati": {
   "beta": 1.817,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 3453000192,
   "debito_netto_su_ebitda": 0.52,
   "debtToEquity": 29.443,
-  "dividendYield": 0.95,
+  "dividendYield": 0.91,
   "earningsGrowth": 1.205,
   "ebitda": 6696000000,
-  "enterpriseToEbitda": 8.892,
+  "enterpriseToEbitda": 9.971,
   "fiftyTwoWeekHigh": 287.7,
-  "fiftyTwoWeekLow": 155.0,
+  "fiftyTwoWeekLow": 155.14,
   "financialCurrency": "USD",
-  "forwardPE": 10.4884,
+  "forwardPE": 11.3991,
   "freeCashflow": 1550375040,
   "grossMargins": 0.1739,
   "industry": "Steel",
   "longBusinessSummary": "Nucor Corporation engages in the manufacture and sale of steel and steel products. The company operates in three segments: Steel Mills, Steel Products, and Raw Materials. The Steel Mills segment produces hot-rolled, cold-rolled, and galvanized sheet steel products; plate steel products; wide-flange beams, beam blanks, and H-piling and sheet piling structural steel products; and bar steel products, such as blooms, billets, concrete reinforcing and merchant bars, and engineered special bar quality products. This segment sells its products to steel service centers, fabricators, and manufacturers in the United States, Canada, and Mexico, as well as engages in the steel trading and rebar distribution businesses. The Steel Products segment offers steel joists and joist girders, steel decks, and galvanized torque tubes for use in solar arrays, hollow structural section steel tubing, electrical conduit, fabricated concrete reinforcing steel, cold finished steel, steel fasteners, steel grating…",
   "longName": "Nucor Corporation",
-  "marketCap": 57075085312,
+  "marketCap": 62030606336,
   "numberOfAnalystOpinions": 16,
   "operatingCashflow": 5320999936,
   "operatingMargins": 0.1329,
   "payoutRatio": 0.1427,
-  "priceToBook": 2.5021,
+  "priceToBook": 2.7193,
   "profitMargins": 0.0926,
   "quickRatio": 1.361,
   "quoteType": "EQUITY",
@@ -55,10 +55,10 @@
   "returnOnEquity": 0.1758,
   "revenueGrowth": 0.32,
   "sector": "Basic Materials",
-  "targetMeanPrice": 306.0625,
+  "targetMeanPrice": 306.1875,
   "totalCash": 3640000000,
   "totalDebt": 7093000192,
-  "trailingPE": 16.3275
+  "trailingPE": 17.7452
  },
  "v": 3
 }

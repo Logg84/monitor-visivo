@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17",
+ "aggiornato": "2026-12-24",
  "dati": {
   "beta": 1.037,
   "bilancio_annuale": {
@@ -31,21 +31,21 @@
   "dividendYield": 0.69,
   "earningsGrowth": 0.463,
   "ebitda": 1400000000,
-  "enterpriseToEbitda": 12.455,
+  "enterpriseToEbitda": 13.015,
   "fiftyTwoWeekHigh": 35.76,
   "fiftyTwoWeekLow": 25.49,
   "financialCurrency": "USD",
-  "forwardPE": 18.9752,
+  "forwardPE": 19.8359,
   "freeCashflow": 754249984,
   "grossMargins": 0.5729,
   "industry": "Entertainment",
   "longBusinessSummary": "News Corporation, a media and information services company, creates and distributes authoritative and engaging content, and other products and services for consumers and businesses in the United States, Canada, Europe, Australasia, and internationally. It operates through five segments: Dow Jones, Digital Real Estate Services, Book Publishing, News Media, and Other. The company distributes news, data, and business information under The Wall Street Journal, Barron's, MarketWatch, Investor's Business Daily, Dow Jones Risk & Compliance, Dow Jones Energy, Factiva, and Dow Jones Newswires brands through various media channels, including websites, mobile apps, newspapers, newswires, newsletters, magazines, proprietary databases, live journalism, video, and podcasts. It also provides property and property-related services on its websites and mobile apps, such as realestate.com.au, realcommercial.com.au, Flatmates.com.au, and property portals, as well as residential, commercial, and share…",
   "longName": "News Corporation",
-  "marketCap": 15589146624,
+  "marketCap": 16293431296,
   "operatingCashflow": 1164000000,
   "operatingMargins": 0.132,
   "payoutRatio": 0.1786,
-  "priceToBook": 1.8487,
+  "priceToBook": 1.9325,
   "profitMargins": 0.0677,
   "quickRatio": 1.382,
   "quoteType": "EQUITY",
@@ -56,7 +56,7 @@
   "sector": "Communication Services",
   "totalCash": 1782000000,
   "totalDebt": 2934000128,
-  "trailingPE": 25.9821
+  "trailingPE": 27.1607
  },
  "v": 3
 }

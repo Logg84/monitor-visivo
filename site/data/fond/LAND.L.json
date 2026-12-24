@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17",
+ "aggiornato": "2026-12-24",
  "dati": {
   "beta": 1.194,
   "bilancio_annuale": {
@@ -28,29 +28,29 @@
   "debito_netto": 4596999808,
   "debito_netto_su_ebitda": 10.13,
   "debtToEquity": 70.079,
-  "dividendYield": 8.51,
+  "dividendYield": 8.34,
   "earningsGrowth": 1.523,
   "ebitda": 454000000,
-  "enterpriseToEbitda": 21.855,
-  "fiftyTwoWeekHigh": 726.0,
+  "enterpriseToEbitda": 22.01,
+  "fiftyTwoWeekHigh": 732.5,
   "fiftyTwoWeekLow": 525.0,
   "financialCurrency": "GBP",
-  "forwardPE": 12.989,
+  "forwardPE": 13.1605,
   "freeCashflow": 414249984,
   "grossMargins": 0.5985,
   "industry": "REIT - Diversified",
   "longBusinessSummary": "Land Securities Group Plc identify and shape places that create opportunities, enhance quality of life, and bring joy to the people connected to them. This is how the firm created the leading portfolio of urban places in UK and one of the largest real estate companies in Europe. The firm's 11 billion pounds portfolio is built around premium workplaces, is the country pre-eminent retail platform, and a residential pipeline that will redefine urban life. The firm honed this ability over 80 years. Spotting the opportunities, building the partnerships, and continually adapting to shape the places that meet the needs of a changing world. Land Securities Group Plc was incorporated in 1995 in United Kingdom.",
   "longName": "Land Securities Group Plc",
-  "marketCap": 5961063424,
+  "marketCap": 6039771136,
   "numberOfAnalystOpinions": 17,
   "operatingCashflow": 300000000,
   "operatingMargins": 0.5011,
   "payoutRatio": 0.6271,
-  "priceToBook": 0.8052,
+  "priceToBook": 0.8158,
   "profitMargins": 0.542,
   "quickRatio": 0.398,
   "quoteType": "EQUITY",
-  "recommendationKey": "buy",
+  "recommendationKey": "none",
   "returnOnAssets": 0.0243,
   "returnOnEquity": 0.0752,
   "revenueGrowth": 0.028,
@@ -58,7 +58,7 @@
   "targetMeanPrice": 747.471,
   "totalCash": 38000000,
   "totalDebt": 4634999808,
-  "trailingPE": 10.9015
+  "trailingPE": 11.0455
  },
  "v": 3
 }

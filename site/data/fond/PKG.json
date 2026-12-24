@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17",
+ "aggiornato": "2026-12-24",
  "dati": {
   "beta": 0.773,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 3722000256,
   "debito_netto_su_ebitda": 1.79,
   "debtToEquity": 91.707,
-  "dividendYield": 2.58,
+  "dividendYield": 2.6,
   "earningsGrowth": 0.167,
   "ebitda": 2079100032,
-  "enterpriseToEbitda": 11.688,
+  "enterpriseToEbitda": 11.71,
   "fiftyTwoWeekHigh": 262.59,
-  "fiftyTwoWeekLow": 199.91,
+  "fiftyTwoWeekLow": 201.25,
   "financialCurrency": "USD",
-  "forwardPE": 16.2321,
+  "forwardPE": 16.3731,
   "freeCashflow": 611750016,
   "grossMargins": 0.216,
   "industry": "Packaging & Containers",
   "longBusinessSummary": "Packaging Corporation of America manufactures and sells containerboard and uncoated freesheet (UFS) paper products in North America. The company operates through Packaging and Paper segments. The Packaging segment offers various linerboard and corrugated packaging products, such as conventional shipping containers used to protect and transport manufactured goods; multi-color boxes and displays that help to merchandise the packaged product in retail locations; and honeycomb protective packaging products, as well as packaging for meat, fresh fruit and vegetables, processed food, beverages, and other industrial and consumer products. This segment sells its corrugated products through a direct sales and marketing organization. The Paper segment manufactures and sells commodity and specialty papers, as well as communication papers, including cut-size office papers, and printing and converting papers; and white papers. This segment sells papers through its sales and marketing organization.…",
   "longName": "Packaging Corporation of America",
-  "marketCap": 20570175488,
+  "marketCap": 20749256704,
   "numberOfAnalystOpinions": 10,
   "operatingCashflow": 1623500032,
   "operatingMargins": 0.1406,
   "payoutRatio": 0.6782,
-  "priceToBook": 4.255,
+  "priceToBook": 4.292,
   "profitMargins": 0.074,
   "quickRatio": 1.742,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 277.7,
   "totalCash": 684899968,
   "totalDebt": 4406900224,
-  "trailingPE": 28.4686
+  "trailingPE": 28.7164
  },
  "v": 3
 }

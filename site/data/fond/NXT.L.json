@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17",
+ "aggiornato": "2026-12-24",
  "dati": {
   "beta": 1.066,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 1893799936,
   "debito_netto_su_ebitda": 1.28,
   "debtToEquity": 120.189,
-  "dividendYield": 1.84,
+  "dividendYield": 1.86,
   "earningsGrowth": 0.128,
   "ebitda": 1483000064,
-  "enterpriseToEbitda": 12.93,
+  "enterpriseToEbitda": 12.996,
   "fiftyTwoWeekHigh": 16200.0,
   "fiftyTwoWeekLow": 11695.0,
   "financialCurrency": "GBP",
-  "forwardPE": 16.9013,
+  "forwardPE": 16.9656,
   "freeCashflow": 734462528,
   "grossMargins": 0.4413,
   "industry": "Apparel Retail",
   "longBusinessSummary": "NEXT plc engages in the retail of clothing, homeware, and beauty products in the United Kingdom, rest of Europe, the Middle East, Asia, and internationally. It operates through Retail Stores, Online (UK), Online (International), NEXT Finance, Total Platform, and Other Business Activities segments. The company offers NEXT branded products; and women's, men's, children's fashion clothing, and accessories; and third-party branded products. It also provides consumer credit; services to third-party brands, including websites, marketing, warehousing, distribution networks, and contact centers; and property management, which holds and leases properties. The company operates through retail stores, online retail platforms, and franchise stores. The company was formerly known as J Hepworth & Son and changed its name to NEXT plc in 1986. NEXT plc was founded in 1864 and is headquartered in Enderby, the United Kingdom.",
   "longName": "NEXT plc",
-  "marketCap": 17002948608,
+  "marketCap": 17099976704,
   "numberOfAnalystOpinions": 20,
   "operatingCashflow": 1314499968,
   "operatingMargins": 0.1859,
   "payoutRatio": 0.3409,
-  "priceToBook": 11.4016,
+  "priceToBook": 11.4666,
   "profitMargins": 0.1289,
   "quickRatio": 0.889,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 16730.25,
   "totalCash": 62400000,
   "totalDebt": 1956199936,
-  "trailingPE": 18.9504
+  "trailingPE": 19.0343
  },
  "v": 3
 }

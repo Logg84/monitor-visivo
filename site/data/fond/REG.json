@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17",
+ "aggiornato": "2026-12-24",
  "dati": {
   "beta": 0.81,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 4982302128,
   "debito_netto_su_ebitda": 4.55,
   "debtToEquity": 72.246,
-  "dividendYield": 4.4,
+  "dividendYield": 4.38,
   "earningsGrowth": -0.293,
   "ebitda": 1093933056,
-  "enterpriseToEbitda": 17.153,
+  "enterpriseToEbitda": 17.297,
   "fiftyTwoWeekHigh": 83.66,
-  "fiftyTwoWeekLow": 67.25,
+  "fiftyTwoWeekLow": 67.35,
   "financialCurrency": "USD",
-  "forwardPE": 28.6164,
+  "forwardPE": 28.8359,
   "freeCashflow": 751929472,
   "grossMargins": 0.715,
   "industry": "REIT - Retail",
   "longBusinessSummary": "Regency Centers Corporation is a pre-eminent national owner, operator, and developer of shopping centers located in suburban trade areas with compelling demographics. Our portfolio includes thriving properties merchandised with highly productive grocers, restaurants, service providers, and best-in-class retailers that connect to their neighborhoods, communities, and customers. Operating as a fully integrated real estate company, Regency Centers is a qualified real estate investment trust (REIT) that is self-administered, self-managed, and an S&P 500 Index member. Regency Centers Corporation was incorporated in 1963 and is based in Jacksonville, Florida.",
   "longName": "Regency Centers Corporation",
-  "marketCap": 13650188288,
+  "marketCap": 13754887168,
   "numberOfAnalystOpinions": 18,
   "operatingCashflow": 858144000,
   "operatingMargins": 0.3996,
   "payoutRatio": 1.0824,
-  "priceToBook": 2.0217,
+  "priceToBook": 2.0372,
   "profitMargins": 0.3062,
   "quickRatio": 1.041,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 84.1667,
   "totalCash": 144082000,
   "totalDebt": 5126384128,
-  "trailingPE": 26.1685
+  "trailingPE": 26.3692
  },
  "v": 3
 }

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17",
+ "aggiornato": "2026-12-24",
  "dati": {
   "beta": 0.334,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 23560000512,
   "debito_netto_su_ebitda": 0.94,
   "debtToEquity": 70.343,
-  "dividendYield": 2.52,
+  "dividendYield": 2.53,
   "earningsGrowth": 0.008,
   "ebitda": 25088000000,
-  "enterpriseToEbitda": 16.941,
+  "enterpriseToEbitda": 17.284,
   "fiftyTwoWeekHigh": 178.24,
   "fiftyTwoWeekLow": 137.62,
   "financialCurrency": "USD",
-  "forwardPE": 23.1233,
+  "forwardPE": 23.7241,
   "freeCashflow": 12652999680,
   "grossMargins": 0.5059,
   "industry": "Household & Personal Products",
   "longBusinessSummary": "The Procter & Gamble Company provides branded consumer packaged goods worldwide. It operates through five segments: Beauty; Grooming; Health Care; Fabric & Home Care; and Baby, Feminine & Family Care. The company offers conditioners, shampoos, styling aids, and treatments under the Head & Shoulders, Herbal Essences, Pantene, and Rejoice brands; antiperspirants, deodorants, and personal cleansing products under the Native, Old Spice, Safeguard, and Secret brands; and facial moisturizers, cleaners, and treatments under the Olay and SK-II brands. It also provides blades, razors, shave products, appliances, and other grooming products under the Braun, Gillette, and Venus brands. In addition, the company offers toothbrushes, toothpastes, and other oral care products under the Crest and Oral-B brands; and gastrointestinal, pain relief, rapid diagnostics, respiratory, vitamins/minerals/supplements, and other personal health care products under the Metamucil, Neurobion, Pepto-Bismol, and…",
   "longName": "The Procter & Gamble Company",
-  "marketCap": 398426898432,
+  "marketCap": 409065553920,
   "numberOfAnalystOpinions": 23,
   "operatingCashflow": 19914999808,
   "operatingMargins": 0.2488,
   "payoutRatio": 0.6462,
-  "priceToBook": 7.3308,
+  "priceToBook": 7.5265,
   "profitMargins": 0.1823,
   "quickRatio": 0.489,
   "quoteType": "EQUITY",
@@ -55,10 +55,10 @@
   "returnOnEquity": 0.2961,
   "revenueGrowth": 0.04,
   "sector": "Consumer Defensive",
-  "targetMeanPrice": 180.7391,
+  "targetMeanPrice": 181.3913,
   "totalCash": 15365000192,
   "totalDebt": 38925000704,
-  "trailingPE": 25.8886
+  "trailingPE": 26.5798
  },
  "v": 3
 }

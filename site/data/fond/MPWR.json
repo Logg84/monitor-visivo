@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17",
+ "aggiornato": "2026-12-24",
  "dati": {
   "beta": 1.68,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": -1069863048,
   "debito_netto_su_ebitda": -0.92,
   "debtToEquity": 0.572,
-  "dividendYield": 0.58,
+  "dividendYield": 0.52,
   "earningsGrowth": 0.473,
   "ebitda": 1167911936,
-  "enterpriseToEbitda": 56.819,
+  "enterpriseToEbitda": 59.016,
   "fiftyTwoWeekHigh": 1714.09,
   "fiftyTwoWeekLow": 906.33,
   "financialCurrency": "USD",
-  "forwardPE": 33.0123,
+  "forwardPE": 30.7679,
   "freeCashflow": 506380128,
   "grossMargins": 0.5526,
   "industry": "Semiconductors",
   "longBusinessSummary": "Monolithic Power Systems, Inc. provides semiconductor-based power electronics solutions in China, Taiwan, South Korea, Southeast Asia, Europe, the United States, Japan, and internationally. The company offers direct current (DC) to DC solutions to convert and control voltages within a range of electronic systems, such as cloud-based and on-premises CPU servers and workstations, AI systems, memory, storage solutions, notebooks, infotainment, power sources, home appliances, network infrastructure, and satellite communications. It also provides alternating current (AC) to DC; driver metal-oxide-semiconductor field-effect transistors; power management integrated circuits (ICs); and current limit switch and lighting control products. The company serves storage and computing, enterprise data, automotive, communications, consumer, and industrial end markets through third-party distributors and value-added resellers. Monolithic Power Systems, Inc. was incorporated in 1997 and is based in West…",
   "longName": "Monolithic Power Systems, Inc.",
-  "marketCap": 75101257728,
+  "marketCap": 69995249664,
   "numberOfAnalystOpinions": 14,
   "operatingCashflow": 872984000,
   "operatingMargins": 0.295,
   "payoutRatio": 0.4165,
-  "priceToBook": 20.124,
+  "priceToBook": 18.7558,
   "profitMargins": 0.2389,
   "quickRatio": 2.424,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 1831.3572,
   "totalCash": 1091234048,
   "totalDebt": 21371000,
-  "trailingPE": 84.9404
+  "trailingPE": 78.6881
  },
  "v": 3
 }

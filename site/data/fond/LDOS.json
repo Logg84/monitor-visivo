@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17",
+ "aggiornato": "2026-12-24",
  "dati": {
   "beta": 0.571,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 5933999744,
   "debito_netto_su_ebitda": 2.46,
   "debtToEquity": 125.627,
-  "dividendYield": 1.35,
+  "dividendYield": 1.29,
   "earningsGrowth": 0.163,
   "ebitda": 2411000064,
-  "enterpriseToEbitda": 9.234,
+  "enterpriseToEbitda": 9.548,
   "fiftyTwoWeekHigh": 205.0,
   "fiftyTwoWeekLow": 98.86,
   "financialCurrency": "USD",
-  "forwardPE": 11.4349,
+  "forwardPE": 11.8499,
   "freeCashflow": 1037500032,
   "grossMargins": 0.1763,
   "industry": "Information Technology Services",
   "longBusinessSummary": "Leidos Holdings, Inc., together with its subsidiaries, provides services and solutions for government and commercial customers in the United States and internationally. The National Security & Digital segment provides national security software; services by using artificial intelligence and machine learning to coordinate sea, ground, air, and space to help warfighters; offensive, defensive, and physical cyber operation solutions; intelligence analysis, operational support, logistics operations, security, linguistics, force production, biometrics, chemical, biological, radiological, nuclear, and explosives, energetics, training, and other services; and Digital Modernization and transformation services. The Health & Civil segment offers air traffic control systems; health mission software; managed health services; infrastructure management and operation; logistical operations and information technology support; and life science research and development support services. The Commercial &…",
   "longName": "Leidos Holdings, Inc.",
-  "marketCap": 16437566464,
+  "marketCap": 17034120192,
   "numberOfAnalystOpinions": 16,
   "operatingCashflow": 2112000000,
   "operatingMargins": 0.1184,
   "payoutRatio": 0.1537,
-  "priceToBook": 3.1782,
+  "priceToBook": 3.2935,
   "profitMargins": 0.0797,
   "quickRatio": 1.125,
   "quoteType": "EQUITY",
@@ -55,10 +55,10 @@
   "returnOnEquity": 0.2827,
   "revenueGrowth": 0.036,
   "sector": "Technology",
-  "targetMeanPrice": 154.125,
+  "targetMeanPrice": 154.75,
   "totalCash": 630000000,
   "totalDebt": 6563999744,
-  "trailingPE": 11.6658
+  "trailingPE": 12.0892
  },
  "v": 3
 }

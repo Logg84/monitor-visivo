@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17",
+ "aggiornato": "2026-12-24",
  "dati": {
   "beta": 0.702,
   "bilancio_annuale": {
@@ -31,22 +31,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": 1.792,
   "ebitda": 392000000,
-  "enterpriseToEbitda": 87.914,
+  "enterpriseToEbitda": 97.255,
   "fiftyTwoWeekHigh": 244.99,
   "fiftyTwoWeekLow": 62.66,
   "financialCurrency": "USD",
-  "forwardPE": 48.5632,
+  "forwardPE": 52.6031,
   "freeCashflow": 1035249984,
   "grossMargins": 0.7886,
   "industry": "Software - Infrastructure",
   "longBusinessSummary": "Okta, Inc. operates as an identity partner in the United States and internationally. It offers Single Sign-on to secure access to cloud and on-premises applications from any device; Adaptive MFA for a risk-based layer of security for an organization's cloud, mobile, and web applications; API Access Management, which enables organizations to secure APIs as systems; Access Gateway, which extends the Okta platform to hybrid IT environments; Okta Device Access, which extends Okta platform's secure access management to the device login experience; Universal Directory for a cloud-based system of record. The company also provides Identity Threat Protection; Identity Security Posture Management for security measures and safeguards digital assets; Okta for AI Agents to discover, register, authenticate, govern, and manage AI Agents; Identity Governance and Administration products, including Lifecycle Management, Okta Workflows, Okta Identity Governance, and Cross App Access; Advanced Server…",
   "longName": "Okta, Inc.",
-  "marketCap": 37227249664,
-  "numberOfAnalystOpinions": 41,
+  "marketCap": 40324124672,
+  "numberOfAnalystOpinions": 42,
   "operatingCashflow": 999000000,
   "operatingMargins": 0.0998,
   "payoutRatio": 0.0,
-  "priceToBook": 5.3343,
+  "priceToBook": 5.7781,
   "profitMargins": 0.1182,
   "quickRatio": 1.347,
   "quoteType": "EQUITY",
@@ -55,10 +55,10 @@
   "returnOnEquity": 0.0536,
   "revenueGrowth": 0.124,
   "sector": "Technology",
-  "targetMeanPrice": 226.8978,
+  "targetMeanPrice": 227.5669,
   "totalCash": 2251000064,
   "totalDebt": 51000000,
-  "trailingPE": 94.9866
+  "trailingPE": 102.8884
  },
  "v": 3
 }

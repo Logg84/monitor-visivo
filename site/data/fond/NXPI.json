@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17",
+ "aggiornato": "2026-12-24",
  "dati": {
   "beta": 1.839,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 7034999808,
   "debito_netto_su_ebitda": 1.31,
   "debtToEquity": 88.071,
-  "dividendYield": 1.61,
+  "dividendYield": 1.49,
   "earningsGrowth": 0.403,
   "ebitda": 5386999808,
-  "enterpriseToEbitda": 13.198,
+  "enterpriseToEbitda": 13.893,
   "fiftyTwoWeekHigh": 339.95,
   "fiftyTwoWeekLow": 184.68,
   "financialCurrency": "USD",
-  "forwardPE": 14.8594,
+  "forwardPE": 14.574,
   "freeCashflow": 4086625024,
   "grossMargins": 0.5646,
   "industry": "Semiconductors",
   "longBusinessSummary": "NXP Semiconductors N.V. provides semiconductor products in the United States, Germany, Japan, South Korea, Taiwan, Singapore, the Netherlands, Mainland China, Hong Kong, and internationally. The company's product portfolio includes microcontrollers; application processors; communication processors; wireless connectivity solutions, such as near field communications, ultra-wideband, Bluetooth low-energy, Zigbee, Thread, and Wi-Fi and Wi-Fi/Bluetooth integrated SoCs; analog and interface products; radio frequency devices, and security controllers, as well as semiconductor-based environmental and inertial sensors, including pressure, inertial, magnetic, and gyroscopic sensors. Its products are used in various applications, including automotive, industrial and Internet of Things, mobile, and communication infrastructure. The company markets its products to direct sales offices and independent distributors. NXP Semiconductors N.V. has a strategic partnership with Volkswagen AG to advance…",
   "longName": "NXP Semiconductors N.V.",
-  "marketCap": 68749975552,
+  "marketCap": 67429212160,
   "numberOfAnalystOpinions": 29,
   "operatingCashflow": 3800000000,
   "operatingMargins": 0.3384,
   "payoutRatio": 0.3191,
-  "priceToBook": 5.6875,
+  "priceToBook": 5.5782,
   "profitMargins": 0.2339,
   "quickRatio": 1.311,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 301.2069,
   "totalCash": 3943000064,
   "totalDebt": 10977999872,
-  "trailingPE": 21.4603
+  "trailingPE": 21.048
  },
  "v": 3
 }

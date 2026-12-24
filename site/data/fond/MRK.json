@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17",
+ "aggiornato": "2026-12-24",
  "dati": {
   "beta": 0.14,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 44252999680,
   "debito_netto_su_ebitda": 1.5,
   "debtToEquity": 119.928,
-  "dividendYield": 2.62,
+  "dividendYield": 2.55,
   "earningsGrowth": -0.12,
   "ebitda": 29492000768,
-  "enterpriseToEbitda": 12.726,
+  "enterpriseToEbitda": 13.11,
   "fiftyTwoWeekHigh": 156.92,
-  "fiftyTwoWeekLow": 98.86,
+  "fiftyTwoWeekLow": 104.43,
   "financialCurrency": "USD",
-  "forwardPE": 15.4741,
+  "forwardPE": 15.583,
   "freeCashflow": 14024250368,
   "grossMargins": 0.752,
   "industry": "Drug Manufacturers - General",
   "longBusinessSummary": "Merck & Co., Inc. operates as a healthcare company worldwide. It offers human health pharmaceutical for various areas under the Keytruda, Keytruda Qlex, Welireg, Gardasil, ProQuad, M-M-R II, Varivax, Vaxneuvance, Capvaxive, RotaTeq, Pneumovax 23, Bridion, Prevymis, Dificid, Zerbaxa, Winrevair, Adempas/ Verquvo, Ohtuvayre, Lagevrio, Isentress/Isentress HD, Delstrigo, Pifeltro, Belsomra, Januvia, and Janumet brands. The company also provides veterinary pharmaceuticals, vaccines and health management solutions and services, such as livestock products under the Nuflor, Bovilis/Vista, Bovilis Cryptium, Banamine, Estrumate, Matrix, Resflor, Zuprevo, Revalor, Safe-Guard, M+Pac, Porcilis, Circumvent, Nobilis/Innovax, Paracox and Coccivac, Exzolt, Slice, Imvixa, Clynav, Aquavac/Norvax, Aquaflor, Flexolt brands; Allflex Livestock Intelligence solutions; and companion animal products under the Bravecto One-Month, Bravecto Injectable/Quantum, Bravecto TriUNO, Bravecto Plus, Sentinel Spectrum,…",
   "longName": "Merck & Co., Inc.",
-  "marketCap": 339932741632,
+  "marketCap": 342324019200,
   "numberOfAnalystOpinions": 26,
   "operatingCashflow": 18702999552,
   "operatingMargins": 0.3516,
   "payoutRatio": 3.4343,
-  "priceToBook": 7.5768,
+  "priceToBook": 7.6301,
   "profitMargins": 0.0364,
   "quickRatio": 0.809,
   "quoteType": "EQUITY",
@@ -55,10 +55,10 @@
   "returnOnEquity": 0.0506,
   "revenueGrowth": 0.047,
   "sector": "Healthcare",
-  "targetMeanPrice": 161.3327,
+  "targetMeanPrice": 161.3846,
   "totalCash": 9649999872,
   "totalDebt": 53902999552,
-  "trailingPE": 139.2828
+  "trailingPE": 140.2626
  },
  "v": 3
 }

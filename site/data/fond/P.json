@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17",
+ "aggiornato": "2026-12-24",
  "dati": {
   "beta": 1.498,
   "bilancio_annuale": {
@@ -31,34 +31,34 @@
   "dividendYield": 0.0,
   "earningsGrowth": 0.813,
   "ebitda": 489710016,
-  "enterpriseToEbitda": 80.986,
+  "enterpriseToEbitda": 94.33,
   "fiftyTwoWeekHigh": 157.57,
   "fiftyTwoWeekLow": 56.78,
   "financialCurrency": "USD",
-  "forwardPE": 29.6064,
+  "forwardPE": 32.7927,
   "freeCashflow": 5358625,
   "grossMargins": 0.6868,
   "industry": "Computer Hardware",
   "longBusinessSummary": "Everpure, Inc. provides data storage and management technologies, products, and services in the United States and internationally. Its Purity software is shared across its products and provides enterprise-class data services, such as always-on data reduction, data protection, and encryption, as well as storage protocols, such as block, file, and object. The company also provides FlashArray, including FlashArray//ST, FlashArray//X, FlashArray//C, FlashArray//XL, FlashArray//E, and FlashArray File Services, addressing databases, applications, virtual machines, and other traditional workloads; and FlashBlade integrated hardware systems comprising FlashBlade//S, FlashBlade//E, and FlashBlade//EXA for managing and processing unstructured data workloads of various types from real-time log analytics and commercial high-performance computing (HPC) to data protection and recovery. In addition, it offers cloud storage solutions, such as Portworx by Everpure, a cloud-native Kubernetes data…",
   "longName": "Everpure, Inc.",
-  "marketCap": 42502815744,
+  "marketCap": 47077007360,
   "numberOfAnalystOpinions": 18,
   "operatingCashflow": 754545984,
   "operatingMargins": 0.0673,
   "payoutRatio": 0.0,
-  "priceToBook": 25.1077,
+  "priceToBook": 27.8098,
   "profitMargins": 0.0628,
   "quickRatio": 1.201,
   "quoteType": "EQUITY",
-  "recommendationKey": "none",
+  "recommendationKey": "buy",
   "returnOnAssets": 0.0403,
   "returnOnEquity": 0.1929,
   "revenueGrowth": 0.514,
   "sector": "Technology",
-  "targetMeanPrice": 150.7222,
+  "targetMeanPrice": 152.0,
   "totalCash": 1135751040,
   "totalDebt": 253323008,
-  "trailingPE": 130.9484
+  "trailingPE": 154.6044
  },
  "v": 3
 }

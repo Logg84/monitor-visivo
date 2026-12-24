@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17",
+ "aggiornato": "2026-12-24",
  "dati": {
   "beta": 0.571,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 20844999680,
   "debito_netto_su_ebitda": 0.88,
   "debtToEquity": 115.416,
-  "dividendYield": 1.29,
+  "dividendYield": 1.25,
   "earningsGrowth": 4.896,
   "ebitda": 23747999744,
-  "enterpriseToEbitda": 5.061,
+  "enterpriseToEbitda": 5.355,
   "fiftyTwoWeekHigh": 493.98,
   "fiftyTwoWeekLow": 161.93,
   "financialCurrency": "USD",
-  "forwardPE": 6.9101,
+  "forwardPE": 7.1673,
   "freeCashflow": 16243250176,
   "grossMargins": 0.162,
   "industry": "Oil & Gas Refining & Marketing",
   "longBusinessSummary": "Marathon Petroleum Corporation, together with its subsidiaries, operates as an integrated downstream energy company in the United States. The company operates through three segments: Refining & Marketing; Midstream; and Renewable Diesel. The Refining & Marketing segment refines crude oil and other feedstocks at its refineries in the Gulf Coast, Mid-Continent, and West Coast regions of the United States; and purchases refined products and ethanol for resale and distributes refined products through transportation, storage, distribution, and marketing services. Its refined products include transportation fuels, such as reformulated gasolines and blend-grade gasolines; heavy fuel oil; and asphalt. This segment also manufactures propane and petrochemicals. The company sells refined products to wholesale marketing customers in the United States and internationally, buyers on the spot market, and independent entrepreneurs who operate primarily Marathon branded outlets, as well as through…",
   "longName": "Marathon Petroleum Corporation",
-  "marketCap": 96115638272,
+  "marketCap": 99693436928,
   "numberOfAnalystOpinions": 18,
   "operatingCashflow": 25248999424,
   "operatingMargins": 0.1165,
   "payoutRatio": 0.0793,
-  "priceToBook": 4.1827,
+  "priceToBook": 4.3384,
   "profitMargins": 0.0834,
   "quickRatio": 1.068,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 423.5,
   "totalCash": 13608999936,
   "totalDebt": 34453999616,
-  "trailingPE": 6.9943
+  "trailingPE": 7.2546
  },
  "v": 3
 }

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17",
+ "aggiornato": "2026-12-24",
  "dati": {
   "beta": 1.539,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 551208000,
   "debito_netto_su_ebitda": 0.33,
   "debtToEquity": 70.061,
-  "dividendYield": 1.67,
+  "dividendYield": 1.69,
   "earningsGrowth": 0.214,
   "ebitda": 1686430976,
-  "enterpriseToEbitda": 12.982,
+  "enterpriseToEbitda": 12.619,
   "fiftyTwoWeekHigh": 274.45,
   "fiftyTwoWeekLow": 165.51,
   "financialCurrency": "USD",
-  "forwardPE": 17.3165,
+  "forwardPE": 17.0072,
   "freeCashflow": 1005239744,
   "grossMargins": 0.4572,
   "industry": "Specialty Retail",
   "longBusinessSummary": "Williams-Sonoma, Inc. operates as an omni-channel specialty retailer of various products for home the United States and internationally. The company provides cooking, dining, and entertaining products, such as cookware, tools, electrics, cutlery, tabletop and bar, outdoor, furniture, and a library of cookbooks. It offers home furnishings, home decor products and accessories, bedding, lighting, rugs, table essentials, kids accessories, made-to-order lighting, hardware, personalized products, custom gifts, and vintage-inspired heirloom products. It offers its products under the Williams Sonoma, Pottery Barn, Pottery Barn Kids, Pottery Barn Teen, West Elm, Williams Sonoma Home, Rejuvenation, Mark and Graham, and GreenRow brand names. The company markets its products through e-commerce websites, direct-mail catalogs, and retail stores. Williams-Sonoma, Inc. was founded in 1956 and is headquartered in San Francisco, California.",
   "longName": "Williams-Sonoma, Inc.",
-  "marketCap": 21107218432,
+  "marketCap": 20730261504,
   "numberOfAnalystOpinions": 21,
   "operatingCashflow": 1572397952,
   "operatingMargins": 0.1795,
   "payoutRatio": 0.2891,
-  "priceToBook": 9.5848,
+  "priceToBook": 9.4136,
   "profitMargins": 0.1504,
   "quickRatio": 0.574,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 242.3333,
   "totalCash": 991633984,
   "totalDebt": 1542841984,
-  "trailingPE": 17.7286
+  "trailingPE": 17.412
  },
  "v": 3
 }

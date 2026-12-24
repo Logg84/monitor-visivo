@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17",
+ "aggiornato": "2026-12-24",
  "dati": {
   "beta": 2.052,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": -3701940224,
   "debito_netto_su_ebitda": -0.37,
   "debtToEquity": 26.857,
-  "dividendYield": 0.71,
+  "dividendYield": 0.66,
   "earningsGrowth": 0.766,
   "ebitda": 10116395008,
-  "enterpriseToEbitda": 22.462,
+  "enterpriseToEbitda": 21.743,
   "fiftyTwoWeekHigh": 438.5,
-  "fiftyTwoWeekLow": 162.0,
+  "fiftyTwoWeekLow": 170.76,
   "financialCurrency": "USD",
-  "forwardPE": 16.2682,
+  "forwardPE": 14.5896,
   "freeCashflow": 4548759552,
   "grossMargins": 0.5105,
   "industry": "Semiconductor Equipment & Materials",
   "longBusinessSummary": "Lam Research Corporation designs, manufactures, markets, refurbishes, and services semiconductor processing equipment used in the fabrication of integrated circuits in the United States, China, Korea, Taiwan, Japan, Southeast Asia, and Europe. The company offers ALTUS systems to deposit conformal or selective films for tungsten or molybdenum metallization applications; SABRE electrochemical deposition products for copper interconnect transition, which support copper damascene manufacturing; Striker single-wafer atomic layer deposition products for dielectric film solutions; and VECTOR plasma-enhanced chemical vapor deposition (CVD) products. It also provides Akara, a conductor etch system designed to enhance etch precision, selectivity, and defect control; Argos, Prevos, and Selis, which are selective etch systems used in the fabrication of advanced logic and memory devices that require precise control at nanoscale dimensions; Flex for dielectric etch applications; Vantex, a…",
   "longName": "Lam Research Corporation",
-  "marketCap": 249396969472,
+  "marketCap": 223664062464,
   "numberOfAnalystOpinions": 30,
   "operatingCashflow": 7576345088,
   "operatingMargins": 0.3695,
   "payoutRatio": 0.1654,
-  "priceToBook": 17.9316,
+  "priceToBook": 16.0814,
   "profitMargins": 0.3234,
   "quickRatio": 1.791,
   "quoteType": "EQUITY",
@@ -55,10 +55,10 @@
   "returnOnEquity": 0.7012,
   "revenueGrowth": 0.544,
   "sector": "Technology",
-  "targetMeanPrice": 334.7333,
+  "targetMeanPrice": 327.2333,
   "totalCash": 7437384192,
   "totalDebt": 3735443968,
-  "trailingPE": 29.7541
+  "trailingPE": 26.6841
  },
  "v": 3
 }

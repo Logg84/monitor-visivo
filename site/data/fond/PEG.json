@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17",
+ "aggiornato": "2026-12-24",
  "dati": {
   "beta": 0.484,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 24927999168,
   "debito_netto_su_ebitda": 5.86,
   "debtToEquity": 148.399,
-  "dividendYield": 3.73,
+  "dividendYield": 3.68,
   "earningsGrowth": -0.391,
   "ebitda": 4254000128,
-  "enterpriseToEbitda": 14.282,
+  "enterpriseToEbitda": 14.717,
   "fiftyTwoWeekHigh": 87.63,
   "fiftyTwoWeekLow": 66.15,
   "financialCurrency": "USD",
-  "forwardPE": 15.7123,
+  "forwardPE": 16.3404,
   "freeCashflow": -324249984,
   "grossMargins": 0.3211,
   "industry": "Utilities - Regulated Electric",
   "longBusinessSummary": "Public Service Enterprise Group Incorporated, through its subsidiaries, operates in electric and gas utility, and nuclear generation businesses in the United States. It operates through PSE&G and PSEG Power segments. The PSE&G segment transmits electricity; distributes electricity and natural gas to residential, commercial, and industrial customers; and appliance services and repairs to customers through its service territory, as well as invests in solar generation projects, and energy efficiency and related programs. The PSEG Power segment engages in nuclear generation businesses; and supplies power and natural gas to nuclear power plants. As of December 31, 2025, it had electric transmission and distribution system of 25,000 circuit miles and 871,000 poles; 58 switching stations with an installed capacity of 40,000 megavolt-amperes (MVA), and 238 substations with an installed capacity of 10,890 MVA; four electric distribution headquarters and five electric sub-headquarters; 18,000…",
   "longName": "Public Service Enterprise Group Incorporated",
-  "marketCap": 36257030144,
+  "marketCap": 37677797376,
   "numberOfAnalystOpinions": 19,
   "operatingCashflow": 3257999872,
   "operatingMargins": 0.2226,
   "payoutRatio": 0.7458,
-  "priceToBook": 2.0862,
+  "priceToBook": 2.1679,
   "profitMargins": 0.1431,
   "quickRatio": 0.647,
   "quoteType": "EQUITY",
@@ -55,10 +55,10 @@
   "returnOnEquity": 0.1028,
   "revenueGrowth": -0.064,
   "sector": "Utilities",
-  "targetMeanPrice": 81.3421,
+  "targetMeanPrice": 81.4474,
   "totalCash": 837000000,
   "totalDebt": 25764999168,
-  "trailingPE": 20.5452
+  "trailingPE": 21.1117
  },
  "v": 3
 }

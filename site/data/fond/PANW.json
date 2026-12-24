@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17",
+ "aggiornato": "2026-12-24",
  "dati": {
   "beta": 0.932,
   "bilancio_annuale": {
@@ -31,22 +31,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": 0.213,
   "ebitda": 1624999936,
-  "enterpriseToEbitda": 229.805,
-  "fiftyTwoWeekHigh": 481.24,
+  "enterpriseToEbitda": 252.884,
+  "fiftyTwoWeekHigh": 506.91,
   "fiftyTwoWeekLow": 139.57,
   "financialCurrency": "USD",
-  "forwardPE": 94.7527,
+  "forwardPE": 101.6493,
   "freeCashflow": 4480000000,
   "grossMargins": 0.6896,
   "industry": "Software - Infrastructure",
   "longBusinessSummary": "Palo Alto Networks, Inc. provides cybersecurity solutions in the Americas, Europe, the Middle East, Africa, the Asia Pacific, and Japan. It offers Prisma Access, a secure access service edge solution; Strata Cloud Manager, a network security management solution; and Prisma AIRS to protect customers' entire AI ecosystem. It provides a comprehensive cloud native application protection platform; and Code to Cloud platform, as well as offers VM-Series and CN-Series virtual firewalls for inline network security on multi- and hybrid-cloud environments. It provides security operation solutions through the Cortex platform that includes Cortex XSIAM, an AI-driven security operations platform; Cortex XDR to prevent, detect, and respond to cybersecurity attacks; and Cortex XSOAR for security orchestration, automation, and response; and Cortex Xpanse for attack surface management, as well as offers threat intelligence and advisory services under the Unit 42 name. It provides subscription services…",
   "longName": "Palo Alto Networks, Inc.",
-  "marketCap": 382577770496,
-  "numberOfAnalystOpinions": 51,
+  "marketCap": 411279949824,
+  "numberOfAnalystOpinions": 54,
   "operatingCashflow": 4711000064,
   "operatingMargins": 0.0495,
   "payoutRatio": 0.0,
-  "priceToBook": 13.314,
+  "priceToBook": 14.3129,
   "profitMargins": 0.0365,
   "quickRatio": 0.502,
   "quoteType": "EQUITY",
@@ -55,10 +55,10 @@
   "returnOnEquity": 0.0244,
   "revenueGrowth": 0.392,
   "sector": "Technology",
-  "targetMeanPrice": 428.8033,
+  "targetMeanPrice": 436.1846,
   "totalCash": 3055000064,
   "totalDebt": 2712000000,
-  "trailingPE": 817.5263
+  "trailingPE": 878.8597
  },
  "v": 3
 }

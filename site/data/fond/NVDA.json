@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17",
+ "aggiornato": "2026-12-24",
  "dati": {
   "beta": 2.318,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": -38017998848,
   "debito_netto_su_ebitda": -0.16,
   "debtToEquity": 14.517,
-  "dividendYield": 0.81,
+  "dividendYield": 0.73,
   "earningsGrowth": 1.077,
   "ebitda": 243280003072,
-  "enterpriseToEbitda": 12.006,
+  "enterpriseToEbitda": 13.836,
   "fiftyTwoWeekHigh": 243.37,
   "fiftyTwoWeekLow": 118.25,
   "financialCurrency": "USD",
-  "forwardPE": 8.2882,
+  "forwardPE": 8.5231,
   "freeCashflow": 77337624576,
   "grossMargins": 0.7492,
   "industry": "Semiconductors",
   "longBusinessSummary": "NVIDIA Corporation operates as a data center scale AI infrastructure company in the United States, Taiwan, China, Hong Kong, Europe, and internationally. It operates through Compute & Networking, and Graphics segments. The Compute & Networking segment provides data center accelerated computing and networking platforms and artificial intelligence solutions and software, and automotive platforms and autonomous and electric vehicle solutions, including software. The Graphics segment offers GeForce GPUs for gaming and PCs; Quadro/NVIDIA RTX GPUs for enterprise workstation graphics. The company's products are used in gaming, professional visualization, data center, and automotive markets. It sells its products to original equipment manufacturers, original device manufacturers, system integrators and distributors, independent software vendors, cloud service providers, add-in board manufacturers, distributors, automotive manufacturers and tier-1 automotive suppliers, and other ecosystem…",
   "longName": "NVIDIA Corporation",
-  "marketCap": 3306480205824,
-  "numberOfAnalystOpinions": 58,
+  "marketCap": 3403919917056,
+  "numberOfAnalystOpinions": 59,
   "operatingCashflow": 158862999552,
   "operatingMargins": 0.6608,
   "payoutRatio": 0.0559,
-  "priceToBook": 12.4319,
+  "priceToBook": 12.7982,
   "profitMargins": 0.6253,
   "quickRatio": 2.902,
   "quoteType": "EQUITY",
@@ -55,10 +55,10 @@
   "returnOnEquity": 1.1736,
   "revenueGrowth": 1.032,
   "sector": "Technology",
-  "targetMeanPrice": 232.0731,
+  "targetMeanPrice": 233.3939,
   "totalCash": 76730998784,
   "totalDebt": 38712999936,
-  "trailingPE": 14.7981
+  "trailingPE": 15.2342
  },
  "v": 3
 }

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17",
+ "aggiornato": "2026-12-24",
  "dati": {
   "beta": 0.752,
   "bilancio_annuale": {
@@ -31,22 +31,22 @@
   "dividendYield": 0.62,
   "earningsGrowth": 0.217,
   "ebitda": 23029000192,
-  "enterpriseToEbitda": 24.895,
-  "fiftyTwoWeekHigh": 682.16,
+  "enterpriseToEbitda": 26.516,
+  "fiftyTwoWeekHigh": 685.49,
   "fiftyTwoWeekLow": 464.52,
   "financialCurrency": "USD",
-  "forwardPE": 27.8497,
+  "forwardPE": 29.5684,
   "freeCashflow": 16629250048,
   "grossMargins": 1.0,
   "industry": "Credit Services",
   "longBusinessSummary": "Mastercard Incorporated, a technology company, provides transaction processing and other payment-related products and services in the United States and internationally. The company offers products and services for account holders, merchants, financial institutions, digital partners, businesses, governments, and other organizations, such as programs that enable issuers to provide consumers with credits to defer payments; payment products and solutions that allow its customers to access funds in deposit and other accounts; prepaid programs services; consumer bill payment services; and commercial credit, debit, and prepaid payment products and solutions. It also provides solutions that enable businesses or governments to make payments to businesses, including Virtual Card Number, which is generated dynamically from an existing account and leverages the credit limit of the funding account; and a platform to optimize supplier payment enablement campaigns for financial institutions. In…",
   "longName": "Mastercard Incorporated",
-  "marketCap": 562579439616,
+  "marketCap": 597182513152,
   "numberOfAnalystOpinions": 40,
   "operatingCashflow": 16860999680,
   "operatingMargins": 0.6007,
   "payoutRatio": 0.1763,
-  "priceToBook": 83.4005,
+  "priceToBook": 88.5303,
   "profitMargins": 0.4673,
   "quickRatio": 0.65,
   "quoteType": "EQUITY",
@@ -55,10 +55,10 @@
   "returnOnEquity": 2.3137,
   "revenueGrowth": 0.14,
   "sector": "Financial Services",
-  "targetMeanPrice": 733.4587,
+  "targetMeanPrice": 734.7838,
   "totalCash": 10464000000,
   "totalDebt": 23938000896,
-  "trailingPE": 33.7923
+  "trailingPE": 35.8707
  },
  "v": 3
 }

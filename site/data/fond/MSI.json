@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17",
+ "aggiornato": "2026-12-24",
  "dati": {
   "beta": 0.825,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 9890999936,
   "debito_netto_su_ebitda": 2.7,
   "debtToEquity": 345.593,
-  "dividendYield": 0.99,
+  "dividendYield": 0.97,
   "earningsGrowth": -0.081,
   "ebitda": 3663000064,
-  "enterpriseToEbitda": 27.18,
+  "enterpriseToEbitda": 28.374,
   "fiftyTwoWeekHigh": 574.52,
-  "fiftyTwoWeekLow": 368.76,
+  "fiftyTwoWeekLow": 375.0,
   "financialCurrency": "USD",
-  "forwardPE": 28.2862,
+  "forwardPE": 29.0909,
   "freeCashflow": 1906000000,
   "grossMargins": 0.5175,
   "industry": "Communication Equipment",
   "longBusinessSummary": "Motorola Solutions, Inc. provides public safety, government, defense, and enterprise security solutions in the United States, the United Kingdom, Canada, and internationally. It operates in two segments, Products and Systems Integration, and Software and Services. The Products and Systems Integration segment offers a portfolio of infrastructure, devices, accessories, and the implementation and integration of systems, devices, software, and applications for government, including defense, public safety, and enterprise customers who operate private communications systems and video security solutions, as well as manage a mobile workforce. This segment also provides mission critical networks, and video security and access control technologies, including two-way portable and vehicle-mounted radios, video cameras, and accessories; communications network core and central processing software, base stations, consoles, and repeaters; and video analytics, network video management hardware and…",
   "longName": "Motorola Solutions, Inc.",
-  "marketCap": 91424702464,
+  "marketCap": 94025408512,
   "numberOfAnalystOpinions": 10,
   "operatingCashflow": 2838000128,
   "operatingMargins": 0.2443,
   "payoutRatio": 0.3894,
-  "priceToBook": 29.8193,
+  "priceToBook": 30.6676,
   "profitMargins": 0.1654,
   "quickRatio": 0.778,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 563.7,
   "totalCash": 774000000,
   "totalDebt": 10664999936,
-  "trailingPE": 44.4867
+  "trailingPE": 45.6055
  },
  "v": 3
 }

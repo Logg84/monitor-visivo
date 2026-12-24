@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17",
+ "aggiornato": "2026-12-24",
  "dati": {
   "beta": 0.942,
   "bilancio_annuale": {
@@ -28,24 +28,24 @@
   "debito_netto": 2952000000,
   "debito_netto_su_ebitda": 1.44,
   "debtToEquity": 67.051,
-  "dividendYield": 0.89,
+  "dividendYield": 0.86,
   "ebitda": 2052999936,
-  "enterpriseToEbitda": 16.064,
+  "enterpriseToEbitda": 16.862,
   "fiftyTwoWeekHigh": 157.25,
-  "fiftyTwoWeekLow": 81.56,
+  "fiftyTwoWeekLow": 84.64,
   "financialCurrency": "EUR",
-  "forwardPE": 16.0192,
+  "forwardPE": 16.1035,
   "freeCashflow": 125750000,
   "grossMargins": 0.3542,
   "industry": "Electrical Equipment & Parts",
   "longBusinessSummary": "Prysmian S.p.A., together with its subsidiaries, produces, distributes, and sells power and telecom cables and systems, and related accessories under the Prysmian, Draka, and General Cable brands worldwide. It operates through four segments: Transmission, Power Grid, Electrification, and Digital Solutions. The company offers high voltage direct current (HVDC), network component high voltage, submarine power, submarine telecom, offshore specialties, and EOSS high voltage units. It also provides power distribution, overhead lines, high voltage alternate current (HVAC), network component medium voltage/low voltage, EOSS medium voltage/low voltage units. In addition, it offers electrification products; and fiber optics, optical cables, connectivity components and accessories, optical ground wire cables, and copper cables. Further, it manufactures and sells thermoplastic and metal enclosures. Prysmian S.p.A. was founded in 1879 and is headquartered in Milan, Italy.",
   "longName": "Prysmian S.p.A.",
-  "marketCap": 31280478208,
+  "marketCap": 31445112832,
   "numberOfAnalystOpinions": 21,
   "operatingCashflow": 2536999936,
   "operatingMargins": 0.0674,
   "payoutRatio": 0.2233,
-  "priceToBook": 3.7033,
+  "priceToBook": 3.7228,
   "profitMargins": 0.0549,
   "quickRatio": 0.999,
   "quoteType": "EQUITY",
@@ -56,7 +56,7 @@
   "targetMeanPrice": 148.1429,
   "totalCash": 2862000128,
   "totalDebt": 5814000128,
-  "trailingPE": 25.995
+  "trailingPE": 26.1318
  },
  "v": 3
 }

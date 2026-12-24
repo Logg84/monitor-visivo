@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17",
+ "aggiornato": "2026-12-24",
  "dati": {
   "beta": 0.353,
   "bilancio_annuale": {
@@ -30,22 +30,22 @@
   "debtToEquity": 449.701,
   "dividendYield": 2.32,
   "ebitda": 8034999808,
-  "enterpriseToEbitda": 7.819,
+  "enterpriseToEbitda": 7.951,
   "fiftyTwoWeekHigh": 76.58,
   "fiftyTwoWeekLow": 54.15,
   "financialCurrency": "USD",
-  "forwardPE": 12.2459,
+  "forwardPE": 12.5712,
   "freeCashflow": 2353499904,
   "grossMargins": 0.2382,
   "industry": "Grocery Stores",
   "longBusinessSummary": "The Kroger Co. operates as a food and drug retailer in the United States. The company operates combination food and drug stores, multi-department stores, marketplace stores, and price impact warehouses. Its combination food and drug stores offer natural food and organic sections, pharmacies, general merchandise, pet centers, fresh seafood, and organic produce; and its multi-department stores provide apparel, home fashion and furnishings, outdoor living, electronics, automotive products, and toys. The company's marketplace stores offer full-service grocery, pharmacy, health and beauty care, and perishable goods, as well as general merchandise, including apparel, home goods, and toys; and its price impact warehouse stores provide grocery, and health and beauty care items, as well as meat, dairy, baked goods, and fresh produce items. It also manufactures and processes food products for sale in its supermarkets and online; and sells fuel through its fuel centers. The company sells its…",
   "longName": "The Kroger Co.",
-  "marketCap": 39275503616,
+  "marketCap": 40318889984,
   "numberOfAnalystOpinions": 23,
   "operatingCashflow": 6716000256,
   "operatingMargins": 0.0321,
   "payoutRatio": 0.2921,
-  "priceToBook": 7.1317,
+  "priceToBook": 7.3211,
   "profitMargins": 0.0204,
   "quickRatio": 0.207,
   "quoteType": "EQUITY",
@@ -54,10 +54,10 @@
   "returnOnEquity": 0.4889,
   "revenueGrowth": 0.03,
   "sector": "Consumer Defensive",
-  "targetMeanPrice": 72.9565,
+  "targetMeanPrice": 73.1739,
   "totalCash": 1310000000,
   "totalDebt": 24854999040,
-  "trailingPE": 13.6673
+  "trailingPE": 14.0304
  },
  "v": 3
 }

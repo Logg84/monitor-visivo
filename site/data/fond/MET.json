@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17",
+ "aggiornato": "2026-12-24",
  "dati": {
   "beta": 0.764,
   "bilancio_annuale": {
@@ -22,25 +22,25 @@
   "debito_netto": 23163000832,
   "debito_netto_su_ebitda": 2.97,
   "debtToEquity": 223.774,
-  "dividendYield": 2.76,
+  "dividendYield": 2.67,
   "earningsGrowth": 2.008,
   "ebitda": 7794999808,
-  "enterpriseToEbitda": 9.967,
+  "enterpriseToEbitda": 10.466,
   "fiftyTwoWeekHigh": 106.72,
   "fiftyTwoWeekLow": 67.33,
   "financialCurrency": "USD",
-  "forwardPE": 7.9393,
+  "forwardPE": 8.236,
   "freeCashflow": -3535249920,
   "grossMargins": 0.256,
   "industry": "Insurance - Life",
   "longBusinessSummary": "MetLife, Inc., a financial services company, provides insurance, annuities, employee benefits, and asset management services worldwide. It operates in six segments: Group Benefits; Retirement and Income Solutions; Asia; Latin America; Europe, the Middle East and Africa; and MetLife Holdings. The company offers life, dental, group short-and long-term disability, paid family and medical leave, individual disability, accidental death and dismemberment, accident and health, vision, and pet insurance, as well as prepaid legal plans; administrative services-only arrangements to employers; and general and separate account, and synthetic guaranteed interest contracts, as well as private floating rate funding agreements. It also provides pension risk transfers, institutional income annuities, structured settlements, and capital markets investment products; and other products and services, such as life insurance products and funding agreements for funding postretirement benefits, as well as…",
   "longName": "MetLife, Inc.",
-  "marketCap": 55843364864,
+  "marketCap": 57929793536,
   "numberOfAnalystOpinions": 17,
   "operatingCashflow": 13991000064,
   "operatingMargins": 0.0851,
   "payoutRatio": 0.3033,
-  "priceToBook": 2.5231,
+  "priceToBook": 2.6174,
   "profitMargins": 0.0621,
   "quickRatio": 1.586,
   "quoteType": "EQUITY",
@@ -49,10 +49,10 @@
   "returnOnEquity": 0.1992,
   "revenueGrowth": 0.182,
   "sector": "Financial Services",
-  "targetMeanPrice": 111.1176,
+  "targetMeanPrice": 110.6471,
   "totalCash": 27665000448,
   "totalDebt": 50828001280,
-  "trailingPE": 11.4658
+  "trailingPE": 11.8942
  },
  "v": 3
 }

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17",
+ "aggiornato": "2026-12-24",
  "dati": {
   "beta": 1.021,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 8200999936,
   "debito_netto_su_ebitda": 1.26,
   "debtToEquity": 303.502,
-  "dividendYield": 1.75,
+  "dividendYield": 1.72,
   "earningsGrowth": 0.697,
   "ebitda": 6497999872,
-  "enterpriseToEbitda": 15.624,
+  "enterpriseToEbitda": 16.288,
   "fiftyTwoWeekHigh": 196.9,
   "fiftyTwoWeekLow": 139.34,
   "financialCurrency": "USD",
-  "forwardPE": 18.3319,
+  "forwardPE": 18.8708,
   "freeCashflow": 6371999744,
   "grossMargins": 0.3953,
   "industry": "Conglomerates",
   "longBusinessSummary": "3M Company provides diversified technology services in the America, the Asia Pacific, Europe, the Middle East, Africa, and internationally. It operates through three segments: Safety and Industrial, Transportation and Electronics, and Consumer. The Safety and Industrial segment provides industrial abrasives and finishing for metalworking applications; autobody repair solutions; industrial specialty products, such as personal hygiene products, masking, and packaging materials; electrical products and materials for construction and maintenance, power distribution, and electrical original equipment manufacturers; structural adhesives and tapes; respiratory, hearing, eye, and fall protection solutions; and natural and color-coated mineral granules for shingles. The Transportation and Electronics segment provides ceramic solutions; attachment and bonding, films, sound, and temperature management for transportation vehicles; format graphic films for advertising and fleet signage; reflective…",
   "longName": "3M Company",
-  "marketCap": 93863919616,
+  "marketCap": 96623263744,
   "numberOfAnalystOpinions": 17,
   "operatingCashflow": 3628999936,
   "operatingMargins": 0.2009,
   "payoutRatio": 0.4582,
-  "priceToBook": 22.7432,
+  "priceToBook": 23.4118,
   "profitMargins": 0.1401,
   "quickRatio": 0.97,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 193.8376,
   "totalCash": 7399000064,
   "totalDebt": 15600000000,
-  "trailingPE": 27.1119
+  "trailingPE": 27.909
  },
  "v": 3
 }

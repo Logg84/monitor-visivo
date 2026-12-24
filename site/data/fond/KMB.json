@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17",
+ "aggiornato": "2026-12-24",
  "dati": {
   "beta": 0.272,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 4638999936,
   "debito_netto_su_ebitda": 1.31,
   "debtToEquity": 211.874,
-  "dividendYield": 5.0,
+  "dividendYield": 5.01,
   "earningsGrowth": 3.007,
   "ebitda": 3532999936,
-  "enterpriseToEbitda": 10.992,
+  "enterpriseToEbitda": 11.083,
   "fiftyTwoWeekHigh": 116.82,
   "fiftyTwoWeekLow": 92.42,
   "financialCurrency": "USD",
-  "forwardPE": 14.3861,
+  "forwardPE": 14.5408,
   "freeCashflow": 1602125056,
   "grossMargins": 0.373,
   "industry": "Household & Personal Products",
   "longBusinessSummary": "Kimberly-Clark Corporation, together with its subsidiaries, manufactures and markets personal care products in the United States. It operates in two segments, North America and International Personal Care. The North America segment offers disposable diapers, training and youth pants, swimpants, baby wipes, feminine and incontinence care products, reusable underwear, facial and bathroom tissue, paper towels, napkins, wipers, tissue, towels, soaps and sanitizers, and other related products under the Huggies, Pull-Ups, Goodnites, Kotex, Poise, Depend, Kleenex, Scott, Cottonelle, Viva, Wypall, and other brand names. Its International Personal Care segment provides baby and child care, adult care and feminine care, including disposable diapers, training and youth pants, swimpants, baby wipes, feminine and incontinence care products, reusable underwear, and other related products under the Huggies, Kotex, Goodfeel, Intimus, Depend, and other brand names. The company sells its household use…",
   "longName": "Kimberly-Clark Corporation",
-  "marketCap": 62772850688,
+  "marketCap": 63423344640,
   "numberOfAnalystOpinions": 17,
   "operatingCashflow": 3380000000,
   "operatingMargins": 0.1734,
   "payoutRatio": 0.9733,
-  "priceToBook": 11.6041,
+  "priceToBook": 11.7243,
   "profitMargins": 0.1993,
   "quickRatio": 0.577,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 118.0588,
   "totalCash": 1874000000,
   "totalDebt": 6512999936,
-  "trailingPE": 19.9008
+  "trailingPE": 19.7233
  },
  "v": 3
 }

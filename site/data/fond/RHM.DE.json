@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17",
+ "aggiornato": "2026-12-24",
  "dati": {
   "beta": 0.549,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 2900999936,
   "debito_netto_su_ebitda": 1.16,
   "debtToEquity": 57.465,
-  "dividendYield": 1.38,
+  "dividendYield": 1.44,
   "earningsGrowth": 0.927,
   "ebitda": 2500000000,
-  "enterpriseToEbitda": 16.169,
+  "enterpriseToEbitda": 16.837,
   "fiftyTwoWeekHigh": 1966.0,
   "fiftyTwoWeekLow": 692.3,
   "financialCurrency": "EUR",
-  "forwardPE": 17.0261,
+  "forwardPE": 17.8263,
   "freeCashflow": 806515008,
   "grossMargins": 0.5198,
   "industry": "Aerospace & Defense",
   "longBusinessSummary": "Rheinmetall AG provides mobility and security technologies in Germany, Rest of Europe, North, Middle, and South America, Asia and the Near East, and internationally. The company operates through the Vehicle Systems, Weapon and Ammunition, and Electronic Solutions segments. Its Vehicle Systems segment offers combat, logistics, support, and special vehicles, including armored tracked vehicles, CBRN protection systems, artillery, turret systems, and wheeled logistics and tactical vehicles. The Weapon and Ammunition segment provides firepower and protection solutions, such as weapons and ammunition, protection systems, propellants, and international projects and services. Its Electronic Solutions segment offers a chain of systems network, such as sensors, networking platforms, automated connected effectors for soldiers, cyberspace protection solutions, and training and simulation solutions. The company's products include air defense, soldier, and fire control systems; radar technology;…",
   "longName": "Rheinmetall AG",
-  "marketCap": 36741767168,
+  "marketCap": 38468485120,
   "numberOfAnalystOpinions": 22,
   "operatingCashflow": 1412999936,
   "operatingMargins": 0.1694,
   "payoutRatio": 0.3976,
-  "priceToBook": 6.8784,
+  "priceToBook": 7.2017,
   "profitMargins": 0.0702,
   "quickRatio": 0.37,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 1146.909,
   "totalCash": 636000000,
   "totalDebt": 3536999936,
-  "trailingPE": 27.7023
+  "trailingPE": 29.0042
  },
  "v": 3
 }

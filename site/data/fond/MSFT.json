@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17",
+ "aggiornato": "2026-12-24",
  "dati": {
   "beta": 1.057,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 69421998080,
   "debito_netto_su_ebitda": 0.34,
   "debtToEquity": 28.465,
-  "dividendYield": 0.93,
+  "dividendYield": 0.89,
   "earningsGrowth": 0.323,
   "ebitda": 205690994688,
-  "enterpriseToEbitda": 15.584,
+  "enterpriseToEbitda": 17.185,
   "fiftyTwoWeekHigh": 559.15,
   "fiftyTwoWeekLow": 349.2,
   "financialCurrency": "USD",
-  "forwardPE": 18.1459,
+  "forwardPE": 19.2792,
   "freeCashflow": 2994125056,
   "grossMargins": 0.6766,
   "industry": "Software - Infrastructure",
   "longBusinessSummary": "Microsoft Corporation, a technology company, develops and supports a portfolio of technology solutions for individuals and businesses worldwide. Its products include operating systems, server applications, business solution applications, software development tools, desktop and server management tools, and video games; and devices, such as PCs, tablets, gaming and entertainment consoles, other intelligent devices, and related accessories. The company's Productivity and Business Processes segment offers Microsoft 365 Commercial, Enterprise Mobility + Security, Power BI, Exchange, SharePoint, Microsoft Teams, Microsoft 365 Security and Compliance, Microsoft 365 Copilot, and Windows Commercial on-premises and Office licensed on-premises. This segment also provides Microsoft 365 Consumer products and cloud services; LinkedIn, including talent solutions, marketing solutions, subscriptions, and sales solutions; Dynamics 365, a set of cloud-based applications; and on-premises ERP and CRM…",
   "longName": "Microsoft Corporation",
-  "marketCap": 3261584637952,
+  "marketCap": 3465285206016,
   "numberOfAnalystOpinions": 54,
   "operatingCashflow": 195877994496,
   "operatingMargins": 0.471,
   "payoutRatio": 0.19,
-  "priceToBook": 6.9328,
+  "priceToBook": 7.3658,
   "profitMargins": 0.4117,
   "quickRatio": 1.068,
   "quoteType": "EQUITY",
@@ -55,10 +55,10 @@
   "returnOnEquity": 0.3422,
   "revenueGrowth": 0.188,
   "sector": "Technology",
-  "targetMeanPrice": 634.695,
+  "targetMeanPrice": 635.3247,
   "totalCash": 64509001728,
   "totalDebt": 133930999808,
-  "trailingPE": 22.9228
+  "trailingPE": 24.3544
  },
  "v": 3
 }

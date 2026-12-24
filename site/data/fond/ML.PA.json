@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17",
+ "aggiornato": "2026-12-24",
  "dati": {
   "bilancio_annuale": {
    "ricavi": {
@@ -25,15 +25,15 @@
   "fiftyTwoWeekHigh": 35.72,
   "fiftyTwoWeekLow": 27.73,
   "financialCurrency": "EUR",
-  "forwardPE": 9.0948,
+  "forwardPE": 9.523,
   "longName": "Compagnie Générale des Établissements Michelin Société en commandite par actions",
-  "marketCap": 21185910784,
+  "marketCap": 22183286784,
   "numberOfAnalystOpinions": 14,
-  "priceToBook": 0.3774,
+  "priceToBook": 0.3951,
   "quoteType": "EQUITY",
   "recommendationKey": "buy",
   "targetMeanPrice": 33.5214,
-  "trailingPE": 3.0908
+  "trailingPE": 3.2363
  },
  "v": 3
 }

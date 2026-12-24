@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17",
+ "aggiornato": "2026-12-24",
  "dati": {
   "beta": 0.545,
   "bilancio_annuale": {
@@ -31,22 +31,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": 0.08,
   "ebitda": 2978766080,
-  "enterpriseToEbitda": 27.662,
+  "enterpriseToEbitda": 28.043,
   "fiftyTwoWeekHigh": 50.17,
   "fiftyTwoWeekLow": 35.43,
   "financialCurrency": "USD",
-  "forwardPE": 33.7018,
+  "forwardPE": 34.3119,
   "freeCashflow": 1450303616,
   "grossMargins": 0.5526,
   "industry": "Beverages - Non-Alcoholic",
   "longBusinessSummary": "Monster Beverage Corporation, through its subsidiaries, engages in development, marketing, sale, and distribution of energy drink beverages and concentrates in the United States and internationally. The company operates through four segments: Monster Energy Drinks, Strategic Brands, Alcohol Brands, and Other. It offers carbonated non-carbonated energy drinks, ready-to-drink iced teas, lemonades, juice cocktails, single-serve juices and fruit beverages, ready-to-drink dairy and coffee drinks, energy drinks, sports drinks and single-serve still waters, and sodas that are considered natural, sparkling juices, and flavored sparkling beverages. In addition, the company provides its products under the Monster Energy, Monster Energy Ultra, Rehab Monster, Monster Energy Nitro, Java Monster, Punch Monster, Juice Monster, Monster Tour Water, Reign Total Body Fuel, Reign Storm, Bang Energy, NOS, Full Throttle, Burn, Mother, Nalu, Ultra Energy, Play and Power Play, Relentless, BPM, BU, Samurai,…",
   "longName": "Monster Beverage Corporation",
-  "marketCap": 85758599168,
-  "numberOfAnalystOpinions": 24,
+  "marketCap": 87148429312,
+  "numberOfAnalystOpinions": 25,
   "operatingCashflow": 2050249984,
   "operatingMargins": 0.298,
   "payoutRatio": 0.0,
-  "priceToBook": 8.7149,
+  "priceToBook": 8.8562,
   "profitMargins": 0.2266,
   "quickRatio": 3.163,
   "quoteType": "EQUITY",
@@ -55,10 +55,10 @@
   "returnOnEquity": 0.247,
   "revenueGrowth": 0.167,
   "sector": "Consumer Defensive",
-  "targetMeanPrice": 50.2917,
+  "targetMeanPrice": 50.4,
   "totalCash": 3704251904,
   "totalDebt": 90062000,
-  "trailingPE": 39.8273
+  "trailingPE": 40.1081
  },
  "v": 3
 }

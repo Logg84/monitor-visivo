@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17",
+ "aggiornato": "2026-12-24",
  "dati": {
   "beta": 1.119,
   "bilancio_annuale": {
@@ -31,22 +31,22 @@
   "dividendYield": 1.03,
   "earningsGrowth": 41.0,
   "ebitda": 1081900032,
-  "enterpriseToEbitda": 10.365,
+  "enterpriseToEbitda": 10.612,
   "fiftyTwoWeekHigh": 475.0,
   "fiftyTwoWeekLow": 301.1,
   "financialCurrency": "GBP",
-  "forwardPE": 11.4716,
+  "forwardPE": 11.8299,
   "freeCashflow": 156575008,
   "grossMargins": 0.3535,
   "industry": "Department Stores",
   "longBusinessSummary": "Marks and Spencer Group plc operates various retail stores. It operates through Fashion, Home & Beauty; Food; International; and Ocado segments. The company offers womenswear, menswear, lingerie, kids wear, beauty, and home products through UK and ROI, retail stores, and online. It also provides meat, fish, protein deli and dairy; produce and floral; meals, frozen, and food on the move; core basket; beers, wines, and spirits; and impulse and events, and hospitality services. In addition, it operates international franchises; and provides banking services. The company also exports its products. The company was founded in 1884 and is based in London, the United Kingdom.",
   "longName": "Marks and Spencer Group plc",
-  "marketCap": 8611622912,
+  "marketCap": 8880607232,
   "numberOfAnalystOpinions": 19,
   "operatingCashflow": 1813600000,
   "operatingMargins": 0.0385,
   "payoutRatio": 0.1707,
-  "priceToBook": 2.6459,
+  "priceToBook": 2.7285,
   "profitMargins": 0.028,
   "quickRatio": 0.523,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 513.474,
   "totalCash": 1037900032,
   "totalDebt": 3505499904,
-  "trailingPE": 16.648
+  "trailingPE": 17.168
  },
  "v": 3
 }

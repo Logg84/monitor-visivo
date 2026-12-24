@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17",
+ "aggiornato": "2026-12-24",
  "dati": {
   "beta": 0.464,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 7974999808,
   "debito_netto_su_ebitda": 1.88,
   "debtToEquity": 51.802,
-  "dividendYield": 1.95,
+  "dividendYield": 1.94,
   "earningsGrowth": 0.333,
   "ebitda": 4240000000,
-  "enterpriseToEbitda": 13.607,
+  "enterpriseToEbitda": 14.412,
   "fiftyTwoWeekHigh": 379.23,
   "fiftyTwoWeekLow": 232.34,
   "financialCurrency": "USD",
-  "forwardPE": 18.8988,
+  "forwardPE": 20.1725,
   "freeCashflow": 3432999936,
   "grossMargins": 0.2555,
   "industry": "Aerospace & Defense",
   "longBusinessSummary": "L3Harris Technologies, Inc. provides mission-critical solutions for government and commercial customers worldwide. It operates through three segments: Space & Mission Systems (SMS), Communications & Spectrum Dominance (CSD), and Missile Solutions (MSL). The SMS segment integrates satellite and payload capabilities, including missile warning and defense, with maritime, air special missions, and other global defense and civil government programs. Its MSL segment unites propulsion, hypersonic, and other advanced missile technologies. The CSD segment provides tactical radios, software, waveforms, satellite terminals, and end-to-end battlefield systems for the U.S. Department of Defense, international, federal, and state agency customers; broadband communications; integrated vision solutions, such as helmet-mounted integrated night vision goggles with image intensifier tubes and weapon-mounted sights, aiming lasers, and range finders; and public safety radios and system applications and…",
   "longName": "L3Harris Technologies, Inc.",
-  "marketCap": 48034205696,
+  "marketCap": 51158650880,
   "numberOfAnalystOpinions": 21,
   "operatingCashflow": 4184999936,
   "operatingMargins": 0.1325,
   "payoutRatio": 0.4609,
-  "priceToBook": 2.3725,
+  "priceToBook": 2.5268,
   "profitMargins": 0.0876,
   "quickRatio": 0.98,
   "quoteType": "EQUITY",
@@ -55,10 +55,10 @@
   "returnOnEquity": 0.1003,
   "revenueGrowth": 0.071,
   "sector": "Industrials",
-  "targetMeanPrice": 324.4762,
+  "targetMeanPrice": 323.2381,
   "totalCash": 3020999936,
   "totalDebt": 10995999744,
-  "trailingPE": 24.0196
+  "trailingPE": 25.5819
  },
  "v": 3
 }

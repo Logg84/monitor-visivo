@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17",
+ "aggiornato": "2026-12-24",
  "dati": {
   "bilancio_annuale": {
    "ricavi": {
@@ -27,25 +27,25 @@
   "debito_netto": 3409000192,
   "debito_netto_su_ebitda": 2.07,
   "debtToEquity": 57.46,
-  "dividendYield": 0.29,
+  "dividendYield": 0.28,
   "earningsGrowth": -0.137,
   "ebitda": 1647000064,
-  "enterpriseToEbitda": 16.228,
+  "enterpriseToEbitda": 15.918,
   "fiftyTwoWeekHigh": 177.28,
-  "fiftyTwoWeekLow": 77.18,
+  "fiftyTwoWeekLow": 81.56,
   "financialCurrency": "USD",
-  "forwardPE": 19.2175,
+  "forwardPE": 17.8053,
   "freeCashflow": 696124992,
   "grossMargins": 0.4692,
   "industry": "Semiconductor Equipment & Materials",
   "longBusinessSummary": "Qnity Electronics, Inc. provides materials and solutions to the semiconductor and electronics industries in the United States, rest of Americas, Europe, the Middle East, Africa, Asia Pacific, China, South Korea, Taiwan, and internationally. The company operates in two segments, Semiconductor Technologies and Interconnect Solutions. Its Semiconductor Technologies segment offers chemical mechanical planarization (CMP) pads and slurries, photoresists, functional sub-layers, advanced overcoats, post-CMP cleaners, post-etch residue removers, and emerging cleans. The Interconnect Solutions segment provides copper pillar plating, copper redistribution layer, solder bump plating, under bump metallization, photoresists, packaging dielectrics, gap fillers, phase change, specialty thermal interface materials, thermally conductive insulators, copper plating solutions, dry film photoresists, and laminates and polyimide films. The company was formerly known as Novus SpinCo 1, Inc. and changed its…",
   "longName": "Qnity Electronics, Inc.",
-  "marketCap": 24292929536,
+  "marketCap": 22507698176,
   "numberOfAnalystOpinions": 10,
   "operatingCashflow": 1138000000,
   "operatingMargins": 0.2291,
   "payoutRatio": 0.1128,
-  "priceToBook": 3.203,
+  "priceToBook": 2.9676,
   "profitMargins": 0.1016,
   "quickRatio": 1.272,
   "quoteType": "EQUITY",
@@ -57,7 +57,7 @@
   "targetMeanPrice": 168.1,
   "totalCash": 1124000000,
   "totalDebt": 4533000192,
-  "trailingPE": 43.688
+  "trailingPE": 40.4774
  },
  "v": 3
 }

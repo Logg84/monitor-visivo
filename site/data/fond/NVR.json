@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17",
+ "aggiornato": "2026-12-24",
  "dati": {
   "beta": 0.931,
   "bilancio_annuale": {
@@ -25,26 +25,26 @@
   "dividendYield": 0.0,
   "earningsGrowth": -0.204,
   "ebitda": 1427618048,
-  "enterpriseToEbitda": 9.128,
+  "enterpriseToEbitda": 9.011,
   "fiftyTwoWeekHigh": 8200.0,
-  "fiftyTwoWeekLow": 4815.11,
+  "fiftyTwoWeekLow": 4741.74,
   "financialCurrency": "USD",
-  "forwardPE": 14.4804,
+  "forwardPE": 14.0232,
   "freeCashflow": 706486656,
   "grossMargins": 0.211,
   "industry": "Residential Construction",
   "longBusinessSummary": "NVR, Inc. operates as a homebuilder in the United States. The company operates through Homebuilding and Mortgage Banking segments. It engages in the construction and sale of single-family detached homes, townhomes, and condominium buildings under the Ryan Homes, NVHomes, and Heartland Homes names. The company markets its Ryan Homes products to first-time and first-time move-up buyers; and NVHomes and Heartland Homes products to move-up and luxury buyers. It also provides various mortgage related services to its homebuilding customers, as well as brokers title insurance; performs title searches; and sells mortgage loans to investors in the secondary markets on a servicing released basis. The company primarily serves Maryland, Virginia, West Virginia, Delaware, Washington, D.C., New Jersey, Eastern Pennsylvania, New York, Ohio, Western Pennsylvania, Indiana, Illinois, North Carolina, South Carolina, Tennessee, Florida, Georgia, and Kentucky. NVR, Inc. was founded in 1948 and is…",
   "longName": "NVR, Inc.",
-  "marketCap": 13270134784,
+  "marketCap": 12851147776,
   "numberOfAnalystOpinions": 6,
   "operatingCashflow": 851824000,
   "operatingMargins": 0.1488,
   "payoutRatio": 0.0,
-  "priceToBook": 3.861,
+  "priceToBook": 3.7391,
   "profitMargins": 0.1112,
   "quickRatio": 1.625,
   "quoteType": "EQUITY",
-  "recommendationKey": "none",
+  "recommendationKey": "hold",
   "returnOnAssets": 0.1509,
   "returnOnEquity": 0.283,
   "revenueGrowth": -0.082,
@@ -52,7 +52,7 @@
   "targetMeanPrice": 6229.6665,
   "totalCash": 1091314944,
   "totalDebt": 1105132032,
-  "trailingPE": 13.8644
+  "trailingPE": 13.493
  },
  "v": 3
 }

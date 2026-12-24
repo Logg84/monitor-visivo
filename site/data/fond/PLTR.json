@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17",
+ "aggiornato": "2026-12-24",
  "dati": {
   "beta": 1.637,
   "bilancio_annuale": {
@@ -31,22 +31,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": 1.444,
   "ebitda": 3355290112,
-  "enterpriseToEbitda": 128.341,
+  "enterpriseToEbitda": 146.438,
   "fiftyTwoWeekHigh": 212.94,
   "fiftyTwoWeekLow": 106.37,
   "financialCurrency": "USD",
-  "forwardPE": 75.9114,
+  "forwardPE": 81.1176,
   "freeCashflow": 2652487680,
   "grossMargins": 0.8474,
   "industry": "Software - Infrastructure",
   "longBusinessSummary": "Palantir Technologies Inc. builds and deploys software platforms for the intelligence community to assist in counterterrorism investigations and operations in the United States, the United Kingdom, and internationally. It provides Palantir Gotham integrates with other platforms for defense offerings which enables users to see, understand, and act in the modern battlespace; operations centers to the tactical edge; integrating data from domains and sensors in near real-time; and situational awareness and accelerating operational decision-making, as well as facilitates the hand-off between analysts and operational users, helping operators plan and execute real-world responses to threats that have been identified within the platform. It also offers Palantir Foundry, a platform that helps organizations operate by creating a central operating system for their data; and allows individual users to integrate and analyze the data they need in one place. In addition, it provides Palantir Apollo,…",
   "longName": "Palantir Technologies Inc.",
-  "marketCap": 469370142720,
-  "numberOfAnalystOpinions": 31,
+  "marketCap": 501561032704,
+  "numberOfAnalystOpinions": 33,
   "operatingCashflow": 4097197056,
   "operatingMargins": 0.4564,
   "payoutRatio": 0.0,
-  "priceToBook": 41.7936,
+  "priceToBook": 44.6599,
   "profitMargins": 0.5034,
   "quickRatio": 6.923,
   "quoteType": "EQUITY",
@@ -55,10 +55,10 @@
   "returnOnEquity": 0.4091,
   "revenueGrowth": 0.959,
   "sector": "Technology",
-  "targetMeanPrice": 222.5764,
+  "targetMeanPrice": 224.8445,
   "totalCash": 10561530880,
   "totalDebt": 225267008,
-  "trailingPE": 128.1579
+  "trailingPE": 136.9474
  },
  "v": 3
 }

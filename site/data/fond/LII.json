@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17",
+ "aggiornato": "2026-12-24",
  "dati": {
   "beta": 1.183,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 2039100064,
   "debito_netto_su_ebitda": 1.73,
   "debtToEquity": 158.296,
-  "dividendYield": 1.59,
+  "dividendYield": 1.58,
   "earningsGrowth": -0.131,
   "ebitda": 1176300032,
-  "enterpriseToEbitda": 11.703,
+  "enterpriseToEbitda": 12.103,
   "fiftyTwoWeekHigh": 587.27,
   "fiftyTwoWeekLow": 322.0,
   "financialCurrency": "USD",
-  "forwardPE": 14.8413,
+  "forwardPE": 15.4766,
   "freeCashflow": 366750016,
   "grossMargins": 0.3262,
   "industry": "Building Products & Equipment",
   "longBusinessSummary": "Lennox International Inc., together with its subsidiaries, designs, manufactures, and markets products for the heating, ventilation, air conditioning, and refrigeration markets in the United States, Canada, and internationally. The Home Comfort Solutions segment provides furnaces, air conditioners, heat pumps, packaged heating and cooling systems, indoor air quality equipment, comfort control products, and replacement parts and supplies; residential heating, ventilation, cooling equipment, and air conditioning; and evaporator coils, air handlers, and unit heaters under the Lennox, Dave Lennox Signature Collection, Armstrong Air, Ducane, AirEase, Concord, MagicPak, Advanced Distributor Products, Allied, Elite Series, Supco, Linebacker, Elite series, Merit Series, Comfort Sync, Healthy Climate, Healthy Climate Solutions, iComfort, ComfortSense, and Lennox Stores names. The Building Climate Solutions segment offers unitary heating and air conditioning equipment, controls, installation…",
   "longName": "Lennox International Inc.",
-  "marketCap": 11757095936,
+  "marketCap": 12198042624,
   "numberOfAnalystOpinions": 13,
   "operatingCashflow": 989299968,
   "operatingMargins": 0.1921,
   "payoutRatio": 0.2468,
-  "priceToBook": 8.9277,
+  "priceToBook": 9.2625,
   "profitMargins": 0.1376,
   "quickRatio": 0.505,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 377.0769,
   "totalCash": 45500000,
   "totalDebt": 2084600064,
-  "trailingPE": 15.5445
+  "trailingPE": 15.983
  },
  "v": 3
 }

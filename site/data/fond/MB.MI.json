@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17",
+ "aggiornato": "2026-12-24",
  "dati": {
   "beta": 0.736,
   "bilancio_annuale": {
@@ -13,30 +13,30 @@
   "country": "Italy",
   "currency": "EUR",
   "debito_netto": 35579801600,
-  "dividendYield": 4.98,
+  "dividendYield": 4.72,
   "earningsGrowth": 0.302,
   "fiftyTwoWeekHigh": 29.22,
   "fiftyTwoWeekLow": 14.98,
   "financialCurrency": "EUR",
-  "forwardPE": 13.5187,
+  "forwardPE": 14.1166,
   "grossMargins": 0.0,
   "industry": "Banks - Regional",
   "longBusinessSummary": "Mediobanca Banca di Credito Finanziario S.p.A., together with its subsidiaries, provides various banking products and services in Italy, Other European countries, the United States, Asia, and internationally. It operates through Wealth Management, Consumer Finance, Corporate and Investment Banking, Insurance - Principal Investing, and Holding Functions segments. The Wealth Management segment offers portfolio management, asset management, and management services to private banking and premier customers. Its Consumer Finance segment provides a range of consumer credit products, including personal and special-purpose loans, salary-or pension-backed finances, and credit cards, as well as Pagolight, a buy-now-pay-later solution. The Corporate and Investment Banking segment offers lending, capital market, advisory, and trading services; and specialty finance services, such as factoring and credit management services. Its Insurance - Principal Investing segment engages in equity investment…",
   "longName": "Mediobanca Banca di Credito Finanziario S.p.A.",
-  "marketCap": 20615766016,
+  "marketCap": 21527539712,
   "numberOfAnalystOpinions": 3,
   "operatingMargins": 0.5986,
   "payoutRatio": 0.8079,
-  "priceToBook": 1.7425,
+  "priceToBook": 1.8195,
   "profitMargins": 0.4178,
   "quoteType": "EQUITY",
-  "recommendationKey": "hold",
+  "recommendationKey": "none",
   "revenueGrowth": 0.148,
   "sector": "Financial Services",
   "targetMeanPrice": 26.4,
   "totalCash": 21510799360,
   "totalDebt": 57090600960,
-  "trailingPE": 15.8696
+  "trailingPE": 16.5714
  },
  "v": 3
 }

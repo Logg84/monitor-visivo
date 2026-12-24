@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17",
+ "aggiornato": "2026-12-24",
  "dati": {
   "beta": 1.728,
   "bilancio_annuale": {
@@ -28,24 +28,24 @@
   "debito_netto": 8311000576,
   "debito_netto_su_ebitda": 0.78,
   "debtToEquity": 52.604,
-  "dividendYield": 2.34,
+  "dividendYield": 2.19,
   "ebitda": 10620000256,
-  "enterpriseToEbitda": 16.622,
+  "enterpriseToEbitda": 17.393,
   "fiftyTwoWeekHigh": 259.92,
   "fiftyTwoWeekLow": 121.99,
   "financialCurrency": "USD",
-  "forwardPE": 13.8359,
+  "forwardPE": 13.5765,
   "freeCashflow": 9107125248,
   "grossMargins": 0.531,
   "industry": "Semiconductors",
   "longBusinessSummary": "QUALCOMM Incorporated engages in the development and commercialization of foundational technologies for the wireless industry in China, the United States, South Korea, and internationally. It operates through three segments: Qualcomm CDMA Technologies (QCT); Qualcomm Technology Licensing (QTL); and Qualcomm Strategic Initiatives (QSI). The QCT segment develops and supplies integrated circuits and system software with connectivity and computing technologies for use in mobile devices; automotive systems for connectivity, digital cockpit, and ADAS/AD; and IoT, including personal AI and compute devices and industrial, networking, and robotics products. The QTL segment grants licenses or provides rights to use portions of its intellectual property portfolio, which include various patent rights useful in the manufacture and sale of wireless products comprising products implementing LTE, and/or OFDMA-based 5G products and derivatives; and grants licenses to use cellular standard-essential…",
   "longName": "QUALCOMM Incorporated",
-  "marketCap": 179770687488,
-  "numberOfAnalystOpinions": 28,
+  "marketCap": 176400203776,
+  "numberOfAnalystOpinions": 29,
   "operatingCashflow": 11144999936,
   "operatingMargins": 0.2085,
   "payoutRatio": 0.285,
-  "priceToBook": 5.9244,
+  "priceToBook": 5.8133,
   "profitMargins": 0.316,
   "quickRatio": 0.992,
   "quoteType": "EQUITY",
@@ -54,10 +54,10 @@
   "returnOnEquity": 0.5281,
   "revenueGrowth": -0.084,
   "sector": "Technology",
-  "targetMeanPrice": 185.4286,
+  "targetMeanPrice": 188.8621,
   "totalCash": 7680999936,
   "totalDebt": 15992000512,
-  "trailingPE": 13.2291
+  "trailingPE": 12.9811
  },
  "v": 3
 }

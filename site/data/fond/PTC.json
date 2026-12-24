@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17",
+ "aggiornato": "2026-12-24",
  "dati": {
   "beta": 0.901,
   "bilancio_annuale": {
@@ -31,22 +31,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": -0.5,
   "ebitda": 1043283968,
-  "enterpriseToEbitda": 22.033,
+  "enterpriseToEbitda": 22.08,
   "fiftyTwoWeekHigh": 197.15,
   "fiftyTwoWeekLow": 108.5,
   "financialCurrency": "USD",
-  "forwardPE": 19.6629,
+  "forwardPE": 19.6879,
   "freeCashflow": 861373760,
   "grossMargins": 0.8329,
   "industry": "Software - Application",
   "longBusinessSummary": "PTC Inc. operates as software company in the Americas, Europe, and the Asia Pacific. The company provides Windchill, a suite that manages all aspects of the product development lifecycle(PLM) that provides real-time information sharing, dynamic data visualization, collaborate across geographically distributed teams, and enabling manufacturers to elevate product development, manufacturing, field service, and end-of-life processes; ServiceMax, a service lifecycle management solutions enable companies to asset uptime with optimized in-person and remote service and technician productivity with mobile tools, and deliver metrics; and Arena, a SaaS PLM solution enables product teams to collaborate virtually to share product and quality information with internal teams and supply chain partners and deliver products to customers. It offers Codebeamer, an application lifecycle management for products and software development; Servigistics, a service parts management solution; and FlexPLM, a…",
   "longName": "PTC Inc.",
-  "marketCap": 21444261888,
+  "marketCap": 21471518720,
   "numberOfAnalystOpinions": 14,
   "operatingCashflow": 898609024,
   "operatingMargins": 0.3456,
   "payoutRatio": 0.0,
-  "priceToBook": 6.262,
+  "priceToBook": 6.27,
   "profitMargins": 0.378,
   "quickRatio": 0.986,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 201.7143,
   "totalCash": 232852000,
   "totalDebt": 1796830976,
-  "trailingPE": 22.0258
+  "trailingPE": 22.0538
  },
  "v": 3
 }

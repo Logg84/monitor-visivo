@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17",
+ "aggiornato": "2026-12-24",
  "dati": {
   "beta": 0.566,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 19628999680,
   "debito_netto_su_ebitda": 1.91,
   "debtToEquity": 57.624,
-  "dividendYield": 3.05,
+  "dividendYield": 3.08,
   "earningsGrowth": 1.056,
   "ebitda": 10279999488,
-  "enterpriseToEbitda": 13.202,
+  "enterpriseToEbitda": 13.179,
   "fiftyTwoWeekHigh": 106.2,
   "fiftyTwoWeekLow": 73.31,
   "financialCurrency": "USD",
-  "forwardPE": 14.5787,
+  "forwardPE": 14.9351,
   "freeCashflow": 6567875072,
   "grossMargins": 0.6502,
   "industry": "Medical Devices",
   "longBusinessSummary": "Medtronic plc develops, manufactures, and sells device-based medical therapies to healthcare systems, physicians, clinicians, and patients in the United States, Ireland, and internationally. It operates through three segments: The Cardiovascular Portfolio, Neuroscience Portfolio, and Medical Surgical Portfolio. The Cardiovascular Portfolio segment offers implantable cardiac pacemakers, cardioverter defibrillators, and cardiac resynchronization therapy devices; cardiac ablation products; insertable cardiac monitor systems; TYRX products; and remote monitoring and patient-centered software. It also provides aortic valves, surgical valve replacement and repair products, endovascular stent grafts and accessories, and transcatheter pulmonary valves, left atrial appendage exclusion systems, extracorporeal membrane oxygenation (ECMO) systems and percutaneous coronary intervention products, percutaneous angioplasty balloons, and endovenous products. The Neuroscience Portfolio segment offers…",
   "longName": "Medtronic plc",
-  "marketCap": 114533064704,
+  "marketCap": 115600031744,
   "numberOfAnalystOpinions": 28,
   "operatingCashflow": 8832000000,
   "operatingMargins": 0.1942,
   "payoutRatio": 0.55,
-  "priceToBook": 2.3798,
+  "priceToBook": 2.4456,
   "profitMargins": 0.1755,
   "quickRatio": 1.269,
   "quoteType": "EQUITY",
@@ -55,10 +55,10 @@
   "returnOnEquity": 0.1391,
   "revenueGrowth": 0.045,
   "sector": "Healthcare",
-  "targetMeanPrice": 108.0714,
+  "targetMeanPrice": 108.0,
   "totalCash": 7731999744,
   "totalDebt": 27360999424,
-  "trailingPE": 22.9459
+  "trailingPE": 18.1619
  },
  "v": 3
 }

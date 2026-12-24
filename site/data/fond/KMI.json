@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17",
+ "aggiornato": "2026-12-24",
  "dati": {
   "beta": 0.589,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 32477000192,
   "debito_netto_su_ebitda": 4.23,
   "debtToEquity": 101.736,
-  "dividendYield": 3.85,
+  "dividendYield": 3.74,
   "earningsGrowth": 0.216,
   "ebitda": 7680000000,
-  "enterpriseToEbitda": 13.358,
+  "enterpriseToEbitda": 14.269,
   "fiftyTwoWeekHigh": 34.81,
-  "fiftyTwoWeekLow": 26.31,
+  "fiftyTwoWeekLow": 26.59,
   "financialCurrency": "USD",
-  "forwardPE": 20.9795,
+  "forwardPE": 22.529,
   "freeCashflow": 1578499968,
   "grossMargins": 0.4865,
   "industry": "Oil & Gas Midstream",
   "longBusinessSummary": "Kinder Morgan, Inc. operates as an energy infrastructure company primarily in North America. It operates through Natural Gas Pipelines, Products Pipelines, Terminals, and CO2 segments. The Natural Gas Pipelines segment owns and operates interstate and intrastate natural gas pipeline, and storage systems; natural gas gathering systems and natural gas processing and treating facilities; natural gas liquids fractionation facilities and transportation systems; and liquefied natural gas gasification, liquefaction, and storage facilities. The Products Pipelines segment owns and operates refined petroleum products, and crude oil and condensate pipelines; and associated product terminals and petroleum pipeline transmix facilities. The Terminals segment owns and/or operates liquids and bulk terminals that stores and handles various commodities, including gasoline, diesel fuel, renewable fuel and feedstocks, chemicals, ethanol, metals, and petroleum coke; and owns tankers. The CO2 segment…",
   "longName": "Kinder Morgan, Inc.",
-  "marketCap": 70819069952,
+  "marketCap": 75875983360,
   "numberOfAnalystOpinions": 22,
   "operatingCashflow": 6733000192,
   "operatingMargins": 0.2858,
   "payoutRatio": 0.7284,
-  "priceToBook": 2.2414,
+  "priceToBook": 2.4015,
   "profitMargins": 0.1964,
   "quickRatio": 0.486,
   "quoteType": "EQUITY",
@@ -55,10 +55,10 @@
   "returnOnEquity": 0.1143,
   "revenueGrowth": 0.093,
   "sector": "Energy",
-  "targetMeanPrice": 37.4091,
+  "targetMeanPrice": 37.4545,
   "totalCash": 920000000,
   "totalDebt": 33397000192,
-  "trailingPE": 19.6235
+  "trailingPE": 21.0247
  },
  "v": 3
 }
