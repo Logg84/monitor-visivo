@@ -138,7 +138,7 @@
     ["Settore", ["Settore", "Sector", "SectorETF", "SectorScore", "Δ EW−CW", "Vento", "Sotto-settore", "SottoScore", "SottoΔ", "Z_Sconto_Settore", "Z_Medio_Settore"]],
     ["Bonus (somma di lettura)", ["Bonus_Settore", "Bonus_Confluenza", "Bonus_Sifrediana", "Bonus_Insider", "Bonus_WI", "Bonus_Regime", "Bonus_Volatilita", "Bonus_Compresso", "Bonus_Totale"]],
   ];
-  const ETI_X = { Z1c: "POC (centro zona 1)", VWA1: "VWAP ancorato 1", VWA2: "VWAP ancorato 2", VWA3: "VWAP ancorato 3", Seg_Punti: "Punti del segnale", H_ROE: "ROE", H_DE: "Debito/Equity", H_Margine: "Margine", H_Crescita: "Crescita", H_FCF: "Free cash flow", "DD%": "Drawdown max 5a %", "DD_2a%": "Drawdown 2a %" };
+  const ETI_X = { Z1c: "POC (centro zona 1)", VWA1: "VWAP ancorato 1", VWA2: "VWAP ancorato 2", VWA3: "VWAP ancorato 3", Seg_Punti: "Punti del segnale", H_ROE: "ROE", H_DE: "Debito/Equity", H_Margine: "Margine", H_Crescita: "Crescita", H_FCF: "Free cash flow", "DD%": "Dal massimo di 5 anni %", "DD_2a%": "Dal massimo di 2 anni %" };
   const fx = (v) => (typeof v === "boolean" ? (v ? "sì" : "no") : typeof v === "number" ? (Number.isInteger(v) ? String(v) : v.toFixed(2)) : String(v));
   function dettaglioCompleto(g) {
     const sc = scr[g.ticker], w = wl[g.ticker], box = eEl("details", "dettaglio");
@@ -224,16 +224,21 @@
     const pos = posizione(b), ti = titoli[g.ticker];
     const voci = [
       ["Range", `${fmt(b.bottom)} – ${fmt(b.top)}`],
-      ["Ampiezza", pct(b.ampiezza)],
-      ["Dal minimo", `${b.barre} barre`],
       ["Ultima chiusura", fmt(b.ultimo)],
       ["Posizione nel range", pos == null ? "–" : pct(pos)],
-      ["Swing (min/max)", `${b.swing_minimi ?? "–"} / ${b.swing_massimi ?? "–"}`],
-      ["ATH", ti ? `${fmt(ti.ath)} (${ti.ath_data})` : "–"],
-      ["Distanza da ATH", ti ? pct(ti.dist_ath, 1) : "–"],
-      ["Calo prima della base", pct(b.calo)],
+      ["Dal massimo storico", ti ? pct(ti.dist_ath, 1) : "–"],
     ];
-    for (const [k, v] of voci) { const d = eEl("div"); d.append(eEl("span", null, k), eEl("b", null, v)); dati.append(d); }
+    const altre = [
+      ["Ampiezza del range", pct(b.ampiezza)],
+      ["Durata", `${b.barre} barre`],
+      ["Calo prima della base", pct(b.calo)],
+      ["Massimo storico", ti ? `${fmt(ti.ath)} (${ti.ath_data})` : "–"],
+      ["Oscillazioni (min/max)", `${b.swing_minimi ?? "–"} / ${b.swing_massimi ?? "–"}`],
+    ];
+    const metti = (dove, elenco) => { for (const [k, v] of elenco) { const d = eEl("div"); d.append(eEl("span", null, k), eEl("b", null, v)); dove.append(d); } };
+    metti(dati, voci);
+    const piu = eEl("details", "piu"), griglia = eEl("div", "dati");
+    metti(griglia, altre); piu.append(eEl("summary", null, "Altri dati"), griglia);
     const nota = eEl("p", "nota");
     nota.textContent = b.stato === "in_range"
       ? `Range congelato dal ${b.congelato_il ?? "—"}. Alert se una chiusura ${NOME_TF[tf].toLowerCase()} esce da ${fmt(b.bottom)}–${fmt(b.top)}.`
@@ -257,7 +262,7 @@
     if (window.Ricerca) az.append(window.Ricerca.bottone(g.ticker, (titoli[g.ticker] || {}).nome || (scr[g.ticker] || {}).nome, "link"));
     card.append(testa, box);
     if (scr[g.ticker] || wl[g.ticker]) card.append(barraLivelli(g));
-    card.append(dati, nota, az, dettaglioCompleto(g));
+    card.append(dati, piu, nota, az, dettaglioCompleto(g));
     if (g.ai) card.append(pannelloAI(g.ai));
     g.box = box;
   }

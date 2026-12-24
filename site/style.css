@@ -150,8 +150,9 @@ main.col>p.muted{max-width:none}
 
 /* Tabelle → card verticali su schermi stretti (cardmobile.js mette data-label e la classe .cm) */
 @media (max-width:640px){
-  .tabella-wrap{overflow-x:visible}
-  table.cm,table.cm tbody{display:block}
+  .tabella-wrap:has(> table.cm){overflow-x:visible}
+  table.cm,table.cm tbody,table.cm caption{display:block}
+  table.cm caption{text-align:left;padding-bottom:6px}
   table.cm thead{display:none}
   table.cm tr{display:block;border:1px solid var(--bordo);border-radius:10px;padding:6px 12px;margin:0 0 10px;background:var(--superficie)}
   table.cm td{display:flex;justify-content:space-between;align-items:baseline;gap:12px;border:0;padding:3px 0;white-space:normal;text-align:right;min-width:0}
@@ -214,3 +215,10 @@ body{padding-left:260px;padding-right:28px}
   .su{bottom:80px}
 }
 @media print{.menu,.barra,.sotto,.apri,.tema{display:none!important}body{padding:0 16px}}
+
+/* intestazioni interne e spiegazioni richiudibili */
+.come{max-width:1500px;margin:0 auto 12px;font-size:13px}.come summary{cursor:pointer;color:var(--accento);width:max-content;max-width:100%}
+.come>p,.come>div{margin:6px 0 0;max-width:80ch;color:var(--muto)}
+main.col>.come{margin-left:0;margin-right:0}
+.piu{margin-top:8px;font-size:13px}.piu summary{cursor:pointer;color:var(--accento);width:max-content}.piu .dati{margin-top:8px}
+.card.schermo .piu{flex:none}

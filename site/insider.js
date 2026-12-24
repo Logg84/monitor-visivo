@@ -56,8 +56,8 @@
     const righe = V[vista];
     document.querySelectorAll("#tronca").forEach((e) => e.remove());
     const tx = vista === "tx";
-    const testa = tx ? ["Ticker", "Nome", "Data", "fa", "Insider · ruolo", "Importo", "Op.", "10b5", "Clu", "N.👔", "Cap", "Mkt cap", "Eseg $", "DD max 5a", "RSI", "Wyckoff", "Segnale", "Rilev.", "SEC"]
-      : ["Ticker", "Nome", "Ultimo", "fa", "Insider principale", "N.👔", "Acq.", "Totale", "Clu", "Cap", "Mkt cap", "Prezzo", "DD max 5a", "RSI", "Wyckoff", "Segnale", "Rilev.", "👀", "SEC"];
+    const testa = tx ? ["Ticker", "Nome", "Data", "fa", "Insider · ruolo", "Importo", "Op.", "10b5", "Clu", "N.👔", "Cap", "Mkt cap", "Eseg $", "Dal massimo (5 anni)", "RSI", "Wyckoff", "Segnale", "Rilev.", "SEC"]
+      : ["Ticker", "Nome", "Ultimo", "fa", "Insider principale", "N.👔", "Acq.", "Totale", "Clu", "Cap", "Mkt cap", "Prezzo", "Dal massimo (5 anni)", "RSI", "Wyckoff", "Segnale", "Rilev.", "👀", "SEC"];
     const cella = (r) => tx
       ? [r.Ticker, r.Nome, dmy(r.Data), r.gf + " g", chi(r), usd(r["Importo_$"]), (num(r.Operazioni) ?? 1) > 1 ? "×" + r.Operazioni : "", (num(r.Pianificato_10b5) ?? 0) > 0 ? "📋" : "",
         r.Cluster ? "✅" : "", r.Insider_distinti ?? "", r.Fascia, cap(r["MarketCap_$"]), num(r.Prezzo_exec) === null ? "n/d" : num(r.Prezzo_exec).toFixed(2), dd(r), r.RSI ?? "", r.Wyckoff, r.Segnale, r.Rilevanza ?? "", linkA(r.Link_EDGAR, "🔗")]

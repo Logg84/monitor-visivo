@@ -51,7 +51,7 @@ window.Trade = (cfg) => {
     const r = righe.find((x) => x.ID === sel);
     if (!r || !puo) { $("det").innerHTML = ""; return; }
     const c = r.Stato === "Chiuso", v = (k) => esc(r[k] ?? "");
-    $("det").innerHTML = `<div class="box"><h3>✏️ ${esc(r.Ticker)} — ${c ? "trade chiuso" : "gestisci trade"}</h3><form id="f-ed">
+    $("det").innerHTML = `<div class="box"><h3>${esc(r.Ticker)} — ${c ? "trade chiuso" : "gestisci trade"}</h3><form id="f-ed">
       <label>Prezzo ingresso<input id="e-p" type="number" step="any" min="0" value="${v("Prezzo_Ingresso")}"></label><label>Quantità<input id="e-q" type="number" step="any" min="0" value="${v("Quantita")}"></label>
       <label>Stop loss<input id="e-sl" type="number" step="any" min="0" value="${v("SL")}"></label><label>TP1<input id="e-tp1" type="number" step="any" min="0" value="${v("TP1")}"></label><label>TP2<input id="e-tp2" type="number" step="any" min="0" value="${v("TP2")}"></label><label>TP3<input id="e-tp3" type="number" step="any" min="0" value="${v("TP3")}"></label>
       ${cfg.condiviso ? `<label>Comm. ingresso €<input id="e-ci" type="number" step="any" min="0" value="${v("Comm_Ingresso")}"></label><label>Comm. uscita €<input id="e-cu" type="number" step="any" min="0" value="${v("Comm_Uscita")}"></label><label>Costi extra €<input id="e-ce" type="number" step="any" min="0" value="${v("Costi_Extra")}"></label><label>Motivazione<input id="e-m" class="largo" value="${v("Motivazione")}"></label>` : `<label>Note<input id="e-n" class="largo" value="${v("Note")}"></label>`}

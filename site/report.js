@@ -14,7 +14,7 @@
     const fav = R.settori_favoriti || [], col = {}; fav.forEach((s, i) => { col[s] = PAL[i % PAL.length]; });
     const cs = (s) => hex(col[s] || "#64748b");
     $("hero").hidden = false;
-    $("hero").innerHTML = `<div><h2>📰 Report quindicinale</h2><p>Report del ${esc(R.data)} · dati di screening del ${esc(R.dati_screening || "n/d")}</p></div>
+    $("hero").innerHTML = `<div><h2>Report quindicinale</h2><p>Report del ${esc(R.data)} · dati di screening del ${esc(R.dati_screening || "n/d")}</p></div>
       <div class="badge-reg" style="background:${hex(COL_REG[g.nome])}">${esc(g.nome || "Regime n/d")}</div>`;
     const html = [];
     html.push(`<section class="rep-sez s1"><h2><span class="num">1</span> Regime in breve</h2>

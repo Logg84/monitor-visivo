@@ -17,14 +17,14 @@
 <body>
 <header class="top">
   <div class="titolo">
-    <h1>🤖 Briefing per un LLM</h1>
+    <h1>Briefing per un LLM</h1>
     <p id="sottotitolo" class="muted">Caricamento…</p>
   </div>
   <nav class="menu" id="menu" aria-label="Pagine"></nav>
 </header>
 <main class="col">
   <section class="box">
-    <p>Un unico file Markdown con regime, settori, indici, screening, insider e calendario, scritto a tabelle e unità esplicite per essere letto da un LLM esterno (quello che usi tu). Scaricalo o copialo e daglielo come punto di partenza.</p>
+    <details class="come"><summary>Che cos'è</summary><p>Un unico file Markdown con regime, settori, indici, screening, insider e calendario, scritto a tabelle e unità esplicite per essere letto da un LLM esterno (quello che usi tu). Scaricalo o copialo e daglielo come punto di partenza.</p></details>
     <div class="opz">
       <label><input type="checkbox" id="o-ist" checked> Includi le istruzioni per l'LLM (cerca anche fuori dal file)</label>
       <label><input type="checkbox" id="o-wl" checked> Includi la mia watchlist</label>
@@ -36,13 +36,13 @@
       <button type="button" class="btn" id="ai" disabled>✨ Analisi AI</button>
       <span id="info" class="muted"></span>
     </p>
-    <p class="muted" id="nota-ai">«Analisi AI» legge questo stesso briefing (senza le istruzioni per l'LLM) con il motore AI del portale e ne fa una sintesi: usa solo i dati del file, senza cercare notizie sul web. Premendolo, il testo mostrato qui sotto (watchlist e portafoglio inclusi, se spuntati) viene inviato al motore AI.</p>
+    <details class="come"><summary>Cosa fa «Analisi AI»</summary><p class="muted" id="nota-ai">«Analisi AI» legge questo stesso briefing (senza le istruzioni per l'LLM) con il motore AI del portale e ne fa una sintesi: usa solo i dati del file, senza cercare notizie sul web. Premendolo, il testo mostrato qui sotto (watchlist e portafoglio inclusi, se spuntati) viene inviato al motore AI.</p></details>
     <p id="chat-esterne">Oppure usa la chat gratuita di un altro LLM (con ricerca sul web):
       <button type="button" class="btn sec" data-chat="https://chat.deepseek.com/" disabled>DeepSeek</button>
       <button type="button" class="btn sec" data-chat="https://chat.qwen.ai/" disabled>Qwen</button>
       <button type="button" class="btn sec" data-chat="https://chat.z.ai/" disabled>GLM</button>
     </p>
-    <p class="muted" id="nota-chat">Il pulsante copia il briefing completo (con le istruzioni per l'LLM) e apre la chat in una nuova scheda: incolla con Ctrl+V (su telefono: tieni premuto → Incolla). Se la chat rifiuta un testo così lungo, usa «Scarica .md» e allegalo come file. Il testo va a quel servizio: togli la spunta a watchlist e portafoglio se non vuoi condividerli.</p>
+    <details class="come"><summary>Come usare un altro LLM</summary><p class="muted" id="nota-chat">Il pulsante copia il briefing completo (con le istruzioni per l'LLM) e apre la chat in una nuova scheda: incolla con Ctrl+V (su telefono: tieni premuto → Incolla). Se la chat rifiuta un testo così lungo, usa «Scarica .md» e allegalo come file. Il testo va a quel servizio: togli la spunta a watchlist e portafoglio se non vuoi condividerli.</p></details>
     <div id="esito-ai" class="ai" hidden aria-live="polite"></div>
   </section>
   <div id="avviso" class="avv" hidden></div>

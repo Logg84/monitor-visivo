@@ -22,15 +22,15 @@
 </head>
 <body>
 <header class="top">
-  <div class="titolo"><h1>🤝 Portafoglio condiviso</h1><p id="sottotitolo" class="muted">Caricamento…</p></div>
+  <div class="titolo"><h1>Portafoglio condiviso</h1><p id="sottotitolo" class="muted">Caricamento…</p></div>
   <nav class="menu" id="menu" aria-label="Pagine"></nav>
 </header>
 <main class="col">
-  <p class="muted">I trade REALI del master del gruppo, inseriti a mano: lo vedono tutti, lo modifica solo chi è abilitato. P&amp;L al netto dei costi Trade Republic (1 € a ordine di default). Ogni nuovo trade, chiusura o cambio di SL/TP genera un avviso Telegram. <b>Registro delle operazioni, non consulenza né invito a replicarle.</b></p>
+  <details class="come"><summary>Come funziona</summary><p class="muted">I trade REALI del master del gruppo, inseriti a mano: lo vedono tutti, lo modifica solo chi è abilitato. P&amp;L al netto dei costi Trade Republic (1 € a ordine di default). Ogni nuovo trade, chiusura o cambio di SL/TP genera un avviso Telegram. <b>Registro delle operazioni, non consulenza né invito a replicarle.</b></p></details>
   <div id="esito"></div>
   <div class="kpis" id="kpi"></div>
   <div class="tabella-wrap"><table id="tab"></table></div>
-  <div id="blocco-add" class="box" hidden><h3>➕ Aggiungi un trade</h3>
+  <div id="blocco-add" class="box" hidden><h3>Aggiungi un trade</h3>
     <form id="f-add"><label>Ticker<input id="a-t" required></label><label>Direzione<select id="a-d"><option>Long</option><option>Short</option></select></label><label>Data ingresso<input id="a-dt" type="date" required></label><label>Prezzo ingresso<input id="a-p" type="number" step="any" min="0" required></label><label>Quantità<input id="a-q" type="number" step="any" min="0" required></label><label>Stop loss<input id="a-sl" type="number" step="any" min="0"></label><label>TP1<input id="a-tp1" type="number" step="any" min="0"></label><label>TP2<input id="a-tp2" type="number" step="any" min="0"></label><label>TP3<input id="a-tp3" type="number" step="any" min="0"></label><label>Comm. ingresso € (vuoto = 1)<input id="a-ci" type="number" step="any" min="0"></label><label>Costi extra €<input id="a-ce" type="number" step="any" min="0"></label><label>Motivazione<input id="a-m" class="largo"></label><button class="az pri" type="submit">Aggiungi</button></form></div>
   <div id="det"></div>
   <p class="muted" id="disclaimer">Simulazione a scopo di studio: registro delle operazioni del master, non è consulenza finanziaria né un invito a replicarle. Risultati passati non garantiscono risultati futuri.</p>

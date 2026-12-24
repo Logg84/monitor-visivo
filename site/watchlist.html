@@ -26,15 +26,15 @@
 </head>
 <body>
 <header class="top">
-  <div class="titolo"><h1>👀 Watchlist</h1><p id="sottotitolo" class="muted">Caricamento…</p></div>
+  <div class="titolo"><h1>Watchlist</h1><p id="sottotitolo" class="muted">Caricamento…</p></div>
   <nav class="menu" id="menu" aria-label="Pagine"></nav>
 </header>
 <main class="col">
-  <p class="muted intro">La tua watchlist personale: ognuno vede e modifica solo la propria. Lettura, mai ordine.</p>
-  <details class="come"><summary>ℹ️ Come funziona</summary>
+  <details class="come"><summary>Come funziona</summary>
+    <p class="muted intro">La tua watchlist personale: ognuno vede e modifica solo la propria. Lettura, mai ordine.</p>
     <p class="muted">👤 manuale = inserito da te; 🤖 auto = aggiunto dal sistema. Puoi togliere qualsiasi titolo col pulsante 🗑️ in fondo alla riga. Le modifiche vengono salvate come commit nel repo privato. Clicca una riga per modificare livelli e data target.</p></details>
   <div id="esito"></div>
-  <div class="box"><h3>➕ Aggiungi titolo (👤 manuale)</h3>
+  <div class="box"><h3>Aggiungi titolo (👤 manuale)</h3>
     <form id="f-add"><label>Ticker (es. CPR.MI o CPR)<input id="a-t" required></label><label>L1 (supporto forte)<input id="a-l1" type="number" step="any" min="0"></label><label>L2 (supporto medio)<input id="a-l2" type="number" step="any" min="0"></label><label>L3 (resistenza)<input id="a-l3" type="number" step="any" min="0"></label><label>Data target (alert)<input id="a-td" type="date"></label><button class="az pri" type="submit">Aggiungi</button></form>
     <p class="muted">Il ticker va scritto come su Yahoo Finance (suffisso di borsa incluso). Settore e VWAP li compila il sistema alla prossima riconciliazione. L1/L2/L3 sono livelli personali, non entrano nei calcoli; se sono in ordine strano o lontani dal prezzo compare «⚠️ livelli?» (puoi aver sbagliato una cifra).</p></div>
   <section class="controlli" aria-label="Filtri">

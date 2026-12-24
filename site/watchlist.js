@@ -51,7 +51,7 @@
     $("conteggio").textContent = `${d.length} su ${tot.length}`;
     $("kpi").innerHTML = [["Titoli", tot.length], ["👤 manuali", tot.filter((e) => e.origin === "manual").length], ["🤖 auto", tot.filter((e) => e.origin !== "manual").length],
       ["Da rivedere", tot.filter(rivedere).length], ["Con data target", tot.filter((e) => e.target_date).length]].map(([k, v]) => `<div><span>${k}</span><b>${v}</b></div>`).join("");
-    const testa = ["Ticker", "Orig.", "Settore", "Livelli personali", "Data target", "Rivisto", "Segnale", "Punti", "Prezzo", "Live", ...(Object.keys(tvLiv).length ? ["vs livello TV"] : []), "DD%", "RSI", "Wyckoff", "Dati", ""];
+    const testa = ["Ticker", "Orig.", "Settore", "Livelli personali", "Data target", "Rivisto", "Segnale", "Punti", "Prezzo", "Live", ...(Object.keys(tvLiv).length ? ["vs livello TV"] : []), "Dal massimo", "RSI", "Wyckoff", "Dati", ""];
     $("tab").innerHTML = `<thead><tr>${testa.map((t) => `<th>${t}</th>`).join("")}</tr></thead><tbody>` + (d.length ? d.map((e) => {
       const x = scr[e.ticker] || {}, ex = x.extra || {};
       return `<tr class="cl${classeRiga(x)}${e.ticker === sel ? " sel" : ""}" data-t="${esc(e.ticker)}"><td><b class="tk" data-scheda="${esc(e.ticker)}">${esc(e.ticker)}</b></td><td>${e.origin === "manual" ? "👤" : "🤖"}</td><td>${taglia(nomeSett(e))}</td><td>${taglia(lv(e)) || "–"}${avvisoLivelli(e, ex)}</td>
@@ -64,7 +64,7 @@
     const e = W.entries.find((x) => x.ticker === sel);
     if (!e) { $("det").innerHTML = ""; return; }
     const l = e.levels || {};
-    $("det").innerHTML = `<div class="box"><h3>✏️ ${esc(e.ticker)} — livelli, data target e azioni</h3>
+    $("det").innerHTML = `<div class="box"><h3>${esc(e.ticker)} — livelli, data target e azioni</h3>
       <p class="muted">${e.origin === "manual" ? "👤 inserito a mano" : "🤖 gestito dal sistema (esce solo con la regola delle 5 chiusure)"} · creato ${esc(dmy(e.created))} · settore ${esc(nomeSett(e))}${e.sub ? " / " + esc(e.sub) : ""} · POC ${fmt(e.poc)} · VWAP ${fmt(e.vwap)}</p>
       <form id="f-ed"><label>L1 (supporto forte)<input id="e-l1" type="number" step="any" min="0" value="${l.L1 ?? ""}"></label><label>L2 (supporto medio)<input id="e-l2" type="number" step="any" min="0" value="${l.L2 ?? ""}"></label><label>L3 (resistenza)<input id="e-l3" type="number" step="any" min="0" value="${l.L3 ?? ""}"></label>
       <label>Data target (alert Telegram)<input id="e-td" type="date" value="${esc(e.target_date || "")}"></label><button class="az pri" type="submit">Salva</button>

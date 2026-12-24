@@ -21,13 +21,13 @@
   function settori() {
     const c = D.corrente, reg = c.regime, mm = D.parametri.min_mesi;
     const cs = D.studio.filter((r) => r.regime === reg && r[misura] !== null && r[misura] !== undefined).map((r) => ({ ...r, valido: r.mesi >= mm }));
-    let h = `<h2>💹 Settori e regime «${esc(reg)}»</h2><p class="muted">Cosa è successo storicamente ai settori americani (ETF SPDR) nel mese <b>successivo</b> ai mesi trascorsi in questo regime.</p>
+    let h = `<h2>Settori e regime «${esc(reg)}»</h2><p class="muted">Cosa è successo storicamente ai settori americani (ETF SPDR) nel mese <b>successivo</b> ai mesi trascorsi in questo regime.</p>
       <div class="seg" role="group"><button data-m="media" aria-pressed="${misura === "media"}">Rispetto all'S&amp;P 500</button><button data-m="assoluto" aria-pressed="${misura === "assoluto"}">Rendimento assoluto</button></div>`;
     if (!cs.length) return h + `<div class="box muted">Studio non disponibile per questo regime.</div>`;
     const ok = cs.filter((r) => r.valido).sort((a, b) => b[misura] - a[misura]);
     const su = ok.filter((r) => r[misura] > 0).slice(0, 4), giu = ok.filter((r) => r[misura] < 0).slice(-4).reverse();
     const li = (a) => a.map((r) => `${esc(r.settore)} (${esc(r.etf)}) <b>${f(r[misura])}%</b>`).join("<br>") || "Nessuno.";
-    h += `<div class="lista"><div class="box su"><b>🟢 Storicamente avanti</b><br>${li(su)}</div><div class="box giu"><b>🔴 Storicamente indietro</b><br>${li(giu)}</div></div>`;
+    h += `<div class="lista"><div class="box avanti"><b>🟢 Storicamente avanti</b><br>${li(su)}</div><div class="box indietro"><b>🔴 Storicamente indietro</b><br>${li(giu)}</div></div>`;
     const v = [...cs].sort((a, b) => a[misura] - b[misura]), mx = Math.max(...v.map((r) => Math.abs(r[misura])), 0.01);
     h += `<div class="box">` + v.map((r) => {
       const w = Math.abs(r[misura]) / mx * 50, pos = r[misura] > 0;
@@ -51,7 +51,7 @@
     const get = (s, g) => D.studio.find((r) => r.settore === s && r.regime === g);
     const mx = Math.max(...D.studio.map((r) => Math.abs(r[misura] ?? 0)), 0.01);
     const bg = (v) => v === null || v === undefined ? "" : `background:${v > 0 ? "rgba(63,185,80," : "rgba(248,81,73,"}${(0.12 + 0.55 * Math.abs(v) / mx).toFixed(2)})`;
-    return `<h2>🔥 Tutti i regimi a confronto</h2><div class="tabella-wrap"><table class="heat"><thead><tr><th>Settore</th>` + regs.map((g) => `<th>${esc(D.parametri.icone[g])} ${esc(g)}</th>`).join("") + `</tr></thead><tbody>` +
+    return `<h2>Tutti i regimi a confronto</h2><div class="tabella-wrap"><table class="heat"><thead><tr><th>Settore</th>` + regs.map((g) => `<th>${esc(D.parametri.icone[g])} ${esc(g)}</th>`).join("") + `</tr></thead><tbody>` +
       sett.map((s) => `<tr><td>${esc(s)}</td>` + regs.map((g) => { const r = get(s, g); const v = r ? r[misura] : null;
         return `<td class="${g === D.corrente.regime ? "cur" : ""}" style="${bg(v)}">${v === null || v === undefined ? "" : f(v) + `<br><span class="muted">(${r.mesi} m)</span>`}</td>`; }).join("") + `</tr>`).join("") +
       `</tbody></table></div><p class="muted">Celle: % al mese del mese SUCCESSIVO e numero di mesi (m). La colonna con il bordo è il regime di oggi. Controllo sul passato dentro lo stesso campione usato per definire i regimi: indica una tendenza, non una prova.</p>`;
@@ -83,7 +83,7 @@
     const h = D.storico.filter((r) => r.regime);
     if (!h.length) return "";
     const q = {}; h.forEach((r) => { q[r.regime] = (q[r.regime] || 0) + 1; });
-    return `<h2>🕰️ Storico dei regimi</h2><div class="box"><p>Mesi per regime: ` + D.parametri.regimi.map((r) => `${esc(D.parametri.icone[r])} ${esc(r)}: <b>${q[r] || 0}</b>`).join(" · ") +
+    return `<h2>Storico dei regimi</h2><div class="box"><p>Mesi per regime: ` + D.parametri.regimi.map((r) => `${esc(D.parametri.icone[r])} ${esc(r)}: <b>${q[r] || 0}</b>`).join(" · ") +
       `</p><div class="strip">` + h.slice(-60).map((r) => `<i title="${esc(r.index)} · ${esc(r.regime)}" style="background:${COL[r.regime]}"></i>`).join("") + `</div><p class="muted" style="margin:6px 0 0">Ultimi 60 mesi (passa il mouse per il dettaglio).</p></div>`;
   }
 

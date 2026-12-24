@@ -6,7 +6,7 @@
   const BASE = ["Ticker", "Range", "Segnale", "Priorità", "Bottom", "Prezzo", "Prezzo_live", "Var_oggi_%", "Data_barra", "DD%", "RSI", "VWAP60", "In zona", "Health", "Trend",
     "Settore", "Sector", "Confluenza", "RS_4s%", "Wyckoff", "Insider_Cluster", "WI_Confluence", "Sifrediana_Today", "Squeeze", "Qualita_Dati"];
   const BOOL_SI = new Set(["Insider_Cluster", "WI_Confluence", "Sifrediana_Today", "Squeeze"]);
-  const ETICHETTE = { Insider_Cluster: "👔 Insider", WI_Confluence: "🔗 W+I", Sifrediana_Today: "Sifrediana", Squeeze: "⚡ Squeeze", Qualita_Dati: "Qualità dati",
+  const ETICHETTE = { Insider_Cluster: "👔 Insider", WI_Confluence: "🔗 W+I", Sifrediana_Today: "Sifrediana", Squeeze: "⚡ Squeeze", Qualita_Dati: "Qualità dati", "DD%": "Dal massimo %", "DD_2a%": "Dal massimo 2 anni %",
     "RS_4s%": "RS 4s", Priorità: "Priorità", Bottom: "Bottom", Prezzo_live: "Prezzo live", "Var_oggi_%": "Var oggi %", Data_barra: "Barra" };
   const NUM_1 = new Set(["DD%", "DD_2a%", "RSI", "RS_4s%", "Short_Float_%", "ATR%", "Δ EW−CW", "SottoΔ", "Z_Medio_Settore"]);
   let righe = [], vista = "tutti", ord = { k: "Bottom", asc: false }, colonne = [], indice = {};

@@ -20,7 +20,7 @@
 <body>
 <header class="top">
   <div class="titolo">
-    <h1>👔 Insider — SEC Form 4</h1>
+    <h1>Insider — SEC Form 4</h1>
     <p id="sottotitolo" class="muted">Caricamento…</p>
   </div>
   <nav class="menu" id="menu" aria-label="Pagine"></nav>
@@ -35,7 +35,7 @@
       <li>Quando il workflow è verde, lancia <b>esporta-pagine-d1</b> (pagina <b>insider</b>) per far apparire i dati qui.</li>
     </ol></details>
 
-  <p class="muted">Fonte: <b>SEC EDGAR</b>, i Form 4 depositati dagli insider. Codice <b>P</b> = acquisto a mercato con denaro proprio; esclusi assegnazioni, esercizi di opzioni, ritenute, donazioni e qualsiasi vendita. Solo universo USA, solo sotto la soglia di capitalizzazione indicata. <b>Lettura, mai ordine</b>: non è un segnale operativo. Il cluster (≥2 insider distinti in 30 giorni) è contesto informativo.</p>
+  <details class="come"><summary>Fonte e criteri</summary><p class="muted">Fonte: <b>SEC EDGAR</b>, i Form 4 depositati dagli insider. Codice <b>P</b> = acquisto a mercato con denaro proprio; esclusi assegnazioni, esercizi di opzioni, ritenute, donazioni e qualsiasi vendita. Solo universo USA, solo sotto la soglia di capitalizzazione indicata. <b>Lettura, mai ordine</b>: non è un segnale operativo. Il cluster (≥2 insider distinti in 30 giorni) è contesto informativo.</p></details>
   <section class="controlli" aria-label="Filtri">
     <label>Finestra (giorni)<input type="number" id="f-gg" min="5" value="60"></label>
     <label>Importo minimo (k$)<input type="number" id="f-k" min="0" step="5" value="25"></label>
@@ -48,7 +48,7 @@
   <div class="tabs" id="tabs" role="group" aria-label="Viste"></div>
   <div class="tabella-wrap"><table id="tab"></table></div>
   <div id="det"></div>
-  <h2 style="margin-top:28px">🌐 Resto del mercato — cluster fuori screening</h2>
+  <h2 style="margin-top:28px">Resto del mercato — cluster fuori screening</h2>
   <p class="muted" id="resto-nota"></p>
   <div class="kpis" id="kpi-resto"></div>
   <div class="tabella-wrap"><table id="tab-resto"></table></div>

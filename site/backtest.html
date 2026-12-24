@@ -18,19 +18,19 @@
 <body>
 <header class="top">
   <div class="titolo">
-    <h1>🧪 Backtest</h1>
+    <h1>Backtest</h1>
     <p id="sottotitolo" class="muted">Caricamento…</p>
   </div>
   <nav class="menu" id="menu" aria-label="Pagine"></nav>
 </header>
 <main class="col">
-  <p class="muted">Verifica storica dei punteggi e delle soglie, point-in-time. I filtri di qualità usano fondamentali attuali: sulla parte fondamentale c'è look-ahead e i risultati sono ottimistici. Numeri per decidere se cambiare una regola, non per prevedere il mercato. Nessuna scrittura.</p>
+  <details class="come"><summary>Come funziona</summary><p class="muted">Verifica storica dei punteggi e delle soglie, point-in-time. I filtri di qualità usano fondamentali attuali: sulla parte fondamentale c'è look-ahead e i risultati sono ottimistici. Numeri per decidere se cambiare una regola, non per prevedere il mercato. Nessuna scrittura.</p></details>
   <div id="lettura"></div>
-  <h2>📬 Scorecard degli alert</h2>
-  <p class="muted">Rendimento a 5/10/20 sedute dopo ogni alert inviato (ingresso alla prima chiusura successiva), confrontato con SPY nella stessa finestra. Fotografia descrittiva: non cambia punteggi né alert.</p>
+  <h2>Scorecard degli alert</h2>
+  <details class="come"><summary>Come si legge</summary><p class="muted">Rendimento a 5/10/20 sedute dopo ogni alert inviato (ingresso alla prima chiusura successiva), confrontato con SPY nella stessa finestra. Fotografia descrittiva: non cambia punteggi né alert.</p></details>
   <div class="tabella-wrap"><table id="score"></table></div>
   <p class="muted" id="score-nota"></p>
-  <h2>📄 Report dei backtest</h2>
+  <h2>Report dei backtest</h2>
   <div id="report"></div>
 </main>
 <footer class="piede">I backtest misurano il passato del portale sui propri segnali: non prevedono il futuro e non sono consulenza. Le letture si aggiornano con i workflow «backtest» (mer/sab) e «scorecard» (domenica) del repo privato. I ricalcoli con parametri a scelta restano nel vecchio portale finché non viene spento.</footer>
