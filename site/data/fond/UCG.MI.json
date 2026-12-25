@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18",
+ "aggiornato": "2026-12-25",
  "dati": {
   "beta": 1.08,
   "bilancio_annuale": {
@@ -13,21 +13,21 @@
   "country": "Italy",
   "currency": "EUR",
   "debito_netto": 24300003328,
-  "dividendYield": 7.67,
+  "dividendYield": 7.35,
   "earningsGrowth": 0.275,
   "fiftyTwoWeekHigh": 86.42,
   "fiftyTwoWeekLow": 57.36,
   "financialCurrency": "EUR",
-  "forwardPE": 8.8491,
+  "forwardPE": 9.1379,
   "grossMargins": 0.0,
   "industry": "Banks - Regional",
   "longBusinessSummary": "UniCredit S.p.A. provides commercial banking services in Italy, Germany, Central Europe, and Eastern Europe. The company offers retail, private, and wealth management solutions; and institutional investor solutions. It also provides corporate finance advisory, rating advisory, financial sponsor, patient capital, capital structure advisory, and sustainable finance solutions, as well as securities services. In addition, the company offers transactional and risk management, structured finance, debt funding, equity funding, project finance, commodity trade finance, and trade and export finance services; group trade and correspondent banking services; and payments solutions. It also owns and operates a digital platform that provides a one-stop-shop solution for the lending markets, offering a wide range of private debt transactions on both primary and secondary markets. The company serves SME, corporate, multinational corporate, financial institution, and public sector clients, as well as…",
   "longName": "UniCredit S.p.A.",
-  "marketCap": 118693535744,
+  "marketCap": 122514137088,
   "numberOfAnalystOpinions": 19,
   "operatingMargins": 0.638,
   "payoutRatio": 0.4187,
-  "priceToBook": 1.5971,
+  "priceToBook": 1.6485,
   "profitMargins": 0.4507,
   "quoteType": "EQUITY",
   "recommendationKey": "buy",
@@ -38,7 +38,7 @@
   "targetMeanPrice": 100.7574,
   "totalCash": 114500001792,
   "totalDebt": 138800005120,
-  "trailingPE": 10.3286
+  "trailingPE": 10.7451
  },
  "v": 3
 }

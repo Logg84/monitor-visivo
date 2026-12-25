@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18",
+ "aggiornato": "2026-12-25",
  "dati": {
   "beta": 0.588,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 5267000000,
   "debito_netto_su_ebitda": 6.55,
   "debtToEquity": 179.406,
-  "dividendYield": 3.57,
+  "dividendYield": 3.51,
   "earningsGrowth": -0.702,
   "ebitda": 804400000,
-  "enterpriseToEbitda": 12.275,
+  "enterpriseToEbitda": 12.311,
   "fiftyTwoWeekHigh": 2912.0,
   "fiftyTwoWeekLow": 2098.0,
   "financialCurrency": "GBP",
-  "forwardPE": 13.457,
+  "forwardPE": 13.5402,
   "freeCashflow": -240300000,
   "grossMargins": 0.4438,
   "industry": "Lodging",
   "longBusinessSummary": "Whitbread plc operates hotels and restaurants in the United Kingdom, Germany, Ireland, and internationally. The company operates hotels under the Premier Inn, ZIP by Premier Inn, and hub by Premier Inn brands. It also operates restaurants under the Brewers Fayre, Beefeater, Cookhouse and Pub, Bar+Block Steakhouse, Thyme, Whitebread Inns, and Table Table brands. Whitbread plc was founded in 1742 and is headquartered in Dunstable, the United Kingdom.",
   "longName": "Whitbread plc",
-  "marketCap": 4605716480,
+  "marketCap": 4634199040,
   "numberOfAnalystOpinions": 19,
   "operatingCashflow": 750700032,
   "operatingMargins": 0.2081,
   "payoutRatio": 2.6722,
-  "priceToBook": 1.4913,
+  "priceToBook": 1.5006,
   "profitMargins": 0.0196,
   "quickRatio": 0.328,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 3071.842,
   "totalCash": 275400000,
   "totalDebt": 5542400000,
-  "trailingPE": 76.3611
+  "trailingPE": 76.8333
  },
  "v": 3
 }

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18",
+ "aggiornato": "2026-12-25",
  "dati": {
   "beta": 0.684,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 996658032,
   "debito_netto_su_ebitda": 1.15,
   "debtToEquity": 80.96,
-  "dividendYield": 2.19,
+  "dividendYield": 2.07,
   "earningsGrowth": -0.023,
   "ebitda": 867017984,
-  "enterpriseToEbitda": 21.285,
+  "enterpriseToEbitda": 22.471,
   "fiftyTwoWeekHigh": 66.14,
   "fiftyTwoWeekLow": 29.29,
   "financialCurrency": "USD",
-  "forwardPE": 30.2093,
+  "forwardPE": 31.3946,
   "freeCashflow": 555143360,
   "grossMargins": 0.5214,
   "industry": "Personal Services",
   "longBusinessSummary": "Rollins, Inc., through its subsidiaries, provides pest and wildlife control services and protection to residential and commercial customers in the United States and internationally. The company offers pest control services to residential properties protecting from common pests, including rodents, insects, and wildlife. It also provides workplace pest control solutions for customers across various end markets, such as healthcare, food service, and logistics. In addition, the company offers termite protection and ancillary services for both residential and commercial customers. It serves clients directly, as well as through franchisee operations. The company was formerly known as Rollins Broadcasting, Inc and changed its name to Rollins, Inc. in 1965. Rollins, Inc. was founded in 1901 and is headquartered in Atlanta, Georgia.",
   "longName": "Rollins, Inc.",
-  "marketCap": 17788063744,
+  "marketCap": 18486009856,
   "numberOfAnalystOpinions": 17,
   "operatingCashflow": 697475968,
   "operatingMargins": 0.1846,
   "payoutRatio": 0.671,
-  "priceToBook": 12.7913,
+  "priceToBook": 13.2932,
   "profitMargins": 0.1319,
   "quickRatio": 0.44,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 39.2353,
   "totalCash": 129050000,
   "totalDebt": 1125708032,
-  "trailingPE": 34.1376
+  "trailingPE": 35.4771
  },
  "v": 3
 }

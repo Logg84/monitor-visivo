@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18",
+ "aggiornato": "2026-12-25",
  "dati": {
   "beta": 0.773,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 19701899456,
   "debito_netto_su_ebitda": 3.38,
   "debtToEquity": 501.048,
-  "dividendYield": 1.67,
+  "dividendYield": 1.58,
   "earningsGrowth": 0.382,
   "ebitda": 5824000000,
-  "enterpriseToEbitda": 14.42,
-  "fiftyTwoWeekHigh": 316.71,
+  "enterpriseToEbitda": 15.068,
+  "fiftyTwoWeekHigh": 318.2,
   "fiftyTwoWeekLow": 173.57,
   "financialCurrency": "USD",
-  "forwardPE": 25.6244,
+  "forwardPE": 26.5348,
   "freeCashflow": 162124992,
   "grossMargins": 0.4182,
   "industry": "Oil & Gas Midstream",
   "longBusinessSummary": "Targa Resources Corp., together with its subsidiaries, owns, operates, acquires, and develops a portfolio of complementary domestic infrastructure assets in North America. It operates in two segments, Gathering and Processing, and Logistics and Transportation. The company is involved in gathering, compressing, treating, processing, transporting, and selling natural gas; storing, fractionating, treating, transporting, and selling natural gas liquids (NGL) and NGL products, including services to liquefied petroleum gas exporters; and gathering, storing, terminaling, purchasing, and selling crude oil. It is involved in the purchase and resale of NGL products; and sale of propane, as well as provision of related logistics services to multi-state retailers, independent retailers, and other end-users. In addition, the company offers NGL balancing services; and transportation services to refineries and petrochemical companies in the Gulf Coast area, as well as purchases, markets, and resells…",
   "longName": "Targa Resources Corp.",
-  "marketCap": 65553195008,
+  "marketCap": 67882274816,
   "numberOfAnalystOpinions": 18,
   "operatingCashflow": 5051400192,
   "operatingMargins": 0.2251,
   "payoutRatio": 0.3982,
-  "priceToBook": 17.1816,
+  "priceToBook": 17.792,
   "profitMargins": 0.1346,
   "quickRatio": 0.593,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 342.1667,
   "totalCash": 142600000,
   "totalDebt": 19844499456,
-  "trailingPE": 27.0496
+  "trailingPE": 28.0106
  },
  "v": 3
 }

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18",
+ "aggiornato": "2026-12-25",
  "dati": {
   "beta": 1.393,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 5413000192,
   "debito_netto_su_ebitda": 0.51,
   "debtToEquity": 70.654,
-  "dividendYield": 2.09,
+  "dividendYield": 2.07,
   "earningsGrowth": 0.77,
   "ebitda": 10712999936,
-  "enterpriseToEbitda": 25.316,
+  "enterpriseToEbitda": 25.556,
   "fiftyTwoWeekHigh": 334.03,
   "fiftyTwoWeekLow": 173.44,
   "financialCurrency": "USD",
-  "forwardPE": 25.474,
+  "forwardPE": 24.9465,
   "freeCashflow": 4778625024,
   "grossMargins": 0.6024,
   "industry": "Semiconductors",
   "longBusinessSummary": "Texas Instruments Incorporated designs, manufactures, and sells semiconductors to electronics designers and manufacturers in the United States, China, the rest of Asia, Europe, the Middle East, Africa, Japan, and internationally. It operates through Analog and Embedded Processing segments. The Analog segment offers power products to manage power requirements across various voltage levels, including battery-management solutions, DC/DC switching regulators, AC/DC and isolated controllers and converters, power switches, linear regulators, voltage references, multiphase controllers and power stages, and lighting products. This segment also provides signal chain products that sense, condition, and measure real-world signals and convert them into data to be transferred or converted for further processing and control, such as amplifiers, data converters, interface products, motor drives, clocks, and logic and sensing products. The Embedded Processing segment offers microcontrollers,…",
   "longName": "Texas Instruments Incorporated",
-  "marketCap": 274039701504,
+  "marketCap": 268365201408,
   "numberOfAnalystOpinions": 29,
   "operatingCashflow": 9895999488,
   "operatingMargins": 0.4109,
   "payoutRatio": 0.7367,
-  "priceToBook": 14.2878,
+  "priceToBook": 13.9919,
   "profitMargins": 0.3425,
   "quickRatio": 3.932,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 341.5517,
   "totalCash": 8142000128,
   "totalDebt": 13555000320,
-  "trailingPE": 38.8975
+  "trailingPE": 38.0921
  },
  "v": 3
 }

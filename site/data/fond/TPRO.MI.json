@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18",
+ "aggiornato": "2026-12-25",
  "dati": {
   "beta": 1.171,
   "bilancio_annuale": {
@@ -31,22 +31,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": 3.316,
   "ebitda": 286148000,
-  "enterpriseToEbitda": 42.879,
+  "enterpriseToEbitda": 41.737,
   "fiftyTwoWeekHigh": 38.58,
   "fiftyTwoWeekLow": 12.06,
   "financialCurrency": "EUR",
-  "forwardPE": 22.6899,
+  "forwardPE": 22.1835,
   "freeCashflow": 56091124,
   "grossMargins": 0.4904,
   "industry": "Semiconductors",
   "longBusinessSummary": "Technoprobe S.p.A., together with its subsidiaries, produces and sells electronic circuits in Italy, Asia, the United States, and rest of Europe. The company provides mechanical interfaces for electrical contacting of hybrid circuits and semiconductor devices; and engages in the design, development, and production of probe cards for testing the operation of chips. Its products are used in digital data and 5G, IoT, data center, automotive and self-driving car, telecommunications and media, industry and aerospace, and consumer electronics applications. Technoprobe S.p.A. was founded in 1993 and is headquartered in Cernusco Lombardone, Italy. Technoprobe S.p.A. operates as a subsidiary of T- Plus S.P.A.",
   "longName": "Technoprobe S.p.A.",
-  "marketCap": 12908837888,
-  "numberOfAnalystOpinions": 12,
+  "marketCap": 12620693504,
+  "numberOfAnalystOpinions": 13,
   "operatingCashflow": 217067008,
   "operatingMargins": 0.3035,
   "payoutRatio": 0.0,
-  "priceToBook": 9.2946,
+  "priceToBook": 9.0871,
   "profitMargins": 0.2691,
   "quickRatio": 4.508,
   "quoteType": "EQUITY",
@@ -55,10 +55,10 @@
   "returnOnEquity": 0.1577,
   "revenueGrowth": 0.424,
   "sector": "Technology",
-  "targetMeanPrice": 36.5833,
+  "targetMeanPrice": 35.6769,
   "totalCash": 705318016,
   "totalDebt": 22858000,
-  "trailingPE": 63.0
+  "trailingPE": 61.5938
  },
  "v": 3
 }

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18",
+ "aggiornato": "2026-12-25",
  "dati": {
   "beta": 0.883,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 14704000000,
   "debito_netto_su_ebitda": 1.66,
   "debtToEquity": 104.361,
-  "dividendYield": 2.84,
+  "dividendYield": 2.94,
   "earningsGrowth": 0.755,
   "ebitda": 8871000064,
-  "enterpriseToEbitda": 9.986,
+  "enterpriseToEbitda": 9.719,
   "fiftyTwoWeekHigh": 180.86,
-  "fiftyTwoWeekLow": 93.77,
+  "fiftyTwoWeekLow": 96.54,
   "financialCurrency": "USD",
-  "forwardPE": 17.0806,
+  "forwardPE": 16.1715,
   "freeCashflow": 2441750016,
   "grossMargins": 0.2866,
   "industry": "Discount Stores",
   "longBusinessSummary": "Target Corporation operates as a general merchandise retailer in the United States. It offers apparel for women, men, young adults, kids, toddlers, and babies, as well as jewelry, accessories, and shoes; and beauty products, such as skin and bath care, cosmetics, hair care, oral care, deodorant, and shaving products. The company also provides food and beverage products comprising dry and perishable grocery, including snacks, candy, beverages, deli, bakery, meat, produce, and food service; electronics which includes video games and consoles, toys, sporting goods, entertainment, and luggage; bed and bath, home décor, school/office supplies, storage, small appliances, kitchenware, greeting cards, party supplies, furniture, lighting, home improvement, and seasonal merchandise; and household essentials, such as household cleaning, paper products, over-the-counter healthcare, vitamins and supplements, baby gear, and pet supplies. In addition, it sells merchandise through periodic design and…",
   "longName": "Target Corporation",
-  "marketCap": 75530969088,
+  "marketCap": 71510622208,
   "numberOfAnalystOpinions": 35,
   "operatingCashflow": 8803999744,
   "operatingMargins": 0.0517,
   "payoutRatio": 0.4257,
-  "priceToBook": 4.1123,
+  "priceToBook": 3.8934,
   "profitMargins": 0.0449,
   "quickRatio": 0.192,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 172.1143,
   "totalCash": 4464000000,
   "totalDebt": 19168000000,
-  "trailingPE": 15.5046
+  "trailingPE": 14.6794
  },
  "v": 3
 }

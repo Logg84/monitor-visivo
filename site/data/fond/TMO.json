@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18",
+ "aggiornato": "2026-12-25",
  "dati": {
   "beta": 0.841,
   "bilancio_annuale": {
@@ -31,22 +31,22 @@
   "dividendYield": 0.26,
   "earningsGrowth": 0.087,
   "ebitda": 12131999744,
-  "enterpriseToEbitda": 24.668,
-  "fiftyTwoWeekHigh": 727.56,
+  "enterpriseToEbitda": 25.163,
+  "fiftyTwoWeekHigh": 728.27,
   "fiftyTwoWeekLow": 435.27,
   "financialCurrency": "USD",
-  "forwardPE": 25.6411,
+  "forwardPE": 26.2127,
   "freeCashflow": 6441625088,
   "grossMargins": 0.4126,
   "industry": "Diagnostics & Research",
   "longBusinessSummary": "Thermo Fisher Scientific Inc. provides life sciences solutions, analytical instruments, specialty diagnostics, and laboratory products and biopharma services internationally. It operates through four segments: Life Sciences Solutions, Analytical Instruments, Specialty Diagnostics, and Laboratory Products and Biopharma Services. The Life Sciences Solutions segment includes reagents, instruments, and consumables for biological and medical research; discovery and production of drugs and vaccines; and diagnosis of infections and diseases. Its Analytical Instruments segment provides instruments, consumables, software, and services for pharmaceutical, biotechnology, academic, government, environmental, and other research and industrial markets, as well as clinical laboratories. The Specialty Diagnostics segment offers clinical diagnostics products, such as liquid ready-to-use and lyophilized immunodiagnostic reagent kits, calibrators, controls, protein detection assays, and instruments;…",
   "longName": "Thermo Fisher Scientific Inc.",
-  "marketCap": 263951810560,
-  "numberOfAnalystOpinions": 27,
+  "marketCap": 269835599872,
+  "numberOfAnalystOpinions": 28,
   "operatingCashflow": 9324000256,
   "operatingMargins": 0.1906,
   "payoutRatio": 0.097,
-  "priceToBook": 4.8201,
+  "priceToBook": 4.9275,
   "profitMargins": 0.1494,
   "quickRatio": 1.226,
   "quoteType": "EQUITY",
@@ -55,10 +55,10 @@
   "returnOnEquity": 0.1338,
   "revenueGrowth": 0.091,
   "sector": "Healthcare",
-  "targetMeanPrice": 763.8215,
+  "targetMeanPrice": 766.0064,
   "totalCash": 6061000192,
   "totalDebt": 41370001408,
-  "trailingPE": 37.5733
+  "trailingPE": 38.4109
  },
  "v": 3
 }

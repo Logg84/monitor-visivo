@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18",
+ "aggiornato": "2026-12-25",
  "dati": {
   "beta": 0.508,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 69101998080,
   "debito_netto_su_ebitda": 1.51,
   "debtToEquity": 77.307,
-  "dividendYield": 0.82,
+  "dividendYield": 0.79,
   "earningsGrowth": -0.195,
   "ebitda": 45858000896,
-  "enterpriseToEbitda": 22.391,
+  "enterpriseToEbitda": 23.184,
   "fiftyTwoWeekHigh": 135.16,
   "fiftyTwoWeekLow": 102.15,
   "financialCurrency": "USD",
-  "forwardPE": 37.7416,
+  "forwardPE": 38.6496,
   "freeCashflow": 4599124992,
   "grossMargins": 0.2492,
   "industry": "Discount Stores",
   "longBusinessSummary": "Walmart Inc. engages in the operation of retail and wholesale stores and clubs, ecommerce websites, and mobile applications worldwide. The company operates through three segments: Walmart U.S., Walmart International, and Sam's Club U.S. It operates supercenters, supermarkets, warehouse clubs, cash and carry stores, and discount stores under Walmart and Walmart Neighborhood Market brands; membership-only warehouse clubs; and ecommerce websites, such as walmart.com.mx, walmart.ca, flipkart.com, PhonePe and other sites. It offers grocery items, including dry grocery, snacks, dairy, meat, produce, deli and bakery, frozen foods, alcoholic and nonalcoholic beverages, as well as consumables, such as health and beauty aids, pet supplies, household chemicals, paper goods, and baby products; and fuel and other categories. In addition, it is involved in the provision of health and wellness products covering pharmacy, optical and hearing services, over-the-counter drugs, and protein and nutrition…",
   "longName": "Walmart Inc.",
-  "marketCap": 964311252992,
-  "numberOfAnalystOpinions": 41,
+  "marketCap": 987512373248,
+  "numberOfAnalystOpinions": 42,
   "operatingCashflow": 43548999680,
   "operatingMargins": 0.0407,
   "payoutRatio": 0.3731,
-  "priceToBook": 9.6261,
+  "priceToBook": 9.8577,
   "profitMargins": 0.028,
   "quickRatio": 0.21,
   "quoteType": "EQUITY",
@@ -55,10 +55,10 @@
   "returnOnEquity": 0.2055,
   "revenueGrowth": 0.052,
   "sector": "Consumer Defensive",
-  "targetMeanPrice": 136.8049,
+  "targetMeanPrice": 136.5238,
   "totalCash": 13432000512,
   "totalDebt": 82533998592,
-  "trailingPE": 46.3042
+  "trailingPE": 47.4182
  },
  "v": 3
 }

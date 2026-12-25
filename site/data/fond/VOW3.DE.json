@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18",
+ "aggiornato": "2026-12-25",
  "dati": {
   "beta": 0.95,
   "bilancio_annuale": {
@@ -28,24 +28,24 @@
   "debito_netto": 213690003456,
   "debito_netto_su_ebitda": 7.41,
   "debtToEquity": 142.989,
-  "dividendYield": 8.14,
+  "dividendYield": 7.57,
   "ebitda": 28824000512,
-  "enterpriseToEbitda": 9.002,
+  "enterpriseToEbitda": 9.079,
   "fiftyTwoWeekHigh": 106.6,
   "fiftyTwoWeekLow": 61.62,
   "financialCurrency": "EUR",
-  "forwardPE": 3.8894,
+  "forwardPE": 4.1436,
   "freeCashflow": 10050654208,
   "grossMargins": 0.1385,
   "industry": "Auto Manufacturers",
   "longBusinessSummary": "Volkswagen AG manufactures automobiles and commercial vehicles in Europe, Germany, North America, South America, the Asia-Pacific, and internationally. It operates through three segments: Passenger Cars and Light Commercial Vehicles; Commercial Vehicles; and Financial Services. The Passenger Cars and Light Commercial Vehicles segment develops vehicles, engines and motors, vehicle software, and vehicle batteries; produces and sells passenger cars and light commercial vehicles, and the parts. This segment also offers compact cars, luxury vehicles, and motorcycles, as well as mobility solutions. The Commercial Vehicles segment engages in the development of vehicles, engines, and motors; production and sale of trucks and buses, parts, and related services. The Financial Services segment engages in the dealership and customer financing, leasing, direct banking, and insurance activities; and provision of fleet management, and mobility services. In addition, the company is involved in the…",
   "longName": "Volkswagen AG",
-  "marketCap": 32674424832,
+  "marketCap": 34809946112,
   "numberOfAnalystOpinions": 18,
   "operatingCashflow": 15438000128,
   "operatingMargins": 0.0499,
   "payoutRatio": 2.4929,
-  "priceToBook": 0.1914,
+  "priceToBook": 0.2039,
   "profitMargins": 0.0053,
   "quickRatio": 0.815,
   "quoteType": "EQUITY",
@@ -57,7 +57,7 @@
   "targetMeanPrice": 93.5778,
   "totalCash": 67136999424,
   "totalDebt": 280827002880,
-  "trailingPE": 30.891
+  "trailingPE": 32.91
  },
  "v": 3
 }

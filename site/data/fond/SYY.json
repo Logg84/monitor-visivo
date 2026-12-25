@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18",
+ "aggiornato": "2026-12-25",
  "dati": {
   "beta": 0.646,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 12292999424,
   "debito_netto_su_ebitda": 2.72,
   "debtToEquity": 382.583,
-  "dividendYield": 2.9,
+  "dividendYield": 2.8,
   "earningsGrowth": 0.101,
   "ebitda": 4524000256,
-  "enterpriseToEbitda": 10.97,
+  "enterpriseToEbitda": 11.268,
   "fiftyTwoWeekHigh": 91.85,
   "fiftyTwoWeekLow": 68.19,
   "financialCurrency": "USD",
-  "forwardPE": 14.574,
+  "forwardPE": 14.5592,
   "freeCashflow": 2407624960,
   "grossMargins": 0.1854,
   "industry": "Food Distribution",
   "longBusinessSummary": "Sysco Holdings Corporation, through its subsidiaries, engages in the sale, marketing, and distribution of food and related products to restaurants, healthcare and educational facilities, lodging establishments, entertainment venues, and other foodservice customers. The company distributes frozen food, such as meats, seafood, fully prepared entrées, fruits, vegetables, and desserts; canned and dry food; fresh meats and seafood; dairy and beverage products; imported specialties; and fresh produce. It also supplies paper products, including disposable napkins, plates, and cups; tableware comprising glassware and silverware; cookware consisting of pots, pans, and utensils; restaurant and kitchen equipment and supplies; and cleaning supplies. The company operates in the United States, Canada, the United Kingdom, France, Sweden, and internationally. Sysco Holdings Corporation was founded in 1969 and is headquartered in Houston, Texas.",
   "longName": "Sysco Holdings Corporation",
-  "marketCap": 38722019328,
-  "numberOfAnalystOpinions": 12,
+  "marketCap": 38682636288,
+  "numberOfAnalystOpinions": 13,
   "operatingCashflow": 2830000128,
   "operatingMargins": 0.0413,
   "payoutRatio": 0.5798,
-  "priceToBook": 9.5728,
+  "priceToBook": 9.5631,
   "profitMargins": 0.0212,
   "quickRatio": 0.9,
   "quoteType": "EQUITY",
@@ -55,10 +55,10 @@
   "returnOnEquity": 0.5874,
   "revenueGrowth": 0.028,
   "sector": "Consumer Defensive",
-  "targetMeanPrice": 91.25,
+  "targetMeanPrice": 91.5385,
   "totalCash": 3171000064,
   "totalDebt": 15463999488,
-  "trailingPE": 20.9202
+  "trailingPE": 20.8989
  },
  "v": 3
 }

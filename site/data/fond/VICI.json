@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18",
+ "aggiornato": "2026-12-25",
  "dati": {
   "beta": 0.643,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 17555428000,
   "debito_netto_su_ebitda": 5.46,
   "debtToEquity": 60.55,
-  "dividendYield": 7.8,
+  "dividendYield": 7.64,
   "earningsGrowth": -0.563,
   "ebitda": 3218202112,
-  "enterpriseToEbitda": 13.663,
+  "enterpriseToEbitda": 13.83,
   "fiftyTwoWeekHigh": 30.485,
   "fiftyTwoWeekLow": 22.425,
   "financialCurrency": "USD",
-  "forwardPE": 7.9057,
+  "forwardPE": 8.1111,
   "freeCashflow": 375747136,
   "grossMargins": 0.9928,
   "industry": "REIT - Diversified",
   "longBusinessSummary": "VICI Properties Inc. is a real estate investment trust that owns one of the largest portfolios of market-leading gaming, hospitality, wellness, entertainment and leisure destinations, including Caesars Palace Las Vegas, MGM Grand and the Venetian Resort Las Vegas. VICI Properties owns 103 experiential assets across a geographically diverse portfolio consisting of 63 gaming properties and 40 other experiential properties across the United States and Canada. The portfolio is comprised of approximately 130 million square feet and features approximately 66,000 hotel rooms and over 700 restaurants, bars, nightclubs and sports books. Its properties are occupied by industry-leading gaming, leisure and hospitality operators under long-term, triple-net lease agreements. VICI Properties has a growing array of real estate and financing partnerships with leading operators in other experiential sectors, including Cabot, Cain, Canyon Ranch, Chelsea Piers, Club Med, Great Wolf Resorts, Homefield,…",
   "longName": "VICI Properties Inc.",
-  "marketCap": 25853489152,
+  "marketCap": 26525151232,
   "numberOfAnalystOpinions": 24,
   "operatingCashflow": 2707193088,
   "operatingMargins": 0.7735,
   "payoutRatio": 0.838,
-  "priceToBook": 0.8911,
+  "priceToBook": 0.9143,
   "profitMargins": 0.5646,
   "quickRatio": 20.261,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 29.2812,
   "totalCash": 270320992,
   "totalDebt": 17825748992,
-  "trailingPE": 10.8704
+  "trailingPE": 11.1528
  },
  "v": 3
 }

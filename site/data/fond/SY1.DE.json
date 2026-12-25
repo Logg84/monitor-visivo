@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18",
+ "aggiornato": "2026-12-25",
  "dati": {
   "beta": 0.567,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 1825661056,
   "debito_netto_su_ebitda": 2.48,
   "debtToEquity": 60.613,
-  "dividendYield": 1.27,
+  "dividendYield": 1.26,
   "earningsGrowth": -0.004,
   "ebitda": 735681024,
-  "enterpriseToEbitda": 20.819,
+  "enterpriseToEbitda": 20.991,
   "fiftyTwoWeekHigh": 102.85,
   "fiftyTwoWeekLow": 66.8,
   "financialCurrency": "EUR",
-  "forwardPE": 22.0277,
+  "forwardPE": 22.2341,
   "freeCashflow": 227486128,
   "grossMargins": 0.3757,
   "industry": "Specialty Chemicals",
   "longBusinessSummary": "Symrise AG operates as a supplier of fragrances, flavorings, cosmetic base materials and active ingredients, and functional ingredients and solutions in Europe, Africa, the Middle East, North America, the Asia Pacific, and Latin America. It operates in two segments, Taste, Nutrition & Health; and Scent & Care. The Taste, Nutrition & Health segment provides functional ingredients and product solutions used in the production of food and beverages; savory flavors; sweets, chocolate, chewing gum, baked goods, cereals, ice cream, milk, yogurt and milk alternatives; natural and sustainable ingredients for food and beverage manufacturers, baby food, and dietary supplements; product solutions and services for pet food manufacturers; sustainable ingredients and services for fish feed manufacturers to develop solutions for fish and shrimp farms; and probiotics for food supplements and functional foods. The Scent & Care segment develops, produces, and sells fragrance ingredients and…",
   "longName": "Symrise AG",
-  "marketCap": 13468349440,
+  "marketCap": 13112617984,
   "numberOfAnalystOpinions": 14,
   "operatingCashflow": 887958976,
   "operatingMargins": 0.1261,
   "payoutRatio": 0.7062,
-  "priceToBook": 3.6072,
+  "priceToBook": 3.641,
   "profitMargins": 0.0501,
   "quickRatio": 1.634,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 106.3929,
   "totalCash": 451076992,
   "totalDebt": 2276738048,
-  "trailingPE": 55.4689
+  "trailingPE": 55.9887
  },
  "v": 3
 }

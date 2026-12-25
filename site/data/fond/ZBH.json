@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18",
+ "aggiornato": "2026-12-25",
  "dati": {
   "beta": 0.415,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 7230399968,
   "debito_netto_su_ebitda": 2.85,
   "debtToEquity": 60.172,
-  "dividendYield": 0.92,
+  "dividendYield": 0.9,
   "earningsGrowth": -0.138,
   "ebitda": 2541299968,
-  "enterpriseToEbitda": 10.605,
+  "enterpriseToEbitda": 10.79,
   "fiftyTwoWeekHigh": 112.55,
   "fiftyTwoWeekLow": 79.12,
   "financialCurrency": "USD",
-  "forwardPE": 11.5638,
+  "forwardPE": 11.8905,
   "freeCashflow": 1442050048,
   "grossMargins": 0.6933,
   "industry": "Medical Devices",
   "longBusinessSummary": "Zimmer Biomet Holdings, Inc., together with its subsidiaries, operates as a medical technology company worldwide. The company designs, manufactures, and markets orthopedic reconstructive products, such as knee and hip products; S.E.T. products, including sports medicine, biologics, foot and ankle, upper extremities, and trauma and CMFT products; sports medicine products for the repair of soft tissue injuries, used in the knee and shoulder; and craniomaxillofacial and thoracic products comprising face and skull reconstruction products, as well as products that fixate and stabilize the bones of the chest to facilitate healing or reconstruction after open-heart surgery, trauma, or for deformities of the chest. It offers technology and data, bone cement, and surgical products; and a suite of integrated digital and robotic technologies that leverage data, data analytics and artificial intelligence. The company's products and solutions are used to treat patients suffering from disorders of,…",
   "longName": "Zimmer Biomet Holdings, Inc.",
-  "marketCap": 19625627648,
+  "marketCap": 20180142080,
   "numberOfAnalystOpinions": 23,
   "operatingCashflow": 1884600064,
   "operatingMargins": 0.1674,
   "payoutRatio": 0.2424,
-  "priceToBook": 1.5503,
+  "priceToBook": 1.5941,
   "profitMargins": 0.0895,
   "quickRatio": 0.64,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 118.0435,
   "totalCash": 426900000,
   "totalDebt": 7657299968,
-  "trailingPE": 26.6581
+  "trailingPE": 27.4113
  },
  "v": 3
 }

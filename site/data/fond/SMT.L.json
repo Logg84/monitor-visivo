@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18",
+ "aggiornato": "2026-12-25",
  "dati": {
   "bilancio_annuale": {
    "utile_netto": {
@@ -14,11 +14,11 @@
   "fiftyTwoWeekLow": 1121.0,
   "financialCurrency": "GBP",
   "longName": "Scottish Mortgage Ord",
-  "marketCap": 16174907392,
-  "priceToBook": 0.9407,
+  "marketCap": 16520678400,
+  "priceToBook": 0.9608,
   "quoteType": "EQUITY",
   "recommendationKey": "none",
-  "trailingPE": 3.6066
+  "trailingPE": 3.6837
  },
  "v": 3
 }

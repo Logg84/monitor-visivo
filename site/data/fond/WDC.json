@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18",
+ "aggiornato": "2026-12-25",
  "dati": {
   "beta": 2.37,
   "bilancio_annuale": {
@@ -28,29 +28,29 @@
   "debito_netto": -392000000,
   "debito_netto_su_ebitda": -0.06,
   "debtToEquity": 9.863,
-  "dividendYield": 0.18,
+  "dividendYield": 0.19,
   "earningsGrowth": 0.509,
   "ebitda": 6312000000,
-  "enterpriseToEbitda": 22.475,
+  "enterpriseToEbitda": 21.273,
   "fiftyTwoWeekHigh": 799.87,
   "fiftyTwoWeekLow": 171.26,
   "financialCurrency": "USD",
-  "forwardPE": 9.1976,
+  "forwardPE": 9.0633,
   "freeCashflow": 2729499904,
   "grossMargins": 0.526,
   "industry": "Computer Hardware",
   "longBusinessSummary": "Western Digital Corporation engages in the development, manufacture, and sale of data storage devices and solutions based on hard disk drive (HDD) technology in the United States, Asia, Europe, the Middle East, and Africa. The company offers internal HDDs, data center drives, data center platforms, external drives, portable drives, NAS for home and office, and accessories. It sells its data storage devices and solutions through its computer sales personnel, dealers, distributors, retailers, and subsidiaries. The company has a collaboration with Open Quantum Design for the development of quantum error correction technology and related systems to advance reliable quantum computing. Western Digital Corporation was founded in 1970 and is headquartered in San Jose, California.",
   "longName": "Western Digital Corporation",
-  "marketCap": 136665423872,
+  "marketCap": 134670278656,
   "numberOfAnalystOpinions": 24,
   "operatingCashflow": 4861000192,
   "operatingMargins": 0.4088,
   "payoutRatio": 0.0193,
-  "priceToBook": 14.6069,
+  "priceToBook": 14.3937,
   "profitMargins": 0.692,
   "quickRatio": 0.867,
   "quoteType": "EQUITY",
-  "recommendationKey": "strong_buy",
+  "recommendationKey": "buy",
   "returnOnAssets": 0.2588,
   "returnOnEquity": 1.296,
   "revenueGrowth": 0.555,
@@ -58,7 +58,7 @@
   "targetMeanPrice": 569.5,
   "totalCash": 1314000000,
   "totalDebt": 922000000,
-  "trailingPE": 12.8421
+  "trailingPE": 12.6546
  },
  "v": 3
 }

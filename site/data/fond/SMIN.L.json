@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18",
+ "aggiornato": "2026-12-25",
  "dati": {
   "beta": 0.772,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": -1730000000,
   "debito_netto_su_ebitda": -3.97,
   "debtToEquity": 47.063,
-  "dividendYield": 1.75,
+  "dividendYield": 1.69,
   "earningsGrowth": 15.501,
   "ebitda": 436000000,
-  "enterpriseToEbitda": 15.121,
+  "enterpriseToEbitda": 15.512,
   "fiftyTwoWeekHigh": 2885.0,
   "fiftyTwoWeekLow": 2088.0,
   "financialCurrency": "GBP",
-  "forwardPE": 19.6382,
+  "forwardPE": 20.0421,
   "freeCashflow": 1153874944,
   "grossMargins": 0.4171,
   "industry": "Specialty Industrial Machinery",
   "longBusinessSummary": "Smiths Group plc operates as an industrial engineering company in Americas, Europe, the Asia Pacific, and internationally. The company operates through two segments, John Crane and Flex-Tek. Its John Crane business offers mechanical seals, seal support systems, power transmission couplings, and specialized filtration systems. The Flex-Tek business offers engineered components, flexible hosing, and rigid tubing that heat and move fluids and gases. It serves energy, process industries, aerospace, construction, and other markets. The company was formerly known as Smiths Industries and changed its name to Smiths Group plc in 2000. Smiths Group plc was founded in 1851 and is headquartered in London, the United Kingdom.",
   "longName": "Smiths Group plc",
-  "marketCap": 7455463936,
+  "marketCap": 7608802816,
   "numberOfAnalystOpinions": 15,
   "operatingCashflow": 241000000,
   "operatingMargins": 0.1915,
   "payoutRatio": 0.9487,
-  "priceToBook": 3.2144,
+  "priceToBook": 3.2805,
   "profitMargins": 1.017,
   "quickRatio": 2.517,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 2954.667,
   "totalCash": 2956000000,
   "totalDebt": 1226000000,
-  "trailingPE": 57.551
+  "trailingPE": 58.7347
  },
  "v": 3
 }

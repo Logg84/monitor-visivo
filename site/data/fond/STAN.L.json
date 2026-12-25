@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18",
+ "aggiornato": "2026-12-25",
  "dati": {
   "beta": 0.513,
   "bilancio_annuale": {
@@ -13,21 +13,21 @@
   "country": "United Kingdom",
   "currency": "GBp",
   "debito_netto": -204979011584,
-  "dividendYield": 2.79,
+  "dividendYield": 2.68,
   "earningsGrowth": 0.55,
   "fiftyTwoWeekHigh": 2364.0,
   "fiftyTwoWeekLow": 1471.5,
   "financialCurrency": "USD",
-  "forwardPE": 8.9627,
+  "forwardPE": 9.2211,
   "grossMargins": 0.0,
   "industry": "Banks - Diversified",
   "longBusinessSummary": "Standard Chartered PLC, together with its subsidiaries, provides various banking products and services in Asia, Africa, the Middle East, Europe, and the Americas. The company operates in three segments: Corporate & Investment Banking, Wealth & Retail Banking, and Ventures. It offers retail products, such as deposits, mortgages, credit cards, and personal loans; wealth management products and services that include investments, portfolio management, bancassurance, and wealth advice; and transaction banking services, such as cash management, working capital, trade financing, securities and prime services, and payments and liquidity products. The company also provides mergers and acquisitions, leveraged and acquisition finance, infrastructure and development finance, fund finance, and transportation and sustainable finance solutions. In addition, it offers international banking, private banking, priority banking, wealth solutions, financing for SMEs, and Islamic banking products. Further,…",
   "longName": "Standard Chartered PLC",
-  "marketCap": 40351428608,
+  "marketCap": 41514786816,
   "numberOfAnalystOpinions": 14,
   "operatingMargins": 0.3733,
   "payoutRatio": 0.2954,
-  "priceToBook": 1.236,
+  "priceToBook": 1.2716,
   "profitMargins": 0.2722,
   "quoteType": "EQUITY",
   "recommendationKey": "none",
@@ -35,10 +35,10 @@
   "returnOnEquity": 0.109,
   "revenueGrowth": 0.156,
   "sector": "Financial Services",
-  "targetMeanPrice": 2575.042,
+  "targetMeanPrice": 2569.7478,
   "totalCash": 393488007168,
   "totalDebt": 188508995584,
-  "trailingPE": 10.7029
+  "trailingPE": 10.887
  },
  "v": 3
 }

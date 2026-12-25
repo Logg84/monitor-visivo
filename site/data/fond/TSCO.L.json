@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18",
+ "aggiornato": "2026-12-25",
  "dati": {
   "beta": 0.55,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 10334000128,
   "debito_netto_su_ebitda": 2.25,
   "debtToEquity": 127.393,
-  "dividendYield": 2.78,
+  "dividendYield": 2.75,
   "earningsGrowth": 0.176,
   "ebitda": 4597000192,
-  "enterpriseToEbitda": 9.489,
+  "enterpriseToEbitda": 9.532,
   "fiftyTwoWeekHigh": 622.5,
   "fiftyTwoWeekLow": 411.7,
   "financialCurrency": "GBP",
-  "forwardPE": 15.4922,
+  "forwardPE": 15.5851,
   "freeCashflow": 2131374976,
   "grossMargins": 0.0767,
   "industry": "Grocery Stores",
   "longBusinessSummary": "Tesco PLC, together with its subsidiaries, operates as a grocery retailer in the United Kingdom, Republic of Ireland, the Czech Republic, Slovakia, and Hungary. The company offers grocery products through its stores, as well as online. It is also involved in the food and drink wholesaling activities. In addition, the company provides mobile virtual network operating services, as well as insurance products, such as for home, travel, pet, and car insurance products. Further, the company operates a network of convenience stores; and offers AI-enabled science, software, and trusted advice; and consultancy services. Tesco PLC was founded in 1919 and is based in Welwyn Garden City, the United Kingdom.",
   "longName": "Tesco PLC",
-  "marketCap": 32915300352,
+  "marketCap": 33093722112,
   "numberOfAnalystOpinions": 15,
   "operatingCashflow": 4339999744,
   "operatingMargins": 0.043,
   "payoutRatio": 0.4899,
-  "priceToBook": 2.8699,
+  "priceToBook": 2.8871,
   "profitMargins": 0.0253,
   "quickRatio": 0.402,
   "quoteType": "EQUITY",
@@ -55,10 +55,10 @@
   "returnOnEquity": 0.1696,
   "revenueGrowth": 0.037,
   "sector": "Consumer Defensive",
-  "targetMeanPrice": 574.333,
+  "targetMeanPrice": 576.667,
   "totalCash": 4435999744,
   "totalDebt": 14769999872,
-  "trailingPE": 17.7933
+  "trailingPE": 17.9
  },
  "v": 3
 }

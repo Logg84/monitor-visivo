@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18",
+ "aggiornato": "2026-12-25",
  "dati": {
   "beta": 0.552,
   "bilancio_annuale": {
@@ -28,24 +28,24 @@
   "debito_netto": 14641998848,
   "debito_netto_su_ebitda": 14.6,
   "debtToEquity": 53.863,
-  "dividendYield": 2.07,
+  "dividendYield": 1.98,
   "ebitda": 1003000000,
-  "enterpriseToEbitda": 65.071,
+  "enterpriseToEbitda": 66.096,
   "fiftyTwoWeekHigh": 62.0,
-  "fiftyTwoWeekLow": 43.7,
+  "fiftyTwoWeekLow": 44.51,
   "financialCurrency": "EUR",
-  "forwardPE": 17.2139,
+  "forwardPE": 17.6396,
   "freeCashflow": -11799124992,
   "grossMargins": 0.3098,
   "industry": "Utilities - Diversified",
   "longBusinessSummary": "RWE Aktiengesellschaft generates and supplies electricity from renewable and conventional sources in Germany, the United Kingdom, rest of Europe, North America, and internationally. It operates through five segments: Offshore Wind; Onshore Wind/Solar; Flexible Generation; Supply & Trading; and Phaseout Technologies. The company generates wind, hydro, solar, gas, lignite, and biomass electricity. It also trades in electricity, gas, and energy commodities; operates gas storage facilities; and engages in battery storage activities, as well as lignite mining and refining. The company serves commercial, industrial, and municipal customers. RWE Aktiengesellschaft was founded in 1898 and is headquartered in Essen, Germany.",
   "longName": "RWE Aktiengesellschaft",
-  "marketCap": 46050324480,
+  "marketCap": 47189102592,
   "numberOfAnalystOpinions": 18,
   "operatingCashflow": 6062000128,
   "operatingMargins": -0.0598,
   "payoutRatio": 1.2632,
-  "priceToBook": 1.1055,
+  "priceToBook": 1.1328,
   "profitMargins": 0.0403,
   "quickRatio": 0.484,
   "quoteType": "EQUITY",
@@ -57,7 +57,7 @@
   "targetMeanPrice": 71.0889,
   "totalCash": 10451000320,
   "totalDebt": 25092999168,
-  "trailingPE": 62.1474
+  "trailingPE": 63.6842
  },
  "v": 3
 }

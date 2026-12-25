@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18",
+ "aggiornato": "2026-12-25",
  "dati": {
   "beta": 1.439,
   "bilancio_annuale": {
@@ -22,25 +22,25 @@
   "debito_netto": 41323099776,
   "debito_netto_su_ebitda": 17.8,
   "debtToEquity": 132.963,
-  "dividendYield": 6.94,
+  "dividendYield": 6.97,
   "earningsGrowth": -0.921,
   "ebitda": 2320900096,
-  "enterpriseToEbitda": 26.349,
+  "enterpriseToEbitda": 26.393,
   "fiftyTwoWeekHigh": 28.9,
   "fiftyTwoWeekLow": 15.26,
   "financialCurrency": "EUR",
-  "forwardPE": 10.1097,
+  "forwardPE": 10.1807,
   "freeCashflow": 256924992,
   "grossMargins": 0.5937,
   "industry": "Real Estate Services",
   "longBusinessSummary": "Vonovia SE operates as an integrated residential real estate company in Europe. The company operates through Rental, Value-Add, Recurring Sales, and Development segments. It offers property management services; property-related services; and value-added services, including maintenance and modernization of properties, craftsmen and residential environment organization, multimedia, energy supply, metering, condominium administration, and insurance services. The company is also involved in the sale of individual condominiums and single-family houses; and project development activities to build new homes. In addition, it engages in construction of owner-occupied and rented apartments; sale of projects to investors; and construction of new properties on existing land held in the portfolio. The company was formerly known as Deutsche Annington Immobilien SE and changed its name to Vonovia SE in August 2015. Vonovia SE was founded in 1998 and is headquartered in Bochum, Germany.",
   "longName": "Vonovia SE",
-  "marketCap": 15102567424,
+  "marketCap": 15208625152,
   "numberOfAnalystOpinions": 15,
   "operatingCashflow": 2035800064,
   "operatingMargins": 0.3625,
   "payoutRatio": 0.6477,
-  "priceToBook": 0.5516,
+  "priceToBook": 0.5555,
   "profitMargins": 0.2946,
   "quickRatio": 0.375,
   "quoteType": "EQUITY",
@@ -52,7 +52,7 @@
   "targetMeanPrice": 21.64,
   "totalCash": 1362499968,
   "totalDebt": 42685599744,
-  "trailingPE": 9.6739
+  "trailingPE": 9.7951
  },
  "v": 3
 }

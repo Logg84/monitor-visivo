@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18",
+ "aggiornato": "2026-12-25",
  "dati": {
   "beta": 2.678,
   "bilancio_annuale": {
@@ -31,22 +31,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": 0.795,
   "ebitda": 2588000000,
-  "enterpriseToEbitda": 81.08,
-  "fiftyTwoWeekHigh": 180.88,
+  "enterpriseToEbitda": 87.721,
+  "fiftyTwoWeekHigh": 184.5,
   "fiftyTwoWeekLow": 94.0,
   "financialCurrency": "USD",
-  "forwardPE": 67.2014,
+  "forwardPE": 72.9925,
   "freeCashflow": 1640999936,
   "grossMargins": 0.4749,
   "industry": "Software - Application",
   "longBusinessSummary": "Shopify Inc., a commerce technology company, provides tools to start, scale, market, and run a business of various sizes in Canada, the United States, Europe, the Middle East, Africa, the Asia Pacific, and Latin America. The Company offers Shopify platform that enables merchants to manage products and inventory, process orders and payments, fulfill and ship orders, build customer relationships, source products, leverage analytics, and reporting and access financing for running their business across all of their sales channels, including web and mobile storefronts, physical retail locations, social media storefronts, and marketplaces. It also provides Shopify Payments, a fully integrated payment processing service that allows merchants to accept and process payment cards online and offline. In addition, the company engages in the sale of themes and apps; shipping labels through Shopify Shipping; point-of-sale hardware; advertising on the Shopify App Store; and Shop Campaigns for buyer…",
   "longName": "Shopify Inc.",
-  "marketCap": 213189574656,
+  "marketCap": 231561101312,
   "numberOfAnalystOpinions": 50,
   "operatingCashflow": 2681999872,
   "operatingMargins": 0.1807,
   "payoutRatio": 0.0,
-  "priceToBook": 16.7198,
+  "priceToBook": 18.1606,
   "profitMargins": 0.1501,
   "quickRatio": 3.258,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 177.7204,
   "totalCash": 4727000064,
   "totalDebt": 188000000,
-  "trailingPE": 101.6626
+  "trailingPE": 110.4233
  },
  "v": 3
 }

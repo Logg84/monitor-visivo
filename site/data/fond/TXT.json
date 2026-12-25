@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18",
+ "aggiornato": "2026-12-25",
  "dati": {
   "beta": 0.881,
   "bilancio_annuale": {
@@ -31,22 +31,22 @@
   "dividendYield": 0.1,
   "earningsGrowth": 0.191,
   "ebitda": 1692000000,
-  "enterpriseToEbitda": 9.336,
+  "enterpriseToEbitda": 9.787,
   "fiftyTwoWeekHigh": 101.57,
   "fiftyTwoWeekLow": 71.87,
   "financialCurrency": "USD",
-  "forwardPE": 11.6374,
+  "forwardPE": 12.1921,
   "freeCashflow": 756499968,
   "grossMargins": 0.1753,
   "industry": "Aerospace & Defense",
   "longBusinessSummary": "Textron Inc. operates in the aircraft, defense, industrial, and finance businesses worldwide. It operates in six segments: Textron Aviation, Bell, Textron Systems, Industrial, Textron eAviation, and Finance. The Textron Aviation segment manufactures, sells, and services business jets, turboprop and piston engine aircraft, and military trainer and defense aircraft, as well as offers maintenance, inspection, and repair services; commercial parts; and advanced flight training devices. The Bell segment supplies military and commercial helicopters, tiltrotor aircraft, and related spare parts and services. The Textron Systems segment offers unmanned aircraft systems, electronic systems and solutions, advanced marine crafts, piston aircraft engines, live military air-to-air and air-to-ship training, weapons and related components, and armored and specialty vehicles. The Industrial segment offers blow-molded solutions, including conventional plastic fuel tanks and pressurized fuel tanks;…",
   "longName": "Textron Inc.",
-  "marketCap": 13325003776,
+  "marketCap": 13960253440,
   "numberOfAnalystOpinions": 15,
   "operatingCashflow": 1312000000,
   "operatingMargins": 0.0834,
   "payoutRatio": 0.0144,
-  "priceToBook": 1.6423,
+  "priceToBook": 1.7206,
   "profitMargins": 0.063,
   "quickRatio": 0.652,
   "quoteType": "EQUITY",
@@ -55,10 +55,10 @@
   "returnOnEquity": 0.1248,
   "revenueGrowth": 0.041,
   "sector": "Industrials",
-  "targetMeanPrice": 100.0667,
+  "targetMeanPrice": 100.8667,
   "totalCash": 1610000000,
   "totalDebt": 4208999936,
-  "trailingPE": 14.1475
+  "trailingPE": 14.8219
  },
  "v": 3
 }

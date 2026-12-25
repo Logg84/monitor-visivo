@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18",
+ "aggiornato": "2026-12-25",
  "dati": {
   "beta": 0.238,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 190759003136,
   "debito_netto_su_ebitda": 3.66,
   "debtToEquity": 182.021,
-  "dividendYield": 5.84,
+  "dividendYield": 5.52,
   "earningsGrowth": 0.068,
   "ebitda": 52081999872,
-  "enterpriseToEbitda": 7.545,
+  "enterpriseToEbitda": 7.769,
   "fiftyTwoWeekHigh": 51.68,
   "fiftyTwoWeekLow": 38.68,
   "financialCurrency": "USD",
-  "forwardPE": 9.4266,
+  "forwardPE": 9.6485,
   "freeCashflow": 15992750080,
   "grossMargins": 0.5978,
   "industry": "Telecom Services",
   "longBusinessSummary": "Verizon Communications Inc., through its subsidiaries, engages in the provision of communications, technology, information, and streaming products and services to consumers, businesses, and governmental entities worldwide. It operates in two segments, Verizon Consumer Group (Consumer) and Verizon Business Group (Business). The Consumer segment provides wireless services across the wireless networks in the United States under the Verizon and TracFone brands and through wholesale and other arrangements; and fixed wireless access (FWA) broadband through its wireless networks, as well as related equipment and devices, such as smartphones, tablets, smartwatches, and other wireless-enabled connected devices. The segment also offers wireline services in the Mid-Atlantic and Northeastern United States, as well as Washington D.C. through its fiber-optic network, Verizon Fios product portfolio, and a copper-based network. The Business segment provides wireless and wireline communications…",
   "longName": "Verizon Communications Inc.",
-  "marketCap": 207685828608,
+  "marketCap": 212576452608,
   "numberOfAnalystOpinions": 22,
   "operatingCashflow": 39049998336,
   "operatingMargins": 0.2336,
   "payoutRatio": 0.7175,
-  "priceToBook": 1.9596,
+  "priceToBook": 2.0057,
   "profitMargins": 0.1178,
   "quickRatio": 0.473,
   "quoteType": "EQUITY",
@@ -55,10 +55,10 @@
   "returnOnEquity": 0.1579,
   "revenueGrowth": 0.015,
   "sector": "Communication Services",
-  "targetMeanPrice": 49.9545,
+  "targetMeanPrice": 50.3182,
   "totalCash": 4535000064,
   "totalDebt": 195294003200,
-  "trailingPE": 12.7832
+  "trailingPE": 13.0842
  },
  "v": 3
 }

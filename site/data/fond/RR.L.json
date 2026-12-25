@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18",
+ "aggiornato": "2026-12-25",
  "dati": {
   "beta": 1.267,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": -2110999552,
   "debito_netto_su_ebitda": -0.41,
   "debtToEquity": 151.735,
-  "dividendYield": 0.85,
+  "dividendYield": 0.8,
   "earningsGrowth": -0.63,
   "ebitda": 5096999936,
-  "enterpriseToEbitda": 22.856,
+  "enterpriseToEbitda": 24.067,
   "fiftyTwoWeekHigh": 1586.0,
   "fiftyTwoWeekLow": 990.0,
   "financialCurrency": "GBP",
-  "forwardPE": 27.8265,
+  "forwardPE": 29.2746,
   "freeCashflow": 4602500096,
   "grossMargins": 0.288,
   "industry": "Aerospace & Defense",
   "longBusinessSummary": "Rolls-Royce Holdings plc designs and manages mission-critical power systems in the United Kingdom and internationally. The company operates through three segments: Civil Aerospace, Defence, and Power Systems. The Civil Aerospace segment develops, manufactures, markets, and sells aero engines for large commercial aircraft, regional jet, and business aviation markets, as well as provides aftermarket services. The Defence segment is involved in the development, manufacture, marketing, and sale of military aero engines, naval engines, and submarine nuclear power plants, as well as offers aftermarket services. The Power Systems segment engages in the development, manufacture, marketing, and sale of integrated solutions for onsite power and propulsion under the mtu brand name. Rolls-Royce Holdings plc was founded in 1884 and is headquartered in London, the United Kingdom.",
   "longName": "Rolls-Royce Holdings plc",
-  "marketCap": 116136804352,
+  "marketCap": 122180673536,
   "numberOfAnalystOpinions": 20,
   "operatingCashflow": 5117000192,
   "operatingMargins": 0.2072,
   "payoutRatio": 0.2619,
-  "priceToBook": 41.5685,
+  "priceToBook": 43.7318,
   "profitMargins": 0.1311,
   "quickRatio": 0.753,
   "quoteType": "EQUITY",
@@ -55,10 +55,10 @@
   "returnOnEquity": 1.1448,
   "revenueGrowth": 0.206,
   "sector": "Industrials",
-  "targetMeanPrice": 1751.1,
+  "targetMeanPrice": 1742.1,
   "totalCash": 6483999744,
   "totalDebt": 4373000192,
-  "trailingPE": 39.6056
+  "trailingPE": 41.6667
  },
  "v": 3
 }

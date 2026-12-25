@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18",
+ "aggiornato": "2026-12-25",
  "dati": {
   "beta": 0.608,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 1160999936,
   "debito_netto_su_ebitda": 0.06,
   "debtToEquity": 35.391,
-  "dividendYield": 1.38,
+  "dividendYield": 1.31,
   "earningsGrowth": 5.768,
   "ebitda": 20747999232,
-  "enterpriseToEbitda": 4.877,
+  "enterpriseToEbitda": 5.119,
   "fiftyTwoWeekHigh": 461.52,
   "fiftyTwoWeekLow": 160.97,
   "financialCurrency": "USD",
-  "forwardPE": 6.9766,
+  "forwardPE": 7.1359,
   "freeCashflow": 12579375104,
   "grossMargins": 0.1952,
   "industry": "Oil & Gas Refining & Marketing",
   "longBusinessSummary": "Valero Energy Corporation manufactures, markets, and sells petroleum-based and low-carbon liquid transportation fuels and petrochemical products in the United States, Canada, the United Kingdom, Ireland, Latin America, Mexico, Peru, and internationally. It operates through three segments: Refining, Renewable Diesel, and Ethanol. The company produces California Reformulated Gasoline Blendstock for Oxygenate Blending (CARBOB) and Conventional Blendstock for Oxygenate Blending (CBOB) gasolines, CARB diesel, diesel, jet fuel, heating oil, and asphalt; feedstocks; aromatics; sulfur and residual fuel oil; intermediate oils; and sulfur, sweet, and sour crude oils. It sells its refined products through wholesale rack and bulk markets; and through outlets under the Valero, Beacon, Diamond Shamrock, Shamrock, Ultramar, and Texaco brands. The company also owns and operates renewable diesel and ethanol plants, as well as produces and sells renewable diesel, renewable naphtha, and neat sustainable…",
   "longName": "Valero Energy Corporation",
-  "marketCap": 99662127104,
+  "marketCap": 101937831936,
   "numberOfAnalystOpinions": 21,
   "operatingCashflow": 15959000064,
   "operatingMargins": 0.1222,
   "payoutRatio": 0.1076,
-  "priceToBook": 3.5627,
+  "priceToBook": 3.644,
   "profitMargins": 0.0883,
   "quickRatio": 1.129,
   "quoteType": "EQUITY",
@@ -55,10 +55,10 @@
   "returnOnEquity": 0.4687,
   "revenueGrowth": 0.465,
   "sector": "Energy",
-  "targetMeanPrice": 398.2769,
+  "targetMeanPrice": 396.9912,
   "totalCash": 9840000000,
   "totalDebt": 11000999936,
-  "trailingPE": 8.1274
+  "trailingPE": 8.3129
  },
  "v": 3
 }

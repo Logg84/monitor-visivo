@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18",
+ "aggiornato": "2026-12-25",
  "dati": {
   "beta": 0.407,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 23114999936,
   "debito_netto_su_ebitda": 5.66,
   "debtToEquity": 154.388,
-  "dividendYield": 3.57,
+  "dividendYield": 3.46,
   "earningsGrowth": 0.422,
   "ebitda": 4085199872,
-  "enterpriseToEbitda": 14.958,
+  "enterpriseToEbitda": 15.256,
   "fiftyTwoWeekHigh": 121.5,
   "fiftyTwoWeekLow": 99.8,
   "financialCurrency": "USD",
-  "forwardPE": 18.9559,
+  "forwardPE": 19.49,
   "freeCashflow": -1967299968,
   "grossMargins": 0.4236,
   "industry": "Utilities - Regulated Electric",
   "longBusinessSummary": "WEC Energy Group, Inc., through its subsidiaries, provides regulated natural gas and electricity, and renewable and nonregulated renewable energy services in the United States. The company operates through Wisconsin, Illinois, Other States, Electric Transmission, and Non-Utility Energy Infrastructure segments. It generates and distributes electricity from coal, natural gas, oil, and nuclear, as well as renewable energy resources, including wind, solar, hydroelectric, and biomass; and distributes and hydroelectric natural gas. The company also owns, maintains, monitors, and operates electric transmission systems; and generates, distributes, and sells steam. As of December 31, 2025, the company operated approximately 35,200 miles of overhead distribution lines and 37,600 miles of underground distribution cables, as well as 420 electric distribution substations and 649,500 line transformers; approximately 47,200 miles of natural gas distribution mains; 1,300 miles of natural gas…",
   "longName": "WEC Energy Group, Inc.",
-  "marketCap": 37712388096,
+  "marketCap": 38775033856,
   "numberOfAnalystOpinions": 18,
   "operatingCashflow": 3837700096,
   "operatingMargins": 0.2475,
   "payoutRatio": 0.6818,
-  "priceToBook": 2.5874,
+  "priceToBook": 2.6603,
   "profitMargins": 0.1753,
   "quickRatio": 0.282,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 122.2778,
   "totalCash": 58800000,
   "totalDebt": 23173799936,
-  "trailingPE": 20.8418
+  "trailingPE": 21.4291
  },
  "v": 3
 }

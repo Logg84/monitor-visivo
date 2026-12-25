@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18",
+ "aggiornato": "2026-12-25",
  "dati": {
   "beta": 0.908,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 6296000128,
   "debito_netto_su_ebitda": 2.28,
   "debtToEquity": 59.609,
-  "dividendYield": 0.44,
+  "dividendYield": 0.43,
   "earningsGrowth": 0.337,
   "ebitda": 2766000128,
-  "enterpriseToEbitda": 19.451,
+  "enterpriseToEbitda": 19.931,
   "fiftyTwoWeekHigh": 307.96,
   "fiftyTwoWeekLow": 213.11,
   "financialCurrency": "USD",
-  "forwardPE": 22.4334,
+  "forwardPE": 23.0851,
   "freeCashflow": 1239250048,
   "grossMargins": 0.3617,
   "industry": "Railroads",
   "longBusinessSummary": "Westinghouse Air Brake Technologies Corporation provides locomotives, equipment, systems, and services for the freight rail and passenger transit industries worldwide. It operates in two segments, Freight and Transit. It offers diesel-electric and liquid natural gas-powered locomotives; engines, electric motors, and propulsion systems; and marine and mining products. The company also offers positive train control equipment; electronically controlled pneumatic braking products; railway electronics; signal design and engineering services; distributed locomotive power, and train cruise and remote controls; industrial/mobile Internet of Things hardware and software, edge-to-cloud, on and off-board analytics and rules, and asset performance management solutions; rail and shipper transportation management, and port visibility and optimization solutions; and network optimization solutions. In addition, it provides freight car trucks, braking equipment, and related components; air compressors…",
   "longName": "Westinghouse Air Brake Technologies Corporation",
-  "marketCap": 47424307200,
+  "marketCap": 48801964032,
   "numberOfAnalystOpinions": 12,
   "operatingCashflow": 2087000064,
   "operatingMargins": 0.1838,
   "payoutRatio": 0.1466,
-  "priceToBook": 4.1896,
+  "priceToBook": 4.3113,
   "profitMargins": 0.112,
   "quickRatio": 0.499,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 331.9167,
   "totalCash": 478000000,
   "totalDebt": 6774000128,
-  "trailingPE": 35.1081
+  "trailingPE": 36.1279
  },
  "v": 3
 }

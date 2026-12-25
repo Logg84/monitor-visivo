@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18",
+ "aggiornato": "2026-12-25",
  "dati": {
   "beta": 0.558,
   "bilancio_annuale": {
@@ -28,29 +28,29 @@
   "debito_netto": 11012999936,
   "debito_netto_su_ebitda": 7.93,
   "debtToEquity": 591.827,
-  "dividendYield": 3.98,
+  "dividendYield": 3.96,
   "earningsGrowth": 0.003,
   "ebitda": 1388999936,
-  "enterpriseToEbitda": 14.928,
+  "enterpriseToEbitda": 14.941,
   "fiftyTwoWeekHigh": 3399.0,
-  "fiftyTwoWeekLow": 2712.0,
+  "fiftyTwoWeekLow": 2723.0,
   "financialCurrency": "GBP",
-  "forwardPE": 12.7569,
+  "forwardPE": 12.7807,
   "freeCashflow": -1215600000,
   "grossMargins": 0.3335,
   "industry": "Utilities - Regulated Water",
   "longBusinessSummary": "Severn Trent PLC provides water and wastewater services in the United Kingdom. It operates in two segments, Regulated Water and Wastewater, and Infrastructure Services. It offers water and wastewater services. The company also generates renewable energy through solar, wind, hydro, and crop digestion, as well as through anaerobic digestion of sewage sludge and food waste. In addition, it engages in property development and the management of the sale of surplus land. The company was founded in 1974 and is headquartered in Coventry, the United Kingdom.",
   "longName": "Severn Trent PLC",
-  "marketCap": 9722030080,
+  "marketCap": 9740156928,
   "numberOfAnalystOpinions": 13,
   "operatingCashflow": 1287000064,
   "operatingMargins": 0.3151,
   "payoutRatio": 1.0221,
-  "priceToBook": 5.0605,
+  "priceToBook": 5.07,
   "profitMargins": 0.1267,
   "quickRatio": 1.07,
   "quoteType": "EQUITY",
-  "recommendationKey": "hold",
+  "recommendationKey": "none",
   "returnOnAssets": 0.0325,
   "returnOnEquity": 0.2002,
   "revenueGrowth": 0.079,
@@ -58,7 +58,7 @@
   "targetMeanPrice": 3341.692,
   "totalCash": 356000000,
   "totalDebt": 11368999936,
-  "trailingPE": 26.1626
+  "trailingPE": 26.2114
  },
  "v": 3
 }

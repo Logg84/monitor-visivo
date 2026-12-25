@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18",
+ "aggiornato": "2026-12-25",
  "dati": {
   "beta": 0.893,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": -1562000384,
   "debito_netto_su_ebitda": -0.26,
   "debtToEquity": 33.745,
-  "dividendYield": 1.08,
+  "dividendYield": 1.01,
   "earningsGrowth": -0.651,
   "ebitda": 6124000256,
-  "enterpriseToEbitda": 20.797,
+  "enterpriseToEbitda": 22.266,
   "fiftyTwoWeekHigh": 366.5,
   "fiftyTwoWeekLow": 262.6,
   "financialCurrency": "EUR",
-  "forwardPE": 24.9812,
+  "forwardPE": 26.4169,
   "freeCashflow": 3562749952,
   "grossMargins": 0.4681,
   "industry": "Aerospace & Defense",
   "longBusinessSummary": "Safran SA, together with its subsidiaries, engages in the aerospace and defense businesses in France, rest of Europe, the Americas, the Asia-Pacific, Africa, and the Middle East. The company operates through three segments: Aerospace Propulsion; Aircraft Equipment, Defense and Aerosystems; and Aircraft Interiors. The Aerospace Propulsion segment designs, develops, produces, and markets propulsion and mechanical power transmission systems for commercial aircraft, military transport, training and combat aircraft, civil and military helicopters, and drones; and offers maintenance, repair, and overhaul (MRO) services, as well as sells spare parts. The Aircraft Equipment, Defense and Aerosystems segment provides landing gears and brakes; nacelles and reversers; avionics, such as flight controls and onboard information systems; security systems, including evacuation slides and oxygen masks; onboard computers and fuel systems; electrical power management systems and related engineering…",
   "longName": "Safran SA",
-  "marketCap": 129400242176,
+  "marketCap": 137227157504,
   "numberOfAnalystOpinions": 23,
   "operatingCashflow": 6695000064,
   "operatingMargins": 0.1394,
   "payoutRatio": 0.3598,
-  "priceToBook": 8.9473,
+  "priceToBook": 9.4615,
   "profitMargins": 0.1156,
   "quickRatio": 0.579,
   "quoteType": "EQUITY",
@@ -55,10 +55,10 @@
   "returnOnEquity": 0.2749,
   "revenueGrowth": 0.16,
   "sector": "Industrials",
-  "targetMeanPrice": 358.8696,
+  "targetMeanPrice": 359.6087,
   "totalCash": 6669000192,
   "totalDebt": 5106999808,
-  "trailingPE": 33.6412
+  "trailingPE": 35.5746
  },
  "v": 3
 }

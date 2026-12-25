@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18",
+ "aggiornato": "2026-12-25",
  "dati": {
   "beta": 0.928,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 13326000448,
   "debito_netto_su_ebitda": 2.96,
   "debtToEquity": 77.989,
-  "dividendYield": 4.81,
+  "dividendYield": 4.62,
   "earningsGrowth": -0.106,
   "ebitda": 4502000128,
-  "enterpriseToEbitda": 7.337,
+  "enterpriseToEbitda": 7.522,
   "fiftyTwoWeekHigh": 52.65,
   "fiftyTwoWeekLow": 35.53,
   "financialCurrency": "USD",
-  "forwardPE": 12.022,
+  "forwardPE": 12.3434,
   "freeCashflow": 986000000,
   "grossMargins": 0.1767,
   "industry": "Packaging & Containers",
   "longBusinessSummary": "Smurfit Westrock Plc, together with its subsidiaries, manufactures, distributes, and sells containerboard, corrugated containers, and other paper-based packaging products in North America, South America, Europe, Asia, Africa, Australia, and internationally. The company produces containerboard and paperboard; packaging of corrugated containers; consumer packaging; and offers solid board, kraft paper, and graphic board, as well as other packaging products, such as solidboard packaging, paper sacks and bag-in-box. It produces linerboard and corrugated medium and paperboard; and other paper-based packaging, such as folding cartons, inserts, labels and displays. The company primarily serves food and beverage, healthcare, beauty and personal care, garden, consumer goods, industrial, and foodservice markets. It markets its products through its own sales force, independent sales representatives, and independent distributors. Smurfit Westrock Plc was founded in 1934 and is headquartered in…",
   "longName": "Smurfit Westrock Plc",
-  "marketCap": 20010704896,
+  "marketCap": 20545720320,
   "numberOfAnalystOpinions": 16,
   "operatingCashflow": 3038000128,
   "operatingMargins": 0.0577,
   "payoutRatio": 1.9863,
-  "priceToBook": 1.1106,
+  "priceToBook": 1.1403,
   "profitMargins": 0.015,
   "quickRatio": 0.775,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 53.1688,
   "totalCash": 723000000,
   "totalDebt": 14049000448,
-  "trailingPE": 44.3605
+  "trailingPE": 45.5465
  },
  "v": 3
 }

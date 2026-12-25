@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18",
+ "aggiornato": "2026-12-25",
  "dati": {
   "beta": 1.018,
   "bilancio_annuale": {
@@ -13,22 +13,22 @@
   "country": "United States",
   "currency": "USD",
   "debito_netto": 23707004928,
-  "dividendYield": 4.17,
+  "dividendYield": 4.03,
   "earningsGrowth": 0.102,
   "fiftyTwoWeekHigh": 66.08,
   "fiftyTwoWeekLow": 50.09,
   "financialCurrency": "USD",
-  "forwardPE": 8.9269,
+  "forwardPE": 9.1225,
   "grossMargins": 0.0,
   "industry": "Banks - Regional",
   "longBusinessSummary": "U.S. Bancorp, a financial services holding company, provides various financial services to individuals, businesses, institutional organizations, governmental entities, and other financial institutions in the United States. The company operates through Wealth, Corporate, Commercial and Institutional Banking; Consumer and Business Banking; Payment Services; and Treasury and Corporate Support segments. It offers depository services, including checking accounts, savings accounts, and time certificate contracts; and lending services, such as traditional credit products and credit card services, lease financing and import/export trade, agricultural finance, asset-backed lending, and other products. The company also provides cash management, capital markets, and trust and investment management services; and ancillary services comprising capital markets, treasury management, and receivable lock-box collection services to corporate and governmental entity customers. In addition, it offers…",
   "longName": "U.S. Bancorp",
-  "marketCap": 81650139136,
+  "marketCap": 83457662976,
   "numberOfAnalystOpinions": 22,
   "operatingCashflow": 12938000384,
   "operatingMargins": 0.3927,
   "payoutRatio": 0.4086,
-  "priceToBook": 1.3695,
+  "priceToBook": 1.3999,
   "profitMargins": 0.3001,
   "quoteType": "EQUITY",
   "recommendationKey": "buy",
@@ -36,10 +36,10 @@
   "returnOnEquity": 0.1284,
   "revenueGrowth": 0.084,
   "sector": "Financial Services",
-  "targetMeanPrice": 68.2273,
+  "targetMeanPrice": 68.1364,
   "totalCash": 55005999104,
   "totalDebt": 78713004032,
-  "trailingPE": 10.1946
+  "trailingPE": 10.4202
  },
  "v": 3
 }

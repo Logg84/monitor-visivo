@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18",
+ "aggiornato": "2026-12-25",
  "dati": {
   "beta": 0.588,
   "bilancio_annuale": {
@@ -31,22 +31,22 @@
   "dividendYield": 1.38,
   "earningsGrowth": 0.086,
   "ebitda": 8952000512,
-  "enterpriseToEbitda": 17.948,
+  "enterpriseToEbitda": 18.044,
   "fiftyTwoWeekHigh": 170.0,
   "fiftyTwoWeekLow": 122.78,
   "financialCurrency": "USD",
-  "forwardPE": 24.5706,
+  "forwardPE": 24.4952,
   "freeCashflow": 4483624960,
   "grossMargins": 0.3134,
   "industry": "Apparel Retail",
   "longBusinessSummary": "The TJX Companies, Inc., together with its subsidiaries, operates as an off-price apparel and home fashions retailer worldwide. It operates through four segments: Marmaxx, HomeGoods, TJX Canada, and TJX International. The company provides family apparel comprising footwear; accessories, such as beauty and jewelry; home fashion products, including home basics, decorative accessories and giftware, as well as furniture, rugs, lighting, soft home, decorative accessories, tabletop, and cookware; pet and gourmet food; and other merchandise. It also offers home decor, furniture, and seasonal home merchandise. The company sells its products through stores and e-commerce sites. The TJX Companies, Inc. was incorporated in 1962 and is headquartered in Framingham, Massachusetts.",
   "longName": "The TJX Companies, Inc.",
-  "marketCap": 153190973440,
+  "marketCap": 152720490496,
   "numberOfAnalystOpinions": 20,
   "operatingCashflow": 8199000064,
   "operatingMargins": 0.1203,
   "payoutRatio": 0.3285,
-  "priceToBook": 14.278,
+  "priceToBook": 14.2341,
   "profitMargins": 0.0976,
   "quickRatio": 0.382,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 165.15,
   "totalCash": 4609999872,
   "totalDebt": 13416999936,
-  "trailingPE": 25.4102
+  "trailingPE": 25.3321
  },
  "v": 3
 }

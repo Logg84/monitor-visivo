@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18",
+ "aggiornato": "2026-12-25",
  "dati": {
   "beta": 0.656,
   "bilancio_annuale": {
@@ -30,22 +30,22 @@
   "debtToEquity": 110.177,
   "dividendYield": 0.0,
   "ebitda": 1003000000,
-  "enterpriseToEbitda": 19.487,
+  "enterpriseToEbitda": 20.098,
   "fiftyTwoWeekHigh": 94.16,
   "fiftyTwoWeekLow": 62.38,
   "financialCurrency": "USD",
-  "forwardPE": 11.6904,
+  "forwardPE": 11.9108,
   "freeCashflow": 180124992,
   "grossMargins": 0.5383,
   "industry": "Medical Instruments & Supplies",
   "longBusinessSummary": "Solventum Corporation, a healthcare company, develops, manufactures, and commercializes a portfolio of solutions to address critical customer and patient needs in the United States and internationally. It operates through three segments: Medsurg, Dental Solutions, and Health Information Systems. The Medsurg segment offers solutions, such as negative pressure wound therapy, advanced wound dressings, advanced skin care, synthetic tissue matrices, I.V. site management, sterilization assurance, temperature management, surgical supplies, medical tapes and wraps, stethoscopes, medical electrodes, and medical technologies for original equipment manufacturers. The Dental Solutions segment provides dental and orthodontic products, including brackets, aligners, restorative cements, and bonding agents to span the life of the tooth, and products for preventative dental care, direct and indirect restoration, and orthodontic needs. The Health Information Systems segment offers healthcare systems…",
   "longName": "Solventum Corporation",
-  "marketCap": 15051382784,
+  "marketCap": 15335211008,
   "numberOfAnalystOpinions": 14,
   "operatingCashflow": 310000000,
   "operatingMargins": 0.059,
   "payoutRatio": 0.0,
-  "priceToBook": 3.1324,
+  "priceToBook": 3.1915,
   "profitMargins": 0.0191,
   "quickRatio": 0.515,
   "quoteType": "EQUITY",
@@ -54,10 +54,10 @@
   "returnOnEquity": 0.0319,
   "revenueGrowth": -0.07,
   "sector": "Healthcare",
-  "targetMeanPrice": 99.3571,
+  "targetMeanPrice": 98.8571,
   "totalCash": 451000000,
   "totalDebt": 5294000128,
-  "trailingPE": 99.5056
+  "trailingPE": 101.382
  },
  "v": 3
 }

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18",
+ "aggiornato": "2026-12-25",
  "dati": {
   "beta": 1.13,
   "bilancio_annuale": {
@@ -31,22 +31,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": -0.67,
   "ebitda": 1758048000,
-  "enterpriseToEbitda": 29.882,
+  "enterpriseToEbitda": 29.977,
   "fiftyTwoWeekHigh": 492.17,
   "fiftyTwoWeekLow": 282.77,
   "financialCurrency": "USD",
-  "forwardPE": 29.28,
+  "forwardPE": 29.4515,
   "freeCashflow": -169077632,
   "grossMargins": 0.5544,
   "industry": "Diagnostics & Research",
   "longBusinessSummary": "Waters Corporation provides analytical workflow solutions in Asia, the Americas, and Europe. The company operates through two segments, Waters and TA. The company designs, manufactures, sells, and services liquid chromatography, as well as mass spectrometry (MS) technology systems and supports products, including chromatography columns, and other consumable products. It also designs, manufactures, sells, and services thermal analysis, rheometry, and calorimetry instruments for use in predicting the suitability and stability of fine chemicals, pharmaceuticals, water, polymers, metals, and viscous liquids for various industrial, consumer goods, and healthcare products, as well as for life science research; and develops and supplies software-based products that interface with its instruments, as well as other manufacturers' instruments. In addition, the company offers MS technology, which is used in drug discovery and development comprising clinical trial testing, the analysis of…",
   "longName": "Waters Corporation",
-  "marketCap": 47500464128,
+  "marketCap": 47778611200,
   "numberOfAnalystOpinions": 24,
   "operatingCashflow": 479555008,
   "operatingMargins": 0.1598,
   "payoutRatio": 0.0,
-  "priceToBook": 3.106,
+  "priceToBook": 3.1242,
   "profitMargins": 0.0176,
   "quickRatio": 0.944,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 516.9437,
   "totalCash": 593000000,
   "totalDebt": 5514999808,
-  "trailingPE": 202.2134
+  "trailingPE": 203.3975
  },
  "v": 3
 }

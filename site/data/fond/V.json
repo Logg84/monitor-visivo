@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18",
+ "aggiornato": "2026-12-25",
  "dati": {
   "beta": 0.768,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 8871999488,
   "debito_netto_su_ebitda": 0.28,
   "debtToEquity": 63.568,
-  "dividendYield": 0.74,
+  "dividendYield": 0.7,
   "earningsGrowth": 0.219,
   "ebitda": 31840000000,
-  "enterpriseToEbitda": 24.663,
-  "fiftyTwoWeekHigh": 442.23,
+  "enterpriseToEbitda": 26.03,
+  "fiftyTwoWeekHigh": 447.54,
   "fiftyTwoWeekLow": 293.89,
   "financialCurrency": "USD",
-  "forwardPE": 24.9939,
+  "forwardPE": 26.1146,
   "freeCashflow": 20983375872,
   "grossMargins": 0.9768,
   "industry": "Credit Services",
   "longBusinessSummary": "Visa Inc. operates as a payments technology company in the United States and internationally. It operates VisaNet, a transaction processing network that enables authorization, clearing, and settlement of payment transactions. The company also offers credit, debit, and prepaid card products; tap to pay, tokenization, and click to pay services; Visa Direct, a platform which facilitates money movement, enabling clients to collect, hold, convert, and send funds across its network; and issuing solutions, such as airport lounge access, dining reservations, shopping experiences, event tickets, and seller offers. In addition, it provides acceptance solutions, an omnichannel payment integration with e-commerce platforms; risk detection and prevention solutions; and advisory and other services comprising consulting practice, proprietary analytics models, data scientists and economists, marketing services, and managed services. The company provides its services under the Visa, Visa Electron, V…",
   "longName": "Visa Inc.",
-  "marketCap": 798311514112,
+  "marketCap": 834106097664,
   "numberOfAnalystOpinions": 38,
   "operatingCashflow": 23728001024,
   "operatingMargins": 0.6631,
   "payoutRatio": 0.2175,
-  "priceToBook": 22.341,
+  "priceToBook": 23.3427,
   "profitMargins": 0.512,
   "quickRatio": 0.645,
   "quoteType": "EQUITY",
@@ -55,10 +55,10 @@
   "returnOnEquity": 0.6351,
   "revenueGrowth": 0.132,
   "sector": "Financial Services",
-  "targetMeanPrice": 458.2884,
+  "targetMeanPrice": 462.6568,
   "totalCash": 14083000320,
   "totalDebt": 22954999808,
-  "trailingPE": 34.7573
+  "trailingPE": 36.3157
  },
  "v": 3
 }

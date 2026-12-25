@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18",
+ "aggiornato": "2026-12-25",
  "dati": {
   "beta": 1.348,
   "bilancio_annuale": {
@@ -31,22 +31,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": 0.083,
   "ebitda": 7041999872,
-  "enterpriseToEbitda": 7.643,
+  "enterpriseToEbitda": 7.785,
   "fiftyTwoWeekHigh": 138.77,
   "fiftyTwoWeekLow": 84.64,
   "financialCurrency": "USD",
-  "forwardPE": 8.6613,
+  "forwardPE": 8.7055,
   "freeCashflow": -576124992,
   "grossMargins": 0.3087,
   "industry": "Airlines",
   "longBusinessSummary": "United Airlines Holdings, Inc., through its subsidiaries, provides air transportation services in the United States, Canada, Atlantic, the Pacific, and Latin America. It transports people and cargo through its mainline and regional fleets. The company also offers ground handling, flight academy, frequent flyer award non-travel redemptions, and maintenance services for third parties. In addition, it provides freight and mail transportation services to commercial businesses, freight forwarders, logistics firms, and national postal services, as well as loyalty programs. The company distributes its products through direct channels, such as the Company's website and the Company's mobile app; and traditional travel agencies, online travel agencies, and other intermediaries. The company was formerly known as United Continental Holdings, Inc. and changed its name to United Airlines Holdings, Inc. in June 2019. United Airlines Holdings, Inc. was incorporated in 1968 and is based in Chicago,…",
   "longName": "United Airlines Holdings, Inc.",
-  "marketCap": 34705215488,
+  "marketCap": 35182813184,
   "numberOfAnalystOpinions": 23,
   "operatingCashflow": 8160000000,
   "operatingMargins": 0.0653,
   "payoutRatio": 0.0,
-  "priceToBook": 1.9548,
+  "priceToBook": 1.9817,
   "profitMargins": 0.0546,
   "quickRatio": 0.649,
   "quoteType": "EQUITY",
@@ -55,10 +55,10 @@
   "returnOnEquity": 0.2231,
   "revenueGrowth": 0.174,
   "sector": "Industrials",
-  "targetMeanPrice": 151.3913,
+  "targetMeanPrice": 151.8261,
   "totalCash": 14652999680,
   "totalDebt": 34293999616,
-  "trailingPE": 9.7821
+  "trailingPE": 9.9167
  },
  "v": 3
 }

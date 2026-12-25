@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18",
+ "aggiornato": "2026-12-25",
  "dati": {
   "beta": 1.57,
   "bilancio_annuale": {
@@ -27,23 +27,23 @@
   "debito_netto": 578000000,
   "debito_netto_su_ebitda": 0.48,
   "debtToEquity": 42.651,
-  "dividendYield": 3.36,
+  "dividendYield": 3.16,
   "ebitda": 1200000000,
-  "enterpriseToEbitda": 8.664,
-  "fiftyTwoWeekHigh": 5.274,
-  "fiftyTwoWeekLow": 2.308,
+  "enterpriseToEbitda": 9.172,
+  "fiftyTwoWeekHigh": 5.424,
+  "fiftyTwoWeekLow": 2.395,
   "financialCurrency": "EUR",
-  "forwardPE": 16.4075,
+  "forwardPE": 17.0549,
   "grossMargins": 0.3192,
   "industry": "Oil & Gas Equipment & Services",
   "longBusinessSummary": "Saipem SpA provides energy and infrastructure solutions worldwide. It operates through Asset Based Services, Offshore Drilling, and Energy Carriers segments. The company offers development of subsea fields and pipelaying; installation and lifting of offshore structures; engages in engineering, implementation, installation, maintenance, modification, and decommissioning activities, as well as offshore engineering and construction, and wind activities. It is also involved in onshore engineering and construction, sustainable infrastructures, and robotics and industrialized solutions; and design and construction of infrastructure projects, such as railway lines in high speed/high capacity lines. In addition, the company provides procurement, project management, and construction services to oil and gas, civil and marine infrastructure, and environmental markets. The company was founded in 1957 and is headquartered in Milan, Italy.",
   "longName": "Saipem SpA",
-  "marketCap": 10031261696,
+  "marketCap": 10427079680,
   "numberOfAnalystOpinions": 18,
   "operatingCashflow": 1704999936,
   "operatingMargins": 0.0424,
   "payoutRatio": 1.3077,
-  "priceToBook": 4.1426,
+  "priceToBook": 4.3061,
   "profitMargins": 0.0188,
   "quoteType": "EQUITY",
   "recommendationKey": "buy",
@@ -54,7 +54,7 @@
   "targetMeanPrice": 5.3333,
   "totalCash": 455000000,
   "totalDebt": 1033000000,
-  "trailingPE": 39.7692
+  "trailingPE": 41.3385
  },
  "v": 3
 }

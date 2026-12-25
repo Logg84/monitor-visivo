@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18",
+ "aggiornato": "2026-12-25",
  "dati": {
   "beta": 0.248,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 6876100192,
   "debito_netto_su_ebitda": 3.16,
   "debtToEquity": 117.184,
-  "dividendYield": 3.62,
+  "dividendYield": 3.45,
   "earningsGrowth": 0.027,
   "ebitda": 2175200000,
-  "enterpriseToEbitda": 9.248,
+  "enterpriseToEbitda": 9.55,
   "fiftyTwoWeekHigh": 138.68,
   "fiftyTwoWeekLow": 88.25,
   "financialCurrency": "USD",
-  "forwardPE": 11.4106,
+  "forwardPE": 11.8125,
   "freeCashflow": 1250162560,
   "grossMargins": 0.376,
   "industry": "Packaged Foods",
   "longBusinessSummary": "The J. M. Smucker Company manufactures and markets branded food and beverage products worldwide. The company operates through five segments: U.S. Retail Coffee, U.S. Retail Frozen Handheld and Spreads, U.S. Retail Pet Foods, Sweet Baked Snacks, and Away From Home. It offers coffee, sweet baked goods, pet snacks, frozen handheld products, peanut butter, cat and dog food, fruit and specialty spreads, cookies, frozen sandwiches and snacks, hot beverages, portion control products, toppings and syrups, baking mixes and ingredients, and flour. The company provides its products under the Folgers, Café Bustelo, Dunkin', Jif, Smucker's, Uncrustables, Meow Mix, Milk-Bone, Pup-Peroni, Canine Carry Outs, Hostess, and 1850 brand names. It sells its products through direct sales and brokers to food retailers, club stores, discount and dollar stores, online retailers, pet specialty stores, distributors, drug stores, military commissaries, mass merchandisers, supermarket chains, national mass…",
   "longName": "The J. M. Smucker Company",
-  "marketCap": 13423464448,
+  "marketCap": 13896187904,
   "numberOfAnalystOpinions": 17,
   "operatingCashflow": 1857200000,
   "operatingMargins": 0.1798,
   "payoutRatio": 2.0091,
-  "priceToBook": 2.2731,
+  "priceToBook": 2.3532,
   "profitMargins": 0.026,
   "quickRatio": 0.318,
   "quoteType": "EQUITY",
@@ -55,10 +55,10 @@
   "returnOnEquity": 0.0396,
   "revenueGrowth": -0.02,
   "sector": "Consumer Defensive",
-  "targetMeanPrice": 143.2941,
+  "targetMeanPrice": 144.0588,
   "totalCash": 44100000,
   "totalDebt": 6920200192,
-  "trailingPE": 57.05
+  "trailingPE": 59.0591
  },
  "v": 3
 }

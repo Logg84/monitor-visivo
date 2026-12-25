@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18",
+ "aggiornato": "2026-12-25",
  "dati": {
   "beta": 0.923,
   "bilancio_annuale": {
@@ -21,22 +21,22 @@
   "currentRatio": 1.985,
   "debito_netto": -9087000064,
   "debtToEquity": 46.312,
-  "dividendYield": 1.6,
+  "dividendYield": 1.55,
   "earningsGrowth": 0.151,
   "fiftyTwoWeekHigh": 182.73,
   "fiftyTwoWeekLow": 138.82,
   "financialCurrency": "USD",
-  "forwardPE": 9.2266,
+  "forwardPE": 9.435,
   "grossMargins": 0.9329,
   "industry": "Asset Management",
   "longBusinessSummary": "Raymond James Financial, Inc., a diversified financial services company, provides private client group, capital markets, asset management, banking, and other services to individuals, corporations, and municipalities in the United States, Canada, and Europe. The Private Client Group segment offers financial planning, investment advisory, securities transaction, investment and portfolio management services, insurance and annuity products, and mutual funds; support to third-party mutual fund and annuity companies, including sales and marketing support, as well as distribution and accounting, and administrative services; margin loans; securities borrowing and lending services; and custodial, trade execution, research, and other support and services. The Capital Markets segment provides investment banking services, such as equity and debt underwriting, and merger and acquisition advisory; and fixed income and equity brokerage services. This segment also offers institutional sales,…",
   "longName": "Raymond James Financial, Inc.",
-  "marketCap": 28975032320,
+  "marketCap": 29601933312,
   "numberOfAnalystOpinions": 14,
   "operatingCashflow": 2612000000,
   "operatingMargins": 0.1984,
   "payoutRatio": 0.1814,
-  "priceToBook": 2.2173,
+  "priceToBook": 2.2653,
   "profitMargins": 0.1498,
   "quickRatio": 1.976,
   "quoteType": "EQUITY",
@@ -45,10 +45,10 @@
   "returnOnEquity": 0.1842,
   "revenueGrowth": 0.153,
   "sector": "Financial Services",
-  "targetMeanPrice": 180.7857,
+  "targetMeanPrice": 180.0714,
   "totalCash": 15201999872,
   "totalDebt": 6114999808,
-  "trailingPE": 12.7288
+  "trailingPE": 13.0042
  },
  "v": 3
 }

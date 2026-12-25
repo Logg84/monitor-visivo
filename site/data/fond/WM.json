@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18",
+ "aggiornato": "2026-12-25",
  "dati": {
   "beta": 0.367,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 23165000768,
   "debito_netto_su_ebitda": 2.94,
   "debtToEquity": 237.252,
-  "dividendYield": 1.61,
+  "dividendYield": 1.57,
   "earningsGrowth": 0.376,
   "ebitda": 7888000000,
-  "enterpriseToEbitda": 14.793,
+  "enterpriseToEbitda": 15.112,
   "fiftyTwoWeekHigh": 249.92,
   "fiftyTwoWeekLow": 200.58,
   "financialCurrency": "USD",
-  "forwardPE": 26.4268,
+  "forwardPE": 27.0026,
   "freeCashflow": 2479124992,
   "grossMargins": 0.4039,
   "industry": "Waste Management",
   "longBusinessSummary": "Waste Management, Inc., through its subsidiaries, provides environmental solutions to residential, commercial, industrial, and municipal customers in the United States, Canada, Western Europe, and internationally. It offers collection services, including picking up and transporting waste and recyclable materials from where it was generated to a transfer station, recovery facility, or disposal site; owns and operates transfer stations; and owns, develops, and operates landfill gas-to-energy facilities that produce renewable electricity and renewable natural gas. It also operates materials processing and commodities recycling services, including cardboard, paper, glass, metals, plastics, construction and demolition materials, and other recycling commodities are recovered for resale or redirected for other purposes; markets and resells recycling commodities; recycling brokerage services, such as managing the marketing of recyclable materials for third parties; and other strategic…",
   "longName": "Waste Management, Inc.",
-  "marketCap": 93988962304,
+  "marketCap": 96036782080,
   "numberOfAnalystOpinions": 26,
   "operatingCashflow": 6565000192,
   "operatingMargins": 0.1891,
   "payoutRatio": 0.4803,
-  "priceToBook": 9.5276,
+  "priceToBook": 9.7352,
   "profitMargins": 0.1178,
   "quickRatio": 0.721,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 261.8846,
   "totalCash": 247000000,
   "totalDebt": 23412000768,
-  "trailingPE": 31.0197
+  "trailingPE": 31.6955
  },
  "v": 3
 }

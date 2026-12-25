@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18",
+ "aggiornato": "2026-12-25",
  "dati": {
   "beta": 0.392,
   "bilancio_annuale": {
@@ -22,25 +22,25 @@
   "debito_netto": 3633000448,
   "debito_netto_su_ebitda": 0.32,
   "debtToEquity": 33.844,
-  "dividendYield": 1.32,
+  "dividendYield": 1.3,
   "earningsGrowth": 0.097,
   "ebitda": 11520000000,
-  "enterpriseToEbitda": 7.031,
+  "enterpriseToEbitda": 7.182,
   "fiftyTwoWeekHigh": 418.0,
   "fiftyTwoWeekLow": 268.0,
   "financialCurrency": "USD",
-  "forwardPE": 12.1961,
+  "forwardPE": 12.3792,
   "freeCashflow": 15819750400,
   "grossMargins": 0.3486,
   "industry": "Insurance - Property & Casualty",
   "longBusinessSummary": "The Travelers Companies, Inc., through its subsidiaries, provides a range of commercial and personal property, and casualty insurance products and services to businesses, government units, associations, and individuals in the United States, Canada, and internationally. It operates through three segments: Business Insurance, Bond & Specialty Insurance, and Personal Insurance. The Business Insurance segment offers workers' compensation, commercial automobile and property, general liability, commercial multi-peril, employers' liability, public and product liability, professional indemnity, marine, aviation, commercial property and automobile, onshore and offshore energy, construction, terrorism, personal accident, and kidnap and ransom insurance products. This segment operates through select accounts, which serve small businesses; middle accounts that serve mid-sized businesses; national accounts, which serve large companies; and national property and others that serve large and…",
   "longName": "The Travelers Companies, Inc.",
-  "marketCap": 77934944256,
+  "marketCap": 79105196032,
   "numberOfAnalystOpinions": 24,
   "operatingCashflow": 10677000192,
   "operatingMargins": 0.2212,
   "payoutRatio": 0.1236,
-  "priceToBook": 2.6873,
+  "priceToBook": 2.7276,
   "profitMargins": 0.1703,
   "quickRatio": 0.198,
   "quoteType": "EQUITY",
@@ -49,10 +49,10 @@
   "returnOnEquity": 0.275,
   "revenueGrowth": -0.005,
   "sector": "Financial Services",
-  "targetMeanPrice": 377.4167,
+  "targetMeanPrice": 377.5833,
   "totalCash": 6179999744,
   "totalDebt": 9813000192,
-  "trailingPE": 10.0601
+  "trailingPE": 10.2111
  },
  "v": 3
 }

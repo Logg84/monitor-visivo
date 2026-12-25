@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18",
+ "aggiornato": "2026-12-25",
  "dati": {
   "beta": 0.503,
   "bilancio_annuale": {
@@ -27,25 +27,25 @@
   "currentRatio": 0.963,
   "debito_netto": 10645999872,
   "debito_netto_su_ebitda": 3.48,
-  "dividendYield": 1.83,
+  "dividendYield": 1.79,
   "earningsGrowth": 3.199,
   "ebitda": 3060000000,
-  "enterpriseToEbitda": 17.85,
+  "enterpriseToEbitda": 18.196,
   "fiftyTwoWeekHigh": 171.65,
   "fiftyTwoWeekLow": 134.26,
   "financialCurrency": "USD",
-  "forwardPE": 24.666,
+  "forwardPE": 24.998,
   "freeCashflow": 1327374976,
   "grossMargins": 0.447,
   "industry": "Restaurants",
   "longBusinessSummary": "Yum! Brands, Inc., together with its subsidiaries, develops, operates, and franchises traditional and non-traditional quick service restaurants in the United States, China, and internationally. The company operates in four segments: KFC Division, Taco Bell Division, Pizza Hut Division, and Habit Burger & Grill Division. It also operates restaurants under the KFC, Pizza Hut, Taco Bell, and Habit Burger & Grill brands, which specialize in chicken, Mexican-style food and pizza categories, made-to-order chargrilled burgers, sandwiches, and other products. The company was formerly known as TRICON Global Restaurants, Inc. and changed its name to Yum! Brands, Inc. in May 2002. Yum! Brands, Inc. was incorporated in 1997 and is headquartered in Louisville, Kentucky.",
   "longName": "Yum! Brands, Inc.",
-  "marketCap": 44437045248,
+  "marketCap": 45035266048,
   "numberOfAnalystOpinions": 23,
   "operatingCashflow": 2015000064,
   "operatingMargins": 0.3201,
   "payoutRatio": 0.2383,
-  "priceToBook": -7.2279,
+  "priceToBook": -7.3252,
   "profitMargins": 0.3914,
   "quickRatio": 0.838,
   "quoteType": "EQUITY",
@@ -56,7 +56,7 @@
   "targetMeanPrice": 176.3522,
   "totalCash": 2108000000,
   "totalDebt": 12753999872,
-  "trailingPE": 13.3481
+  "trailingPE": 13.5278
  },
  "v": 3
 }

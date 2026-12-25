@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18",
+ "aggiornato": "2026-12-25",
  "dati": {
   "beta": 0.557,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 45781997568,
   "debito_netto_su_ebitda": 1.58,
   "debtToEquity": 70.426,
-  "dividendYield": 2.66,
+  "dividendYield": 2.65,
   "earningsGrowth": 0.761,
   "ebitda": 28903000064,
-  "enterpriseToEbitda": 12.666,
+  "enterpriseToEbitda": 12.703,
   "fiftyTwoWeekHigh": 461.62,
   "fiftyTwoWeekLow": 255.97,
   "financialCurrency": "USD",
-  "forwardPE": 14.6859,
+  "forwardPE": 14.8239,
   "freeCashflow": 26501249024,
   "grossMargins": 0.2005,
   "industry": "Healthcare Plans",
   "longBusinessSummary": "UnitedHealth Group Incorporated operates as a health care company in the United States and internationally. It operates through four segments: Optum Health, Optum Insight, Optum Rx; and UnitedHealthcare. The Optum Health segment provides care delivery, care management, wellness and consumer engagement, and health financial services with patients, consumers, care delivery systems, providers, employers, payers, and public-sector entities. The Optum Insight segment offers software and information products, advisory consulting arrangements, and managed services outsourcing contracts to hospital systems, physicians, health plans, public entities, life sciences companies and other organizations. The Optum Rx segment provides pharmacy care services and programs, including retail network contracting, home delivery, specialty and community health pharmacy services, infusion, and purchasing and clinical capabilities, as well as develops programs in the areas of step therapy, formulary…",
   "longName": "UnitedHealth Group Incorporated",
-  "marketCap": 311170727936,
+  "marketCap": 313921536000,
   "numberOfAnalystOpinions": 26,
   "operatingCashflow": 26194999296,
   "operatingMargins": 0.0585,
   "payoutRatio": 0.5171,
-  "priceToBook": 3.172,
+  "priceToBook": 3.2001,
   "profitMargins": 0.0353,
   "quickRatio": 0.662,
   "quoteType": "EQUITY",
@@ -55,10 +55,10 @@
   "returnOnEquity": 0.1577,
   "revenueGrowth": -0.004,
   "sector": "Healthcare",
-  "targetMeanPrice": 465.4627,
+  "targetMeanPrice": 464.6934,
   "totalCash": 28548999168,
   "totalDebt": 74330996736,
-  "trailingPE": 19.8219
+  "trailingPE": 19.9971
  },
  "v": 3
 }

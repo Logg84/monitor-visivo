@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18",
+ "aggiornato": "2026-12-25",
  "dati": {
   "beta": 1.054,
   "bilancio_annuale": {
@@ -30,22 +30,22 @@
   "debtToEquity": 102.707,
   "dividendYield": 0.0,
   "ebitda": 3808000000,
-  "enterpriseToEbitda": 6.462,
+  "enterpriseToEbitda": 6.646,
   "fiftyTwoWeekHigh": 8.19,
-  "fiftyTwoWeekLow": 4.703,
+  "fiftyTwoWeekLow": 5.048,
   "financialCurrency": "EUR",
-  "forwardPE": 21.245,
+  "forwardPE": 22.4005,
   "freeCashflow": 1815124992,
   "grossMargins": 0.445,
   "industry": "Telecom Services",
   "longBusinessSummary": "Telecom Italia S.p.A., together with its subsidiaries, engages in the fixed and mobile telecommunications services and products for individuals, households, and supports small and medium-sized enterprises in Italy and internationally. It operates through Domestic, Brazil, and Other Operations segments. The company offers telephone and internet services, as well as products managed and developed in landline and mobile for individuals and families; voice, data, and internet services and products; and information and communications technology solutions for top, public sector and large account customers. It also provides connectivity services; mobile phone services and fiber optic data transmission using IP technology and residential broadband services; and internet of things services. Telecom Italia S.p.A. was incorporated in 1908 and is headquartered in Rome, Italy.",
   "longName": "Telecom Italia S.p.A.",
-  "marketCap": 12500902912,
+  "marketCap": 12867823616,
   "numberOfAnalystOpinions": 11,
   "operatingCashflow": 3687000064,
   "operatingMargins": 0.097,
   "payoutRatio": 0.0,
-  "priceToBook": 1.02,
+  "priceToBook": 1.05,
   "profitMargins": 0.0141,
   "quickRatio": 0.751,
   "quoteType": "EQUITY",
@@ -54,10 +54,10 @@
   "returnOnEquity": 0.0355,
   "revenueGrowth": 0.068,
   "sector": "Communication Services",
-  "targetMeanPrice": 6.7791,
+  "targetMeanPrice": 6.7609,
   "totalCash": 2214000128,
   "totalDebt": 13278000128,
-  "trailingPE": 41.8571
+  "trailingPE": 43.0857
  },
  "v": 3
 }

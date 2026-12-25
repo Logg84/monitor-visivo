@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18",
+ "aggiornato": "2026-12-25",
  "dati": {
   "beta": 0.53,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 9985299968,
   "debito_netto_su_ebitda": 3.39,
   "debtToEquity": 67.517,
-  "dividendYield": 2.68,
+  "dividendYield": 2.6,
   "earningsGrowth": 0.356,
   "ebitda": 2941600000,
-  "enterpriseToEbitda": 14.611,
+  "enterpriseToEbitda": 14.833,
   "fiftyTwoWeekHigh": 2794.0,
-  "fiftyTwoWeekLow": 2137.0,
+  "fiftyTwoWeekLow": 2144.0,
   "financialCurrency": "GBP",
-  "forwardPE": 12.4525,
+  "forwardPE": 12.7064,
   "freeCashflow": -2770224896,
   "grossMargins": 0.3611,
   "industry": "Utilities - Diversified",
   "longBusinessSummary": "SSE plc engages in the generation, transmission, distribution, and supply of electricity. The company distributes electricity to approximately 4 million homes and businesses in southern central England and the north of Scotland; and owns, develops, and operates the high voltage electricity transmission system in the north of Scotland and other areas. Its diversified portfolio includes onshore and offshore wind farms, hydro-electric power, and batteries, flexible thermal generation, and electricity transmission and distribution networks. In addition, the company provides energy products and services; and invests in, develops, builds, and operates electricity infrastructure and businesses. The company was formerly known as Scottish and Southern Energy plc and changed its name to SSE plc in September 2011. SSE plc was incorporated in 1989 and is based in Perth, the United Kingdom.",
   "longName": "SSE plc",
-  "marketCap": 32116236288,
+  "marketCap": 32771174400,
   "numberOfAnalystOpinions": 17,
   "operatingCashflow": 3902400000,
   "operatingMargins": 0.1993,
   "payoutRatio": 0.5984,
-  "priceToBook": 2.5296,
+  "priceToBook": 2.5812,
   "profitMargins": 0.121,
   "quickRatio": 0.856,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 2911.059,
   "totalCash": 1541400064,
   "totalDebt": 11526700032,
-  "trailingPE": 23.0261
+  "trailingPE": 23.4957
  },
  "v": 3
 }

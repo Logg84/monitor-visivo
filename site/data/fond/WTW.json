@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18",
+ "aggiornato": "2026-12-25",
  "dati": {
   "beta": 0.397,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 5119999872,
   "debito_netto_su_ebitda": 1.78,
   "debtToEquity": 90.536,
-  "dividendYield": 1.12,
+  "dividendYield": 1.08,
   "earningsGrowth": 0.044,
   "ebitda": 2880999936,
-  "enterpriseToEbitda": 12.757,
+  "enterpriseToEbitda": 13.189,
   "fiftyTwoWeekHigh": 361.84,
   "fiftyTwoWeekLow": 240.61,
   "financialCurrency": "USD",
-  "forwardPE": 15.0643,
+  "forwardPE": 15.5384,
   "freeCashflow": 1491124992,
   "grossMargins": 0.4263,
   "industry": "Insurance Brokers",
   "longBusinessSummary": "Willis Towers Watson Public Limited Company operates as an advisory, broking, and solutions company worldwide. The company operates through two segments: Health, Wealth & Career and Risk & Broking. It offers strategy and design consulting, plan management service and support, broking and administration services for health, wellbeing, and other group benefit programs, including medical, dental, disability, life, voluntary benefits, and other coverages; actuarial support, plan design, and administrative services for pension and retirement savings plans; retirement consulting services and solutions; and integrated solutions that consists of investment discretionary management, pension administration, core actuarial, and communication and change management assistance services. The company also provides advice, data, software, and products to address clients' total rewards and talent issues; and risk advice, insurance brokerage, and consulting services in the areas of property and…",
   "longName": "Willis Towers Watson Public Limited Company",
-  "marketCap": 31825666048,
+  "marketCap": 32800391168,
   "numberOfAnalystOpinions": 19,
   "operatingCashflow": 1984000000,
   "operatingMargins": 0.2392,
   "payoutRatio": 0.2334,
-  "priceToBook": 4.1045,
+  "priceToBook": 4.2302,
   "profitMargins": 0.1522,
   "quickRatio": 0.324,
   "quoteType": "EQUITY",
@@ -55,10 +55,10 @@
   "returnOnEquity": 0.2018,
   "revenueGrowth": 0.075,
   "sector": "Financial Services",
-  "targetMeanPrice": 384.8947,
+  "targetMeanPrice": 387.7895,
   "totalCash": 1978000000,
   "totalDebt": 7097999872,
-  "trailingPE": 21.199
+  "trailingPE": 21.8483
  },
  "v": 3
 }

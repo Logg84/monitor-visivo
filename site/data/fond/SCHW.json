@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18",
+ "aggiornato": "2026-12-25",
  "dati": {
   "beta": 0.723,
   "bilancio_annuale": {
@@ -15,22 +15,22 @@
   "currentRatio": 0.679,
   "debito_netto": -19118006272,
   "debtToEquity": 150.811,
-  "dividendYield": 1.39,
+  "dividendYield": 1.34,
   "earningsGrowth": 0.286,
   "fiftyTwoWeekHigh": 114.53,
   "fiftyTwoWeekLow": 83.96,
   "financialCurrency": "USD",
-  "forwardPE": 11.9714,
+  "forwardPE": 12.3608,
   "grossMargins": 0.9751,
   "industry": "Capital Markets",
   "longBusinessSummary": "The Charles Schwab Corporation, together with its subsidiaries, operates as a savings and loan holding company that provides wealth management, securities brokerage, banking, asset management, custody, and financial advisory services in the United States and internationally. The company operates in two segments, Investor Services and Advisor Services. It offers brokerage accounts with equity and fixed income trading, margin lending, options trading, futures and forex trading, and cash management capabilities, including money market funds, and certificates of deposit; third-party mutual funds through the Mutual Fund Marketplace and Mutual Fund OneSource service, as well as mutual fund trading and clearing services to broker-dealers; exchange-traded funds; advisory solutions for managed portfolios, separately managed accounts, customized personal advice for tailored portfolios, specialized planning, and full-time portfolio management; banking products comprising checking and savings…",
   "longName": "The Charles Schwab Corporation",
-  "marketCap": 160138985472,
+  "marketCap": 164902780928,
   "numberOfAnalystOpinions": 22,
   "operatingCashflow": 12492999680,
   "operatingMargins": 0.5111,
   "payoutRatio": 0.2103,
-  "priceToBook": 3.5392,
+  "priceToBook": 3.6445,
   "profitMargins": 0.3933,
   "quickRatio": 0.679,
   "quoteType": "EQUITY",
@@ -42,7 +42,7 @@
   "targetMeanPrice": 116.0909,
   "totalCash": 96704004096,
   "totalDebt": 77585997824,
-  "trailingPE": 15.8598
+  "trailingPE": 16.3316
  },
  "v": 3
 }

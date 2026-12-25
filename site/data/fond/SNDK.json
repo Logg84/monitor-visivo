@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18",
+ "aggiornato": "2026-12-25",
  "dati": {
   "bilancio_annuale": {
    "ricavi": {
@@ -30,22 +30,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": 69.096,
   "ebitda": 21212000256,
-  "enterpriseToEbitda": 4.945,
+  "enterpriseToEbitda": 4.457,
   "fiftyTwoWeekHigh": 294.2987,
-  "fiftyTwoWeekLow": 27.625,
+  "fiftyTwoWeekLow": 29.405,
   "financialCurrency": "USD",
-  "forwardPE": 2.6021,
+  "forwardPE": 2.4651,
   "freeCashflow": 11241124864,
   "grossMargins": 0.7995,
   "industry": "Computer Hardware",
   "longBusinessSummary": "Sandisk Corporation develops, manufactures, and sells data storage devices and solutions using NAND flash technology in the Americas, Europe, the Middle East, Africa, Asia, and internationally. The company provides solid state drives for desktop and notebook PCs, gaming consoles, and set top boxes; and flash-based embedded storage products for mobile phones, tablets, notebook PCs and other portable and wearable devices, automotive applications, Internet of Things, industrial, and connected home applications, as well as removable cards, universal serial bus drives, and wafers and components. It sells its products to computer manufacturers and original equipment manufacturers, datacenters, private cloud customers, cloud service providers, resellers, distributors, and retailers through its sales personnel, dealers, distributors, retailers, and subsidiaries. Sandisk Corporation was incorporated in 2024 and is based in Milpitas, California.",
   "longName": "Sandisk Corporation",
-  "marketCap": 105089228800,
+  "marketCap": 99557015552,
   "numberOfAnalystOpinions": 24,
   "operatingCashflow": 17546000384,
   "operatingMargins": 0.7268,
   "payoutRatio": 0.0,
-  "priceToBook": 5.8649,
+  "priceToBook": 5.5562,
   "profitMargins": 0.6704,
   "quickRatio": 1.994,
   "quoteType": "EQUITY",
@@ -54,10 +54,10 @@
   "returnOnEquity": 1.4117,
   "revenueGrowth": 3.779,
   "sector": "Technology",
-  "targetMeanPrice": 223.0729,
+  "targetMeanPrice": 220.4479,
   "totalCash": 5206000128,
   "totalDebt": 201000000,
-  "trailingPE": 5.9028
+  "trailingPE": 5.5921
  },
  "v": 3
 }

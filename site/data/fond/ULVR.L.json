@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18",
+ "aggiornato": "2026-12-25",
  "dati": {
   "beta": 0.45,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 26167000064,
   "debito_netto_su_ebitda": 2.41,
   "debtToEquity": 175.397,
-  "dividendYield": 3.13,
+  "dividendYield": 3.06,
   "earningsGrowth": -0.056,
   "ebitda": 10876000256,
-  "enterpriseToEbitda": 12.521,
-  "fiftyTwoWeekHigh": 5542.11,
+  "enterpriseToEbitda": 12.719,
+  "fiftyTwoWeekHigh": 5526.0,
   "fiftyTwoWeekLow": 3644.0,
   "financialCurrency": "EUR",
-  "forwardPE": 17.0957,
+  "forwardPE": 17.4369,
   "freeCashflow": 6732624896,
   "grossMargins": 0.4707,
   "industry": "Household & Personal Products",
   "longBusinessSummary": "Unilever PLC operates as a fast-moving consumer goods company in the Asia Pacific, Africa, the Americas, and Europe. It operates through four segments: Beauty & Wellbeing, Personal Care, Home Care, and Foods. The Beauty & Wellbeing segment offers hair care, such as shampoo, conditioner, and styling; face, hand, and body moisturizer skin care products; and Prestige Beauty and Wellbeing products. The Personal Care segment provides soap and shower skin cleansing products; and deodorant and oral care, including toothpaste, toothbrush, and mouthwash products. The Home Care segment offers washing powders and liquids, and rinse conditioner fabric care products; and a range of home and hygiene cleaning products. The Foods segment provides cooking aids and mini meals comprising soups, bouillons, and seasonings, as well as mayonnaise and ketchup condiments; and Unilever food solutions. The company provides its products under the AXE, Clear, Cif, Closeup, Comfort, Dermalogica, Domestos, Dove,…",
   "longName": "Unilever PLC",
-  "marketCap": 107905261568,
+  "marketCap": 110058635264,
   "numberOfAnalystOpinions": 15,
   "operatingCashflow": 8636999680,
   "operatingMargins": 0.2003,
   "payoutRatio": 0.4617,
-  "priceToBook": 7.9437,
+  "priceToBook": 8.1022,
   "profitMargins": 0.1832,
   "quickRatio": 0.568,
   "quoteType": "EQUITY",
@@ -55,10 +55,10 @@
   "returnOnEquity": 0.3187,
   "revenueGrowth": 0.005,
   "sector": "Consumer Defensive",
-  "targetMeanPrice": 5351.4937,
+  "targetMeanPrice": 5355.87,
   "totalCash": 5943000064,
   "totalDebt": 32110000128,
-  "trailingPE": 13.5799
+  "trailingPE": 13.8509
  },
  "v": 3
 }

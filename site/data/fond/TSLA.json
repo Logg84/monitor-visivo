@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18",
+ "aggiornato": "2026-12-25",
  "dati": {
   "beta": 1.713,
   "bilancio_annuale": {
@@ -31,22 +31,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": -0.436,
   "ebitda": 10227999744,
-  "enterpriseToEbitda": 142.545,
-  "fiftyTwoWeekHigh": 498.83,
+  "enterpriseToEbitda": 149.305,
+  "fiftyTwoWeekHigh": 489.09,
   "fiftyTwoWeekLow": 297.38,
   "financialCurrency": "USD",
-  "forwardPE": 181.6775,
+  "forwardPE": 181.7653,
   "freeCashflow": 5210999808,
   "grossMargins": 0.1929,
   "industry": "Auto Manufacturers",
   "longBusinessSummary": "Tesla, Inc. designs, develops, manufactures, leases, and sells electric vehicles, and energy generation and storage systems in the United States, China, and internationally. The company operates in two segments, Automotive; and Energy Generation and Storage. The company offers electric vehicles, as well as sells automotive regulatory credits; and non-warranty maintenance services and collision, automotive insurance services, as well as part sales and retail merchandise sale. It also provides sedans and sport utility vehicles through direct and used vehicle sales, a network of Tesla Superchargers, and in-app upgrades; purchase financing and leasing services; services for electric vehicles through its company-owned service locations and Tesla mobile service technicians; and vehicle limited warranties and extended service plans. In addition, the company engages in the design, manufacture, installation, sale, and leasing of solar energy generation and energy storage products, and related…",
   "longName": "Tesla, Inc.",
-  "marketCap": 1554738315264,
+  "marketCap": 1555489226752,
   "numberOfAnalystOpinions": 43,
   "operatingCashflow": 18709999616,
   "operatingMargins": 0.034,
   "payoutRatio": 0.0,
-  "priceToBook": 17.4132,
+  "priceToBook": 17.4216,
   "profitMargins": 0.0311,
   "quickRatio": 1.239,
   "quoteType": "EQUITY",
@@ -55,10 +55,10 @@
   "returnOnEquity": 0.0384,
   "revenueGrowth": -0.002,
   "sector": "Consumer Cyclical",
-  "targetMeanPrice": 406.7221,
+  "targetMeanPrice": 407.3733,
   "totalCash": 45447000064,
   "totalDebt": 16444999680,
-  "trailingPE": 437.0333
+  "trailingPE": 437.2444
  },
  "v": 3
 }

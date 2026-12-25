@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18",
+ "aggiornato": "2026-12-25",
  "dati": {
   "beta": 0.866,
   "bilancio_annuale": {
@@ -13,22 +13,22 @@
   "country": "United States",
   "currency": "USD",
   "debito_netto": 13738000384,
-  "dividendYield": 4.97,
+  "dividendYield": 4.85,
   "earningsGrowth": -0.462,
   "fiftyTwoWeekHigh": 56.2,
   "fiftyTwoWeekLow": 39.75,
   "financialCurrency": "USD",
-  "forwardPE": 8.6145,
+  "forwardPE": 8.7636,
   "grossMargins": 0.0,
   "industry": "Banks - Regional",
   "longBusinessSummary": "Truist Financial Corporation, a financial services company, provides banking and trust services in the Southeastern and Mid-Atlantic United States. The company operates through two segments, Consumer and Small Business Banking; and Wholesale Banking. Its deposit products include noninterest-bearing checking, interest-bearing checking, savings, and money market deposit accounts, as well as certificates of deposit and individual retirement accounts. The company also provides funding; asset management; credit card lending; home equity and mortgage lending; other direct retail lending; home mortgage lending; Investment brokerage services; mobile/online banking; payment solutions; point-of-sale lending; retail and small business deposit products; and small business lending. In addition, it offers asset-based lending, commercial deposit and treasury services; commercial lending; floor plan lending; derivatives; institutional trust services; insurance premium finance; international banking;…",
   "longName": "Truist Financial Corporation",
-  "marketCap": 50456363008,
+  "marketCap": 51355230208,
   "numberOfAnalystOpinions": 19,
   "operatingCashflow": 6063000064,
   "operatingMargins": 0.3513,
   "payoutRatio": 0.5361,
-  "priceToBook": 0.9,
+  "priceToBook": 0.9161,
   "profitMargins": 0.2838,
   "quoteType": "EQUITY",
   "recommendationKey": "hold",
@@ -36,10 +36,10 @@
   "returnOnEquity": 0.0816,
   "revenueGrowth": -0.158,
   "sector": "Financial Services",
-  "targetMeanPrice": 52.5474,
+  "targetMeanPrice": 52.2316,
   "totalCash": 56547999744,
   "totalDebt": 70286000128,
-  "trailingPE": 10.8505
+  "trailingPE": 10.9872
  },
  "v": 3
 }
