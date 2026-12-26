@@ -26,6 +26,23 @@ export const CRON_UNICO = "*/5 * * * *";
 export const FINESTRA_MIN = 10;
 const REPO_PUB = "Logg84/monitor-visivo", REPO_PRIV = "Logg84/monitor-trading-marco";
 const LV = [1, 2, 3, 4, 5];
+
+// 26/12/2026: niente run a borse chiuse (minuti Actions del repo privato). Date di chiusura TOTALE; da rinnovare entro fine 2027
+// (oltre l'ultima data non si salta nulla). Europa = chiuse insieme Xetra, Parigi, Milano e Londra. USA = calendario NYSE.
+export const CHIUSURE = {
+  eu: ["2027-01-01", "2027-03-26", "2027-03-29"],
+  us: ["2027-01-01", "2027-01-18", "2027-02-15", "2027-03-26", "2027-05-31", "2027-06-18", "2027-07-05",
+    "2027-09-06", "2027-11-25", "2027-12-24"],
+};
+
+/** true se il lavoro non serve perché il suo mercato è chiuso: «tutti» = salta solo se sono chiuse sia Europa sia USA.
+ *  `giornoDati` (es. -1) sposta la data controllata per i lavori dopo mezzanotte che trattano il giorno prima. */
+export function borsaChiusa(lavoro, adesso) {
+  if (!lavoro.mercato) return false;
+  const d = new Date(adesso.getTime() + (lavoro.giornoDati || 0) * 86400000).toISOString().slice(0, 10);
+  const eu = CHIUSURE.eu.includes(d), us = CHIUSURE.us.includes(d);
+  return lavoro.mercato === "eu" ? eu : lavoro.mercato === "us" ? us : eu && us;
+}
 const pub = (id, workflow, ora, giorni, extra = {}) => ({ id, repo: REPO_PUB, workflow, ref: "main", token: "GITHUB_TOKEN", ora, giorni, attivo: true, ...extra });
 const priv = (id, workflow, ora, giorni, extra = {}) => ({ id, repo: REPO_PRIV, workflow, ref: "main", token: "PRIVATE_REPO_TOKEN", ora, giorni, attivo: false, ...extra });
 export const PIANO = [
@@ -50,37 +67,37 @@ export const PIANO = [
   // 19/11/2026: tolto lo screening delle 06:30. Prima dell'apertura europea Yahoo non restituisce la barra del giorno prima per i
   // titoli europei (19/11 06:33: 179 su 179 ferme al giorno precedente, nemmeno il rinfresco le recupera). Si lavora solo a barra
   // chiusa: Europa alle 18:30, USA alle 22:00. Il giro delle 14:30 è stato tolto lo stesso giorno: i prezzi di giornata li danno i giri «prezzi-live».
-  priv("alerts-0700", "alerts.yml", "07:00", LV, { attivo: true }),
-  priv("events", "events.yml", "07:30", LV, { attivo: true }),
-  priv("salute", "salute.yml", "08:30", LV, { attivo: true }),     // era 07:10: ora dopo events e briefing, controlla i dati già del giorno
+  priv("alerts-0700", "alerts.yml", "07:00", LV, { attivo: true, mercato: "tutti" }),
+  priv("events", "events.yml", "07:30", LV, { attivo: true, mercato: "tutti" }),
+  priv("salute", "salute.yml", "08:30", LV, { attivo: true, mercato: "tutti" }),     // era 07:10: ora dopo events e briefing, controlla i dati già del giorno
   priv("consumo", "consumo.yml", "09:30", [1], { attivo: true }),
   // 18/11/2026: briefing LLM per email (corpo + allegato .md) a Marco. Il workflow ha solo workflow_dispatch, nessun cron.
-  priv("briefing-email", "briefing_email.yml", "08:00", LV, { attivo: true }),
+  priv("briefing-email", "briefing_email.yml", "08:00", LV, { attivo: true, mercato: "tutti" }),
   priv("braccio-destro", "braccio_destro.yml", "09:00", [1], { attivo: true }),
   priv("backtest", "backtest.yml", "09:00", [3, 6], { attivo: true }),
   priv("scorecard", "scorecard.yml", "09:00", [0], { attivo: true }),
   priv("regime-sabato", "regime.yml", "09:30", [6], { attivo: true }),
   priv("registro-segnali", "registro_segnali.yml", "10:00", [0], { attivo: true }),
-  priv("alerts-1100", "alerts.yml", "11:00", LV, { attivo: true }),
+  priv("alerts-1100", "alerts.yml", "11:00", LV, { attivo: true, mercato: "eu" }),
   // 19/11/2026: tolto lo screening delle 14:30. Il prezzo di giornata lo danno i giri leggeri «prezzi-live» (10:30, 14:45 e 21:45, repo pubblico).
   // Era 15:50: d'inverno le borse europee chiudono alle 16:30 UTC. 17:00 è dopo la chiusura tutto l'anno (con la grazia di 15 minuti).
-  priv("alerts-1700", "alerts.yml", "17:00", LV, { attivo: true }),
+  priv("alerts-1700", "alerts.yml", "17:00", LV, { attivo: true, mercato: "eu" }),
   // 19/11/2026: screening a barre europee chiuse (borse UE chiudono alle 16:30 UTC). 90 minuti dopo gli alert delle 17:00 e 3 ore
   // prima di quelli delle 21:30. Gli USA hanno ancora la barra odierna aperta (scartata): vale la chiusura di ieri.
-  priv("screening-1830", "screening.yml", "18:30", LV, { attivo: true }),
-  priv("alerts-2130", "alerts.yml", "21:30", LV, { attivo: true }),
+  priv("screening-1830", "screening.yml", "18:30", LV, { attivo: true, mercato: "eu" }),
+  priv("alerts-2130", "alerts.yml", "21:30", LV, { attivo: true, mercato: "us" }),
   // Era 21:45 su GitHub: spostato a 22:00 per stare a 30 minuti dagli alert delle 21:30 (stesso gruppo di concurrency).
   // Resta dopo la chiusura USA (21:00 UTC con l'ora solare): il file storico del giorno è a barre complete.
-  priv("screening-2200", "screening.yml", "22:00", LV, { attivo: true }),
+  priv("screening-2200", "screening.yml", "22:00", LV, { attivo: true, mercato: "us" }),
   // 18/11/2026: gruppo serale migrato al Worker. Il cron di GitHub li faceva partire con 3-5 ore di ritardo (snapshot «di chiusura»
   // alle 03:35-04:40 UTC) e, con lo screening ora puntuale alle 22:00, settori avrebbe condiviso l'orario con lui: GitHub tiene in
   // coda UN solo job per gruppo e scarta gli altri. Sequenza a 30 minuti (AGENTS.md, «Orari serali»): alerts 21:30 · screening 22:00
   // · settori 22:30 · strumenti 23:00 · regime 23:30 · insiders 00:00 (UTC del giorno dopo: martedì-sabato, ~26 min a corsa).
   // Nei workflow del repo privato lo `schedule:` è stato TOLTO (resta `workflow_dispatch:`), altrimenti partirebbero due volte.
-  priv("settori", "settori.yml", "22:30", LV, { attivo: true }),
-  priv("strumenti", "strumenti.yml", "23:00", LV, { attivo: true }),
-  priv("regime", "regime.yml", "23:30", LV, { attivo: true }),
-  priv("insiders", "insiders.yml", "00:00", [2, 3, 4, 5, 6], { attivo: true }),
+  priv("settori", "settori.yml", "22:30", LV, { attivo: true, mercato: "tutti" }),
+  priv("strumenti", "strumenti.yml", "23:00", LV, { attivo: true, mercato: "tutti" }),
+  priv("regime", "regime.yml", "23:30", LV, { attivo: true, mercato: "tutti" }),
+  priv("insiders", "insiders.yml", "00:00", [2, 3, 4, 5, 6], { attivo: true, mercato: "us", giornoDati: -1 }),
   priv("indici-mensile", "indices.yml", "05:30", [0, 1, 2, 3, 4, 5, 6], { giornoMese: 1, attivo: true }),
   priv("macro-calendar-mensile", "macro_calendar.yml", "06:30", [0, 1, 2, 3, 4, 5, 6], { giornoMese: 1, attivo: true }),
 ];
@@ -92,7 +109,8 @@ export function lavoriDovuti(adesso, piano = PIANO) {
   const min = adesso.getUTCHours() * 60 + adesso.getUTCMinutes();
   return piano.filter((l) => l.attivo && l.giorni.includes(adesso.getUTCDay())
     && (!l.giornoMese || l.giornoMese === adesso.getUTCDate())
-    && min >= minutiDi(l.ora) && min < minutiDi(l.ora) + FINESTRA_MIN);
+    && min >= minutiDi(l.ora) && min < minutiDi(l.ora) + FINESTRA_MIN
+    && !borsaChiusa(l, adesso));
 }
 
 /** Coppie di lavori ATTIVI dello stesso repo a meno di `distanzaMin` minuti nello stesso giorno: nel gruppo di concurrency

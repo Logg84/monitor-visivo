@@ -58,3 +58,8 @@ Se si scarica meno della metà dei titoli il file precedente non viene toccato e
 - run ancora in corso, errori di GitHub o permessi mancanti → nessun verdetto, si riprova al tick dopo.
 
 Il Worker **non rilancia** nulla: la decisione resta a chi legge l'avviso. Serve che il token del lavoro (es. `PRIVATE_REPO_TOKEN`) abbia il permesso **Actions: Read**.
+
+## Borse chiuse (26/12/2026)
+I lavori con il campo `mercato` non vengono lanciati quando la loro borsa è chiusa (tabella `CHIUSURE` in `src/dati.js`):
+`eu` = screening 18:30 e alert 11:00/17:00; `us` = screening 22:00, alert 21:30, insider; `tutti` = gli altri lavori giornalieri,
+saltati solo se sono chiuse entrambe. Lavori settimanali e mensili invariati. Le date coprono il 2027: **da rinnovare a fine 2027**.

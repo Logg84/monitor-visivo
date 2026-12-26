@@ -5,7 +5,7 @@ import { readFileSync } from "node:fs";
 import worker from "../src/worker.js";
 import { ENV_ACCESSO, accesso } from "./_accesso.mjs";
 import * as ut from "../src/utenti.js";
-import { controllaEsiti, scriviLog, eseguiCron, leggiPunteggi, ultimiLog, unisci, compatta, MAX_LOG, CRON_UNICO, PIANO, FINESTRA_MIN, lavoriDovuti, conflitti } from "../src/dati.js";
+import { controllaEsiti, scriviLog, eseguiCron, leggiPunteggi, ultimiLog, unisci, compatta, MAX_LOG, CRON_UNICO, PIANO, FINESTRA_MIN, lavoriDovuti, conflitti, borsaChiusa } from "../src/dati.js";
 
 const ok = (n) => console.log("✓ " + n);
 
@@ -171,7 +171,8 @@ assert.match(chiamate.at(-1).url, /monitor-trading-marco\/actions\/workflows\/se
 ok("22:30: bases (repo pubblico) e settori (repo privato), 30 minuti dopo lo screening delle 22:00");
 const mar = (k, hh, mm) => new Date(lun(k, hh, mm).getTime() + GIORNO);
 assert.deepEqual(await lanciati(mar(8, 0, 0)), ["insiders"]); assert.match(chiamate.at(-1).url, /monitor-trading-marco\/actions\/workflows\/insiders\.yml\/dispatches$/);
-assert.deepEqual(await lanciati(sab(8, 0, 0)), ["insiders"]); assert.deepEqual(await lanciati(lun(8, 0, 0)), []); assert.deepEqual(await lanciati(new Date(lun(8, 0, 0).getTime() + 6 * GIORNO)), []);
+assert.deepEqual(await lanciati(sab(7, 0, 0)), ["insiders"]); assert.deepEqual(await lanciati(lun(8, 0, 0)), []); assert.deepEqual(await lanciati(new Date(lun(8, 0, 0).getTime() + 6 * GIORNO)), []);
+assert.deepEqual(await lanciati(sab(8, 0, 0)), []);   // sabato 2/1/2027: venerdì 1/1 era festivo
 ok("insiders: 00:00 UTC di martedì-sabato (cioè dopo la seduta di lunedì-venerdì); lunedì e domenica a mezzanotte no");
 assert.deepEqual(await lanciati(sab(8, 9, 30)), ["regime-sabato"]); assert.match(chiamate.at(-1).url, /monitor-trading-marco\/actions\/workflows\/regime\.yml\/dispatches$/);
 assert.deepEqual(await lanciati(new Date(lun(8, 9, 30).getTime() + GIORNO)), []); ok("regime del sabato: solo sabato 09:30 UTC (martedì 09:30 niente)");
@@ -194,6 +195,14 @@ for (const l of PIANO) {
 assert.equal(new Set(PIANO.map((l) => l.id)).size, PIANO.length); ok("PIANO: id unici, orari multipli di 5 minuti (il tick li raggiunge), giorni 0-6, repo/workflow/token presenti");
 
 // ── Spaziatura nel gruppo di concurrency ──
+const _ids = (t) => lavoriDovuti(new Date(t)).map((l) => l.id);
+assert.deepEqual(_ids("2027-01-01T18:30:00Z"), []);                    // tutto chiuso
+assert.deepEqual(_ids("2027-01-18T22:00:00Z"), []);                    // chiusi solo gli USA
+assert.deepEqual(_ids("2027-01-18T18:30:00Z"), ["screening-1830"]);
+assert.deepEqual(_ids("2027-03-29T17:00:00Z"), []);                    // chiusa solo l'Europa
+assert.deepEqual(_ids("2027-03-29T22:00:00Z"), ["screening-2200"]);
+assert.equal(borsaChiusa(PIANO.find((l) => l.id === "insiders"), new Date("2027-01-19T00:00:00Z")), true);
+assert.deepEqual(_ids("2027-01-04T18:30:00Z"), ["screening-1830"]); ok("borse chiuse: i lavori del mercato chiuso non partono");
 assert.deepEqual(conflitti(PIANO), []); ok("lavori attivi: nessuna coppia dello stesso repo a meno di 30 minuti");
 const prova = [{ id: "x", repo: "r", ora: "07:00", giorni: [1], attivo: true }, { id: "y", repo: "r", ora: "07:10", giorni: [1], attivo: true }, { id: "z", repo: "r", ora: "07:40", giorni: [1], attivo: true }, { id: "w", repo: "altro", ora: "07:00", giorni: [1], attivo: true }];
 assert.deepEqual(conflitti(prova).map((c) => c.join("+")), ["x+y"]); ok("guardia della spaziatura: segnala solo la coppia dello stesso repo a meno di 30 minuti (x+y), non quelle a 30 o su un altro repo");
