@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-21",
+ "aggiornato": "2026-12-28",
  "dati": {
   "beta": 1.505,
   "bilancio_annuale": {
@@ -21,22 +21,22 @@
   "currentRatio": 0.888,
   "debito_netto": 12288116224,
   "debtToEquity": 73.712,
-  "dividendYield": 4.53,
+  "dividendYield": 4.37,
   "earningsGrowth": 0.037,
   "fiftyTwoWeekHigh": 165.14,
   "fiftyTwoWeekLow": 101.73,
   "financialCurrency": "USD",
-  "forwardPE": 15.7085,
+  "forwardPE": 15.6587,
   "grossMargins": 1.0,
   "industry": "Asset Management",
   "longBusinessSummary": "Blackstone Inc. is an alternative asset management firm specializing in private equity, venture capital, real estate, hedge fund solutions, credit, secondary funds of funds, public debt and equity and multi-asset class strategies. The firm typically invests in early-stage, seed, middle market, mature, late venture, growth capital, emerging growth, turnaround, and later stage companies. It also provide capital markets services. The real estate segment specializes in opportunistic, core+ investments as well as debt investment opportunities collateralized by commercial real estate, and stabilized income-oriented commercial real estate across North America, Europe and Asia. Within fund of fund investments, it seeks to invest in private equity funds, venture capital funds, mezzanine funds, distressed debt/turnaround funds, secondary investment funds & real estate funds. The firm's corporate private equity business pursues transactions throughout the world across a variety of transaction…",
   "longName": "Blackstone Inc.",
-  "marketCap": 142705917952,
+  "marketCap": 142261551104,
   "numberOfAnalystOpinions": 23,
   "operatingCashflow": 5963182080,
   "operatingMargins": 0.4928,
   "payoutRatio": 1.1648,
-  "priceToBook": 10.4615,
+  "priceToBook": 10.4289,
   "profitMargins": 0.2299,
   "quickRatio": 0.849,
   "quoteType": "EQUITY",
@@ -45,10 +45,10 @@
   "returnOnEquity": 0.3238,
   "revenueGrowth": -0.005,
   "sector": "Financial Services",
-  "targetMeanPrice": 139.6957,
+  "targetMeanPrice": 139.1304,
   "totalCash": 3203692032,
   "totalDebt": 15491808256,
-  "trailingPE": 25.7483
+  "trailingPE": 25.6682
  },
  "v": 3
 }

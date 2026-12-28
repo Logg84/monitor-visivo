@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-21",
+ "aggiornato": "2026-12-28",
  "dati": {
   "beta": 0.53,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 27140000256,
   "debito_netto_su_ebitda": 2.37,
   "debtToEquity": 60.899,
-  "dividendYield": 2.58,
+  "dividendYield": 2.48,
   "earningsGrowth": -0.436,
   "ebitda": 11457999872,
-  "enterpriseToEbitda": 18.281,
+  "enterpriseToEbitda": 18.75,
   "fiftyTwoWeekHigh": 129.46,
   "fiftyTwoWeekLow": 81.97,
   "financialCurrency": "USD",
-  "forwardPE": 17.7951,
+  "forwardPE": 18.1272,
   "freeCashflow": 6066999808,
   "grossMargins": 0.5717,
   "industry": "Medical Devices",
   "longBusinessSummary": "Abbott Laboratories, together with its subsidiaries, discovers, develops, manufactures, and sells health care products worldwide. It operates in four segments: Established Pharmaceutical Products, Diagnostic Products, Nutritional Products, and Medical Devices. The company offers generic pharmaceuticals for the treatment of pancreatic exocrine insufficiency, irritable bowel syndrome or biliary spasm, intrahepatic cholestasis or depressive symptoms, gynecological disorder, hormone replacement therapy, dyslipidemia, hypertension, hypothyroidism, hypertriglyceridemia, Ménière's disease and vestibular vertigo, pain, fever, inflammation, and migraine, as well as provides anti-infective clarithromycin, influenza vaccine, and products to regulate physiological rhythm of the colon. It also provides laboratory and transfusion medicine systems in the areas of immunoassay, clinical chemistry, hematology, and transfusion serology testing; molecular diagnostics polymerase chain reaction instrument…",
   "longName": "Abbott Laboratories",
-  "marketCap": 182806446080,
+  "marketCap": 186218364928,
   "numberOfAnalystOpinions": 27,
   "operatingCashflow": 8855000064,
   "operatingMargins": 0.1565,
   "payoutRatio": 0.9254,
-  "priceToBook": 3.5826,
+  "priceToBook": 3.6494,
   "profitMargins": 0.0975,
   "quickRatio": 0.825,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 119.3485,
   "totalCash": 4297999872,
   "totalDebt": 31438000128,
-  "trailingPE": 38.9483
+  "trailingPE": 40.1194
  },
  "v": 3
 }

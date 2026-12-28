@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-21",
+ "aggiornato": "2026-12-28",
  "dati": {
   "beta": 3.607,
   "bilancio_annuale": {
@@ -31,22 +31,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": 0.857,
   "ebitda": 2671000064,
-  "enterpriseToEbitda": 22.824,
+  "enterpriseToEbitda": 23.092,
   "fiftyTwoWeekHigh": 97.378,
   "fiftyTwoWeekLow": 54.464,
   "financialCurrency": "USD",
-  "forwardPE": 37.6996,
+  "forwardPE": 37.309,
   "freeCashflow": 652499968,
   "grossMargins": 0.1904,
   "industry": "Auto & Truck Dealerships",
   "longBusinessSummary": "Carvana Co., together with its subsidiaries, operates an e-commerce platform for buying and selling used cars. It provides vehicle acquisition, inspection and reconditioning, online search and shopping experience, financing, complementary products, logistics network and distinctive fulfillment experience, and post-sale customer support services. The company also operates auction sites. Carvana Co. was founded in 2012 and is based in Tempe, Arizona.",
   "longName": "Carvana Co.",
-  "marketCap": 89419309056,
+  "marketCap": 88172617728,
   "numberOfAnalystOpinions": 22,
   "operatingCashflow": 1330000000,
   "operatingMargins": 0.0874,
   "payoutRatio": 0.0,
-  "priceToBook": 13.4434,
+  "priceToBook": 13.2559,
   "profitMargins": 0.0621,
   "quickRatio": 1.849,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 82.4545,
   "totalCash": 3606000128,
   "totalDebt": 5696999936,
-  "trailingPE": 37.8738
+  "trailingPE": 37.5211
  },
  "v": 3
 }

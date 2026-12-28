@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-21",
+ "aggiornato": "2026-12-28",
  "dati": {
   "beta": 0.194,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 4054000256,
   "debito_netto_su_ebitda": 2.08,
   "debtToEquity": 590.213,
-  "dividendYield": 2.78,
+  "dividendYield": 2.66,
   "earningsGrowth": 0.089,
   "ebitda": 1947000064,
-  "enterpriseToEbitda": 12.982,
-  "fiftyTwoWeekHigh": 96.78,
+  "enterpriseToEbitda": 13.303,
+  "fiftyTwoWeekHigh": 98.6,
   "fiftyTwoWeekLow": 54.64,
   "financialCurrency": "EUR",
-  "forwardPE": 15.2336,
+  "forwardPE": 15.4952,
   "freeCashflow": 1247874944,
   "grossMargins": 0.7407,
   "industry": "Specialty Business Services",
   "longBusinessSummary": "Wolters Kluwer N.V. provides information, software solutions, and services for professionals in the Netherlands, rest of Europe, the United States, Canada, the Asia Pacific, and internationally. The company operates through Health; Tax & Accounting; Financial & Corporate Compliance; Legal & Regulatory; and Corporate Performance & ESG segments. The Health segment offers clinical solutions and develops GenAI and agentic solutions to drive better patient care and health outcomes. It serves hospitals, healthcare organizations, clinicians, students, schools, libraries, payers, life sciences, digital health companies, and pharmacies. The Tax & Accounting segment offers AI-powered, cloud-based and on-premise software suites, research solutions to tax and accounting firms; and professional services to support professional workflows, including compliance, audit, and firm management. It also serves businesses, government agencies, and academia. The Financial & Corporate Compliance segment…",
   "longName": "Wolters Kluwer N.V.",
-  "marketCap": 21203011584,
+  "marketCap": 21474041856,
   "numberOfAnalystOpinions": 16,
   "operatingCashflow": 1692000000,
   "operatingMargins": 0.2555,
   "payoutRatio": 0.4308,
-  "priceToBook": 22.6787,
+  "priceToBook": 23.0682,
   "profitMargins": 0.2186,
   "quickRatio": 0.675,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 102.875,
   "totalCash": 1494000000,
   "totalDebt": 5548000256,
-  "trailingPE": 16.0774
+  "trailingPE": 16.6051
  },
  "v": 3
 }

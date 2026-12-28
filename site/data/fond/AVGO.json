@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-21",
+ "aggiornato": "2026-12-28",
  "dati": {
   "beta": 1.503,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 28774000640,
   "debito_netto_su_ebitda": 0.45,
   "debtToEquity": 51.901,
-  "dividendYield": 0.74,
+  "dividendYield": 0.72,
   "earningsGrowth": 0.845,
   "ebitda": 63881998336,
-  "enterpriseToEbitda": 29.735,
+  "enterpriseToEbitda": 30.284,
   "fiftyTwoWeekHigh": 495.0,
   "fiftyTwoWeekLow": 278.0,
   "financialCurrency": "USD",
-  "forwardPE": 13.028,
+  "forwardPE": 13.1171,
   "freeCashflow": 33230999552,
   "grossMargins": 0.7415,
   "industry": "Semiconductors",
   "longBusinessSummary": "Broadcom Inc. designs, develops, and supplies various semiconductor devices and infrastructure software solutions internationally. It operates through Semiconductor Solutions and Infrastructure Software segments. The company offers networking connectivity, such as custom silicon solutions, ethernet switching & routing, ethernet NIC controllers, physical layer devices, and fiber optic components; wireless device connectivity, including RF semiconductor devices, connectivity solutions, custom touch controllers, and inductive charging ASICS; servers and storage system solutions, such as PCIE switches, RAID and HBA products, fibre channel products, and HDD & SSD solutions; broadband solutions, includes set-top box, and broadband access; and industrial. It also offers a private cloud software portfolio, including the VMware Cloud Foundation, Edge, vSphere foundation, telco cloud platform, live recovery, application networking and security, agent and application platform services; mainframe…",
   "longName": "Broadcom Inc.",
-  "marketCap": 1912585977856,
+  "marketCap": 1933300596736,
   "numberOfAnalystOpinions": 47,
   "operatingCashflow": 47239000064,
   "operatingMargins": 0.5174,
   "payoutRatio": 0.2793,
-  "priceToBook": 16.9849,
+  "priceToBook": 17.1871,
   "profitMargins": 0.4268,
   "quickRatio": 2.536,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 502.0651,
   "totalCash": 29607999488,
   "totalDebt": 58382000128,
-  "trailingPE": 42.7126
+  "trailingPE": 43.4071
  },
  "v": 3
 }

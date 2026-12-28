@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-21",
+ "aggiornato": "2026-12-28",
  "dati": {
   "beta": 1.112,
   "bilancio_annuale": {
@@ -13,22 +13,22 @@
   "country": "United States",
   "currency": "USD",
   "debito_netto": 2859999232,
-  "dividendYield": 1.89,
+  "dividendYield": 1.86,
   "earningsGrowth": 0.162,
   "fiftyTwoWeekHigh": 259.64,
   "fiftyTwoWeekLow": 162.32,
   "financialCurrency": "USD",
-  "forwardPE": 7.1466,
+  "forwardPE": 7.194,
   "grossMargins": 0.0,
   "industry": "Credit Services",
   "longBusinessSummary": "Capital One Financial Corporation operates as the financial services holding company for the Capital One, National Association, which engages in the provision of various financial products and services in the United States, Canada, and the United Kingdom. It operates through three segments: Credit Card, Consumer Banking, and Commercial Banking. The company accepts checking accounts, money market deposits, negotiable order of withdrawals, savings deposits, time deposits, and sweep accounts. Its loan products include credit card and personal loans; auto and retail banking loans; and commercial and multifamily real estate, and commercial and industrial loans. The company offers credit and debit card products; bank lending; and provides advisory, capital markets, net interchange, treasury management, and depository services. It serves consumers, small businesses, and commercial clients through digital channels, branches, cafés, and other distribution channels located in New York,…",
   "longName": "Capital One Financial Corporation",
-  "marketCap": 102483206144,
+  "marketCap": 103060684800,
   "numberOfAnalystOpinions": 22,
   "operatingCashflow": 28010000384,
   "operatingMargins": 0.3113,
   "payoutRatio": 0.1961,
-  "priceToBook": 0.9738,
+  "priceToBook": 0.9793,
   "profitMargins": 0.2223,
   "quoteType": "EQUITY",
   "recommendationKey": "strong_buy",
@@ -36,10 +36,10 @@
   "returnOnEquity": 0.0939,
   "revenueGrowth": 0.062,
   "sector": "Financial Services",
-  "targetMeanPrice": 249.2891,
+  "targetMeanPrice": 247.3346,
   "totalCash": 52224000000,
   "totalDebt": 55083999232,
-  "trailingPE": 10.4393
+  "trailingPE": 10.5304
  },
  "v": 3
 }

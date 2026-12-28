@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-21",
+ "aggiornato": "2026-12-28",
  "dati": {
   "beta": 0.793,
   "bilancio_annuale": {
@@ -28,24 +28,24 @@
   "debito_netto": 102714996736,
   "debito_netto_su_ebitda": 7.71,
   "debtToEquity": 120.725,
-  "dividendYield": 7.55,
+  "dividendYield": 7.02,
   "ebitda": 13326999552,
-  "enterpriseToEbitda": 10.527,
+  "enterpriseToEbitda": 10.621,
   "fiftyTwoWeekHigh": 97.3,
   "fiftyTwoWeekLow": 51.98,
   "financialCurrency": "EUR",
-  "forwardPE": 7.8183,
+  "forwardPE": 8.0711,
   "freeCashflow": 3478267904,
   "grossMargins": 0.1224,
   "industry": "Auto Manufacturers",
   "longBusinessSummary": "Bayerische Motoren Werke Aktiengesellschaft develops, manufactures, and sells automobiles and motorcycles, spare parts, and accessories worldwide. It operates through Automotive, Motorcycles, and Financial Services segments. The company offers automobiles under the BMW, MINI, and Rolls-Royce brands. It also develops, manufactures, and sells scooters, and motorcycles for private use and special-purpose vehicles for operational use under the BMW Motorrad brand. In addition, the company provides car rentals; credit financing; leasing that include insurance and service products; financing for dealership and customer deposits; vehicle fleet financing services for corporate car fleets under the Alphabet brand; and financial services for the automotive sector. It sells its products through retail outlet, agent, and independent dealerships. Bayerische Motoren Werke Aktiengesellschaft was founded in 1916 and is headquartered in Munich, Germany.",
   "longName": "Bayerische Motoren Werke Aktiengesellschaft",
-  "marketCap": 35468021760,
+  "marketCap": 33850345472,
   "numberOfAnalystOpinions": 20,
   "operatingCashflow": 4696000000,
   "operatingMargins": 0.0565,
   "payoutRatio": 0.4352,
-  "priceToBook": 0.3688,
+  "priceToBook": 0.3807,
   "profitMargins": 0.0483,
   "quickRatio": 0.706,
   "quoteType": "EQUITY",
@@ -57,7 +57,7 @@
   "targetMeanPrice": 64.485,
   "totalCash": 15932000256,
   "totalDebt": 118646996992,
-  "trailingPE": 5.9347
+  "trailingPE": 6.1266
  },
  "v": 3
 }

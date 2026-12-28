@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-21",
+ "aggiornato": "2026-12-28",
  "dati": {
   "beta": 1.228,
   "bilancio_annuale": {
@@ -31,22 +31,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": 0.427,
   "ebitda": 3148999936,
-  "enterpriseToEbitda": 31.2,
+  "enterpriseToEbitda": 31.247,
   "fiftyTwoWeekHigh": 197.87,
   "fiftyTwoWeekLow": 115.53,
   "financialCurrency": "USD",
-  "forwardPE": 29.1771,
+  "forwardPE": 28.7768,
   "freeCashflow": 3249999872,
   "grossMargins": 0.8312,
   "industry": "Travel Services",
   "longBusinessSummary": "Airbnb, Inc., together with its subsidiaries, operates a platform for stays, experiences, and services worldwide. The company's marketplace connects hosts and guests online or through mobile devices to book spaces, experiences, and services. It also offers gift cards. The company was formerly known as AirBed & Breakfast, Inc. and changed its name to Airbnb, Inc. in November 2010. Airbnb, Inc. was founded in 2007 and is headquartered in San Francisco, California.",
   "longName": "Airbnb, Inc.",
-  "marketCap": 110504714240,
+  "marketCap": 108869648384,
   "numberOfAnalystOpinions": 40,
   "operatingCashflow": 5011999744,
   "operatingMargins": 0.2249,
   "payoutRatio": 0.0,
-  "priceToBook": 11.7128,
+  "priceToBook": 11.5395,
   "profitMargins": 0.2302,
   "quickRatio": 1.052,
   "quoteType": "EQUITY",
@@ -55,10 +55,10 @@
   "returnOnEquity": 0.3579,
   "revenueGrowth": 0.189,
   "sector": "Consumer Cyclical",
-  "targetMeanPrice": 208.3795,
+  "targetMeanPrice": 208.2545,
   "totalCash": 12590000128,
   "totalDebt": 2515000064,
-  "trailingPE": 34.3562
+  "trailingPE": 34.2289
  },
  "v": 3
 }

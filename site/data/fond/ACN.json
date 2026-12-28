@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-21",
+ "aggiornato": "2026-12-28",
  "dati": {
   "beta": 1.017,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 7117271040,
   "debito_netto_su_ebitda": 0.52,
   "debtToEquity": 43.047,
-  "dividendYield": 3.2,
+  "dividendYield": 3.03,
   "earningsGrowth": 0.148,
   "ebitda": 13612492800,
-  "enterpriseToEbitda": 10.286,
+  "enterpriseToEbitda": 10.443,
   "fiftyTwoWeekHigh": 291.09,
   "fiftyTwoWeekLow": 118.15,
   "financialCurrency": "USD",
-  "forwardPE": 13.9625,
+  "forwardPE": 14.5252,
   "freeCashflow": 9498833920,
   "grossMargins": 0.3208,
   "industry": "Information Technology Services",
   "longBusinessSummary": "Accenture plc provides consulting and managed services in the Americas, Europe, the Middle East, Africa, and the Asia Pacific. It offers artificial intelligence and data; cloud consulting; cybersecurity consulting; digital engineering and manufacturing; ecosystem partners; emerging technology; finance and risk management consulting; infrastructure and capital projects; digital learning; supply chain consulting; technology consulting; sustainability consulting; and metaverse solutions, as well as customer services. The company also provides proprietary assets and platforms, such as GenWizard, SynOps and reinvention.AI to clients. It serves aerospace and defense, automotive, banking, capital markets, chemicals, communications and media, consumer goods and services, energy, health, high tech, industrial, insurance, life sciences, natural resources, private equity, public service, retail, software and platforms, travel, and utilities industries. Accenture plc was founded in 1951 and is…",
   "longName": "Accenture plc",
-  "marketCap": 128992821248,
+  "marketCap": 134129885184,
   "numberOfAnalystOpinions": 25,
   "operatingCashflow": 11720971264,
   "operatingMargins": 0.1648,
   "payoutRatio": 0.4688,
-  "priceToBook": 4.053,
+  "priceToBook": 4.2144,
   "profitMargins": 0.1148,
   "quickRatio": 1.085,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 244.7636,
   "totalCash": 7394729984,
   "totalDebt": 14512001024,
-  "trailingPE": 14.9596
+  "trailingPE": 16.152
  },
  "v": 3
 }

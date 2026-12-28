@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-21",
+ "aggiornato": "2026-12-28",
  "dati": {
   "beta": 0.448,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 54455000192,
   "debito_netto_su_ebitda": 5.76,
   "debtToEquity": 161.928,
-  "dividendYield": 3.14,
+  "dividendYield": 3.06,
   "earningsGrowth": 0.193,
   "ebitda": 9456000000,
-  "enterpriseToEbitda": 13.033,
+  "enterpriseToEbitda": 13.191,
   "fiftyTwoWeekHigh": 140.58,
   "fiftyTwoWeekLow": 112.54,
   "financialCurrency": "USD",
-  "forwardPE": 17.9613,
+  "forwardPE": 18.3582,
   "freeCashflow": -7771250176,
   "grossMargins": 0.4662,
   "industry": "Utilities - Regulated Electric",
   "longBusinessSummary": "American Electric Power Company, Inc., an electric public utility holding company, engages in the generation, transmission, and distribution of electricity for sale to retail and wholesale customers in the United States. It operates through Vertically Integrated Utilities, Transmission and Distribution Utilities, AEP Transmission Holdco, and Generation & Marketing segments. The company generates electricity using coal and lignite, nuclear, natural gas, renewable, hydro, solar, wind, and other energy sources; owns, operates, maintains, and invests in transmission infrastructure; and engages in the retail supply, and wholesale energy trading and marketing businesses. It operates approximately 252,000 circuit miles of distribution lines; 38,000 circuit miles of transmission lines; and 25,000 MWs of regulated owned generating capacity. American Electric Power Company, Inc. was incorporated in 1906 and is headquartered in Columbus, Ohio.",
   "longName": "American Electric Power Company, Inc.",
-  "marketCap": 67548491776,
+  "marketCap": 69100396544,
   "numberOfAnalystOpinions": 22,
   "operatingCashflow": 7580000256,
   "operatingMargins": 0.2433,
   "payoutRatio": 0.6209,
-  "priceToBook": 2.0609,
+  "priceToBook": 2.1083,
   "profitMargins": 0.1421,
   "quickRatio": 0.295,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 141.8637,
   "totalCash": 670000000,
   "totalDebt": 55125000192,
-  "trailingPE": 20.2696
+  "trailingPE": 20.7353
  },
  "v": 3
 }

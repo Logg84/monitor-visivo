@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-21",
+ "aggiornato": "2026-12-28",
  "dati": {
   "beta": 0.614,
   "bilancio_annuale": {
@@ -30,22 +30,22 @@
   "debtToEquity": 158.559,
   "dividendYield": 0.0,
   "ebitda": 311000000,
-  "enterpriseToEbitda": 14.531,
+  "enterpriseToEbitda": 14.512,
   "fiftyTwoWeekHigh": 1376.5,
   "fiftyTwoWeekLow": 953.4,
   "financialCurrency": "GBP",
-  "forwardPE": 17.5289,
+  "forwardPE": 17.4397,
   "freeCashflow": 290375008,
   "grossMargins": 0.6802,
   "industry": "Luxury Goods",
   "longBusinessSummary": "Burberry Group plc, together with its subsidiaries, engages in manufacturing, retail, and wholesale of luxury goods under the Burberry brand in the Asia Pacific, China, Europe, the Middle East, India, Africa, and the Americas. The company operates in two segments, Retail/Wholesale and Licensing. It offers accessories, womenswear, menswear, childrenswear, and others, as well as eyewear and beauty, and bags. The company also licenses third parties to manufacture and distribute products using the Burberry trademarks. It sells its products through operated stores, concessions, outlets, digital commerce, Burberry franchisees, department stores, multi-brand specialty accounts, and through the Burberry.com website. Burberry Group plc was founded in 1856 and is headquartered in London, the United Kingdom.",
   "longName": "Burberry Group plc",
-  "marketCap": 3525088256,
+  "marketCap": 3519365888,
   "numberOfAnalystOpinions": 22,
   "operatingCashflow": 373000000,
   "operatingMargins": 0.0817,
   "payoutRatio": 0.0,
-  "priceToBook": 3.7025,
+  "priceToBook": 3.6965,
   "profitMargins": 0.0213,
   "quickRatio": 1.258,
   "quoteType": "EQUITY",
@@ -57,7 +57,7 @@
   "targetMeanPrice": 1272.727,
   "totalCash": 531000000,
   "totalDebt": 1519000064,
-  "trailingPE": 65.7067
+  "trailingPE": 65.6
  },
  "v": 3
 }

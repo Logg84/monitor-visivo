@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-21",
+ "aggiornato": "2026-12-28",
  "dati": {
   "beta": 0.113,
   "bilancio_annuale": {
@@ -22,25 +22,25 @@
   "debito_netto": 1166000128,
   "debito_netto_su_ebitda": 0.07,
   "debtToEquity": 23.207,
-  "dividendYield": 1.71,
+  "dividendYield": 1.63,
   "earningsGrowth": -0.424,
   "ebitda": 15619000320,
-  "enterpriseToEbitda": 4.261,
+  "enterpriseToEbitda": 4.388,
   "fiftyTwoWeekHigh": 281.11,
   "fiftyTwoWeekLow": 191.13,
   "financialCurrency": "USD",
-  "forwardPE": 9.0022,
+  "forwardPE": 9.1292,
   "freeCashflow": 8845750272,
   "grossMargins": 0.3487,
   "industry": "Insurance - Property & Casualty",
   "longBusinessSummary": "The Allstate Corporation, together with its subsidiaries, provides property and casualty, and other insurance products in the United States and Canada. It operates in four segments: Allstate Protection; Run-off Property-Liability; Protection Services; and Corporate and Other. The company offers private passenger auto, homeowners, other personal lines and commercial insurance through exclusive agents, independent agents, contact centers and online under the Allstate, National General, Direct Auto and Answer Financial brands. It also provides consumer product protection plans, device and mobile data collection services, and analytic solutions using automotive telematics information, roadside assistance, and protection plans; and insurance products, such as identity protection and restoration. In addition, the company offers property and casualty insurance, as well as engages in company activities and certain non-insurance operations, including expenses associated with strategic…",
   "longName": "The Allstate Corporation",
-  "marketCap": 63790010368,
+  "marketCap": 65262329856,
   "numberOfAnalystOpinions": 22,
   "operatingCashflow": 12967999488,
   "operatingMargins": 0.217,
   "payoutRatio": 0.0962,
-  "priceToBook": 2.1178,
+  "priceToBook": 2.1667,
   "profitMargins": 0.1657,
   "quickRatio": 0.306,
   "quoteType": "EQUITY",
@@ -52,7 +52,7 @@
   "targetMeanPrice": 278.7273,
   "totalCash": 6328000000,
   "totalDebt": 7494000128,
-  "trailingPE": 5.8469
+  "trailingPE": 6.016
  },
  "v": 3
 }

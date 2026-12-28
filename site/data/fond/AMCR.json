@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-21",
+ "aggiornato": "2026-12-28",
  "dati": {
   "beta": 0.544,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 14901999616,
   "debito_netto_su_ebitda": 4.28,
   "debtToEquity": 133.986,
-  "dividendYield": 6.52,
+  "dividendYield": 6.38,
   "earningsGrowth": -0.081,
   "ebitda": 3480999936,
-  "enterpriseToEbitda": 9.664,
+  "enterpriseToEbitda": 9.776,
   "fiftyTwoWeekHigh": 50.94,
   "fiftyTwoWeekLow": 36.25,
   "financialCurrency": "USD",
-  "forwardPE": 9.718,
+  "forwardPE": 9.8712,
   "freeCashflow": 896625024,
   "grossMargins": 0.1978,
   "industry": "Packaging & Containers",
   "longBusinessSummary": "Amcor plc, together with its subsidiaries, develops and produces packaging solutions for nutrition, health, beauty, and wellness categories in Europe, North America, Latin America, and the Asia Pacific. Its products include apparel, applicators, bags and bulk bags, bottles and vials, building materials, canisters and jerrycans, drinking cups, films and laminates, jars, lids, tapes and adhesives, trays, tubes, wipes packaging solutions, and miscellaneous and accessories, as well as tubs and pots. The company's Global Flexible Packaging Solutions segment develops and supplies flexible packaging; and supplies polymer resin, aluminum, and fiber based flexible packaging solutions. Its Global Rigid Packaging Solutions segment manufactures rigid packaging containers, closures, dispensing and pharma delivery devices, and related products. The company sells its products through its direct sales force. Amcor plc was incorporated in 1926 and is headquartered in Zurich, Switzerland.",
   "longName": "Amcor plc",
-  "marketCap": 18750935040,
+  "marketCap": 19046516736,
   "numberOfAnalystOpinions": 12,
   "operatingCashflow": 1756999936,
   "operatingMargins": 0.0869,
   "payoutRatio": 1.1159,
-  "priceToBook": 1.5983,
+  "priceToBook": 1.6235,
   "profitMargins": 0.0455,
   "quickRatio": 0.694,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 49.2325,
   "totalCash": 832000000,
   "totalDebt": 15733999616,
-  "trailingPE": 17.4249
+  "trailingPE": 17.6996
  },
  "v": 3
 }

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-21",
+ "aggiornato": "2026-12-28",
  "dati": {
   "beta": 1.167,
   "bilancio_annuale": {
@@ -31,22 +31,22 @@
   "dividendYield": 0.23,
   "earningsGrowth": 0.376,
   "ebitda": 2174053888,
-  "enterpriseToEbitda": 13.744,
+  "enterpriseToEbitda": 13.802,
   "fiftyTwoWeekHigh": 951.96,
   "fiftyTwoWeekLow": 579.48,
   "financialCurrency": "USD",
-  "forwardPE": 16.8109,
+  "forwardPE": 16.8591,
   "freeCashflow": 1285164672,
   "grossMargins": 0.1959,
   "industry": "Engineering & Construction",
   "longBusinessSummary": "EMCOR Group, Inc. provides electrical and mechanical construction and facilities, building, and industrial services in the United States and the United Kingdom. It offers design, integration, installation, startup, operation, and maintenance services related to power transmission, distribution, and generation systems; energy solutions; premises electrical and lighting systems; process instrumentation; low-voltage systems; voice and data communications systems; roadway and transit lighting, signaling, and fiber optic lines; computerized traffic control systems, and signal and communication equipment; heating, ventilation, air conditioning, refrigeration, and geothermal solutions; clean-room process ventilation systems; fire protection and suppression systems; plumbing, process, and piping systems; control and filtration systems; water and wastewater treatment systems; central plant heating and cooling systems; crane and rigging; millwright; and steel fabrication, erection, and welding…",
   "longName": "EMCOR Group, Inc.",
-  "marketCap": 30222716928,
+  "marketCap": 30309406720,
   "numberOfAnalystOpinions": 10,
   "operatingCashflow": 1611035008,
   "operatingMargins": 0.0988,
   "payoutRatio": 0.0419,
-  "priceToBook": 7.1022,
+  "priceToBook": 7.1226,
   "profitMargins": 0.0778,
   "quickRatio": 1.123,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 858.8,
   "totalCash": 774752000,
   "totalDebt": 566513984,
-  "trailingPE": 20.0494
+  "trailingPE": 19.8418
  },
  "v": 3
 }

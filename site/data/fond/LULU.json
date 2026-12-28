@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-21",
+ "aggiornato": "2026-12-28",
  "dati": {
   "beta": 0.843,
   "bilancio_annuale": {
@@ -31,22 +31,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": -0.328,
   "ebitda": 2146940032,
-  "enterpriseToEbitda": 5.031,
+  "enterpriseToEbitda": 5.309,
   "fiftyTwoWeekHigh": 217.22,
   "fiftyTwoWeekLow": 87.81,
   "financialCurrency": "USD",
-  "forwardPE": 11.9796,
+  "forwardPE": 13.197,
   "freeCashflow": 1069660480,
   "grossMargins": 0.5443,
   "industry": "Apparel Retail",
   "longBusinessSummary": "lululemon athletica inc., together with its subsidiaries, designs, distributes, and retails technical athletic apparel, footwear, and accessories for women and men under the lululemon brand in the United States, Canada, Mexico, China, Hong Kong, Taiwan, Macau, Greece, and internationally. It offers pants, shorts, tops, and jackets for athletic activities, such as yoga, running, training, and other activities. The company also provides fitness-inspired accessories. It sells its products through company-operated stores; seasonal stores, pop-ups, university campus retailers, and yoga and fitness studios; outlets; Like New, a re-commerce program; and its e-commerce website. The company was founded in 1998 and is based in Vancouver, Canada.",
   "longName": "lululemon athletica inc.",
-  "marketCap": 9706106880,
+  "marketCap": 10692473856,
   "numberOfAnalystOpinions": 28,
   "operatingCashflow": 1918350976,
   "operatingMargins": 0.1462,
   "payoutRatio": 0.0,
-  "priceToBook": 2.0814,
+  "priceToBook": 2.2929,
   "profitMargins": 0.1198,
   "quickRatio": 0.71,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 94.9964,
   "totalCash": 1159872000,
   "totalDebt": 2177518080,
-  "trailingPE": 8.1027
+  "trailingPE": 8.7604
  },
  "v": 3
 }

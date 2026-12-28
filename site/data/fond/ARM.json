@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-21",
+ "aggiornato": "2026-12-28",
  "dati": {
   "beta": 3.981,
   "bilancio_annuale": {
@@ -31,22 +31,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": -0.455,
   "ebitda": 1127699968,
-  "enterpriseToEbitda": 182.492,
+  "enterpriseToEbitda": 172.567,
   "fiftyTwoWeekHigh": 452.7,
   "fiftyTwoWeekLow": 100.02,
   "financialCurrency": "USD",
-  "forwardPE": 63.7303,
+  "forwardPE": 60.4965,
   "freeCashflow": 1137250048,
   "grossMargins": 0.9744,
   "industry": "Semiconductors",
   "longBusinessSummary": "Arm Holdings plc researches, develops, licenses, and markets central processing unit (CPU) intellectual property (IP), graphics processing unit IP, systems IP, compute subsystems (CSS), and associated software, tools and related services. The company provides a product portfolio, including CPU IP, GPU and neural processing unit (NPU) accelerators, system IP such as interconnects, compute platform products including pre-integrated CSSs, and development tools and software. The company serves semiconductor companies, original equipment manufacturers (OEMs), cloud service providers (CSPs), and organizations developing chips for end markets such as smartphones, consumer electronics, industrial IoT, embedded systems, cloud data centers, networking, automotive, and robotics. It provides its products and services in the United States, China, Japan, Taiwan, Korea, and internationally. The company was founded in 1990 and is based in Cambridge, United Kingdom. Arm Holdings plc operates as a…",
   "longName": "Arm Holdings plc",
-  "marketCap": 211003998208,
+  "marketCap": 200218394624,
   "numberOfAnalystOpinions": 40,
   "operatingCashflow": 1734000000,
   "operatingMargins": 0.1702,
   "payoutRatio": 0.0,
-  "priceToBook": 23.2191,
+  "priceToBook": 22.0323,
   "profitMargins": 0.1713,
   "quickRatio": 6.123,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 264.905,
   "totalCash": 3620999936,
   "totalDebt": 500000000,
-  "trailingPE": 226.6667
+  "trailingPE": 215.0805
  },
  "v": 3
 }

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-21",
+ "aggiornato": "2026-12-28",
  "dati": {
   "beta": 0.417,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 40817001472,
   "debito_netto_su_ebitda": 2.31,
   "debtToEquity": 376.303,
-  "dividendYield": 2.24,
+  "dividendYield": 2.22,
   "earningsGrowth": 0.194,
   "ebitda": 17632000000,
-  "enterpriseToEbitda": 16.903,
+  "enterpriseToEbitda": 16.931,
   "fiftyTwoWeekHigh": 488.53,
   "fiftyTwoWeekLow": 318.21,
   "financialCurrency": "USD",
-  "forwardPE": 18.6693,
+  "forwardPE": 18.8559,
   "freeCashflow": 7376750080,
   "grossMargins": 0.7246,
   "industry": "Drug Manufacturers - General",
   "longBusinessSummary": "Amgen Inc. discovers, develops, manufactures, and delivers human therapeutics worldwide. The company's principal products include Enbrel for the treatment of rheumatoid arthritis, plaque psoriasis, and psoriatic arthritis; Otezla for the treatment of adult patients with plaque psoriasis, psoriatic arthritis, and oral ulcers associated with Behçet's disease; Prolia to treat postmenopausal women with osteoporosis; XGEVA for skeletal-related events prevention; Repatha, which reduces the risks of myocardial infarction, stroke, and coronary revascularization; Nplate for the treatment of patients with immune thrombocytopenia; KYPROLIS to treat patients with relapsed or refractory multiple myeloma; Aranesp to treat a lower-than-normal number of red blood cells and anemia; EVENITY for the treatment of osteoporosis in postmenopausal for women; Vectibix to treat patients with wild-type RAS metastatic colorectal cancer; BLINCYTO for the treatment of patients with acute lymphoblastic leukemia;…",
   "longName": "Amgen Inc.",
-  "marketCap": 254298718208,
+  "marketCap": 256840990720,
   "numberOfAnalystOpinions": 30,
   "operatingCashflow": 12035000320,
   "operatingMargins": 0.3412,
   "payoutRatio": 0.5762,
-  "priceToBook": 17.718,
+  "priceToBook": 17.8952,
   "profitMargins": 0.2414,
   "quickRatio": 1.013,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 445.7123,
   "totalCash": 13189999616,
   "totalDebt": 54007001088,
-  "trailingPE": 27.0501
+  "trailingPE": 27.5264
  },
  "v": 3
 }

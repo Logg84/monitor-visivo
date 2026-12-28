@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-21",
+ "aggiornato": "2026-12-28",
  "dati": {
   "beta": 0.57,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 5794000064,
   "debito_netto_su_ebitda": 1.84,
   "debtToEquity": 184.707,
-  "dividendYield": 1.9,
+  "dividendYield": 1.82,
   "earningsGrowth": 0.198,
   "ebitda": 3156999936,
-  "enterpriseToEbitda": 5.338,
+  "enterpriseToEbitda": 5.411,
   "fiftyTwoWeekHigh": 436.2,
   "fiftyTwoWeekLow": 222.4,
   "financialCurrency": "USD",
-  "forwardPE": 11.5025,
+  "forwardPE": 11.7518,
   "freeCashflow": 1227250048,
   "grossMargins": 0.6736,
   "industry": "Telecom Services",
   "longBusinessSummary": "Airtel Africa Plc, together with its subsidiaries, provides telecommunications and mobile money services in Nigeria, East Africa, and Francophone Africa. It offers pre and post-paid wireless voice, international roaming, and fixed line telephony services; data services, including 4G and 5G, home broadband, fibre, and data centers; and mobile money services, such as digital wallet payments systems, microloans, merchant, savings, insurance, international, and international money transfers. The company also provides messaging, value added, and tower sharing services, as well as infrastructure sharing, mobile commerce, and support services. The company was incorporated in 2018 and is based in London, the United Kingdom. Airtel Africa Plc is a subsidiary of Airtel Africa Mauritius Limited.",
   "longName": "Airtel Africa Plc",
-  "marketCap": 10645701632,
+  "marketCap": 10876502016,
   "numberOfAnalystOpinions": 6,
   "operatingCashflow": 3566000128,
   "operatingMargins": 0.3358,
   "payoutRatio": 0.3433,
-  "priceToBook": 4.3836,
+  "priceToBook": 4.4786,
   "profitMargins": 0.1027,
   "quickRatio": 0.202,
   "quoteType": "EQUITY",
@@ -55,10 +55,10 @@
   "returnOnEquity": 0.2654,
   "revenueGrowth": 0.252,
   "sector": "Communication Services",
-  "targetMeanPrice": 385.9408,
+  "targetMeanPrice": 386.0542,
   "totalCash": 885000000,
   "totalDebt": 6679000064,
-  "trailingPE": 19.68
+  "trailingPE": 20.1067
  },
  "v": 3
 }

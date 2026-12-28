@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-21",
+ "aggiornato": "2026-12-28",
  "dati": {
   "beta": 1.426,
   "bilancio_annuale": {
@@ -24,22 +24,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": -0.236,
   "ebitda": 4470700032,
-  "enterpriseToEbitda": 31.496,
+  "enterpriseToEbitda": 33.108,
   "fiftyTwoWeekHigh": 603.88,
   "fiftyTwoWeekLow": 328.57,
   "financialCurrency": "USD",
-  "forwardPE": 34.4799,
+  "forwardPE": 34.979,
   "freeCashflow": 3434800128,
   "grossMargins": 0.6664,
   "industry": "Medical Instruments & Supplies",
   "longBusinessSummary": "Intuitive Surgical, Inc. develops, manufactures, and markets products that enable physicians and healthcare providers to enhance the quality of and access to minimally invasive care in the United States and internationally. It offers the da Vinci Surgical System that enables surgical procedures using a minimally invasive approach; and Ion endoluminal system, which extends its commercial offerings beyond surgery into diagnostic endoluminal procedures enabling minimally invasive biopsies in the lung. The company also provides a suite of stapling, energy, and core instrumentation for its multi-port da Vinci surgical systems; progressive learning pathways to support the use of its technology; infrastructure of customer service and support specialists, a complement of services to its customers, including installation, repair, maintenance, 24/7 technical support, and proactive system health monitoring; and integrated digital capabilities providing connected offerings, streamlining…",
   "longName": "Intuitive Surgical, Inc.",
-  "marketCap": 149022130176,
+  "marketCap": 151275307008,
   "numberOfAnalystOpinions": 32,
   "operatingCashflow": 4089499904,
   "operatingMargins": 0.317,
   "payoutRatio": 0.0,
-  "priceToBook": 9.3207,
+  "priceToBook": 9.4617,
   "profitMargins": 0.2554,
   "quickRatio": 2.316,
   "quoteType": "EQUITY",
@@ -48,10 +48,10 @@
   "returnOnEquity": 0.1793,
   "revenueGrowth": 0.217,
   "sector": "Healthcare",
-  "targetMeanPrice": 487.8519,
+  "targetMeanPrice": 488.6237,
   "totalCash": 4042500096,
   "totalDebt": 0,
-  "trailingPE": 51.9831
+  "trailingPE": 52.769
  },
  "v": 3
 }

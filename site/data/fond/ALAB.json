@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-21",
+ "aggiornato": "2026-12-28",
  "dati": {
   "beta": 3.934,
   "bilancio_annuale": {
@@ -31,22 +31,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": 0.98,
   "ebitda": 412622016,
-  "enterpriseToEbitda": 98.693,
+  "enterpriseToEbitda": 84.473,
   "fiftyTwoWeekHigh": 499.476,
   "fiftyTwoWeekLow": 97.89,
   "financialCurrency": "USD",
-  "forwardPE": 31.0332,
+  "forwardPE": 28.7633,
   "freeCashflow": 131361376,
   "grossMargins": 0.7389,
   "industry": "Semiconductors",
   "longBusinessSummary": "Astera Labs, Inc. designs, manufactures, and sells semiconductor-based connectivity solutions for cloud and AI infrastructure in Taiwan and the United States. It offers an intelligent connectivity platform, comprised of semiconductor-based, high-speed, mixed-signal connectivity products that integrate a matrix of microcontrollers and sensors, and COSMOS. The company provides COSMOS software suite, a connectivity system management and optimization software that enables management and optimization of resources for large fleets at cloud-scale via link, fleet, and RAS management capabilities. In addition, it offers PCIe/CXL smart DSP retimers and cable modules; ethernet smart cable modules for cloud and AI infrastructure; CXL memory connectivity controllers; and smart fabric switches. The company serves hyperscalers and system original equipment manufacturers. Astera Labs, Inc. was incorporated in 2017 and is based in San Jose, California.",
   "longName": "Astera Labs, Inc.",
-  "marketCap": 39236829184,
+  "marketCap": 36503236608,
   "numberOfAnalystOpinions": 24,
   "operatingCashflow": 436742016,
   "operatingMargins": 0.2552,
   "payoutRatio": 0.0,
-  "priceToBook": 19.6198,
+  "priceToBook": 18.2529,
   "profitMargins": 0.2964,
   "quickRatio": 7.037,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 326.3011,
   "totalCash": 1378242944,
   "totalDebt": 44993000,
-  "trailingPE": 88.7312
+  "trailingPE": 82.5494
  },
  "v": 3
 }

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-21",
+ "aggiornato": "2026-12-28",
  "dati": {
   "bilancio_annuale": {
    "ricavi": {
@@ -26,31 +26,31 @@
   "debtToEquity": 22.186,
   "dividendYield": 0.0,
   "ebitda": 11736000512,
-  "enterpriseToEbitda": 173.896,
+  "enterpriseToEbitda": 175.227,
   "fiftyTwoWeekHigh": 225.64,
   "fiftyTwoWeekLow": 104.83,
   "financialCurrency": "USD",
-  "forwardPE": 55.3434,
+  "forwardPE": 46.4063,
   "grossMargins": 0.5675,
   "industry": "Aerospace & Defense",
   "longBusinessSummary": "Space Exploration Technologies Corp. provides satellite-based broadband services in the United States, Ireland, Canada, and internationally. It operates through three operating segments: Space, Connectivity, and AI. The Space segment designs, manufactures, and launches reusable rockets to provide access to space. It also provides launch services for the deployment of payloads to intended orbits for commercial and government customers utilizing Falcon 9 and Falcon Heavy; and engages in the launch and development for the development of spacecraft and the provision of launch and mission services for government agency space programs utilizing Falcon 9, Falcon Heavy, Starship, and Dragon. Its company's Connectivity segment operates broadband data and communications network by various Starlink satellites in low-earth orbit, delivering connectivity to various consumers, enterprise, and government customers. The company's AI segment operates a vertically integrated AI platform spanning a…",
   "longName": "Space Exploration Technologies Corp.",
-  "marketCap": 2061198163968,
-  "numberOfAnalystOpinions": 39,
+  "marketCap": 2097866997760,
+  "numberOfAnalystOpinions": 40,
   "operatingCashflow": 15761999872,
   "operatingMargins": 0.0179,
   "payoutRatio": 0.0,
-  "priceToBook": 11.6585,
+  "priceToBook": 11.8659,
   "profitMargins": -0.0861,
   "quickRatio": 2.945,
   "quoteType": "EQUITY",
   "recommendationKey": "buy",
   "revenueGrowth": 1.614,
   "sector": "Industrials",
-  "targetMeanPrice": 252.162,
+  "targetMeanPrice": 254.104,
   "totalCash": 89855000576,
   "totalDebt": 39217999872,
-  "trailingPE": 632.3751
+  "trailingPE": 671.6087
  },
  "v": 3
 }

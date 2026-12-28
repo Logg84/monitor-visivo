@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-21",
+ "aggiornato": "2026-12-28",
  "dati": {
   "beta": 0.806,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 3540999936,
   "debito_netto_su_ebitda": 3.43,
   "debtToEquity": 106.677,
-  "dividendYield": 2.72,
+  "dividendYield": 2.67,
   "earningsGrowth": -0.588,
   "ebitda": 1033000000,
-  "enterpriseToEbitda": 15.019,
+  "enterpriseToEbitda": 15.224,
   "fiftyTwoWeekHigh": 53.04,
   "fiftyTwoWeekLow": 37.54,
   "financialCurrency": "EUR",
-  "forwardPE": 18.8842,
+  "forwardPE": 19.0123,
   "freeCashflow": -134375008,
   "grossMargins": 0.2255,
   "industry": "Lodging",
   "longBusinessSummary": "Accor SA operates a chain of hotels worldwide. The company operates through Premium, Midscale and Economy; and Luxury & Lifestyle segments. Its Premium, Midscale and Economy segment includes the Ibis, Novotel, Mercure, Swissôtel, Mövenpick, and Pullman brands operating in Europe and North Africa, the Middle East, Africa, the Asia-Pacific, the Americas, and China. The company Luxury & Lifestyle segment includes the Raffles and Fairmont, Sofitel, MGallery and Emblems, and Ennismore brands. It also owns, leases, manages, and franchises hotels. In addition, the company provides discount card programs; catering and event management; digital, hotel booking, and concierge services; and other services in events, fine dining, and entertainment, as well as operation of performance venues and coworking spaces. Further, it offers hotel management, personnel, procurement, treasury and management, IT, advertising, and other advice services. It has a global strategic partnership with Hard Rock…",
   "longName": "Accor SA",
-  "marketCap": 11277548544,
+  "marketCap": 11377230848,
   "numberOfAnalystOpinions": 17,
   "operatingCashflow": 842000000,
   "operatingMargins": 0.1558,
   "payoutRatio": 1.1842,
-  "priceToBook": 3.8049,
+  "priceToBook": 3.8386,
   "profitMargins": 0.0584,
   "quickRatio": 0.754,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 55.3118,
   "totalCash": 1236000000,
   "totalDebt": 4776999936,
-  "trailingPE": 43.6667
+  "trailingPE": 44.0526
  },
  "v": 3
 }

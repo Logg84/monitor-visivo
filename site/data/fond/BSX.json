@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-21",
+ "aggiornato": "2026-12-28",
  "dati": {
   "beta": 0.556,
   "bilancio_annuale": {
@@ -31,22 +31,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": -0.215,
   "ebitda": 5569999872,
-  "enterpriseToEbitda": 13.793,
+  "enterpriseToEbitda": 14.324,
   "fiftyTwoWeekHigh": 100.9,
   "fiftyTwoWeekLow": 39.57,
   "financialCurrency": "USD",
-  "forwardPE": 14.5418,
+  "forwardPE": 15.0207,
   "freeCashflow": 2491875072,
   "grossMargins": 0.6798,
   "industry": "Medical Devices",
   "longBusinessSummary": "Boston Scientific Corporation develops, manufactures, and markets medical devices for use in various interventional medical specialties worldwide. The company operates in two segments, MedSurg and Cardiovascular. It offers devices to diagnose and treat a range of gastrointestinal conditions, such as resolution clips, biliary stent systems, stents and electrocautery enhanced delivery systems, SpyGlass, single-use scopes used for diagnostic and therapeutic procedures in the pancreaticobiliary system, in endoscopic retrograde cholangiopancreatography procedures, and single-use duodenoscopes, as well as endoluminal surgery and infection prevention products; devices to treat urological conditions, including ureteral stents, catheters, baskets, guidewires, urinary and bowel dysfunction, sheaths, balloons, single-use digital flexible ureteroscopes, holmium laser systems, penile implants, artificial urinary sphincter, laser system, and hydrogel systems; and devices to treat neurological…",
   "longName": "Boston Scientific Corporation",
-  "marketCap": 66009014272,
+  "marketCap": 68183224320,
   "numberOfAnalystOpinions": 29,
   "operatingCashflow": 4233999872,
   "operatingMargins": 0.1964,
   "payoutRatio": 0.0,
-  "priceToBook": 2.5755,
+  "priceToBook": 2.6603,
   "profitMargins": 0.1662,
   "quickRatio": 0.622,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 49.8883,
   "totalCash": 609000000,
   "totalDebt": 11953000448,
-  "trailingPE": 19.3787
+  "trailingPE": 19.8481
  },
  "v": 3
 }

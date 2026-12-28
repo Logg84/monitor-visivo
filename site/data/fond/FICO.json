@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-21",
+ "aggiornato": "2026-12-28",
  "dati": {
   "beta": 1.329,
   "bilancio_annuale": {
@@ -30,22 +30,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": 0.265,
   "ebitda": 1309704960,
-  "enterpriseToEbitda": 14.209,
+  "enterpriseToEbitda": 14.242,
   "fiftyTwoWeekHigh": 1779.01,
   "fiftyTwoWeekLow": 586.05,
   "financialCurrency": "USD",
-  "forwardPE": 12.0523,
+  "forwardPE": 12.7995,
   "freeCashflow": 843796608,
   "grossMargins": 0.8613,
   "industry": "Software - Application",
   "longBusinessSummary": "Fair Isaac Corporation provides analytics software in the Americas, Europe, the Middle East, Africa, and the Asia Pacific. It operates through two segments, Scores and Software. The Scores segment offers business-to-business scoring solutions and services that give clients access to predictive credit and other scores that can be integrated into their transaction streams and decision-making processes, as well as business-to-consumer scoring solutions comprising myFICO.com subscription offerings. The Software segment provides decisioning capabilities, models and solutions designed for various business needs or processes, such as account origination, customer management, customer engagement, fraud detection, and marketing, as well as associated professional services. This segment also offers FICO Platform, a modern and modular set of multi-purpose intelligent decisioning capabilities designed to support artificial intelligence, and advanced analytic and decision use cases. In addition,…",
   "longName": "Fair Isaac Corporation",
-  "marketCap": 13128744960,
+  "marketCap": 13692346368,
   "numberOfAnalystOpinions": 19,
   "operatingCashflow": 1072065024,
   "operatingMargins": 0.5101,
   "payoutRatio": 0.0,
-  "priceToBook": -3.3896,
+  "priceToBook": -3.5352,
   "profitMargins": 0.3294,
   "quickRatio": 0.944,
   "quoteType": "EQUITY",
@@ -53,10 +53,10 @@
   "returnOnAssets": 0.4099,
   "revenueGrowth": 0.274,
   "sector": "Technology",
-  "targetMeanPrice": 814.3142,
+  "targetMeanPrice": 779.3321,
   "totalCash": 217599008,
   "totalDebt": 5290003968,
-  "trailingPE": 16.9064
+  "trailingPE": 17.2754
  },
  "v": 3
 }

@@ -1,6 +1,7 @@
 {
- "aggiornato": "2026-12-21",
+ "aggiornato": "2026-12-28",
  "dati": {
+  "beta": 0.46,
   "bilancio_annuale": {
    "ricavi": {
     "2022": -208472000.0,
@@ -15,16 +16,36 @@
     "2025": 224464000.0
    }
   },
+  "country": "United Kingdom",
   "currency": "GBp",
+  "currentRatio": 1.835,
+  "debito_netto": 263914016,
+  "debtToEquity": 7.651,
+  "dividendYield": 2.09,
   "fiftyTwoWeekHigh": 1412.03,
   "fiftyTwoWeekLow": 1178.0,
   "financialCurrency": "GBP",
-  "longName": "Alliance Witan Ord",
-  "marketCap": 4946803712,
-  "priceToBook": 0.9895,
+  "freeCashflow": 332903264,
+  "grossMargins": 1.0,
+  "industry": "Asset Management",
+  "longBusinessSummary": "Alliance Trust Plc was founded in 1888 and is based in Dundee, the United Kingdom..",
+  "longName": "Alliance Witan Plc",
+  "marketCap": 4983066112,
+  "operatingCashflow": 59338000,
+  "operatingMargins": 0.9581,
+  "payoutRatio": 0.18,
+  "priceToBook": 0.9981,
+  "profitMargins": 0.9116,
+  "quickRatio": 1.835,
   "quoteType": "EQUITY",
   "recommendationKey": "none",
-  "trailingPE": 19.2237
+  "returnOnAssets": 0.0718,
+  "returnOnEquity": 0.1181,
+  "revenueGrowth": 130.073,
+  "sector": "Financial Services",
+  "totalCash": 139808992,
+  "totalDebt": 403723008,
+  "trailingPE": 19.3907
  },
  "v": 3
 }

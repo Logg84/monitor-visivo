@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-21",
+ "aggiornato": "2026-12-28",
  "dati": {
   "beta": 1.399,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 19023999488,
   "debito_netto_su_ebitda": 2.42,
   "debtToEquity": 336.81,
-  "dividendYield": 0.68,
+  "dividendYield": 0.62,
   "earningsGrowth": 0.846,
   "ebitda": 7863000064,
-  "enterpriseToEbitda": 8.791,
+  "enterpriseToEbitda": 9.174,
   "fiftyTwoWeekHigh": 182.56,
   "fiftyTwoWeekLow": 110.89,
   "financialCurrency": "USD",
-  "forwardPE": 15.1407,
+  "forwardPE": 15.0482,
   "freeCashflow": 904124992,
   "grossMargins": 0.4152,
   "industry": "Utilities - Independent Power Producers",
   "longBusinessSummary": "Vistra Corp., together with its subsidiaries, operates as an integrated retail electricity and power generation company in the United States. The company operates through five segments: Retail, Texas, East, West, and Asset Closure. The company retails electricity and natural gas to residential, commercial, and industrial customers across states in the United States and the District of Columbia. It is also involved in electricity generation, wholesale energy purchases and sales, commodity risk management, fuel procurement, and fuel logistics management activities. In addition, the company engages in decommissioning and reclamation of retired generation facilities, including mines, and battery removal and remediation activities. It serves approximately 5 million customers with a generation capacity of approximately 44,000 megawatts with a portfolio of natural gas, nuclear, coal, solar, and battery energy storage facilities. The company was formerly known as Vistra Energy Corp. and…",
   "longName": "Vistra Corp.",
-  "marketCap": 50535866368,
+  "marketCap": 50227019776,
   "numberOfAnalystOpinions": 23,
   "operatingCashflow": 5761999872,
   "operatingMargins": 0.23,
   "payoutRatio": 0.1235,
-  "priceToBook": 13.0146,
+  "priceToBook": 12.9351,
   "profitMargins": 0.1315,
   "quickRatio": 0.477,
   "quoteType": "EQUITY",
@@ -55,10 +55,10 @@
   "returnOnEquity": 0.4633,
   "revenueGrowth": 0.277,
   "sector": "Utilities",
-  "targetMeanPrice": 197.8348,
+  "targetMeanPrice": 198.9217,
   "totalCash": 2744000000,
   "totalDebt": 21767999488,
-  "trailingPE": 19.4895
+  "trailingPE": 19.9987
  },
  "v": 3
 }

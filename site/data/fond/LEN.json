@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-21",
+ "aggiornato": "2026-12-28",
  "dati": {
   "beta": 1.381,
   "bilancio_annuale": {
@@ -28,23 +28,23 @@
   "debito_netto": 4974899200,
   "debito_netto_su_ebitda": 3.59,
   "debtToEquity": 29.024,
-  "dividendYield": 3.03,
+  "dividendYield": 3.17,
   "earningsGrowth": -0.969,
   "ebitda": 1384592000,
-  "enterpriseToEbitda": 14.582,
+  "enterpriseToEbitda": 14.435,
   "fiftyTwoWeekHigh": 124.16,
-  "fiftyTwoWeekLow": 61.265,
+  "fiftyTwoWeekLow": 61.26,
   "financialCurrency": "USD",
-  "forwardPE": 8.8779,
+  "forwardPE": 12.6325,
   "grossMargins": 0.1502,
   "industry": "Residential Construction",
   "longBusinessSummary": "Lennar Corporation, together with its subsidiaries, operates as a homebuilder primarily under the Lennar brand in the United States. It operates through Homebuilding East, Homebuilding Central, Homebuilding South Central, Homebuilding West, Financial Services, Multifamily, and Lennar Other segments. The company's homebuilding operations include the construction and sale of single-family attached and detached homes, as well as the purchase, development, and sale of residential land; and development, construction, and management of multifamily rental properties. It also offers residential mortgage financing, title insurance, and closing services for home buyers and others, as well as originating and selling securitization commercial mortgage loans. In addition, the company is involved in fund investment activities. It primarily serves first-time, move-up, active adult, and luxury homebuyers. The company was founded in 1954 and is based in Miami, Florida.",
   "longName": "Lennar Corporation",
-  "marketCap": 14959167488,
+  "marketCap": 15216099328,
   "numberOfAnalystOpinions": 15,
   "operatingMargins": 0.0412,
   "payoutRatio": 0.3788,
-  "priceToBook": 0.6907,
+  "priceToBook": 0.7058,
   "profitMargins": 0.0275,
   "quickRatio": 1.071,
   "quoteType": "EQUITY",
@@ -53,10 +53,10 @@
   "returnOnEquity": 0.0385,
   "revenueGrowth": -0.184,
   "sector": "Consumer Cyclical",
-  "targetMeanPrice": 65.4667,
+  "targetMeanPrice": 63.2667,
   "totalCash": 1287294976,
   "totalDebt": 6262194176,
-  "trailingPE": 18.2791
+  "trailingPE": 12.2061
  },
  "v": 3
 }

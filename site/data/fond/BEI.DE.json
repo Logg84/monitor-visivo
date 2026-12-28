@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-21",
+ "aggiornato": "2026-12-28",
  "dati": {
   "beta": 0.456,
   "bilancio_annuale": {
@@ -31,22 +31,22 @@
   "dividendYield": 1.31,
   "earningsGrowth": 0.019,
   "ebitda": 1580000000,
-  "enterpriseToEbitda": 8.877,
+  "enterpriseToEbitda": 8.802,
   "fiftyTwoWeekHigh": 110.15,
   "fiftyTwoWeekLow": 67.08,
   "financialCurrency": "EUR",
-  "forwardPE": 19.3671,
+  "forwardPE": 19.2511,
   "freeCashflow": 559750016,
   "grossMargins": 0.5713,
   "industry": "Household & Personal Products",
   "longBusinessSummary": "Beiersdorf Aktiengesellschaft, together with its subsidiaries, manufactures and distributes consumer goods in Europe, the United States, Africa, Asia, and Australia. The company operates through two segments: Consumer Business and Tesa Business. The Consumer Business Segment offers skin and body care products. The Tesa Business segment provides adhesive tapes and self-adhesive solutions for industries, craft businesses, and consumers. This segment also offers its system solutions to the automotive, consumer electronics, printing and packaging, and electrical systems sectors. It operates an online store. The company offers its products under the NIVEA, Eucerin, Hansaplast, La Prairie, Chantecaille, Coppertone, Labello / NIVEA Lip / Liposan, ATRIX, 8x4, HIDROFUGAL, tesa, SKIN STORIES, GAMMON, Aquaphor, Elastoplast, and CURITAS brand names, as well as regionally focused brands. Beiersdorf Aktiengesellschaft was founded in 1882 and is headquartered in Hamburg, Germany. Beiersdorf…",
   "longName": "Beiersdorf Aktiengesellschaft",
-  "marketCap": 16782625792,
+  "marketCap": 16101918720,
   "numberOfAnalystOpinions": 21,
   "operatingCashflow": 1021000000,
   "operatingMargins": 0.1361,
   "payoutRatio": 0.2326,
-  "priceToBook": 1.8609,
+  "priceToBook": 1.8497,
   "profitMargins": 0.0976,
   "quickRatio": 1.501,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 80.6191,
   "totalCash": 2841999872,
   "totalDebt": 110000000,
-  "trailingPE": 17.8605
+  "trailingPE": 17.7535
  },
  "v": 3
 }

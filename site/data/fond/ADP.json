@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-21",
+ "aggiornato": "2026-12-28",
  "dati": {
   "beta": 0.755,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 2262300160,
   "debito_netto_su_ebitda": 0.35,
   "debtToEquity": 109.764,
-  "dividendYield": 2.48,
+  "dividendYield": 2.39,
   "earningsGrowth": 0.137,
   "ebitda": 6547400192,
-  "enterpriseToEbitda": 19.098,
+  "enterpriseToEbitda": 19.494,
   "fiftyTwoWeekHigh": 327.22,
   "fiftyTwoWeekLow": 188.16,
   "financialCurrency": "USD",
-  "forwardPE": 22.7591,
+  "forwardPE": 23.6088,
   "freeCashflow": 6463450112,
   "grossMargins": 0.4883,
   "industry": "Software - Application",
   "longBusinessSummary": "Automatic Data Processing, Inc. provides cloud-based human capital management (HCM) solutions worldwide. It operates in two segments, Employer Services and Professional Employer Organization (PEO). The Employer Services segment offers strategic, cloud-based platforms, and human resources (HR) outsourcing solutions. This segment's offerings include RUN Powered by ADP, a software platform for small business payroll, HR, and compliance; ADP Workforce Now, a HCM solution used across mid-sized and large businesses to manage employees; and ADP Lyric HCM, a solution for HR management, payroll, workforce management, talent, and data analytics. Its PEO Services segment provides HR outsourcing solutions under ADP TotalSource name to businesses through a co-employment model. This segment also provides guidance, user-friendly technology, comprehensive employee benefits, and a risk management, safety, and workers' compensation program. The company was founded in 1949 and is headquartered in…",
   "longName": "Automatic Data Processing, Inc.",
-  "marketCap": 121491161088,
+  "marketCap": 126026948608,
   "numberOfAnalystOpinions": 17,
   "operatingCashflow": 5449900032,
   "operatingMargins": 0.2674,
   "payoutRatio": 0.6028,
-  "priceToBook": 23.9093,
+  "priceToBook": 24.8019,
   "profitMargins": 0.2033,
   "quickRatio": 0.133,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 314.0588,
   "totalCash": 3327000064,
   "totalDebt": 5589300224,
-  "trailingPE": 26.8786
+  "trailingPE": 28.3023
  },
  "v": 3
 }

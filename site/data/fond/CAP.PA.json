@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-21",
+ "aggiornato": "2026-12-28",
  "dati": {
   "beta": 0.651,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 7907000320,
   "debito_netto_su_ebitda": 2.56,
   "debtToEquity": 87.509,
-  "dividendYield": 2.76,
+  "dividendYield": 2.62,
   "earningsGrowth": -0.307,
   "ebitda": 3083000064,
-  "enterpriseToEbitda": 9.556,
+  "enterpriseToEbitda": 9.657,
   "fiftyTwoWeekHigh": 152.75,
   "fiftyTwoWeekLow": 85.62,
   "financialCurrency": "EUR",
-  "forwardPE": 9.1449,
+  "forwardPE": 9.3168,
   "freeCashflow": 1901874944,
   "grossMargins": 0.2683,
   "industry": "Information Technology Services",
   "longBusinessSummary": "Capgemini SE, together with its subsidiaries, provides consulting, digital transformation, technology, and engineering services primarily in North America, France, the United Kingdom, Ireland, the rest of Europe, the Asia-Pacific, and Latin America. It offers strategy and transformation services in strategy, technology, engineering, data science, and creative design fields to support companies and organizations in creating new models and new products within the digital economy. The company provides applications and technology services to help clients to develop, modernize, extend, and secure IT and digital environment, as well as designs and develops technological solutions in data strategy and architecture, data engineering, information governance, data science and analytics, artificial intelligence, and data-driven innovation fields. In addition, it offers cloud infrastructure services for its clients to build an optimal, agile, and secure foundation for business transformations;…",
   "longName": "Capgemini SE",
-  "marketCap": 20845527040,
+  "marketCap": 21237452800,
   "numberOfAnalystOpinions": 17,
   "operatingCashflow": 2468999936,
   "operatingMargins": 0.112,
   "payoutRatio": 0.432,
-  "priceToBook": 1.8501,
+  "priceToBook": 1.8848,
   "profitMargins": 0.0587,
   "quickRatio": 1.14,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 149.6441,
   "totalCash": 2279000064,
   "totalDebt": 10186000384,
-  "trailingPE": 15.6242
+  "trailingPE": 16.5248
  },
  "v": 3
 }

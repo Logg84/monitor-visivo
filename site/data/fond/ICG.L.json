@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-21",
+ "aggiornato": "2026-12-28",
  "dati": {
   "beta": 1.431,
   "bilancio_annuale": {
@@ -21,22 +21,22 @@
   "currentRatio": 1.74,
   "debito_netto": -131900032,
   "debtToEquity": 43.227,
-  "dividendYield": 5.17,
+  "dividendYield": 5.02,
   "earningsGrowth": -0.196,
   "fiftyTwoWeekHigh": 2148.0,
   "fiftyTwoWeekLow": 1424.875,
   "financialCurrency": "GBP",
-  "forwardPE": 9.3306,
+  "forwardPE": 9.4324,
   "grossMargins": 1.0,
   "industry": "Asset Management",
   "longBusinessSummary": "ICG plc is a private equity firm specializing in direct and fund of fund investments. Within direct it specializes in private debt, venture debt, credit and equity investments. It invests in middle market, mature, growth capital, reinvestment, industry consolidations, bridge financing, restructuring of a shareholder base, acquisitions, public to private transactions with or without private equity backing, leveraged and acquisition finance, leveraged credit, partnership equity, management buyouts and management buyins, secondary (direct) and secondary (indirect) investments, traditional, development capital, public quoted company finance, off-balance-sheet finance, refinancing and recapitalizations, and pre-IPO financing. The firm does not invest in property companies, early-stage funds or start-ups. Within fund of fund, it specializes in secondary investments. It also invests in the debt, fixed income and alternate asset markets. The firm's alternative capital solutions invest in…",
   "longName": "ICG plc",
-  "marketCap": 4977801216,
+  "marketCap": 5032125440,
   "numberOfAnalystOpinions": 16,
   "operatingCashflow": 270100000,
   "operatingMargins": 0.4923,
   "payoutRatio": 0.6075,
-  "priceToBook": 1.8086,
+  "priceToBook": 1.8284,
   "profitMargins": 0.4378,
   "quickRatio": 1.74,
   "quoteType": "EQUITY",
@@ -45,10 +45,10 @@
   "returnOnEquity": 0.1551,
   "revenueGrowth": -0.053,
   "sector": "Financial Services",
-  "targetMeanPrice": 2451.125,
+  "targetMeanPrice": 2424.75,
   "totalCash": 1322200064,
   "totalDebt": 1190300032,
-  "trailingPE": 12.0069
+  "trailingPE": 12.1379
  },
  "v": 3
 }
