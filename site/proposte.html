@@ -11,21 +11,24 @@
 </head>
 <body>
 <header class="top">
-  <div class="titolo"><h1>Proposte — Core</h1><p id="sottotitolo" class="muted">Caricamento…</p></div>
+  <div class="titolo"><h1>Proposte</h1><p id="sottotitolo" class="muted">Caricamento…</p></div>
   <nav class="menu" id="menu" aria-label="Pagine"></nav>
 </header>
 <main class="col">
-  <p class="muted" style="margin:10px 0"><b>Regole non ancora validate</b> da un backtest: il punteggio ordina i titoli, non dimostra un vantaggio. Nessun ordine viene creato.</p>
-  <details class="come"><summary>Come si legge</summary><p class="muted">Un punto per ciascuno: caduta fermata, volumi, sconto rispetto alla storia del titolo, forza rispetto all'indice, conti solidi, prezzo ragionevole. Le tre tranche sono i prezzi a cui il calo dal massimo a 52 settimane supera quello del 70%, 85% e 95% delle giornate passate. «Proposta» = almeno nella prima zona, caduta fermata e 4 punti (massimo 3 al giorno).</p></details>
-  <h2>Proposte di oggi</h2>
-  <div class="tabella-wrap"><table id="tab-oggi"></table></div>
-  <h2 style="margin-top:28px">Tutto l'universo</h2>
-  <div class="tabella-wrap"><table id="tab"></table></div>
-  <h2 style="margin-top:28px">Storico delle proposte</h2>
-  <div class="tabella-wrap"><table id="tab-storico"></table></div>
+  <p class="muted" style="margin:10px 0"><b>Regole non ancora validate:</b> il punteggio ordina i titoli, non dimostra un vantaggio. Nessun ordine viene creato. Clic sul titolo per scheda e grafico.</p>
+  <details class="come"><summary>Come si legge</summary><p class="muted"><b>Breve</b> (CFD, fino a 5 sedute): candelona o Reversal verde da 5/6 uscito dagli avvisi; stop a 1,5 volte l'ATR, obiettivo al doppio del rischio. <b>Medio</b> (azioni, settimane): Reversal da 4/6 uscito dagli avvisi; è «proposta» con settimana in conferma, conti solidi e rischio/rendimento da 1,5. <b>Lungo</b>: grandi aziende, punteggio su caduta fermata, volumi, sconto, forza, conti, prezzo; le tranche sono i cali oltre il 70%, 85% e 95% delle giornate passate. Massimo 3 proposte per livello.</p></details>
+  <h2>Breve</h2>
+  <div class="tabella-wrap"><table id="tab-breve"></table></div>
+  <h2 style="margin-top:28px">Medio</h2>
+  <div class="tabella-wrap"><table id="tab-medio"></table></div>
+  <h2 style="margin-top:28px">Lungo (core)</h2>
+  <div class="tabella-wrap"><table id="tab-core"></table></div>
+  <details style="margin-top:20px"><summary><b>Storico delle proposte</b></summary><div class="tabella-wrap"><table id="tab-storico"></table></div></details>
 </main>
 <footer class="piede">Prezzi alla chiusura precedente (Yahoo Finance), nella valuta di quotazione: il cambio EUR/USD incide sul risultato. Controlla notizie e concentrazione prima di comprare.</footer>
 <script src="nav.js"></script>
+<script src="ricerca.js"></script>
+<script src="scheda.js"></script>
 <script src="proposte.js"></script>
 </body>
 </html>

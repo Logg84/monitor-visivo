@@ -1,5 +1,6 @@
 """Verifica su dati SINTETICI (nessuna rete) delle proposte core: punteggio, zone, scrittura e log senza nomi."""
 import contextlib
+import datetime as dt
 import io
 import json
 import sqlite3
@@ -15,6 +16,7 @@ import pandas as pd  # noqa: E402
 
 from basewatch import proposte_core as pc  # noqa: E402
 import proposte  # noqa: E402
+from basewatch import proposte_segnali as ps  # noqa: E402
 
 
 def check(nome, ok):
@@ -57,7 +59,15 @@ db = sqlite3.connect(":memory:")
 
 
 def q(sql, params=None):
-    db.execute(sql, params or [])
+    cur = db.execute(sql, params or [])
+    righe = [dict(zip([d[0] for d in cur.description], r)) for r in cur.fetchall()] if cur.description else []
+    return {"result": [{"results": righe}]}
+
+
+db.execute("CREATE TABLE allert (creato TEXT, tipo TEXT, ticker TEXT, testo TEXT)")
+ora = dt.datetime.now(dt.timezone.utc)
+for tk, testo in (("ZZZA", "🚨 CANDELONA PER ZZZA 🚨"), ("ZZZB", "▪️ Stato Segnale: 🟢 5/6"), ("ZZZC", "▪️ Stato Segnale: 🟡 4/6 +")):
+    db.execute("INSERT INTO allert VALUES (?,?,?,?)", [(ora - dt.timedelta(days=1)).strftime("%Y-%m-%dT21:30:00.000Z"), "segnale", tk, testo])
 
 
 def prezzi(tickers):
@@ -70,7 +80,7 @@ with contextlib.redirect_stdout(log), contextlib.redirect_stderr(log):
     cod = proposte.main({}, q, prezzi, lambda x: dict(BUONI), lambda x, o: None)
 log = log.getvalue()
 check("giro completo riuscito", cod == 0)
-n, p = db.execute("SELECT COUNT(*), SUM(stato='proposta') FROM proposte").fetchone()
+n, p = db.execute("SELECT COUNT(*), SUM(stato='proposta') FROM proposte WHERE livello='core'").fetchone()
 check("una riga per titolo, 3 proposte", n == len(pc.UNIVERSO) and p == 3)
 check("log senza ticker né nomi", not any(u[1] in log or u[0] + "'" in log or f" {u[0]} " in log for u in pc.UNIVERSO)
       and "Failed download" not in log and "150" not in log)
@@ -79,5 +89,19 @@ check("messaggio con nessuna proposta", "Nessuna proposta" in proposte.messaggio
 with contextlib.redirect_stdout(io.StringIO()):
     cod = proposte.main({}, q, lambda x: {}, lambda x: {}, lambda x, o: None)
 check("Yahoo giù: esce con errore e non cancella il giro precedente", cod == 1
-      and db.execute("SELECT COUNT(*) FROM proposte").fetchone()[0] == n)
+      and db.execute("SELECT COUNT(*) FROM proposte WHERE livello='core'").fetchone()[0] == n)
 check("extra è JSON valido", json.loads(db.execute("SELECT extra FROM proposte LIMIT 1").fetchone()[0])["punti"] >= 0)
+
+br, me = ps.per_livello([dict(zip(("creato", "ticker", "testo"), r)) for r in db.execute("SELECT creato, ticker, testo FROM allert")], ora)
+check("breve: candelona e verde 5/6; medio: reversal da 4/6", sorted(br) == ["ZZZA", "ZZZB"] and sorted(me) == ["ZZZB", "ZZZC"])
+livelli = dict(db.execute("SELECT livello, COUNT(*) FROM proposte GROUP BY livello").fetchall())
+check("medio scritto in D1, nei log nessun titolo degli avvisi", livelli.get("medio") == 2 and "ZZZ" not in log)
+check("grafici salvati", db.execute("SELECT COUNT(*) FROM proposte_serie").fetchone()[0] >= len(pc.UNIVERSO))
+av = {"ticker": "X", "punti": 5, "verde": True, "creato": dt.datetime(2023, 6, 1, 21, 30, tzinfo=dt.timezone.utc)}
+d = barre(np.linspace(100, 130, 200))
+d.index = pd.bdate_range(end="2023-06-01", periods=200)
+s = ps.breve(av, d, {})
+check("breve: stop sotto, obiettivo a 2 volte il rischio", s["stop"] < s["entrata"] < s["obiettivo"]
+      and abs((s["obiettivo"] - s["entrata"]) - 2 * (s["entrata"] - s["stop"])) < 0.05)
+crollo = pd.concat([d, pd.DataFrame({"Open": [50.0], "High": [51.0], "Low": [49.0], "Close": [50.0], "Volume": [1.0]}, index=[pd.Timestamp("2023-06-02")])])
+check("breve già a stop: tolta", ps.breve(av, crollo, {}) is None)

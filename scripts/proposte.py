@@ -21,18 +21,20 @@ sys.path.insert(0, str(ROOT))
 import pandas as pd  # noqa: E402
 
 from basewatch import proposte_core as pc  # noqa: E402
+from basewatch import proposte_segnali as ps  # noqa: E402
 from basewatch.allert_archivio import _post_rest  # noqa: E402
-from basewatch.io import _colonne_titolo, fondamentali  # noqa: E402
+from basewatch.io import _colonne_titolo, fondamentali, serie_grafico  # noqa: E402
 
 DDL = """CREATE TABLE IF NOT EXISTS proposte (data TEXT NOT NULL, livello TEXT NOT NULL, ticker TEXT NOT NULL,
  punti INTEGER NOT NULL, stato TEXT NOT NULL, extra TEXT NOT NULL, run_utc TEXT NOT NULL, PRIMARY KEY (data, livello, ticker))"""
+DDL_SERIE = "CREATE TABLE IF NOT EXISTS proposte_serie (ticker TEXT PRIMARY KEY, serie TEXT NOT NULL, data TEXT NOT NULL)"
 MIN_TITOLI = 0.6   # sotto questa quota di titoli letti il giro fallisce e non scrive (Yahoo giù)
 
 
-def scarica(tickers: list[str]) -> dict[str, pd.DataFrame]:
-    """OHLC + volume, 10 anni, solo barre chiuse (la barra di oggi è scartata)."""
+def scarica(tickers: list[str], anni: int = 10) -> dict[str, pd.DataFrame]:
+    """OHLC + volume, solo barre chiuse (la barra di oggi è scartata)."""
     import yfinance as yf
-    raw = yf.download(tickers, period="10y", interval="1d", auto_adjust=True, group_by="ticker", threads=True, progress=False)
+    raw = yf.download(tickers, period=f"{anni}y", interval="1d", auto_adjust=True, group_by="ticker", threads=True, progress=False)
     oggi = pd.Timestamp(dt.datetime.now(dt.timezone.utc).date())
     out = {}
     for t in tickers:
@@ -71,12 +73,59 @@ def calcola(prezzi: dict, fond=fondamentali, trimestrale=prossima_trimestrale, o
     return pc.scegli(schede)
 
 
-def scrivi(q, schede: dict[str, dict], giorno: str, run_utc: str) -> None:
+def leggi_avvisi(q, adesso: dt.datetime) -> list[dict]:
+    limite = (adesso - dt.timedelta(days=ps.GIORNI_MEDIO + 1)).strftime("%Y-%m-%dT00:00:00.000Z")
+    j = q("SELECT creato, ticker, testo FROM allert WHERE tipo='segnale' AND ticker IS NOT NULL AND creato >= ?", [limite])
+    return j["result"][0]["results"] or []
+
+
+def calcola_segnali(avvisi: list[dict], prezzi_fn, fond, trimestrale, adesso: dt.datetime) -> tuple[dict, dict, dict]:
+    """(schede breve, schede medio, prezzi scaricati) per i soli titoli usciti dagli avvisi."""
+    br, me = ps.per_livello(avvisi, adesso)
+    tickers = sorted(set(br) | set(me))
+    prezzi = prezzi_fn(tickers) if tickers else {}
+    b, m, info = {}, {}, {}
+    oggi = adesso.date()
+    for t in tickers:
+        df = prezzi.get(t)
+        if df is None or df.empty:
+            continue
+        try:
+            info[t] = fond(t)
+            tri = trimestrale(t, oggi)
+            for scheda, dest in ((ps.breve(br[t], df, info[t]) if t in br else None, b),
+                                 (ps.medio(me[t], df, info[t], oggi) if t in me else None, m)):
+                if scheda:
+                    if tri and 0 <= (tri - oggi).days <= pc.GIORNI_TRIMESTRALE:
+                        scheda["avvisi"].append(f"trimestrale il {tri:%d/%m}")
+                    dest[t] = scheda
+        except Exception as e:
+            print(f"⚠️ un titolo non calcolato ({type(e).__name__})")
+    return ps.scegli(b), ps.scegli(m), prezzi
+
+
+def scrivi(q, livelli: dict[str, dict], giorno: str, run_utc: str) -> None:
+    """`livelli` = {livello: {ticker: scheda}}; i livelli assenti non vengono toccati."""
     q(DDL)
-    q("DELETE FROM proposte WHERE data=? AND livello='core'", [giorno])
-    for ticker, s in schede.items():
-        q("INSERT INTO proposte (data, livello, ticker, punti, stato, extra, run_utc) VALUES (?,?,?,?,?,?,?)",
-          [giorno, "core", ticker, s["punti"], s["stato"], json.dumps(s, ensure_ascii=False), run_utc])
+    for livello, schede in livelli.items():
+        q("DELETE FROM proposte WHERE data=? AND livello=?", [giorno, livello])
+        for ticker, s in schede.items():
+            q("INSERT INTO proposte (data, livello, ticker, punti, stato, extra, run_utc) VALUES (?,?,?,?,?,?,?)",
+              [giorno, livello, ticker, s["punti"], s["stato"], json.dumps(s, ensure_ascii=False), run_utc])
+
+
+def scrivi_serie(q, prezzi: dict, tickers, giorno: str) -> None:
+    """Candele giornaliere e settimanali per il grafico della scheda (il sito le ha solo per i titoli con un range)."""
+    q(DDL_SERIE)
+    for t in sorted(set(tickers)):
+        df = prezzi.get(t)
+        if df is None or df.empty:
+            continue
+        df = df.dropna(subset=["Open", "High", "Low", "Close"])
+        w = df.resample("W-FRI").agg({"Open": "first", "High": "max", "Low": "min", "Close": "last"}).dropna()
+        serie = {"1D": serie_grafico(df, 320), "1W": serie_grafico(w, 200)}
+        q("INSERT OR REPLACE INTO proposte_serie (ticker, serie, data) VALUES (?,?,?)",
+          [t, json.dumps(serie, separators=(",", ":")), giorno])
 
 
 def messaggio(schede: dict[str, dict], giorno: str) -> str:
@@ -126,14 +175,29 @@ def main(env: dict | None = None, q=None, prezzi_fn=scarica, fond=fondamentali, 
             print(f"Dati insufficienti: {len(schede)} titoli su {len(pc.UNIVERSO)}. Nulla è stato scritto.")
             return 1
         giorno = adesso.date().isoformat()
-        scrivi(q, schede, giorno, adesso.isoformat(timespec="seconds"))
+        run = adesso.isoformat(timespec="seconds")
+        scrivi(q, {"core": schede}, giorno, run)
     except Exception as e:
         print(f"Giro non riuscito ({type(e).__name__}).")
         return 1
+    esito_segnali = 0
+    br, me, prezzi_s = {}, {}, {}
+    try:
+        with contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
+            br, me, prezzi_s = calcola_segnali(leggi_avvisi(q, adesso), prezzi_fn, fond, trimestrale, adesso)
+        scrivi(q, {"breve": br, "medio": me}, giorno, run)
+        print(f"Breve: {len(br)} titoli, medio: {len(me)} titoli.")
+    except Exception as e:
+        esito_segnali = 1
+        print(f"Breve e medio non calcolati ({type(e).__name__}).")
+    try:
+        scrivi_serie(q, {**prezzi, **prezzi_s}, list(schede) + list(br) + list(me), giorno)
+    except Exception as e:
+        print(f"Grafici non salvati ({type(e).__name__}).")
     esito = invia(messaggio(schede, giorno), env)
     print(f"Titoli calcolati: {len(schede)} su {len(pc.UNIVERSO)}. Scritti in D1.")
     print("Telegram: " + ("non configurato" if esito is None else "inviato" if esito else "NON inviato"))
-    return 0
+    return esito_segnali
 
 
 if __name__ == "__main__":

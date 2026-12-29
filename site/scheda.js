@@ -107,6 +107,7 @@ window.Scheda = (() => {
     const x = el("button", "az", "✕ Chiudi"); x.type = "button"; x.addEventListener("click", chiudi); testa.append(x); fin.append(testa);
     const corpo = el("div"); corpo.append(el("p", "nota", "Caricamento…")); fin.append(corpo);
     const d = await dati(), sc = d.scr[ticker], w = d.w[ticker], basi = d.basi[ticker] || {};
+    const prop = (window.SchedaExtra || {})[ticker];   // pagina Proposte: livelli e dati della proposta
     await ritLib();
     if (!document.getElementById("scheda-ov")) return;                       // chiusa nel frattempo
     corpo.replaceChildren();
@@ -183,7 +184,12 @@ window.Scheda = (() => {
         corpo.append(bx);
       }
     } catch (e) { /* senza sintesi la scheda funziona come prima */ }
-    const serie = await fetch(`data/serie/${nomeFile(ticker)}.json`, { cache: "no-cache" }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+    if (prop) {
+      const bx = el("section", "sintesi"); bx.append(el("h3", null, prop.titolo));
+      const ul = el("ul"); for (const f of prop.righe) ul.append(el("li", null, f)); bx.append(ul); corpo.append(bx);
+    }
+    const leggiSerie = (u) => fetch(u, { cache: "no-cache" }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+    const serie = (await leggiSerie(`data/serie/${nomeFile(ticker)}.json`)) || (prop ? await leggiSerie(`/api/proposte/serie?t=${encodeURIComponent(ticker)}`) : null);
     const tfs = ["1D", "1W"].filter((t) => serie && serie[t] && serie[t].length);
     if (tfs.length) {
       let tf = basi["1D"] || !basi["1W"] ? "1D" : "1W"; if (!tfs.includes(tf)) tf = tfs[0];
@@ -213,6 +219,7 @@ window.Scheda = (() => {
         if (lv.anc) ["VWA1", "VWA2", "VWA3"].forEach((k, i) => { if (nz(xx[k]) !== null) linee.push({ prezzo: xx[k], nome: "VWAP anc." + (i + 1), colore: css("--rosa"), stile: 3 }); });
         if (lv.zone) for (const [k, col] of [["Z1", css("--ambra") + "24"], ["Z2", css("--ambra") + "14"]]) { const z = zona(xx[k]); if (z && !fuoriScala(xx, k)) c.attachPrimitive(new Rettangolo(barre[0].t, Math.max(...z), Math.min(...z), col)); }
         if (lv.miei && w && w.levels) for (const k of ["L1", "L2", "L3"]) if (nz(w.levels[k]) !== null && w.levels[k] > 0) linee.push({ prezzo: w.levels[k], nome: k + " (mio)", colore: css("--altro"), stile: 1 });
+        if (prop) for (const [nome, prezzo, tono] of prop.linee) if (nz(prezzo) !== null) linee.push({ prezzo, nome, colore: css(tono), stile: 1 });
         const visibili = [];
         for (const l of linee) {
           const y = c.priceToCoordinate(l.prezzo);

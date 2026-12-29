@@ -142,9 +142,9 @@ def analizza(df: pd.DataFrame, indice: pd.DataFrame | None, f: dict, banca: bool
 
 
 def scegli(schede: dict[str, dict]) -> dict[str, dict]:
-    """Tiene al massimo MAX_PROPOSTE «proposta» (punti, poi zona, poi calo); le altre diventano «attesa»."""
+    """Tiene al massimo MAX_PROPOSTE «proposta» (punti, poi zona, poi calo); le altre restano «valida»."""
     ordine = sorted((t for t, s in schede.items() if s["stato"] == "proposta"),
                     key=lambda t: (-schede[t]["punti"], -schede[t]["zona"], -schede[t]["calo"], t))
     for t in ordine[MAX_PROPOSTE:]:
-        schede[t]["stato"] = "attesa"
+        schede[t]["stato"] = "valida"
     return schede
