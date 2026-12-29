@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-22",
+ "aggiornato": "2026-12-29",
  "dati": {
   "beta": 1.55,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 602999808,
   "debito_netto_su_ebitda": 0.32,
   "debtToEquity": 26.123,
-  "dividendYield": 4.22,
+  "dividendYield": 4.32,
   "earningsGrowth": 2.421,
   "ebitda": 1873200000,
-  "enterpriseToEbitda": 10.239,
+  "enterpriseToEbitda": 10.384,
   "fiftyTwoWeekHigh": 36.79,
   "fiftyTwoWeekLow": 22.58,
   "financialCurrency": "USD",
-  "forwardPE": 8.6434,
+  "forwardPE": 8.6908,
   "freeCashflow": -3664987392,
   "grossMargins": 0.3832,
   "industry": "Asset Management",
   "longBusinessSummary": "Franklin Templeton Inc. is a publicly owned asset investment manager. Through its subsidiaries, the firm provides its services to individuals, institutions, pension plans, trusts, and partnerships. It launches equity, fixed income, balanced, and multi-asset mutual funds through its subsidiaries. The firm invests in the public equity, fixed income, and alternative markets. Franklin Resources, Inc. was founded in 1947 and is based in San Mateo, California with an additional office in Calgary, Alberta; Dubai, United Arab Emirates; Edinburgh, Midlothian; Fort Lauderdale, Florida; Hyderabad, India; London, Greater London; Rancho Cordova, California; Shanghai, Shanghai Province; Singapore; Stamford, Connecticut; and Vienna.",
   "longName": "Franklin Templeton Inc.",
-  "marketCap": 15969500160,
+  "marketCap": 16138625024,
   "numberOfAnalystOpinions": 14,
   "operatingCashflow": 836700032,
   "operatingMargins": 0.1662,
   "payoutRatio": 0.6701,
-  "priceToBook": 1.3427,
+  "priceToBook": 1.3569,
   "profitMargins": 0.1142,
   "quickRatio": 1.196,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 37.2143,
   "totalCash": 3227800064,
   "totalDebt": 3830799872,
-  "trailingPE": 15.8173
+  "trailingPE": 16.0663
  },
  "v": 3
 }

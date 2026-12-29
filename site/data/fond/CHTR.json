@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-22",
+ "aggiornato": "2026-12-29",
  "dati": {
   "beta": 0.597,
   "bilancio_annuale": {
@@ -30,22 +30,22 @@
   "debtToEquity": 368.638,
   "dividendYield": 0.0,
   "ebitda": 22237999104,
-  "enterpriseToEbitda": 6.665,
+  "enterpriseToEbitda": 6.719,
   "fiftyTwoWeekHigh": 254.11,
   "fiftyTwoWeekLow": 101.11,
   "financialCurrency": "USD",
-  "forwardPE": 3.8515,
+  "forwardPE": 3.9947,
   "freeCashflow": 3231000064,
   "grossMargins": 0.5508,
   "industry": "Telecom Services",
   "longBusinessSummary": "Charter Communications, Inc. operates as a broadband connectivity company in the United States. The company offers subscription-based internet, mobile, video, and voice services; broadband connectivity services, including fixed internet, WiFi, and mobile; Spectrum internet products; advanced WiFi services; and in-home WiFi, which provides customers with high performance wireless routers and managed WiFi services to enhance their wireless internet experience. It also offers wireline voice communications services using voice over internet protocol technology; Call Guard, an advanced caller ID and robocall blocking solution; video programming and video services, including access to an interactive programming guide with parental controls, video on demand and pay-per-view services; and broadband communications solutions, such as internet access, data networking, fiber connectivity, video entertainment, and business telephone services. In addition, the company provides advertising services…",
   "longName": "Charter Communications, Inc.",
-  "marketCap": 31457566720,
+  "marketCap": 32757481472,
   "numberOfAnalystOpinions": 17,
   "operatingCashflow": 16017000448,
   "operatingMargins": 0.2339,
   "payoutRatio": 0.0,
-  "priceToBook": 1.8309,
+  "priceToBook": 1.9065,
   "profitMargins": 0.025,
   "quickRatio": 0.299,
   "quoteType": "EQUITY",
@@ -57,7 +57,7 @@
   "targetMeanPrice": 170.8824,
   "totalCash": 573000000,
   "totalDebt": 109927997440,
-  "trailingPE": 16.5122
+  "trailingPE": 16.1903
  },
  "v": 3
 }

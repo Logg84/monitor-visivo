@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-22",
+ "aggiornato": "2026-12-29",
  "dati": {
   "beta": 0.33,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 137473998848,
   "debito_netto_su_ebitda": 3.13,
   "debtToEquity": 160.346,
-  "dividendYield": 3.66,
+  "dividendYield": 3.43,
   "earningsGrowth": 0.155,
   "ebitda": 43863998464,
-  "enterpriseToEbitda": 6.892,
+  "enterpriseToEbitda": 6.99,
   "fiftyTwoWeekHigh": 34.36,
   "fiftyTwoWeekLow": 23.53,
   "financialCurrency": "EUR",
-  "forwardPE": 11.3145,
+  "forwardPE": 11.5066,
   "freeCashflow": 28694249472,
   "grossMargins": 0.4393,
   "industry": "Telecom Services",
   "longBusinessSummary": "Deutsche Telekom AG, together with its subsidiaries, provides integrated telecommunication services worldwide. It operates through Germany, United States, Europe, Systems Solutions, and Group Development segments. The company offers fixed-network services, including voice and data communication services based on fixed-network and broadband technology; and sells terminal equipment and other hardware products, as well as services to resellers. It also provides mobile voice and data services to consumers and business customers; sells mobile devices and other hardware products; and sells mobile services to resellers and to companies that buys and markets network services to third parties, such as mobile virtual network operators. In addition, the company offers internet services; internet-based TV products and services; and information and communication technology systems for multinational corporations and public sector institutions with an infrastructure of data centers and network…",
   "longName": "Deutsche Telekom AG",
-  "marketCap": 138073964544,
+  "marketCap": 140417449984,
   "numberOfAnalystOpinions": 18,
   "operatingCashflow": 40988000256,
   "operatingMargins": 0.2215,
   "payoutRatio": 0.5376,
-  "priceToBook": 2.2151,
+  "priceToBook": 2.2527,
   "profitMargins": 0.0732,
   "quickRatio": 0.726,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 34.7556,
   "totalCash": 8220000256,
   "totalDebt": 145693999104,
-  "trailingPE": 15.5215
+  "trailingPE": 15.7849
  },
  "v": 3
 }

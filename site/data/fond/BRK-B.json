@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-22",
+ "aggiornato": "2026-12-29",
  "dati": {
   "beta": 0.549,
   "bilancio_annuale": {
@@ -29,13 +29,13 @@
   "fiftyTwoWeekHigh": 596.92,
   "fiftyTwoWeekLow": 464.01,
   "financialCurrency": "USD",
-  "forwardPE": 25.6028,
+  "forwardPE": 25.8969,
   "freeCashflow": 52474249216,
   "grossMargins": 0.266,
   "industry": "Insurance - Diversified",
   "longBusinessSummary": "Berkshire Hathaway Inc., together with its subsidiaries, engages in the insurance, freight rail transportation, and utility businesses. The company provides property, casualty, life, accident, and health insurance and reinsurance; operates railroad systems in North America; generates, transmits, stores, and distributes electricity from natural gas, coal, wind, solar, hydroelectric, nuclear, and geothermal sources; operates natural gas distribution and storage facilities, interstate pipelines, liquefied natural gas facilities, and compressor and meter stations; and holds interest in coal mining assets. It manufactures boxed chocolates and other confectionery products; specialty chemicals, metal cutting tools, and components for aerospace and power generation applications; prefabricated and site-built residential homes, flooring products; insulation, roofing, and engineered products; building and engineered components; paints and coatings; and bricks and masonry products, as well as…",
   "longName": "Berkshire Hathaway Inc.",
-  "marketCap": 1241080397824,
+  "marketCap": 1255335919616,
   "numberOfAnalystOpinions": 3,
   "operatingCashflow": 45105999872,
   "operatingMargins": 0.266,
@@ -52,7 +52,7 @@
   "targetMeanPrice": 564.6667,
   "totalCash": 377434996736,
   "totalDebt": 130783002624,
-  "trailingPE": 16.3496
+  "trailingPE": 16.5374
  },
  "v": 3
 }

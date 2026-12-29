@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-22",
+ "aggiornato": "2026-12-29",
  "dati": {
   "beta": 1.878,
   "bilancio_annuale": {
@@ -30,22 +30,22 @@
   "debtToEquity": 14.875,
   "dividendYield": 0.0,
   "ebitda": 114718000,
-  "enterpriseToEbitda": 19.935,
+  "enterpriseToEbitda": 19.35,
   "fiftyTwoWeekHigh": 21.0,
   "fiftyTwoWeekLow": 12.44,
   "financialCurrency": "USD",
-  "forwardPE": 10.3889,
+  "forwardPE": 10.1263,
   "freeCashflow": 69889376,
   "grossMargins": 0.4433,
   "industry": "Consumer Electronics",
   "longBusinessSummary": "Sonos, Inc., together with its subsidiaries, designs, develops, manufactures, and sells audio products and services in the Americas, Europe, the Middle East, Africa, and the Asia Pacific. The company offers wireless, portable, plug-in, and home theater speakers; headphones, soundbars, audio components, and accessories. It offers its products through physical stores, websites, online retailers, and custom installers. The company was formerly known as Rincon Audio, Inc. and changed its name to Sonos, Inc. in May 2004. Sonos, Inc. was incorporated in 2002 and is headquartered in Santa Barbara, California.",
   "longName": "Sonos, Inc.",
-  "marketCap": 2419865088,
+  "marketCap": 2358691840,
   "numberOfAnalystOpinions": 4,
   "operatingCashflow": 144666000,
   "operatingMargins": 0.0462,
   "payoutRatio": 0.0,
-  "priceToBook": 6.2428,
+  "priceToBook": 6.085,
   "profitMargins": 0.0579,
   "quickRatio": 0.753,
   "quoteType": "EQUITY",
@@ -57,7 +57,7 @@
   "targetMeanPrice": 19.625,
   "totalCash": 227138000,
   "totalDebt": 57652000,
-  "trailingPE": 27.4267
+  "trailingPE": 26.7333
  },
  "v": 3
 }

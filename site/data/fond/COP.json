@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-22",
+ "aggiornato": "2026-12-29",
  "dati": {
   "beta": 0.2,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 13332999168,
   "debito_netto_su_ebitda": 0.45,
   "debtToEquity": 35.25,
-  "dividendYield": 2.93,
+  "dividendYield": 2.7,
   "earningsGrowth": 1.419,
   "ebitda": 29834000384,
-  "enterpriseToEbitda": 5.693,
+  "enterpriseToEbitda": 5.901,
   "fiftyTwoWeekHigh": 154.28,
-  "fiftyTwoWeekLow": 90.75,
+  "fiftyTwoWeekLow": 93.11,
   "financialCurrency": "USD",
-  "forwardPE": 12.2151,
+  "forwardPE": 12.6053,
   "freeCashflow": 11464625152,
   "grossMargins": 0.4901,
   "industry": "Oil & Gas E&P",
   "longBusinessSummary": "ConocoPhillips explores for, produces, transports, and markets crude oil, bitumen, natural gas, liquefied natural gas (LNG), and natural gas liquids. It operates in five segments: Alaska; Lower 48; Canada; Europe, Middle East and North Africa; and Asia Pacific. The company's portfolio includes unconventional plays in North America; conventional assets in North America, Europe, Asia, and Australia; global LNG developments; oil sands assets in Canada; and an inventory of global exploration prospects. It serves in the United States, Canada, China, Equatorial Guinea, Libya, Malaysia, Norway, Singapore, the United Kingdom, and internationally. ConocoPhillips was founded in 1917 and is headquartered in Houston, Texas.",
   "longName": "ConocoPhillips",
-  "marketCap": 159899009024,
+  "marketCap": 165006688256,
   "numberOfAnalystOpinions": 29,
   "operatingCashflow": 23242000384,
   "operatingMargins": 0.2588,
   "payoutRatio": 0.3541,
-  "priceToBook": 2.423,
+  "priceToBook": 2.5004,
   "profitMargins": 0.1676,
   "quickRatio": 1.298,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 154.3103,
   "totalCash": 9928999936,
   "totalDebt": 23261999104,
-  "trailingPE": 14.2508
+  "trailingPE": 14.706
  },
  "v": 3
 }

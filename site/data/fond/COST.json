@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-22",
+ "aggiornato": "2026-12-29",
  "dati": {
   "beta": 0.823,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": -14696998912,
   "debito_netto_su_ebitda": -1.02,
   "debtToEquity": 35.62,
-  "dividendYield": 0.58,
+  "dividendYield": 0.56,
   "earningsGrowth": 0.258,
   "ebitda": 14417000448,
-  "enterpriseToEbitda": 30.703,
+  "enterpriseToEbitda": 31.396,
   "fiftyTwoWeekHigh": 1123.67,
-  "fiftyTwoWeekLow": 846.8,
+  "fiftyTwoWeekLow": 852.5,
   "financialCurrency": "USD",
-  "forwardPE": 41.8005,
+  "forwardPE": 42.1648,
   "freeCashflow": 19721000960,
   "grossMargins": 0.1264,
   "industry": "Discount Stores",
   "longBusinessSummary": "Costco Wholesale Corporation, together with its subsidiaries, engages in the operation of membership warehouses in the United States, Puerto Rico, Canada, Mexico, Japan, the United Kingdom, Korea, Australia, Taiwan, China, Spain, France, Sweden, Iceland, and New Zealand. It offers merchandise, including sundries, dry groceries, candies, coolers, freezers, liquor, and tobacco; non-food merchandise comprising consumer electronics, appliances, small electrics, health and beauty aids, hardware, lawn and garden, sporting goods, tires, toys and seasonal, automotive, stamps, tickets, apparel, furniture, domestics, housewares, special order kiosks, and jewelry; and fresh food, such as meat, produce, deli, and bakery products. The company is also involved in warehouse ancillary operations, which include gasoline, pharmacies, food courts, optical, hearing aids, and tire installation centers. In addition, it engages in e-commerce, business centers, travel, and other businesses. Further, the…",
   "longName": "Costco Wholesale Corporation",
-  "marketCap": 464941219840,
+  "marketCap": 468992851968,
   "numberOfAnalystOpinions": 36,
   "operatingCashflow": 16554999808,
   "operatingMargins": 0.0375,
   "payoutRatio": 0.2605,
-  "priceToBook": 19.4827,
+  "priceToBook": 19.6524,
   "profitMargins": 0.0312,
   "quickRatio": 0.433,
   "quoteType": "EQUITY",
@@ -55,10 +55,10 @@
   "returnOnEquity": 0.3596,
   "revenueGrowth": 0.126,
   "sector": "Consumer Defensive",
-  "targetMeanPrice": 1117.4445,
+  "targetMeanPrice": 1119.4722,
   "totalCash": 23197999104,
   "totalDebt": 8501000192,
-  "trailingPE": 47.7965
+  "trailingPE": 47.2221
  },
  "v": 3
 }

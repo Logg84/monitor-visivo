@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-22",
+ "aggiornato": "2026-12-29",
  "dati": {
   "beta": 1.168,
   "bilancio_annuale": {
@@ -30,22 +30,22 @@
   "debtToEquity": 13.834,
   "dividendYield": 0.0,
   "ebitda": 191855008,
-  "enterpriseToEbitda": 1352.345,
+  "enterpriseToEbitda": 1369.32,
   "fiftyTwoWeekHigh": 286.99,
   "fiftyTwoWeekLow": 85.68,
   "financialCurrency": "USD",
-  "forwardPE": 152.7143,
+  "forwardPE": 158.5407,
   "freeCashflow": 2082280704,
   "grossMargins": 0.7539,
   "industry": "Software - Infrastructure",
   "longBusinessSummary": "CrowdStrike Holdings, Inc. provides cybersecurity solutions in the United States and internationally. Its unified platform provides cloud-delivered protection of endpoints, cloud workloads, identity, and data through a software as a service (SaaS) subscription-based model. The company offers corporate endpoint and cloud workload security, managed security, security and vulnerability management, IT operations management, identity protection, threat intelligence, data protection, SaaS security posture management, and AI powered workflow automation, and securing generative AI workload services, as well as security orchestration, automation, and response; and security information and event management, and log management services. It primarily sells subscriptions to its Falcon platform and cloud modules. The company has a strategic alliance with Cognizant Technology Solutions Corporation to help enterprises secure artificial intelligence across its lifecycle, from the AI agents and models…",
   "longName": "CrowdStrike Holdings, Inc.",
-  "marketCap": 261215010816,
+  "marketCap": 271180873728,
   "numberOfAnalystOpinions": 50,
   "operatingCashflow": 2284250112,
   "operatingMargins": -0.0126,
   "payoutRatio": 0.0,
-  "priceToBook": 44.1799,
+  "priceToBook": 45.8654,
   "profitMargins": 0.0168,
   "quickRatio": 1.376,
   "quoteType": "EQUITY",
@@ -57,7 +57,7 @@
   "targetMeanPrice": 257.894,
   "totalCash": 5366650880,
   "totalDebt": 823556992,
-  "trailingPE": 2112.1667
+  "trailingPE": 2192.75
  },
  "v": 3
 }

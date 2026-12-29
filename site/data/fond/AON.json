@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-22",
+ "aggiornato": "2026-12-29",
  "dati": {
   "beta": 0.584,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 13797001216,
   "debito_netto_su_ebitda": 2.31,
   "debtToEquity": 283.332,
-  "dividendYield": 1.04,
+  "dividendYield": 0.99,
   "earningsGrowth": 0.057,
   "ebitda": 5970999808,
-  "enterpriseToEbitda": 13.691,
+  "enterpriseToEbitda": 14.065,
   "fiftyTwoWeekHigh": 382.34,
   "fiftyTwoWeekLow": 266.33,
   "financialCurrency": "USD",
-  "forwardPE": 15.977,
+  "forwardPE": 16.4082,
   "freeCashflow": 4397250048,
   "grossMargins": 0.484,
   "industry": "Insurance Brokers",
   "longBusinessSummary": "Aon plc operates as a professional services company in the United States, rest of the Americas, the United Kingdom, Ireland, rest of Europe, the Middle East, Africa, and the Asia Pacific. It operates through two segments, Risk Capital and Human Capital. The company offers commercial risk solutions comprising retail and insurance brokerage, specialty solutions, global risk consulting, captives management, and affinity programs; health solutions, such as consulting and brokerage, consumer benefits, and talent advisory services; and wealth solutions, including retirement consulting and investments. It also provides treaty and facultative reinsurance; strategy and technology group solutions; insurance-linked securities, capital raising, strategic advice, restructuring, and merger and acquisition services; and risk management products and solutions, capital market solutions, and corporate finance advisory services. In addition, the company offers strategic design advice and actuarial…",
   "longName": "Aon plc",
-  "marketCap": 68545863680,
+  "marketCap": 70234636288,
   "numberOfAnalystOpinions": 19,
   "operatingCashflow": 3574000128,
   "operatingMargins": 0.288,
   "payoutRatio": 0.1713,
-  "priceToBook": 6.7875,
+  "priceToBook": 6.9547,
   "profitMargins": 0.2224,
   "quickRatio": 0.797,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 367.8421,
   "totalCash": 15150999552,
   "totalDebt": 28948000768,
-  "trailingPE": 17.6842
+  "trailingPE": 18.1199
  },
  "v": 3
 }

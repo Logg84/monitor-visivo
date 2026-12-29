@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-22",
+ "aggiornato": "2026-12-29",
  "dati": {
   "beta": 1.168,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 1966999936,
   "debito_netto_su_ebitda": 0.75,
   "debtToEquity": 127.298,
-  "dividendYield": 4.11,
+  "dividendYield": 4.04,
   "earningsGrowth": 1.515,
   "ebitda": 2625999872,
-  "enterpriseToEbitda": 8.05,
+  "enterpriseToEbitda": 8.297,
   "fiftyTwoWeekHigh": 107.54,
   "fiftyTwoWeekLow": 55.1,
   "financialCurrency": "USD",
-  "forwardPE": 12.5403,
+  "forwardPE": 12.8913,
   "freeCashflow": 1806875008,
   "grossMargins": 0.2266,
   "industry": "Specialty Retail",
   "longBusinessSummary": "Best Buy Co., Inc. offers technology products and solutions in the United States, Canada, and internationally. The company provides computing and mobile phone products, such as desktops, notebooks, and peripherals; mobile phones comprising related mobile network carrier commissions; networking products; tablets covering e-readers; smartwatches; and consumer electronics consisting of digital imaging, health and fitness products, portable audio comprising headphones and portable speakers, and smart home products, as well as home theaters that includes home theater accessories, soundbars, and televisions. It also offers appliances, such as dishwashers, laundry, ovens, refrigerators, blenders, coffee makers, vacuums, and personal care; entertainment products consisting of drones, peripherals, gaming, toys, and virtual reality, as well as hardware and software, and augmented reality glasses and other software products; and other products, such as baby, food and beverage, luggage, and…",
   "longName": "Best Buy Co., Inc.",
-  "marketCap": 19308451840,
+  "marketCap": 19848912896,
   "numberOfAnalystOpinions": 21,
   "operatingCashflow": 2840999936,
   "operatingMargins": 0.043,
   "payoutRatio": 0.5464,
-  "priceToBook": 5.9797,
+  "priceToBook": 6.1471,
   "profitMargins": 0.0347,
   "quickRatio": 0.284,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 99.9524,
   "totalCash": 2146000000,
   "totalDebt": 4112999936,
-  "trailingPE": 13.1997
+  "trailingPE": 13.5692
  },
  "v": 3
 }

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-22",
+ "aggiornato": "2026-12-29",
  "dati": {
   "beta": 0.694,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 1273752032,
   "debito_netto_su_ebitda": 1.37,
   "debtToEquity": 74.126,
-  "dividendYield": 1.57,
+  "dividendYield": 1.48,
   "earningsGrowth": 0.172,
   "ebitda": 931305984,
-  "enterpriseToEbitda": 12.832,
+  "enterpriseToEbitda": 13.209,
   "fiftyTwoWeekHigh": 348.0,
   "fiftyTwoWeekLow": 185.0,
   "financialCurrency": "USD",
-  "forwardPE": 14.0454,
+  "forwardPE": 14.2577,
   "freeCashflow": 677492352,
   "grossMargins": 0.5103,
   "industry": "Financial Data & Stock Exchanges",
   "longBusinessSummary": "FactSet Research Systems Inc., together with its subsidiaries, operates as a global data and artificial intelligence solutions provider for the financial markets in the Americas, Europe, the Middle East, Africa, and Asia Pacific. It offers data, products, and analytical applications; and workstations, portfolio analytics, and enterprise data solutions, as well as managed services for supporting data, performance, risk and reporting, and AI-enabled workflows. The company also provides financial data and market intelligence on securities, companies, industries, and people that enable clients to research advisory, dealmaking and investment ideas, as well as analyze, monitor, and manage portfolios; and solutions covering investment lifecycle of investment research, portfolio construction and analysis, trade execution, performance measurement, risk management, and reporting. In addition, it offers banking solutions that supports company and market research; wealth solutions which supports…",
   "longName": "FactSet Research Systems Inc.",
-  "marketCap": 10792109056,
+  "marketCap": 10927844352,
   "numberOfAnalystOpinions": 17,
   "operatingCashflow": 836270976,
   "operatingMargins": 0.2978,
   "payoutRatio": 0.3102,
-  "priceToBook": 5.2107,
+  "priceToBook": 5.4591,
   "profitMargins": 0.2188,
   "quickRatio": 0.564,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 317.1765,
   "totalCash": 261640992,
   "totalDebt": 1535393024,
-  "trailingPE": 19.5223
+  "trailingPE": 21.2738
  },
  "v": 3
 }

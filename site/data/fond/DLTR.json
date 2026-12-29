@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-22",
+ "aggiornato": "2026-12-29",
  "dati": {
   "beta": 0.644,
   "bilancio_annuale": {
@@ -31,22 +31,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": 0.033,
   "ebitda": 2496699904,
-  "enterpriseToEbitda": 13.55,
+  "enterpriseToEbitda": 14.151,
   "fiftyTwoWeekHigh": 156.99,
   "fiftyTwoWeekLow": 85.88,
   "financialCurrency": "USD",
-  "forwardPE": 18.3955,
+  "forwardPE": 18.932,
   "freeCashflow": 1155837440,
   "grossMargins": 0.371,
   "industry": "Discount Stores",
   "longBusinessSummary": "Dollar Tree, Inc. operates retail discount stores under the Dollar Tree and Dollar Tree Canada brands in the United States and Canada. The company offers consumable merchandise comprising everyday consumables, such as household paper and chemicals, food, candy, health, personal care products, and frozen and refrigerated food; variety merchandise consisting of toys, durable housewares, gifts, stationery, party goods, greeting cards, softlines, arts and crafts supplies, and other items; and seasonal goods, including Christmas, Easter, Halloween, and Valentine's Day merchandise. The company was founded in 1986 and is based in Chesapeake, Virginia.",
   "longName": "Dollar Tree, Inc.",
-  "marketCap": 27333888000,
-  "numberOfAnalystOpinions": 27,
+  "marketCap": 28099876864,
+  "numberOfAnalystOpinions": 26,
   "operatingCashflow": 3172999936,
   "operatingMargins": 0.0876,
   "payoutRatio": 0.0,
-  "priceToBook": 7.8827,
+  "priceToBook": 8.1036,
   "profitMargins": 0.0784,
   "quickRatio": 0.269,
   "quoteType": "EQUITY",
@@ -55,10 +55,10 @@
   "returnOnEquity": 0.4632,
   "revenueGrowth": 0.069,
   "sector": "Consumer Defensive",
-  "targetMeanPrice": 153.8519,
+  "targetMeanPrice": 153.4231,
   "totalCash": 966400000,
   "totalDebt": 7744699904,
-  "trailingPE": 17.799
+  "trailingPE": 18.2978
  },
  "v": 3
 }

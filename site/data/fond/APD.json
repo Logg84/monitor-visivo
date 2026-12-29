@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-22",
+ "aggiornato": "2026-12-29",
  "dati": {
   "beta": 0.66,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 17126399232,
   "debito_netto_su_ebitda": 3.66,
   "debtToEquity": 107.656,
-  "dividendYield": 2.51,
+  "dividendYield": 2.44,
   "earningsGrowth": 130.054,
   "ebitda": 4682500096,
-  "enterpriseToEbitda": 18.114,
+  "enterpriseToEbitda": 18.381,
   "fiftyTwoWeekHigh": 325.29,
-  "fiftyTwoWeekLow": 242.22,
+  "fiftyTwoWeekLow": 242.34,
   "financialCurrency": "USD",
-  "forwardPE": 18.8997,
+  "forwardPE": 19.1429,
   "freeCashflow": -287087488,
   "grossMargins": 0.3158,
   "industry": "Specialty Chemicals",
   "longBusinessSummary": "Air Products and Chemicals, Inc., an industrial gases company, provides industrial gases, related equipment, and applications to the energy, environmental, and other markets in the Americas, Asia, Europe, the Middle East, India, and internationally. The company produces and sells atmospheric gases, including oxygen, nitrogen, and argon; process gases, such as hydrogen, helium, carbon dioxide, carbon monoxide, and syngas; and specialty gases through on-site gases supply mode or merchant gases supply mode. It also designs, manufactures, and sells equipment for air separation, hydrocarbon recovery and purification, and liquid helium and liquid hydrogen transport and storage; manufactures turboexpanders and other precision rotating equipment; and fabricates helium and hydrogen transport and storage containers. In addition, the company provides cryogenic nitrogen plant, on-site gas generation, cryogenic oxygen plant, PSA hydrogen purification, and membrane separators and systems; and…",
   "longName": "Air Products and Chemicals, Inc.",
-  "marketCap": 65334022144,
+  "marketCap": 66155765760,
   "numberOfAnalystOpinions": 22,
   "operatingCashflow": 4680699904,
   "operatingMargins": 0.2433,
   "payoutRatio": 3.0209,
-  "priceToBook": 4.5748,
+  "priceToBook": 4.6324,
   "profitMargins": 0.041,
   "quickRatio": 0.757,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 344.8637,
   "totalCash": 1337400064,
   "totalDebt": 18463799296,
-  "trailingPE": 122.7531
+  "trailingPE": 124.2971
  },
  "v": 3
 }

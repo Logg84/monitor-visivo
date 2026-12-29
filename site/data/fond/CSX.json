@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-22",
+ "aggiornato": "2026-12-29",
  "dati": {
   "beta": 1.102,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 17835001088,
   "debito_netto_su_ebitda": 2.5,
   "debtToEquity": 135.169,
-  "dividendYield": 1.19,
+  "dividendYield": 1.12,
   "earningsGrowth": 0.538,
   "ebitda": 7138999808,
-  "enterpriseToEbitda": 14.909,
+  "enterpriseToEbitda": 15.354,
   "fiftyTwoWeekHigh": 53.6,
   "fiftyTwoWeekLow": 34.79,
   "financialCurrency": "USD",
-  "forwardPE": 20.6189,
+  "forwardPE": 21.3899,
   "freeCashflow": 2421499904,
   "grossMargins": 0.4778,
   "industry": "Railroads",
   "longBusinessSummary": "CSX Corporation, together with its subsidiaries, provides rail-based freight transportation services in the United States and Canada. It operates through two segments: rail and trucking. The company offers rail services; and transportation of intermodal containers and trailers, as well as other transportation services, such as rail-to-truck transfers and bulk commodity operations. It also transports chemicals, agricultural and food products, minerals, automotive, forest products, fertilizers, and metals and equipment; and coal, coke, and iron ore to electricity-generating power plants, steel manufacturers, and industrial plants, as well as exports coal to deep-water port facilities. In addition, the company provides intermodal services through a network of approximately 30 terminals transporting manufactured consumer goods in containers; and drayage services, including the pickup and delivery of intermodal shipments. It serves the automotive industry with distribution centers and…",
   "longName": "CSX Corporation",
-  "marketCap": 89331081216,
+  "marketCap": 92409561088,
   "numberOfAnalystOpinions": 23,
   "operatingCashflow": 5601999872,
   "operatingMargins": 0.3678,
   "payoutRatio": 0.2865,
-  "priceToBook": 6.2096,
+  "priceToBook": 6.4236,
   "profitMargins": 0.2397,
   "quickRatio": 0.717,
   "quoteType": "EQUITY",
@@ -55,10 +55,10 @@
   "returnOnEquity": 0.2639,
   "revenueGrowth": 0.12,
   "sector": "Industrials",
-  "targetMeanPrice": 53.4161,
+  "targetMeanPrice": 53.4596,
   "totalCash": 1604999936,
   "totalDebt": 19440001024,
-  "trailingPE": 25.6402
+  "trailingPE": 26.1094
  },
  "v": 3
 }

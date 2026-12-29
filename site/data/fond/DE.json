@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-22",
+ "aggiornato": "2026-12-29",
  "dati": {
   "beta": 0.896,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 56730001920,
   "debito_netto_su_ebitda": 6.85,
   "debtToEquity": 220.156,
-  "dividendYield": 1.11,
+  "dividendYield": 1.06,
   "earningsGrowth": -0.009,
   "ebitda": 8282999808,
-  "enterpriseToEbitda": 27.26,
+  "enterpriseToEbitda": 27.659,
   "fiftyTwoWeekHigh": 721.22,
   "fiftyTwoWeekLow": 458.92,
   "financialCurrency": "USD",
-  "forwardPE": 23.9473,
+  "forwardPE": 24.15,
   "freeCashflow": 2211875072,
   "grossMargins": 0.3127,
   "industry": "Farm & Heavy Construction Machinery",
   "longBusinessSummary": "Deere & Company manufactures and distributes various equipment worldwide. It operates through Production and Precision Agriculture, Small Agriculture and Turf, Construction and Forestry, and Financial Services segments. The Production and Precision Agriculture segment provides 4WD/track and row crop tractors, mid-size tractors, harvesters, cotton pickers and strippers, sugarcane harvesters and loaders, soil preparation, tillage, seeding, and crop care equipment; and application equipment, such as sprayer and nutrient management, soil preparation machinery, and related attachments and service parts. The Small Agriculture and Turf segment offers specialty, utility, and compact tractors; self-propelled forage harvesters and attachments; rotary mowers, hay and forage equipment, and utility vehicles; turf and utility equipment, including riding lawn, commercial mowing, and golf course equipment, and utility vehicles, as well as implements for mowing, tilling, snow and debris handling,…",
   "longName": "Deere & Company",
-  "marketCap": 170065313792,
+  "marketCap": 171505041408,
   "numberOfAnalystOpinions": 24,
   "operatingCashflow": 5977999872,
   "operatingMargins": 0.1293,
   "payoutRatio": 0.361,
-  "priceToBook": 6.0203,
+  "priceToBook": 6.0713,
   "profitMargins": 0.102,
   "quickRatio": 1.96,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 704.0533,
   "totalCash": 5474999808,
   "totalDebt": 62205001728,
-  "trailingPE": 34.6197
+  "trailingPE": 35.4379
  },
  "v": 3
 }

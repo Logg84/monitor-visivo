@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-22",
+ "aggiornato": "2026-12-29",
  "dati": {
   "beta": 0.486,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 20729999360,
   "debito_netto_su_ebitda": 0.36,
   "debtToEquity": 16.769,
-  "dividendYield": 3.62,
+  "dividendYield": 3.34,
   "earningsGrowth": 1.78,
   "ebitda": 58090999808,
-  "enterpriseToEbitda": 7.316,
+  "enterpriseToEbitda": 7.616,
   "fiftyTwoWeekHigh": 236.48,
-  "fiftyTwoWeekLow": 149.65,
+  "fiftyTwoWeekLow": 151.25,
   "financialCurrency": "USD",
-  "forwardPE": 12.6259,
+  "forwardPE": 13.2364,
   "freeCashflow": 26048374784,
   "grossMargins": 0.442,
   "industry": "Oil & Gas Integrated",
   "longBusinessSummary": "Chevron Corporation, through its subsidiaries, engages in the integrated energy and chemicals operations. It operates through Upstream and Downstream segments. The Upstream segment engages in the exploration for, development, production, and transportation of crude oil and natural gas; processing, liquefaction, transportation, and regasification of liquefied natural gas; transportation of crude oil through pipelines; transportation, storage, and marketing of natural gas; carbon capture and storage; and operation of a gas-to-liquids plant. The Downstream segment refines crude oil into petroleum products; markets crude oil, refined products, and lubricants; manufactures and markets renewable fuels; transports crude oil and refined products through pipeline, marine vessel, motor equipment, and rail car; and manufactures and markets commodity petrochemicals, plastics for industrial uses, and fuel and lubricant additives. The company operates in North America, South America, Europe,…",
   "longName": "Chevron Corporation",
-  "marketCap": 406426615808,
+  "marketCap": 419773218816,
   "numberOfAnalystOpinions": 25,
   "operatingCashflow": 51949998080,
   "operatingMargins": 0.1504,
   "payoutRatio": 0.5176,
-  "priceToBook": 2.0915,
+  "priceToBook": 2.1601,
   "profitMargins": 0.1187,
   "quickRatio": 0.93,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 241.52,
   "totalCash": 12803999744,
   "totalDebt": 33533999104,
-  "trailingPE": 15.293
+  "trailingPE": 15.7952
  },
  "v": 3
 }

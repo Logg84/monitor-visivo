@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-22",
+ "aggiornato": "2026-12-29",
  "dati": {
   "beta": 1.186,
   "bilancio_annuale": {
@@ -28,29 +28,29 @@
   "debito_netto": 3110999936,
   "debito_netto_su_ebitda": 6.94,
   "debtToEquity": 52.165,
-  "dividendYield": 5.44,
+  "dividendYield": 5.33,
   "earningsGrowth": 0.225,
   "ebitda": 448000000,
-  "enterpriseToEbitda": 16.908,
+  "enterpriseToEbitda": 17.146,
   "fiftyTwoWeekHigh": 451.6,
   "fiftyTwoWeekLow": 335.4,
   "financialCurrency": "GBP",
-  "forwardPE": 13.5518,
+  "forwardPE": 13.8057,
   "freeCashflow": 230000000,
   "grossMargins": 0.771,
   "industry": "REIT - Diversified",
   "longBusinessSummary": "British Land Company PLC is a UK commercial property company focused on real estate sectors with the strongest operational fundamentals: London campuses and retail parks. We own or manage a portfolio valued at 15.8bn pounds (British Land share: 10.5bn pounds) as at 30 September 2026. Their purpose is to create and manage Places People Prefer  outstanding places that deliver positive outcomes for all stakeholders on a long term, sustainable basis. They do this by leveraging their best-in-class platform and proven expertise in development, repositioning and active asset management. British Land Company PLC was incorporated in 1856 in United Kingdom.",
   "longName": "British Land Company PLC",
-  "marketCap": 4486718976,
+  "marketCap": 4570793472,
   "numberOfAnalystOpinions": 16,
   "operatingCashflow": 300000000,
   "operatingMargins": 0.6602,
   "payoutRatio": 0.4606,
-  "priceToBook": 0.7247,
+  "priceToBook": 0.7383,
   "profitMargins": 0.7635,
   "quickRatio": 0.192,
   "quoteType": "EQUITY",
-  "recommendationKey": "buy",
+  "recommendationKey": "none",
   "returnOnAssets": 0.0295,
   "returnOnEquity": 0.0849,
   "revenueGrowth": 0.169,
@@ -58,7 +58,7 @@
   "targetMeanPrice": 460.812,
   "totalCash": 118000000,
   "totalDebt": 3228999936,
-  "trailingPE": 8.752
+  "trailingPE": 8.916
  },
  "v": 3
 }

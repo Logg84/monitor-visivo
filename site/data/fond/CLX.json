@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-22",
+ "aggiornato": "2026-12-29",
  "dati": {
   "beta": 0.48,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 5409999872,
   "debito_netto_su_ebitda": 4.17,
   "debtToEquity": 4623.14,
-  "dividendYield": 4.6,
+  "dividendYield": 4.81,
   "earningsGrowth": 1.138,
   "ebitda": 1296999936,
-  "enterpriseToEbitda": 14.051,
+  "enterpriseToEbitda": 13.998,
   "fiftyTwoWeekHigh": 128.9,
   "fiftyTwoWeekLow": 79.12,
   "financialCurrency": "USD",
-  "forwardPE": 16.9283,
+  "forwardPE": 16.8597,
   "freeCashflow": 207124992,
   "grossMargins": 0.4194,
   "industry": "Household & Personal Products",
   "longBusinessSummary": "The Clorox Company manufactures and markets consumer and professional products worldwide. It operates through four segments: Health and Wellness, Household, Lifestyle, and International. The company home care cleaning and disinfecting products and laundry additives, skin sanitization and cleaning products, professional cleaning and disinfecting products, and professional food service products under the Clorox, Clorox2, Pine-Sol, Scentiva, Tilex, Liquid-Plumr, Formula 409, Purell, GOJO, CloroxPro, Clorox Healthcare, Hidden Valley, Poett, Clorinda, and Chux brands. It also provides bags and wraps, cat litter, and grilling products under the Glad, Fresh Step, Scoop Away, Kingsford, and Ever Clean brands; and dressings, dips, seasonings, sauces, water-filtration products, and natural personal care products under the Brita and Burt's Bees brands. The company sells its products through mass retailers; grocery outlets; warehouse clubs; dollar stores; home hardware centers; drug, pet, and…",
   "longName": "The Clorox Company",
-  "marketCap": 12680497152,
+  "marketCap": 12628404224,
   "numberOfAnalystOpinions": 16,
   "operatingCashflow": 662000000,
   "operatingMargins": 0.1429,
   "payoutRatio": 0.8939,
-  "priceToBook": -325.0621,
+  "priceToBook": -323.7267,
   "profitMargins": 0.0941,
   "quickRatio": 0.314,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 107.5,
   "totalCash": 184000000,
   "totalDebt": 5593999872,
-  "trailingPE": 18.8255
+  "trailingPE": 18.7482
  },
  "v": 3
 }

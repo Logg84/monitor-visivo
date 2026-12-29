@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-22",
+ "aggiornato": "2026-12-29",
  "dati": {
   "beta": 0.589,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 7990000192,
   "debito_netto_su_ebitda": 1.88,
   "debtToEquity": 94.825,
-  "dividendYield": 1.9,
+  "dividendYield": 1.88,
   "earningsGrowth": 0.236,
   "ebitda": 4248000000,
-  "enterpriseToEbitda": 16.434,
+  "enterpriseToEbitda": 16.522,
   "fiftyTwoWeekHigh": 37.31,
   "fiftyTwoWeekLow": 26.0,
   "financialCurrency": "USD",
-  "forwardPE": 20.5563,
+  "forwardPE": 20.4221,
   "freeCashflow": 2061624960,
   "grossMargins": 0.7333,
   "industry": "Restaurants",
   "longBusinessSummary": "Compass Group PLC engages in the provision of food and support services in North America and internationally. The company offers support services, such as cleaning in hospitals; reception services at corporate headquarters; managing remote camps; grounds and facilities services at schools and universities; insurance brokerage services; and others. It serves business and industry; healthcare and senior living; education; sports and leisure; and defense, offshore, and remote sectors. The company was founded in 1941 and is based in Chertsey, the United Kingdom.",
   "longName": "Compass Group PLC",
-  "marketCap": 62553763840,
+  "marketCap": 62145245184,
   "numberOfAnalystOpinions": 19,
   "operatingCashflow": 3816000000,
   "operatingMargins": 0.0658,
   "payoutRatio": 0.5162,
-  "priceToBook": 7.1345,
+  "priceToBook": 7.0879,
   "profitMargins": 0.0442,
   "quickRatio": 0.626,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 40.2474,
   "totalCash": 439000000,
   "totalDebt": 8429000192,
-  "trailingPE": 27.8409
+  "trailingPE": 37.2551
  },
  "v": 3
 }

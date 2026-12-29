@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-22",
+ "aggiornato": "2026-12-29",
  "dati": {
   "beta": 0.914,
   "bilancio_annuale": {
@@ -27,25 +27,25 @@
   "currentRatio": 0.488,
   "debito_netto": 4892788224,
   "debito_netto_su_ebitda": 4.69,
-  "dividendYield": 2.2,
+  "dividendYield": 2.09,
   "earningsGrowth": 0.127,
   "ebitda": 1042630016,
-  "enterpriseToEbitda": 16.234,
-  "fiftyTwoWeekHigh": 431.94,
+  "enterpriseToEbitda": 16.695,
+  "fiftyTwoWeekHigh": 425.41,
   "fiftyTwoWeekLow": 282.0,
   "financialCurrency": "USD",
-  "forwardPE": 17.717,
+  "forwardPE": 18.537,
   "freeCashflow": 566022976,
   "grossMargins": 0.2887,
   "industry": "Restaurants",
   "longBusinessSummary": "Domino's Pizza, Inc. operates as a pizza company worldwide. The company operates through three segments: U.S. Stores, International Franchise, and Supply Chain. It offers pizzas under the Domino's brand name through company-owned and franchised stores. The company also provides bread products, wings, boneless chicken, pastas, oven-baked sandwiches, soft drink products and desserts. In addition, it offers parmesan stuffed crust pizza; spicy chicken bacon ranch specialty pizza; and garlic, and cinnamon bread bites, as well as croissant, chocolate volcano, and chicken burst pizzas. Domino's Pizza, Inc. was founded in 1960 and is based in Ann Arbor, Michigan.",
   "longName": "Domino's Pizza, Inc.",
-  "marketCap": 12011008000,
+  "marketCap": 12566950912,
   "numberOfAnalystOpinions": 28,
   "operatingCashflow": 760406976,
   "operatingMargins": 0.195,
   "payoutRatio": 0.4248,
-  "priceToBook": -3.0367,
+  "priceToBook": -3.1773,
   "profitMargins": 0.1203,
   "quickRatio": 0.274,
   "quoteType": "EQUITY",
@@ -56,7 +56,7 @@
   "targetMeanPrice": 361.3571,
   "totalCash": 229035008,
   "totalDebt": 5121823232,
-  "trailingPE": 19.7469
+  "trailingPE": 21.0479
  },
  "v": 3
 }

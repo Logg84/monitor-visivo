@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-22",
+ "aggiornato": "2026-12-29",
  "dati": {
   "beta": 1.19,
   "bilancio_annuale": {
@@ -31,26 +31,26 @@
   "dividendYield": 0.0,
   "earningsGrowth": 0.256,
   "ebitda": 2200000000,
-  "enterpriseToEbitda": 22.19,
+  "enterpriseToEbitda": 22.794,
   "fiftyTwoWeekHigh": 174.27,
   "fiftyTwoWeekLow": 121.44,
   "financialCurrency": "USD",
-  "forwardPE": 15.3563,
+  "forwardPE": 15.6539,
   "freeCashflow": 1273624960,
   "grossMargins": 0.185,
   "industry": "Real Estate Services",
   "longBusinessSummary": "CBRE Group, Inc. operates as a commercial real estate services and investment company in the United States, the United Kingdom, and internationally. The company operates through Advisory Services, Building Operations and Experience, Project Management, and Real Estate Investments segments. The Advisory Services segment offers strategic advice and execution to owners, investors, and occupiers of real estate in connection with leasing of offices, and industrial and retail space; clients fully integrated property sales services under the CBRE Capital Markets brand; clients commercial mortgage and structured financing services; originates and sells commercial mortgage loans; property management services, such as marketing, building engineering, lease administration, accounting, investment reporting services, financial services on a contractual basis for owners of and investors in office, industrial, and retail properties; and valuation services that include market value appraisals,…",
   "longName": "CBRE Group, Inc.",
-  "marketCap": 39318614016,
+  "marketCap": 40220667904,
   "numberOfAnalystOpinions": 12,
   "operatingCashflow": 1403000064,
   "operatingMargins": 0.0256,
   "payoutRatio": 0.0,
-  "priceToBook": 4.5366,
+  "priceToBook": 4.6407,
   "profitMargins": 0.0307,
   "quickRatio": 0.983,
   "quoteType": "EQUITY",
-  "recommendationKey": "buy",
+  "recommendationKey": "none",
   "returnOnAssets": 0.024,
   "returnOnEquity": 0.1618,
   "revenueGrowth": 0.127,
@@ -58,7 +58,7 @@
   "targetMeanPrice": 170.75,
   "totalCash": 1683000064,
   "totalDebt": 10682999808,
-  "trailingPE": 29.2141
+  "trailingPE": 29.8844
  },
  "v": 3
 }

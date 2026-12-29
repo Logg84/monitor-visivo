@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-22",
+ "aggiornato": "2026-12-29",
  "dati": {
   "beta": 1.393,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 16148000512,
   "debito_netto_su_ebitda": 2.15,
   "debtToEquity": 88.549,
-  "dividendYield": 1.07,
+  "dividendYield": 1.03,
   "earningsGrowth": -0.47,
   "ebitda": 7506999808,
-  "enterpriseToEbitda": 9.317,
+  "enterpriseToEbitda": 9.436,
   "fiftyTwoWeekHigh": 95.68,
   "fiftyTwoWeekLow": 55.28,
   "financialCurrency": "USD",
-  "forwardPE": 11.0162,
+  "forwardPE": 11.1602,
   "freeCashflow": 2492124928,
   "grossMargins": 0.179,
   "industry": "Airlines",
   "longBusinessSummary": "Delta Air Lines, Inc. provides scheduled air transportation for passengers and cargo in the United States and internationally. The company operates through two segments, Airline and Refinery. Its domestic network centered on core hubs in Atlanta, Detroit, Minneapolis-St. Paul, and Salt Lake City, as well as coastal hub positions in Boston, Los Angeles, New York-LaGuardia, New York-JFK, and Seattle; and international network centered on hubs and market presence in Amsterdam, Bogota, Lima, Mexico City, London-Heathrow, Paris-Charles de Gaulle, Santiago (Chile), Sao Paulo, Seoul-Incheon, and Tokyo. It also provides aircraft maintenance and engineering support, repair, and overhaul services; and vacation packages. The company operates through a fleet of approximately 1,314 aircraft. Delta Air Lines, Inc. was founded in 1924 and is headquartered in Atlanta, Georgia.",
   "longName": "Delta Air Lines, Inc.",
-  "marketCap": 54139609088,
+  "marketCap": 54698835968,
   "numberOfAnalystOpinions": 24,
   "operatingCashflow": 8000000000,
   "operatingMargins": 0.0729,
   "payoutRatio": 0.1552,
-  "priceToBook": 2.3918,
+  "priceToBook": 2.4165,
   "profitMargins": 0.0458,
   "quickRatio": 0.242,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 101.9,
   "totalCash": 3787000064,
   "totalDebt": 19935000576,
-  "trailingPE": 16.4251
+  "trailingPE": 16.5948
  },
  "v": 3
 }

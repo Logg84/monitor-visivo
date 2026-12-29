@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-22",
+ "aggiornato": "2026-12-29",
  "dati": {
   "beta": 0.796,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 22100000768,
   "debito_netto_su_ebitda": 2.68,
   "debtToEquity": 51.8,
-  "dividendYield": 0.68,
+  "dividendYield": 0.67,
   "earningsGrowth": 0.378,
   "ebitda": 8256000000,
-  "enterpriseToEbitda": 23.002,
+  "enterpriseToEbitda": 23.053,
   "fiftyTwoWeekHigh": 242.8,
   "fiftyTwoWeekLow": 160.93,
   "financialCurrency": "USD",
-  "forwardPE": 25.486,
+  "forwardPE": 25.7275,
   "freeCashflow": 4746250240,
   "grossMargins": 0.5936,
   "industry": "Diagnostics & Research",
   "longBusinessSummary": "Danaher Corporation designs, manufactures, and markets professional, medical, research, and industrial products and services in the United States, China, and internationally. The company operates through Biotechnology, Life Sciences, and Diagnostics segments. The Biotechnology segment provides technologies, consumables, services, and solutions that advance, accelerate, and integrate the development and manufacture of therapeutics; cell line and cell culture media development services; cell culture media, process liquids and buffers for manufacturing, chromatography resins, filtration technologies, and aseptic fill finish; single-use hardware, consumables, and services, such as the design and installation of full manufacturing suites; lab filtration, separation, and purification; lab-scale protein purification and analytical tools; reagents, membranes, and services for diagnostic and assay development; and healthcare filtration solutions. The Life Sciences segment provides mass…",
   "longName": "Danaher Corporation",
-  "marketCap": 167039320064,
+  "marketCap": 168622260224,
   "numberOfAnalystOpinions": 23,
   "operatingCashflow": 6858999808,
   "operatingMargins": 0.2197,
   "payoutRatio": 0.2517,
-  "priceToBook": 3.1146,
+  "priceToBook": 3.1441,
   "profitMargins": 0.1691,
   "quickRatio": 1.194,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 263.5652,
   "totalCash": 5681999872,
   "totalDebt": 27782000640,
-  "trailingPE": 39.3096
+  "trailingPE": 39.6821
  },
  "v": 3
 }

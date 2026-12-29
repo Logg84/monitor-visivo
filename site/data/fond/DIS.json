@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-22",
+ "aggiornato": "2026-12-29",
  "dati": {
   "beta": 1.353,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 41207000064,
   "debito_netto_su_ebitda": 1.83,
   "debtToEquity": 40.34,
-  "dividendYield": 1.58,
+  "dividendYield": 1.48,
   "earningsGrowth": 1.073,
   "ebitda": 22557999104,
-  "enterpriseToEbitda": 12.04,
-  "fiftyTwoWeekHigh": 134.39,
+  "enterpriseToEbitda": 12.386,
+  "fiftyTwoWeekHigh": 136.64,
   "fiftyTwoWeekLow": 92.19,
   "financialCurrency": "USD",
-  "forwardPE": 15.403,
+  "forwardPE": 15.759,
   "freeCashflow": 7451375104,
   "grossMargins": 0.3802,
   "industry": "Entertainment",
   "longBusinessSummary": "The Walt Disney Company operates as an entertainment company in Americas, Europe, and the Asia Pacific. It operates in three segments: Entertainment, Sports, and Experiences. It produces and distributes film and television content under the ABC Television Network, Disney, Freeform, FX, Fox, National Geographic, and Star brand television channels, as well as ABC television stations and A+E television networks; and produces original content under the Disney Branded Television, FX Productions, Lucasfilm, Marvel, National Geographic Studios, Pixar, Searchlight Pictures, Twentieth Century Studios, 20th Television, and Walt Disney Pictures banners. It provides consumer streaming services through Disney+, Disney+ Hotstar, and Hulu; sports-related video streaming content through ESPN, ESPN on ABC, ESPN+ DTC, and Star; sale/licensing of film and episodic content to television and video-on-demand services; theatrical, home entertainment, and music distribution services; DVD and Blu-ray discs,…",
   "longName": "The Walt Disney Company",
-  "marketCap": 225716109312,
+  "marketCap": 231438024704,
   "numberOfAnalystOpinions": 32,
   "operatingCashflow": 19270000640,
   "operatingMargins": 0.1657,
   "payoutRatio": 0.2664,
-  "priceToBook": 2.0545,
+  "priceToBook": 2.1066,
   "profitMargins": 0.0967,
   "quickRatio": 0.575,
   "quoteType": "EQUITY",
@@ -55,10 +55,10 @@
   "returnOnEquity": 0.0913,
   "revenueGrowth": 0.155,
   "sector": "Communication Services",
-  "targetMeanPrice": 138.4266,
+  "targetMeanPrice": 139.8953,
   "totalCash": 6679000064,
   "totalDebt": 47886000128,
-  "trailingPE": 23.4725
+  "trailingPE": 24.0675
  },
  "v": 3
 }
