@@ -51,6 +51,19 @@ const motoreBriefing = (env) => env.AI_BRIEFING_KEY && env.AI_BRIEFING_BASE_URL 
 const json = (obj, status = 200) =>
   new Response(JSON.stringify(obj), { status, headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" } });
 
+/** Ultimo giro delle proposte + storico delle sole «proposta» (60 righe). Tabella non ancora creata → vuoto. */
+async function leggiProposte(db) {
+  const riga = (r) => { let x = {}; try { x = JSON.parse(r.extra); } catch (e) { /* riga rovinata: solo i campi base */ } return { ...x, data: r.data, livello: r.livello, ticker: r.ticker, punti: r.punti, stato: r.stato }; };
+  try {
+    const u = await db.prepare("SELECT data, livello, ticker, punti, stato, extra, run_utc FROM proposte WHERE data=(SELECT MAX(data) FROM proposte) ORDER BY punti DESC, ticker").all();
+    const st = await db.prepare("SELECT data, livello, ticker, punti, stato, extra FROM proposte WHERE stato='proposta' ORDER BY data DESC, punti DESC LIMIT 60").all();
+    return { data: u.results[0]?.data ?? null, run_utc: u.results[0]?.run_utc ?? null, righe: u.results.map(riga), storico: st.results.map(riga) };
+  } catch (e) {
+    if (/no such table/i.test(e.message)) return { data: null, run_utc: null, righe: [], storico: [] };
+    throw e;
+  }
+}
+
 const nomeFile = (t) => [...t].map((c) => (/[A-Za-z0-9\-_.]/.test(c) ? c : "_")).join("");
 
 const MONETARI = ["marketCap", "totalDebt", "totalCash", "freeCashflow", "operatingCashflow", "ebitda", "debito_netto"];
@@ -315,6 +328,16 @@ export default {
       if (!env.DB) return json({ errore: "database non collegato" }, 503);
       try { return new Response(await corpoScreening(env.DB), { headers: { "content-type": "application/json", "cache-control": "no-store" } }); }
       catch (e) { return json({ errore: "database non raggiungibile: " + e.message }, 502); }
+    }
+
+    if (url.pathname === "/api/proposte") {        // proposte operative: SOLO amministratore
+      if (request.method !== "GET") return json({ errore: "metodo non consentito" }, 405);
+      const io = await identita(request, env);
+      if (!io) return json({ errore: "non autenticato" }, 401);
+      if (!io.admin) return json({ errore: "riservato all'amministratore" }, 403);
+      if (!env.DB) return json({ errore: "database non collegato" }, 503);
+      try { return json(await leggiProposte(env.DB)); }
+      catch (e) { return json({ errore: "database non raggiungibile" }, 502); }
     }
 
     if (url.pathname === "/api/allert" || url.pathname === "/api/allert/nuovi" || url.pathname === "/api/allert/commento" || url.pathname === "/api/allert/commento/elimina" || url.pathname === "/api/allert/letti" || url.pathname === "/api/allert/commenti") {   // archivio allert Telegram (90 giorni) + commenti: solo con login

@@ -47,6 +47,9 @@ const pub = (id, workflow, ora, giorni, extra = {}) => ({ id, repo: REPO_PUB, wo
 const priv = (id, workflow, ora, giorni, extra = {}) => ({ id, repo: REPO_PRIV, workflow, ref: "main", token: "PRIVATE_REPO_TOKEN", ora, giorni, attivo: false, ...extra });
 export const PIANO = [
   pub("bases", "bases.yml", "22:30", LV),
+  // 29/12/2026: proposte core (risultati solo in D1). 07:30 UTC = 8:30 in Italia d'inverno. SPENTO finché il primo lancio
+  // manuale non ha confermato che i log sono puliti (repo pubblico).
+  pub("proposte", "proposte.yml", "07:30", LV, { attivo: false }),
   // 19/11/2026: giro leggero dei prezzi di giornata (repo pubblico, 1-2 minuti, nessuno screening): site/data/prezzi_live.json.
   // 10:30 = borse europee aperte da 2 ore e mezza; 14:45 = Wall Street aperta da un quarto d'ora (ora solare). Il file vale 3 ore nel sito.
   pub("prezzi-live-1030", "prezzi_live.yml", "10:30", LV),

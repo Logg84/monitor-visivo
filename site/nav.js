@@ -155,12 +155,15 @@
     const agg = () => { b.hidden = window.scrollY < 400; };
     addEventListener("scroll", agg, { passive: true }); agg();
     (document.body || document.documentElement).append(b); }
-  // Solo l'amministratore vede «Utenti» (richieste di accesso); per gli altri la voce non esiste.
+  // Solo l'amministratore vede «Utenti» (richieste di accesso) e «Proposte»; per gli altri le voci non esistono.
   fetch("/api/utenti/me", { cache: "no-store" }).then((r) => (r.ok ? r.json() : null)).then((m) => {
     if (m && m.abilitato === false) { location.replace("richiedi.html"); return; }     // verificato da Access ma non ancora abilitato
     if (!m || !m.admin) return;
     const a = document.createElement("a"); a.href = "utenti.html"; a.textContent = "Utenti";
     if (corrente === "utenti") a.setAttribute("aria-current", "page");
     nav.append(a);
+    const b = document.createElement("a"); b.href = "proposte.html"; b.textContent = "Proposte";
+    if (corrente === "proposte") b.setAttribute("aria-current", "page");
+    nav.append(b);
   }).catch(() => {});
 })();
