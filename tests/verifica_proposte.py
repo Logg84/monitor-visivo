@@ -105,3 +105,12 @@ check("breve: stop sotto, obiettivo a 2 volte il rischio", s["stop"] < s["entrat
       and abs((s["obiettivo"] - s["entrata"]) - 2 * (s["entrata"] - s["stop"])) < 0.05)
 crollo = pd.concat([d, pd.DataFrame({"Open": [50.0], "High": [51.0], "Low": [49.0], "Close": [50.0], "Volume": [1.0]}, index=[pd.Timestamp("2023-06-02")])])
 check("breve già a stop: tolta", ps.breve(av, crollo, {}) is None)
+def dopo(n):
+    i = pd.bdate_range("2023-06-02", periods=n)
+    x = float(d["Close"].iloc[-1])
+    return pd.concat([d, pd.DataFrame({"Open": x, "High": x + 0.1, "Low": x - 0.1, "Close": x, "Volume": 1.0}, index=i)])
+
+
+s7 = ps.breve(av, dopo(7), {})
+check("breve oltre 5 sedute: resta, con nota", s7 and s7["sedute"] == 7 and any("oltre le 5" in x for x in s7["avvisi"]))
+check("breve a 10 sedute: tolta", ps.breve(av, dopo(10), {}) is None)

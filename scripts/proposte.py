@@ -74,7 +74,7 @@ def calcola(prezzi: dict, fond=fondamentali, trimestrale=prossima_trimestrale, o
 
 
 def leggi_avvisi(q, adesso: dt.datetime) -> list[dict]:
-    limite = (adesso - dt.timedelta(days=ps.GIORNI_MEDIO + 1)).strftime("%Y-%m-%dT00:00:00.000Z")
+    limite = (adesso - dt.timedelta(days=max(ps.GIORNI_BREVE, ps.GIORNI_MEDIO) + 1)).strftime("%Y-%m-%dT00:00:00.000Z")
     j = q("SELECT creato, ticker, testo FROM allert WHERE tipo='segnale' AND ticker IS NOT NULL AND creato >= ?", [limite])
     return j["result"][0]["results"] or []
 

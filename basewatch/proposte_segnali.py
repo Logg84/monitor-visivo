@@ -1,7 +1,7 @@
 """Proposte di breve e medio: SOLO titoli usciti dagli avvisi del portale (tabella D1 `allert`).
 
 Calcolo puro, nessuna rete e nessuna stampa. Regole non validate.
-  breve  Candelona (Sifrediana) o Reversal verde >= 5/6, valida 5 sedute. Stop 1,5×ATR, obiettivo 2× il rischio.
+  breve  Candelona (Sifrediana) o Reversal verde >= 5/6, indicativamente 5 sedute (tetto 10). Stop 1,5×ATR, obiettivo 2× il rischio.
   medio  Reversal >= 4/6 delle ultime 2 settimane: conferma settimanale + conti solidi + R/R >= 1,5.
          Stop sotto il minimo di 20 sedute, obiettivo al massimo di 126 sedute.
 """
@@ -14,8 +14,8 @@ import pandas as pd
 
 from basewatch import proposte_core as pc
 
-GIORNI_BREVE, GIORNI_MEDIO = 10, 14      # giorni di calendario in cui si cercano gli avvisi
-SEDUTE_BREVE = 5
+GIORNI_BREVE, GIORNI_MEDIO = 16, 14      # giorni di calendario in cui si cercano gli avvisi
+SEDUTE_BREVE, SEDUTE_MASSIME = 5, 10   # durata indicativa e tetto
 RR_MINIMO = 1.5
 _PUNTI = re.compile(r"Stato Segnale:\W*?(🟢|🟡)\s*(\d)/6")
 
@@ -67,14 +67,16 @@ def breve(avviso: dict, df: pd.DataFrame, f: dict) -> dict | None:
     # un avviso prima delle 20 UTC si basa sulla chiusura del giorno precedente
     fino = df.index.date <= giorno if avviso["creato"].hour >= 20 else df.index.date < giorno
     prima, dopo = df[fino], df[~fino]
-    if len(prima) < 30 or len(dopo) >= SEDUTE_BREVE:
+    if len(prima) < 30 or len(dopo) >= SEDUTE_MASSIME:
         return None
     entrata, a = float(prima["Close"].iloc[-1]), atr(prima)
     stop, obiettivo = entrata - 1.5 * a, entrata + 3 * a
     if a <= 0 or (len(dopo) and (dopo["Low"].min() <= stop or dopo["High"].max() >= obiettivo)):
         return None
     s = _scheda(avviso, df, f, entrata, stop, obiettivo)
-    s.update(stato="proposta", rr=2.0, sedute_restanti=SEDUTE_BREVE - len(dopo))
+    s.update(stato="proposta", rr=2.0, sedute=len(dopo))
+    if len(dopo) >= SEDUTE_BREVE:
+        s["avvisi"].append(f"oltre le {SEDUTE_BREVE} sedute indicative")
     return s
 
 

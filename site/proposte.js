@@ -10,7 +10,7 @@
   const punti = (r) => (r.origine === "candelona" ? "candelona" : window.Segni ? window.Segni.punti(r.punti) : `${r.punti}/6`);
   const prezzo = (r) => `${num(r.prezzo)} ${esc(r.valuta)}`;
   const SEGNALI = ["Titolo", "Segnale", "Stato", "Avviso del", "Prezzo", "Entrata", "Stop", "Obiettivo", "R/R", "Note"];
-  const rigaSegnale = (r) => [nome(r), punti(r), esc(r.stato) + (r.sedute_restanti ? ` (${r.sedute_restanti} sedute)` : ""), data(r.avviso_del),
+  const rigaSegnale = (r) => [nome(r), punti(r), esc(r.stato) + (typeof r.sedute === "number" ? ` (seduta ${r.sedute + 1})` : ""), data(r.avviso_del),
     prezzo(r), num(r.entrata), num(r.stop), num(r.obiettivo), num(r.rr), esc((r.avvisi || []).join("; "))];
   const CORE = ["Titolo", "Punti", "Stato", "Prezzo", "Dal massimo", "Tranche 1 / 2 / 3", "Media 200g", "Criteri", "Avvisi"];
   const rigaCore = (r) => [nome(r), punti(r), esc(r.stato) + (r.zona ? ` (zona ${r.zona})` : ""), prezzo(r),
@@ -18,6 +18,20 @@
     esc(criteri(r.criteri)), esc((r.avvisi || []).join("; "))];
   const ORDINE = { proposta: 0, valida: 1, "da confermare": 2, attesa: 3, "fuori zona": 4 };
   const ordina = (l) => [...l].sort((a, b) => ORDINE[a.stato] - ORDINE[b.stato] || b.punti - a.punti);
+  // filtro per punteggio, uno per tabella; le candelone non hanno punteggio e hanno la loro voce
+  function conFiltro(id, testa, righe, rigaHtml, vuoto, candelone) {
+    const box = document.getElementById(id).closest(".tabella-wrap");
+    const et = document.createElement("label"); et.className = "muted"; et.textContent = "Punteggio: ";
+    const sel = document.createElement("select"); sel.id = "f-" + id;
+    for (const [v, n] of [["0", "tutti"], ["6", "6"], ["5", "5 o più"], ["4", "4 o più"], ["3", "3 o più"], ...(candelone ? [["c", "candelone"]] : [])]) sel.add(new Option(n, v));
+    et.append(sel); box.before(et);
+    const disegna = () => {
+      const v = sel.value;
+      const scelte = righe.filter((r) => (v === "0" ? true : v === "c" ? r.origine === "candelona" : r.origine !== "candelona" && r.punti >= Number(v)));
+      tabella(id, testa, scelte.map(rigaHtml), v === "0" ? vuoto : "Nessun titolo con questo punteggio.");
+    };
+    sel.addEventListener("change", disegna); disegna();
+  }
   // dati e linee della proposta nella finestra del titolo (usati da scheda.js)
   function extraScheda(righe) {
     const out = {};
@@ -46,9 +60,9 @@
       sotto.textContent = d.data ? `Giro del ${data(d.data)}` : "Nessun giro ancora eseguito.";
       window.SchedaExtra = extraScheda(d.righe);
       const di = (l) => ordina(d.righe.filter((r) => r.livello === l));
-      tabella("tab-breve", SEGNALI, di("breve").map(rigaSegnale), "Nessuna proposta: nessun avviso valido.");
-      tabella("tab-medio", SEGNALI, di("medio").map(rigaSegnale), "Nessuna proposta: nessun avviso valido.");
-      tabella("tab-core", CORE, di("core").map(rigaCore), "Nessun dato.");
+      conFiltro("tab-breve", SEGNALI, di("breve"), rigaSegnale, "Nessuna proposta: nessun avviso valido.", true);
+      conFiltro("tab-medio", SEGNALI, di("medio"), rigaSegnale, "Nessuna proposta: nessun avviso valido.", false);
+      conFiltro("tab-core", CORE, di("core"), rigaCore, "Nessun dato.", false);
       tabella("tab-storico", ["Data", "Livello", "Titolo", "Punti", "Prezzo alla proposta"],
         d.storico.map((r) => [data(r.data), LIVELLI[r.livello] || esc(r.livello), nome(r), punti(r), prezzo(r)]), "Nessuna proposta finora.");
     })
