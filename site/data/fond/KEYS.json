@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-23",
+ "aggiornato": "2026-12-30",
  "dati": {
   "beta": 1.219,
   "bilancio_annuale": {
@@ -31,22 +31,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": 1.121,
   "ebitda": 2083000064,
-  "enterpriseToEbitda": 25.693,
+  "enterpriseToEbitda": 24.653,
   "fiftyTwoWeekHigh": 389.93,
   "fiftyTwoWeekLow": 203.08,
   "financialCurrency": "USD",
-  "forwardPE": 18.0946,
+  "forwardPE": 17.3294,
   "freeCashflow": 1285500032,
   "grossMargins": 0.645,
   "industry": "Scientific & Technical Instruments",
   "longBusinessSummary": "Keysight Technologies, Inc. provides electronic design and test solutions in the Americas, Europe, and Asia Pacific. The company operates through Communications Solutions Group and Electronic Industrial Solutions Group segments. It offers electronic design and test software, instrumentation, systems, and related services used in the design, simulation, validation, manufacturing, installation, and optimization of communication systems in wireless, data center ecosystem, enterprise, and aerospace, defense, and government end markets. The company also develops and deploys communications products and services; and operates communications networks. In addition, it provides electronic design, test and simulation software, instrumentation, systems, computer-aided engineering solutions, and related services used in the design, simulation, validation, manufacturing, installation, and optimization of electronic equipment in the automotive and energy, semiconductor solutions, and general…",
   "longName": "Keysight Technologies, Inc.",
-  "marketCap": 53298958336,
+  "marketCap": 51045093376,
   "numberOfAnalystOpinions": 12,
   "operatingCashflow": 1886000000,
   "operatingMargins": 0.2324,
   "payoutRatio": 0.0,
-  "priceToBook": 7.6455,
+  "priceToBook": 7.3222,
   "profitMargins": 0.2114,
   "quickRatio": 1.49,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 382.6667,
   "totalCash": 2916000000,
   "totalDebt": 2756999936,
-  "trailingPE": 35.1923
+  "trailingPE": 33.7042
  },
  "v": 3
 }

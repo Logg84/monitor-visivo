@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-23",
+ "aggiornato": "2026-12-30",
  "dati": {
   "beta": 0.907,
   "bilancio_annuale": {
@@ -31,22 +31,22 @@
   "dividendYield": 2.82,
   "earningsGrowth": 0.028,
   "ebitda": 24768999424,
-  "enterpriseToEbitda": 15.735,
+  "enterpriseToEbitda": 15.731,
   "fiftyTwoWeekHigh": 397.63,
   "fiftyTwoWeekLow": 277.15,
   "financialCurrency": "USD",
-  "forwardPE": 21.1299,
+  "forwardPE": 20.6887,
   "freeCashflow": 11576625152,
   "grossMargins": 0.3261,
   "industry": "Home Improvement Retail",
   "longBusinessSummary": "The Home Depot, Inc. operates as a home improvement retailer in the United States and internationally. It sells various building materials, home improvement products, lawn and garden products, and décor products, as well as facilities maintenance, repair, and operations products. The company also offers installation services for flooring, water heaters, baths, garage doors, cabinets, cabinet makeovers, countertops, sheds, furnaces and central air systems, windows, and window coverings. In addition, it provides tool and equipment rental services. The company serves consumers, such as do-it-yourself homeowners and do-it-for-me customers; and professional renovators/remodelers, general contractors, homebuilders, maintenance professionals, handymen, property managers, building service contractors and specialty tradespeople, such as electricians, landscapers, insulation installers, plumbers, painters, pool contractors, roofers, and wallboard and ceiling installers. It sells its products…",
   "longName": "The Home Depot, Inc.",
-  "marketCap": 330698194944,
+  "marketCap": 323793059840,
   "numberOfAnalystOpinions": 32,
   "operatingCashflow": 18843000832,
   "operatingMargins": 0.1192,
   "payoutRatio": 0.6451,
-  "priceToBook": 18.2394,
+  "priceToBook": 17.8586,
   "profitMargins": 0.0838,
   "quickRatio": 0.252,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 375.6562,
   "totalCash": 1968000000,
   "totalDebt": 61971001344,
-  "trailingPE": 23.2568
+  "trailingPE": 22.7712
  },
  "v": 3
 }

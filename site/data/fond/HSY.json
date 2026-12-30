@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-23",
+ "aggiornato": "2026-12-30",
  "dati": {
   "beta": 0.042,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 4753412992,
   "debito_netto_su_ebitda": 1.52,
   "debtToEquity": 111.37,
-  "dividendYield": 3.44,
+  "dividendYield": 3.24,
   "earningsGrowth": 1.118,
   "ebitda": 3136112896,
-  "enterpriseToEbitda": 12.408,
+  "enterpriseToEbitda": 12.987,
   "fiftyTwoWeekHigh": 239.48,
   "fiftyTwoWeekLow": 156.16,
   "financialCurrency": "USD",
-  "forwardPE": 18.2065,
+  "forwardPE": 18.6024,
   "freeCashflow": 1671246720,
   "grossMargins": 0.4195,
   "industry": "Confectioners",
   "longBusinessSummary": "The Hershey Company, together with its subsidiaries, engages in the manufacture and sale of confectionery products and pantry items in the United States and internationally. It operates through three segments: North America Confectionery, North America Salty Snacks, and International. The company offers chocolate and non-chocolate confectionery products; gum and mint refreshment products, including mints, chewing gums, and bubble gums; protein bars; pantry items, such as baking ingredients, toppings, beverages, and sundae syrups; and snack items comprising spreads, bars, snack bites, mixes, popcorn, and pretzels. It provides its products primarily under the Hershey's, Reese's, Kisses, Jolly Rancher, Almond Joy, Brookside, barkTHINS, Cadbury, Good & Plenty, Heath, Kit Kat, Payday, Rolo, Twizzlers, Sour Strips, Whoppers, York, Ice Breakers, Breath Savers, Bubble Yum, Lily's, SkinnyPop, Pirates Booty, Dot's Homestyle Pretzels, and ONE Bar brands, as well as under the Pelon Pelo Rico,…",
   "longName": "The Hershey Company",
-  "marketCap": 34568626176,
+  "marketCap": 35320295424,
   "numberOfAnalystOpinions": 22,
   "operatingCashflow": 2565356032,
   "operatingMargins": 0.212,
   "payoutRatio": 0.6477,
-  "priceToBook": 7.0896,
+  "priceToBook": 7.2437,
   "profitMargins": 0.1463,
   "quickRatio": 0.574,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 181.5909,
   "totalCash": 676688000,
   "totalDebt": 5430100992,
-  "trailingPE": 19.2179
+  "trailingPE": 19.8801
  },
  "v": 3
 }

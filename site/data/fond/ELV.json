@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-23",
+ "aggiornato": "2026-12-30",
  "dati": {
   "beta": 0.643,
   "bilancio_annuale": {
@@ -22,29 +22,29 @@
   "debito_netto": -7089000448,
   "debito_netto_su_ebitda": -0.81,
   "debtToEquity": 68.663,
-  "dividendYield": 1.87,
+  "dividendYield": 1.74,
   "earningsGrowth": 0.179,
   "ebitda": 8712999936,
-  "enterpriseToEbitda": 8.646,
+  "enterpriseToEbitda": 8.992,
   "fiftyTwoWeekHigh": 450.69,
   "fiftyTwoWeekLow": 274.84,
   "financialCurrency": "USD",
-  "forwardPE": 12.6591,
+  "forwardPE": 12.9454,
   "freeCashflow": 7987125248,
   "grossMargins": 0.2643,
   "industry": "Healthcare Plans",
   "longBusinessSummary": "Elevance Health, Inc., together with its subsidiaries, operates as a health benefits company in the United States. The company operates in four segments: Health Benefits, CarelonRx, Carelon Services, and Corporate & Other. It offers a variety of health plans and services to individual, employer group risk-based and fee-based, BlueCard, Medicare, Medicaid, and FEP members; health products; a broad array of fee-based administrative managed care services; and specialty and other insurance products and services, such as stop loss, dental, vision, and supplemental health insurance benefits. The company also operates in the pharmacy services business; and markets and offers pharmacy services, including home delivery and specialty pharmacies, claims adjudication, formulary management, pharmacy networks, rebate administration, a prescription drug database, and member services, as well as infusion services and injectable therapies through ambulatory infusion centers. In addition, it provides…",
   "longName": "Elevance Health, Inc.",
-  "marketCap": 82835824640,
+  "marketCap": 84709031936,
   "numberOfAnalystOpinions": 21,
   "operatingCashflow": 7596000256,
   "operatingMargins": 0.0398,
   "payoutRatio": 0.2917,
-  "priceToBook": 1.8544,
+  "priceToBook": 1.8964,
   "profitMargins": 0.0255,
   "quickRatio": 1.335,
   "quoteType": "EQUITY",
-  "recommendationKey": "none",
+  "recommendationKey": "buy",
   "returnOnAssets": 0.0401,
   "returnOnEquity": 0.1148,
   "revenueGrowth": 0.014,
@@ -52,7 +52,7 @@
   "targetMeanPrice": 482.3809,
   "totalCash": 37845999616,
   "totalDebt": 30756999168,
-  "trailingPE": 16.2803
+  "trailingPE": 16.6484
  },
  "v": 3
 }

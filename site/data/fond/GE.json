@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-23",
+ "aggiornato": "2026-12-30",
  "dati": {
   "beta": 1.365,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 10785998848,
   "debito_netto_su_ebitda": 0.93,
   "debtToEquity": 115.989,
-  "dividendYield": 0.57,
+  "dividendYield": 0.53,
   "earningsGrowth": 0.089,
   "ebitda": 11616000000,
-  "enterpriseToEbitda": 31.898,
+  "enterpriseToEbitda": 32.482,
   "fiftyTwoWeekHigh": 388.84,
   "fiftyTwoWeekLow": 268.91,
   "financialCurrency": "USD",
-  "forwardPE": 38.1853,
+  "forwardPE": 37.6089,
   "freeCashflow": 6332375040,
   "grossMargins": 0.3006,
   "industry": "Aerospace & Defense",
   "longBusinessSummary": "General Electric Company, doing business as GE Aerospace, designs and produces commercial and defense aircraft engines, integrated engine components, electric power, and aircraft systems. The company operates through two segments, Commercial Engines & Services, and Defense & Propulsion Technologies. The Commercial Engines & Services segment designs, develops, manufactures, maintenance, repair, and overhaul (MRO) services of jet engines and sale of spare parts for commercial airframes, business aviation, and aeroderivative applications. The Defense & Propulsion Technologies designs, develops, manufactures, and services jet engines and avionics and power systems for governments, militaries, and commercial airframers, as well as MRO of engines and the sale of spare parts. This segment also offers aircraft components and systems, such as small turboprop engines, aeroengine mechanical transmissions, turbines, combustors and controls, additive manufacturing, propeller systems, ignition…",
   "longName": "GE Aerospace",
-  "marketCap": 367945646080,
+  "marketCap": 363150868480,
   "numberOfAnalystOpinions": 22,
   "operatingCashflow": 9450999808,
   "operatingMargins": 0.1968,
   "payoutRatio": 0.2023,
-  "priceToBook": 20.9996,
+  "priceToBook": 20.726,
   "profitMargins": 0.1731,
   "quickRatio": 0.639,
   "quoteType": "EQUITY",
@@ -55,10 +55,10 @@
   "returnOnEquity": 0.5017,
   "revenueGrowth": 0.159,
   "sector": "Industrials",
-  "targetMeanPrice": 377.6818,
+  "targetMeanPrice": 379.2727,
   "totalCash": 9802000384,
   "totalDebt": 20587999232,
-  "trailingPE": 40.8337
+  "trailingPE": 40.7219
  },
  "v": 3
 }

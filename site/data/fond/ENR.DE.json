@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-23",
+ "aggiornato": "2026-12-30",
  "dati": {
   "beta": 1.868,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": -8180999680,
   "debito_netto_su_ebitda": -1.26,
   "debtToEquity": 25.393,
-  "dividendYield": 0.52,
+  "dividendYield": 0.51,
   "earningsGrowth": 6.734,
   "ebitda": 6480000000,
-  "enterpriseToEbitda": 16.558,
+  "enterpriseToEbitda": 16.962,
   "fiftyTwoWeekHigh": 191.66,
   "fiftyTwoWeekLow": 110.92,
   "financialCurrency": "EUR",
-  "forwardPE": 15.4352,
+  "forwardPE": 15.5028,
   "freeCashflow": 6508874752,
   "grossMargins": 0.2226,
   "industry": "Specialty Industrial Machinery",
-  "longBusinessSummary": "Siemens Energy AG operates as an energy technology company worldwide. It operates through Gas Services, Grid Technologies, Transformation of Industry, and Siemens Gamesa segments. The company provides gas and steam turbines, generators, and heat pumps, as well as performance enhancement, maintenance, digitalization, and consulting services for central and distributed power generation; and high voltage direct current transmission systems, offshore wind farm grid connections, transformers, flexible alternating current transmission systems, high voltage substations, air and gas-insulated switchgears, circuit breakers, capacitor, digital grid solutions and components, components and cyber security, and transformers and storage solutions. It also offers electrolyzers, industrial steam turbines, industrial generators, turbo and reciprocating compressors, drive systems and solutions, batteries and fuel cells, and other systems and solutions, as well as service and digital offerings; onshore…",
+  "longBusinessSummary": "Siemens Energy AG operates as an energy technology company worldwide. It operates through four segments: Gas Services, Grid Technologies, Transformation of Industry, and Siemens Gamesa. The company provides gas and steam turbines, generators, and heat pumps, as well as performance enhancement, maintenance, digitalization, and consulting services for central and distributed power generation; and high voltage direct current transmission systems, offshore wind farm grid connections, transformers, flexible alternating current transmission systems, high voltage substations, air and gas-insulated switchgears, circuit breakers, capacitor, digital grid solutions and components, components and cyber security, and transformers and storage solutions. It also offers electrolyzers, industrial steam turbines, industrial generators, turbo and reciprocating compressors, drive systems and solutions, batteries and fuel cells, and other systems and solutions, as well as service and digital offerings;…",
   "longName": "Siemens Energy AG",
-  "marketCap": 114963857408,
+  "marketCap": 117585084416,
   "numberOfAnalystOpinions": 28,
   "operatingCashflow": 9957999616,
   "operatingMargins": 0.1154,
   "payoutRatio": 0.1602,
-  "priceToBook": 10.2802,
+  "priceToBook": 10.4933,
   "profitMargins": 0.0855,
   "quickRatio": 0.586,
   "quoteType": "EQUITY",
@@ -55,10 +55,10 @@
   "returnOnEquity": 0.3688,
   "revenueGrowth": 0.23,
   "sector": "Industrials",
-  "targetMeanPrice": 189.1389,
+  "targetMeanPrice": 190.065,
   "totalCash": 11155999744,
   "totalDebt": 2975000064,
-  "trailingPE": 31.3135
+  "trailingPE": 32.0275
  },
  "v": 3
 }

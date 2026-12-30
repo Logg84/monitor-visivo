@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-23",
+ "aggiornato": "2026-12-30",
  "dati": {
   "beta": 0.865,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 3853800128,
   "debito_netto_su_ebitda": 2.51,
   "debtToEquity": 96.122,
-  "dividendYield": 0.78,
+  "dividendYield": 0.76,
   "earningsGrowth": 0.284,
   "ebitda": 1537100032,
-  "enterpriseToEbitda": 13.097,
-  "fiftyTwoWeekHigh": 94.62,
+  "enterpriseToEbitda": 13.189,
+  "fiftyTwoWeekHigh": 95.04,
   "fiftyTwoWeekLow": 56.84,
   "financialCurrency": "EUR",
-  "forwardPE": 19.7748,
+  "forwardPE": 19.903,
   "freeCashflow": 339562496,
   "grossMargins": 0.2313,
   "industry": "Diagnostics & Research",
   "longBusinessSummary": "Eurofins Scientific SE, together with its subsidiaries, provides various analytical testing and laboratory services worldwide. It provides services, such as agroscience, including biological assessment, consumer and human, environmental safety, product chemistry, regulatory consultancy, and seed services; agro testing; assurance, including sustainability, audit, certification, quality inspection, QA-QC programme, and food and dietary supplement labelling services; biopharma, and clinical diagnostics. The company also offers consumer product testing, which include sustainability, testing, certifications and approvals, expert services and regulatory, inspections, audits, consumer research and sensory evaluation, and training courses; cosmetics and personal care; and electrical and electronics laboratories services. In addition, it provides environment testing, including maritime, water, air, soil, building material, pollution, waste, fuel/oil, microplastics, and radioactivity testing;…",
   "longName": "Eurofins Scientific SE",
-  "marketCap": 16094321664,
+  "marketCap": 16176384000,
   "numberOfAnalystOpinions": 14,
   "operatingCashflow": 1486800000,
   "operatingMargins": 0.1408,
   "payoutRatio": 0.25,
-  "priceToBook": 4.5142,
+  "priceToBook": 4.5373,
   "profitMargins": 0.0717,
   "quickRatio": 0.874,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 78.2786,
   "totalCash": 617800000,
   "totalDebt": 4471600128,
-  "trailingPE": 32.6875
+  "trailingPE": 32.8542
  },
  "v": 3
 }

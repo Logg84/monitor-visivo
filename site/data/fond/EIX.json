@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-23",
+ "aggiornato": "2026-12-30",
  "dati": {
   "beta": 0.522,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 42543001408,
   "debito_netto_su_ebitda": 5.26,
   "debtToEquity": 219.575,
-  "dividendYield": 5.87,
+  "dividendYield": 5.73,
   "earningsGrowth": -0.134,
   "ebitda": 8088999936,
-  "enterpriseToEbitda": 8.51,
+  "enterpriseToEbitda": 8.551,
   "fiftyTwoWeekHigh": 81.62,
   "fiftyTwoWeekLow": 51.1,
   "financialCurrency": "USD",
-  "forwardPE": 9.9108,
+  "forwardPE": 9.9028,
   "freeCashflow": -176124992,
   "grossMargins": 0.5944,
   "industry": "Utilities - Regulated Electric",
   "longBusinessSummary": "Edison International, through its subsidiaries, engages in the generation and distribution of electric power. The company supplies and delivers through its electrical infrastructure to an approximately 50,000 square-mile area of southern, central, and coastal California. It serves residential, commercial, industrial, public authorities, agricultural, street lighting, and other sectors. The company's distribution network consists of approximately 13,000 circuit-miles of lines ranging from 55 kV to 500 kV and approximately 80 transmission substations; and approximately 38,000 circuit-miles of overhead lines, approximately 32,000 circuit-miles of underground lines, and approximately 730 distribution substations. Edison International was founded in 1886 and is based in Rosemead, California.",
   "longName": "Edison International",
-  "marketCap": 24764905472,
+  "marketCap": 24730273792,
   "numberOfAnalystOpinions": 14,
   "operatingCashflow": 6965000192,
   "operatingMargins": 0.2815,
   "payoutRatio": 0.373,
-  "priceToBook": 1.3908,
+  "priceToBook": 1.3889,
   "profitMargins": 0.196,
   "quickRatio": 0.392,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 63.8214,
   "totalCash": 171000000,
   "totalDebt": 42714001408,
-  "trailingPE": 6.8541
+  "trailingPE": 6.8372
  },
  "v": 3
 }

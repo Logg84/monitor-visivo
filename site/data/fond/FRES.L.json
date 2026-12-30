@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-23",
+ "aggiornato": "2026-12-30",
  "dati": {
   "beta": 0.779,
   "bilancio_annuale": {
@@ -28,14 +28,14 @@
   "debito_netto": -1649632960,
   "debito_netto_su_ebitda": -0.41,
   "debtToEquity": 15.394,
-  "dividendYield": 4.9,
+  "dividendYield": 4.89,
   "earningsGrowth": 2.276,
   "ebitda": 4027734016,
-  "enterpriseToEbitda": 3.889,
+  "enterpriseToEbitda": 3.85,
   "fiftyTwoWeekHigh": 4472.0,
   "fiftyTwoWeekLow": 2076.0,
   "financialCurrency": "USD",
-  "forwardPE": 11.743,
+  "forwardPE": 11.6354,
   "freeCashflow": 1999836928,
   "grossMargins": 0.6649,
   "industry": "Other Precious Metals & Mining",
@@ -45,7 +45,7 @@
   "operatingCashflow": 2742927872,
   "operatingMargins": 0.5938,
   "payoutRatio": 0.4134,
-  "priceToBook": 4.4172,
+  "priceToBook": 4.3767,
   "profitMargins": 0.3795,
   "quickRatio": 5.525,
   "quoteType": "EQUITY",
@@ -54,10 +54,10 @@
   "returnOnEquity": 0.5298,
   "revenueGrowth": 0.747,
   "sector": "Basic Materials",
-  "targetMeanPrice": 3091.9001,
+  "targetMeanPrice": 3104.167,
   "totalCash": 2503113984,
   "totalDebt": 853481024,
-  "trailingPE": 10.0087
+  "trailingPE": 9.8312
  },
  "v": 3
 }

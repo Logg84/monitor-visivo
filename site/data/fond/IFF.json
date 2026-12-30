@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-23",
+ "aggiornato": "2026-12-30",
  "dati": {
   "beta": 0.894,
   "bilancio_annuale": {
@@ -30,22 +30,22 @@
   "debtToEquity": 51.377,
   "dividendYield": 2.02,
   "ebitda": 1867000064,
-  "enterpriseToEbitda": 14.036,
+  "enterpriseToEbitda": 14.165,
   "fiftyTwoWeekHigh": 95.27,
   "fiftyTwoWeekLow": 65.49,
   "financialCurrency": "USD",
-  "forwardPE": 20.3541,
+  "forwardPE": 20.3308,
   "freeCashflow": -2204375040,
   "grossMargins": 0.3627,
   "industry": "Specialty Chemicals",
   "longBusinessSummary": "International Flavors & Fragrances Inc., together with its subsidiaries, manufactures and markets food, beverage, health and biosciences, scent, and complementary adjacent products in the United States, and internationally. It operates in through Taste, Food Ingredients, Health & Biosciences, and Scent segments. The Taste segment offers savory products such as soups, sauces, meat, fish, poultry, snacks; beverages consists of juice drinks, carbonated or flavored beverages, spirits; sweets comprising, bakery products, candy, cereal, chewing gum; and dairy products, such as yogurt, ice cream, cheese, and other products, as well as spices and seasoning ingredients for meat, food service, convenience, alternative protein and culinary products. The Food Ingredients segment provides natural, artificial, and plant-based specialty food ingredients; natural antioxidants and anti-microbials used for natural food preservation and shelf-life extension for beverages, cosmetic and healthcare…",
   "longName": "International Flavors & Fragrances Inc.",
-  "marketCap": 19658221568,
+  "marketCap": 19635685376,
   "numberOfAnalystOpinions": 17,
   "operatingCashflow": 1138000000,
   "operatingMargins": 0.0813,
   "payoutRatio": 0.6226,
-  "priceToBook": 1.4827,
+  "priceToBook": 1.481,
   "profitMargins": 0.0168,
   "quickRatio": 0.374,
   "quoteType": "EQUITY",
@@ -57,7 +57,7 @@
   "targetMeanPrice": 98.4118,
   "totalCash": 272000000,
   "totalDebt": 6828000256,
-  "trailingPE": 224.3143
+  "trailingPE": 224.0571
  },
  "v": 3
 }

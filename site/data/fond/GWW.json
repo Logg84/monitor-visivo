@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-23",
+ "aggiornato": "2026-12-30",
  "dati": {
   "beta": 0.931,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 2300000000,
   "debito_netto_su_ebitda": 0.69,
   "debtToEquity": 64.753,
-  "dividendYield": 0.71,
+  "dividendYield": 0.7,
   "earningsGrowth": 1.029,
   "ebitda": 3347000064,
-  "enterpriseToEbitda": 20.546,
+  "enterpriseToEbitda": 20.85,
   "fiftyTwoWeekHigh": 1521.41,
   "fiftyTwoWeekLow": 996.28,
   "financialCurrency": "USD",
-  "forwardPE": 27.36,
+  "forwardPE": 27.2276,
   "freeCashflow": 1331750016,
   "grossMargins": 0.3943,
   "industry": "Industrial Distribution",
   "longBusinessSummary": "W.W. Grainger, Inc., together with its subsidiaries, distributes maintenance, repair, and operating products and services primarily in North America, Japan, and the United Kingdom. The company operates through two segments, High-Touch Solutions North America and Endless Assortment. It provides safety, security, material handling and storage equipment, pumps and plumbing equipment, cleaning and maintenance, and metalworking and hand tools. The company also offers technical support and inventory management services. It serves smaller businesses to large corporations, government entities, and other institutions, as well as commercial, healthcare, and manufacturing industries through sales and service representatives, and electronic and ecommerce channels. W.W. Grainger, Inc. was founded in 1927 and is headquartered in Lake Forest, Illinois.",
   "longName": "W.W. Grainger, Inc.",
-  "marketCap": 66773360640,
+  "marketCap": 66450341888,
   "numberOfAnalystOpinions": 14,
   "operatingCashflow": 2239000064,
   "operatingMargins": 0.1594,
   "payoutRatio": 0.2087,
-  "priceToBook": 15.4058,
+  "priceToBook": 15.3313,
   "profitMargins": 0.1117,
   "quickRatio": 1.534,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 1493.5,
   "totalCash": 768000000,
   "totalDebt": 3068000000,
-  "trailingPE": 31.3415
+  "trailingPE": 31.1898
  },
  "v": 3
 }

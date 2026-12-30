@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-23",
+ "aggiornato": "2026-12-30",
  "dati": {
   "beta": 1.298,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 10036000128,
   "debito_netto_su_ebitda": 2.23,
   "debtToEquity": 78.074,
-  "dividendYield": 1.14,
+  "dividendYield": 1.13,
   "earningsGrowth": -0.401,
   "ebitda": 4510000128,
-  "enterpriseToEbitda": 20.978,
+  "enterpriseToEbitda": 21.064,
   "fiftyTwoWeekHigh": 160.41,
   "fiftyTwoWeekLow": 108.41,
   "financialCurrency": "USD",
-  "forwardPE": 19.208,
+  "forwardPE": 19.0059,
   "freeCashflow": 2748624896,
   "grossMargins": 0.3707,
   "industry": "Building Products & Equipment",
   "longBusinessSummary": "Johnson Controls International plc, together with its subsidiaries, engages in engineering, manufacturing, commissioning, and retrofitting building products and systems in the Americas, Europe, the Middle East, Africa, and the Asia-Pacific. The company designs, manufactures, sells, installs, and services heating, ventilating, air conditioning, controls, building management, refrigeration, integrated electronic security, and integrated fire detection and suppression systems, as well as digital solutions. It also provides energy solutions and technical services, including inspection, scheduled maintenance, and repair and replacement of mechanical and control systems, as well as data-driven building solutions. It serves airport, commercial real estate, data centers, federal government, healthcare, higher education, hospitality, industrial and manufacturing, K-12 education, local government, marine and navy, pharmaceutical, public and affordable housing, sports and entertainment, and…",
   "longName": "Johnson Controls International plc",
-  "marketCap": 85624496128,
+  "marketCap": 84946272256,
   "numberOfAnalystOpinions": 21,
   "operatingCashflow": 3774000128,
   "operatingMargins": 0.1502,
   "payoutRatio": 0.339,
-  "priceToBook": 6.3024,
+  "priceToBook": 6.2524,
   "profitMargins": 0.1112,
   "quickRatio": 0.651,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 168.5238,
   "totalCash": 618000000,
   "totalDebt": 10654000128,
-  "trailingPE": 30.2246
+  "trailingPE": 29.9852
  },
  "v": 3
 }

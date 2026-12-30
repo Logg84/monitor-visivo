@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-23",
+ "aggiornato": "2026-12-30",
  "dati": {
   "beta": 1.189,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": -12616000256,
   "debito_netto_su_ebitda": -2.5,
   "debtToEquity": 29.893,
-  "dividendYield": 0.5,
+  "dividendYield": 0.49,
   "earningsGrowth": 1.933,
   "ebitda": 5047000064,
-  "enterpriseToEbitda": 39.641,
+  "enterpriseToEbitda": 40.17,
   "fiftyTwoWeekHigh": 1195.94,
   "fiftyTwoWeekLow": 617.11,
   "financialCurrency": "USD",
-  "forwardPE": 30.833,
+  "forwardPE": 30.4267,
   "freeCashflow": 22098874368,
   "grossMargins": 0.2179,
   "industry": "Specialty Industrial Machinery",
   "longBusinessSummary": "GE Vernova Inc., an energy company, engages in the provision of various products and services that generate, transfer, orchestrate, convert, and store electricity in the United States, Europe, Asia, the Middle East, and Africa. The company operates through three segments: Power, Wind, and Electrification. The Power segment designs, manufactures, and services gas, nuclear, hydro, and steam technologies. It serves industrial, government, and other customers. The Wind segment offers wind generation technologies, including onshore and offshore wind turbines and blades. The Electrification segment provides grid solutions; power conversion; electrification software; and solar and storage solutions technologies required for the transmission, distribution, conversion, storage, and orchestration of electricity from point of generation to point of consumption. The company was incorporated in 2023 and is headquartered in Cambridge, Massachusetts.",
   "longName": "GE Vernova Inc.",
-  "marketCap": 215650942976,
+  "marketCap": 213607628800,
   "numberOfAnalystOpinions": 33,
   "operatingCashflow": 19215998976,
   "operatingMargins": 0.0822,
   "payoutRatio": 0.0459,
-  "priceToBook": 18.9468,
+  "priceToBook": 18.7673,
   "profitMargins": 0.2354,
   "quickRatio": 0.565,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 1097.464,
   "totalCash": 16364000256,
   "totalDebt": 3748000000,
-  "trailingPE": 21.3907
+  "trailingPE": 21.188
  },
  "v": 3
 }

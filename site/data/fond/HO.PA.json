@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-23",
+ "aggiornato": "2026-12-30",
  "dati": {
   "beta": 0.103,
   "bilancio_annuale": {
@@ -28,29 +28,29 @@
   "debito_netto": 519200256,
   "debito_netto_su_ebitda": 0.17,
   "debtToEquity": 69.537,
-  "dividendYield": 1.44,
+  "dividendYield": 1.4,
   "earningsGrowth": -0.27,
   "ebitda": 3067800064,
-  "enterpriseToEbitda": 18.945,
-  "fiftyTwoWeekHigh": 284.0,
+  "enterpriseToEbitda": 19.387,
+  "fiftyTwoWeekHigh": 288.5,
   "fiftyTwoWeekLow": 211.9,
   "financialCurrency": "EUR",
-  "forwardPE": 22.9184,
+  "forwardPE": 23.3149,
   "freeCashflow": 4252849920,
   "grossMargins": 0.2686,
   "industry": "Aerospace & Defense",
   "longBusinessSummary": "Thales S.A. provides various solutions in the defence and security, aerospace and space, and digital identity and security markets worldwide. The company offers advance air defence systems, combat systems, defence onboard electronics c4isr solutions, command and control solutions, mission and surveillance systems, airborne optronics, and airspace protection solutions; collaborative combat, intelligence, connectivity and cloud, country and force protection, military vehicle, collaborative artillery, and augmented soldier solutions; robotics and drones; above-water combat, unmanned maritime, and underwater warfare systems; naval support and services; and joint systems. It also provides mission-critical and radio communications; cyber defence and electronic warfare solutions; protection systems; unmanned aerial vehicle systems; digital transformation services; and Geonav IoT for real-time indoor/outdoor precise navigations. In addition, it offers digital identity and security solutions…",
   "longName": "Thales S.A.",
-  "marketCap": 58210697216,
+  "marketCap": 59217874944,
   "numberOfAnalystOpinions": 19,
   "operatingCashflow": 4685300224,
   "operatingMargins": 0.104,
   "payoutRatio": 0.5372,
-  "priceToBook": 7.2671,
+  "priceToBook": 7.3929,
   "profitMargins": 0.0655,
   "quickRatio": 0.572,
   "quoteType": "EQUITY",
-  "recommendationKey": "buy",
+  "recommendationKey": "none",
   "returnOnAssets": 0.0376,
   "returnOnEquity": 0.1935,
   "revenueGrowth": 0.067,
@@ -58,7 +58,7 @@
   "targetMeanPrice": 286.3158,
   "totalCash": 5056099840,
   "totalDebt": 5575300096,
-  "trailingPE": 38.6885
+  "trailingPE": 39.6832
  },
  "v": 3
 }

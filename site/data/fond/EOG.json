@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-23",
+ "aggiornato": "2026-12-30",
  "dati": {
   "beta": 0.299,
   "bilancio_annuale": {
@@ -22,25 +22,25 @@
   "debito_netto": 2515000320,
   "debito_netto_su_ebitda": 0.16,
   "debtToEquity": 24.96,
-  "dividendYield": 3.17,
+  "dividendYield": 2.92,
   "earningsGrowth": 0.974,
   "ebitda": 16060999680,
-  "enterpriseToEbitda": 4.882,
+  "enterpriseToEbitda": 5.013,
   "fiftyTwoWeekHigh": 165.93,
   "fiftyTwoWeekLow": 102.28,
   "financialCurrency": "USD",
-  "forwardPE": 8.8276,
+  "forwardPE": 9.014,
   "freeCashflow": 5560249856,
   "grossMargins": 0.6298,
   "industry": "Oil & Gas E&P",
   "longBusinessSummary": "EOG Resources, Inc., together with its subsidiaries, explores for, develops, produces, and markets crude oil, natural gas liquids, and natural gas in producing basins in the United States, the Republic of Trinidad and Tobago, and internationally. The company also offers crude oil and condensate, and gathering, processing and marketing. The company was formerly known as Enron Oil & Gas Company. EOG Resources, Inc. was incorporated in 1985 and is headquartered in Houston, Texas.",
   "longName": "EOG Resources, Inc.",
-  "marketCap": 75890532352,
+  "marketCap": 77492658176,
   "numberOfAnalystOpinions": 30,
   "operatingCashflow": 14060000256,
   "operatingMargins": 0.3547,
   "payoutRatio": 0.2634,
-  "priceToBook": 2.2991,
+  "priceToBook": 2.3476,
   "profitMargins": 0.2806,
   "quickRatio": 1.638,
   "quoteType": "EQUITY",
@@ -52,7 +52,7 @@
   "targetMeanPrice": 164.9333,
   "totalCash": 5746999808,
   "totalDebt": 8262000128,
-  "trailingPE": 9.2698
+  "trailingPE": 9.4655
  },
  "v": 3
 }

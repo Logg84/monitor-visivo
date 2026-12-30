@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-23",
+ "aggiornato": "2026-12-30",
  "dati": {
   "beta": 0.233,
   "bilancio_annuale": {
@@ -28,29 +28,29 @@
   "debito_netto": 7426000256,
   "debito_netto_su_ebitda": 2.61,
   "debtToEquity": 50.195,
-  "dividendYield": 2.03,
+  "dividendYield": 2.02,
   "earningsGrowth": -0.045,
   "ebitda": 2848000000,
-  "enterpriseToEbitda": 13.987,
+  "enterpriseToEbitda": 13.934,
   "fiftyTwoWeekHigh": 433.6,
   "fiftyTwoWeekLow": 310.5,
   "financialCurrency": "GBP",
-  "forwardPE": 16.3677,
+  "forwardPE": 16.2913,
   "freeCashflow": 1801750016,
   "grossMargins": 0.6557,
   "industry": "Drug Manufacturers - Specialty & Generic",
   "longBusinessSummary": "Haleon plc, together with its subsidiaries, engages in the research, development, manufacture, and sale of various consumer healthcare products in North America, Europe, the Middle East, Africa, Latin America, and the Asia Pacific. The company offers oral health products, such as toothpastes, mouth washes, and denture care products under the Sensodyne, Polident, Parodontax, and Biotene brands; and vitamins, minerals, and supplements under Centrum, Emergen-C, Caltrate brands. It also provides various over-the-counter products comprising nasal drops, and cold, flu, and allergy relief products under Theraflu, and Flonase brands for respiratory issues; and pain relief products under Voltaren, Panadol, and Advil brands; and antacids and antihistamine products under TUMS, ENO, and Fenistil brands for digestive health and other issues. Haleon plc has a collaboration agreement with Microsoft to scale digital, data and AI capabilities across the business and accelerate delivery of its global…",
   "longName": "Haleon plc",
-  "marketCap": 31798452224,
+  "marketCap": 31664394240,
   "numberOfAnalystOpinions": 17,
   "operatingCashflow": 2651000064,
   "operatingMargins": 0.2348,
   "payoutRatio": 0.3923,
-  "priceToBook": 1.9745,
+  "priceToBook": 1.9653,
   "profitMargins": 0.1455,
   "quickRatio": 0.508,
   "quoteType": "EQUITY",
-  "recommendationKey": "buy",
+  "recommendationKey": "none",
   "returnOnAssets": 0.0508,
   "returnOnEquity": 0.1009,
   "revenueGrowth": 0.022,
@@ -58,7 +58,7 @@
   "targetMeanPrice": 378.0,
   "totalCash": 826000000,
   "totalDebt": 8252000256,
-  "trailingPE": 20.2278
+  "trailingPE": 20.1333
  },
  "v": 3
 }

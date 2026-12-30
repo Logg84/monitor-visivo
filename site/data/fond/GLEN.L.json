@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-23",
+ "aggiornato": "2026-12-30",
  "dati": {
   "beta": 0.601,
   "bilancio_annuale": {
@@ -28,24 +28,24 @@
   "debito_netto": 41995999232,
   "debito_netto_su_ebitda": 3.32,
   "debtToEquity": 124.234,
-  "dividendYield": 2.63,
+  "dividendYield": 2.59,
   "ebitda": 12650000384,
-  "enterpriseToEbitda": 7.433,
+  "enterpriseToEbitda": 7.489,
   "fiftyTwoWeekHigh": 707.2,
-  "fiftyTwoWeekLow": 393.038,
+  "fiftyTwoWeekLow": 396.68,
   "financialCurrency": "USD",
-  "forwardPE": 10.7836,
+  "forwardPE": 10.9185,
   "freeCashflow": 3196499968,
   "grossMargins": 0.034,
   "industry": "Other Industrial Metals & Mining",
   "longBusinessSummary": "Glencore plc engages in the production, refinement, processing, storage, transport, and marketing of metals and minerals, and energy products in the Americas, Europe, Asia, Africa, and Oceania. The company operates in two segments, Marketing Activities and Industrial Activities. It engages in the production and marketing of copper, cobalt, lead, nickel, zinc, chrome ore, ferrochrome, vanadium, aluminum, alumina, and iron ore; and coal, crude oil, refined products, and natural gas, as well as oil exploration and production and refining and distribution. The company is also involved in marketing and distributing physical commodities sourced from third party producers to industrial consumers, including the battery, electronic, construction, automotive, steel, energy, and oil industries. In addition, the company provides financing, logistics, and other services to producers and consumers of commodities. Glencore plc was founded in 1974 and is headquartered in Baar, Switzerland.",
   "longName": "Glencore plc",
-  "marketCap": 56620601344,
+  "marketCap": 57326608384,
   "numberOfAnalystOpinions": 20,
   "operatingCashflow": 5413000192,
   "operatingMargins": 0.0239,
   "payoutRatio": 0.2991,
-  "priceToBook": 1.8281,
+  "priceToBook": 1.8509,
   "profitMargins": 0.0178,
   "quickRatio": 0.325,
   "quoteType": "EQUITY",
@@ -54,10 +54,10 @@
   "returnOnEquity": 0.1604,
   "revenueGrowth": 0.486,
   "sector": "Basic Materials",
-  "targetMeanPrice": 666.5422,
+  "targetMeanPrice": 669.202,
   "totalCash": 3736999936,
   "totalDebt": 45732999168,
-  "trailingPE": 14.2706
+  "trailingPE": 14.4485
  },
  "v": 3
 }

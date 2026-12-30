@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-23",
+ "aggiornato": "2026-12-30",
  "dati": {
   "beta": 0.819,
   "bilancio_annuale": {
@@ -28,14 +28,14 @@
   "debito_netto": 1507400064,
   "debito_netto_su_ebitda": 1.21,
   "debtToEquity": 60.139,
-  "dividendYield": 1.82,
+  "dividendYield": 1.76,
   "earningsGrowth": 0.301,
   "ebitda": 1240946048,
-  "enterpriseToEbitda": 15.939,
-  "fiftyTwoWeekHigh": 180.1,
+  "enterpriseToEbitda": 16.201,
+  "fiftyTwoWeekHigh": 182.1,
   "fiftyTwoWeekLow": 110.0,
   "financialCurrency": "EUR",
-  "forwardPE": 19.279,
+  "forwardPE": 19.3968,
   "freeCashflow": 700344128,
   "grossMargins": 1.0,
   "industry": "Financial Data & Stock Exchanges",
@@ -45,7 +45,7 @@
   "operatingCashflow": 979059968,
   "operatingMargins": 0.5483,
   "payoutRatio": 0.4344,
-  "priceToBook": 3.7612,
+  "priceToBook": 3.7842,
   "profitMargins": 0.362,
   "quickRatio": 0.005,
   "quoteType": "EQUITY",
@@ -57,7 +57,7 @@
   "targetMeanPrice": 183.8889,
   "totalCash": 1529500032,
   "totalDebt": 3036900096,
-  "trailingPE": 24.4565
+  "trailingPE": 24.606
  },
  "v": 3
 }

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-23",
+ "aggiornato": "2026-12-30",
  "dati": {
   "beta": 1.102,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 4153000192,
   "debito_netto_su_ebitda": 2.42,
   "debtToEquity": 86.104,
-  "dividendYield": 3.33,
+  "dividendYield": 3.27,
   "earningsGrowth": -0.565,
   "ebitda": 1714000000,
-  "enterpriseToEbitda": 12.182,
+  "enterpriseToEbitda": 12.322,
   "fiftyTwoWeekHigh": 26.21,
   "fiftyTwoWeekLow": 17.63,
   "financialCurrency": "USD",
-  "forwardPE": 20.5345,
+  "forwardPE": 20.6456,
   "freeCashflow": 1364499968,
   "grossMargins": 0.2946,
   "industry": "REIT - Hotel & Motel",
   "longBusinessSummary": "Host Hotels & Resorts, Inc., is the largest lodging real estate investment trust. The Company currently owns 72 properties in the United States and five properties internationally totaling approximately 41,800 rooms. The Company also holds non-controlling interests in seven domestic joint ventures. Host Hotels & Resorts, Inc. was established in 1927 and was incorporated in Maryland.",
   "longName": "Host Hotels & Resorts, Inc.",
-  "marketCap": 16697073664,
+  "marketCap": 16787364864,
   "numberOfAnalystOpinions": 20,
   "operatingCashflow": 1732999936,
   "operatingMargins": 0.1497,
   "payoutRatio": 0.5926,
-  "priceToBook": 2.5972,
+  "priceToBook": 2.6113,
   "profitMargins": 0.1497,
   "quickRatio": 5.392,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 27.0875,
   "totalCash": 1492000000,
   "totalDebt": 5645000192,
-  "trailingPE": 17.6765
+  "trailingPE": 17.7721
  },
  "v": 3
 }

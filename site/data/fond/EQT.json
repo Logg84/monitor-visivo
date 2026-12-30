@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-23",
+ "aggiornato": "2026-12-30",
  "dati": {
   "beta": 0.689,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 5473836936,
   "debito_netto_su_ebitda": 0.82,
   "debtToEquity": 19.134,
-  "dividendYield": 1.49,
+  "dividendYield": 1.43,
   "earningsGrowth": -0.17,
   "ebitda": 6649274880,
-  "enterpriseToEbitda": 5.911,
+  "enterpriseToEbitda": 5.843,
   "fiftyTwoWeekHigh": 68.24,
   "fiftyTwoWeekLow": 45.33,
   "financialCurrency": "USD",
-  "forwardPE": 15.3078,
+  "forwardPE": 14.9334,
   "freeCashflow": 2391977472,
   "grossMargins": 0.804,
   "industry": "Oil & Gas E&P",
   "longBusinessSummary": "EQT Corporation engages in the exploration, production, gathering, and transmission of hydrocarbons and natural gas. The company sells natural gas, natural gas liquids, and oil to marketers, utilities, and industrial customers located in the Appalachian Basin. It also provides marketing services and contractual pipeline capacity management services, as well as engages in risk management and hedging activities. In addition, it owns and operates propane storage and distribution terminals. The company was formerly known as Equitable Resources Inc. and changed its name to EQT Corporation in February 2009. EQT Corporation was founded in 1888 and is headquartered in Canonsburg, Pennsylvania.",
   "longName": "EQT Corporation",
-  "marketCap": 30176505856,
+  "marketCap": 29438357504,
   "numberOfAnalystOpinions": 24,
   "operatingCashflow": 6311718912,
   "operatingMargins": 0.4369,
   "payoutRatio": 0.1564,
-  "priceToBook": 1.185,
+  "priceToBook": 1.156,
   "profitMargins": 0.2901,
   "quickRatio": 0.513,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 64.9583,
   "totalCash": 78715000,
   "totalDebt": 5552551936,
-  "trailingPE": 10.9388
+  "trailingPE": 11.1517
  },
  "v": 3
 }

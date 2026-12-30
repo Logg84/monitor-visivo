@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-23",
+ "aggiornato": "2026-12-30",
  "dati": {
   "beta": 0.732,
   "bilancio_annuale": {
@@ -28,14 +28,14 @@
   "debito_netto": 10124999936,
   "debito_netto_su_ebitda": 3.27,
   "debtToEquity": 57.044,
-  "dividendYield": 2.09,
+  "dividendYield": 2.01,
   "earningsGrowth": 0.065,
   "ebitda": 3097400064,
-  "enterpriseToEbitda": 12.813,
+  "enterpriseToEbitda": 12.803,
   "fiftyTwoWeekHigh": 54.64,
   "fiftyTwoWeekLow": 35.11,
   "financialCurrency": "EUR",
-  "forwardPE": 13.5439,
+  "forwardPE": 13.847,
   "freeCashflow": 352750016,
   "grossMargins": 0.2597,
   "industry": "Medical Care Facilities",
@@ -45,7 +45,7 @@
   "operatingCashflow": 2710000128,
   "operatingMargins": 0.0993,
   "payoutRatio": 0.3723,
-  "priceToBook": 1.4314,
+  "priceToBook": 1.4278,
   "profitMargins": 0.0656,
   "quickRatio": 0.817,
   "quoteType": "EQUITY",
@@ -57,7 +57,7 @@
   "targetMeanPrice": 61.6,
   "totalCash": 1715000064,
   "totalDebt": 11840000000,
-  "trailingPE": 18.417
+  "trailingPE": 18.4362
  },
  "v": 3
 }

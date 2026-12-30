@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-23",
+ "aggiornato": "2026-12-30",
  "dati": {
   "beta": 0.676,
   "bilancio_annuale": {
@@ -28,24 +28,24 @@
   "debito_netto": 3104199936,
   "debito_netto_su_ebitda": 2.8,
   "debtToEquity": 54.244,
-  "dividendYield": 2.45,
+  "dividendYield": 2.43,
   "ebitda": 1110099968,
-  "enterpriseToEbitda": 14.274,
+  "enterpriseToEbitda": 14.215,
   "fiftyTwoWeekHigh": 942.8,
   "fiftyTwoWeekLow": 719.0,
   "financialCurrency": "GBP",
-  "forwardPE": 14.0349,
+  "forwardPE": 14.0296,
   "freeCashflow": 902200000,
   "grossMargins": 0.367,
   "industry": "Publishing",
   "longBusinessSummary": "Informa plc operates as an international events, digital services, and academic research company in the United Kingdom, Continental Europe, North America, China, and internationally. It operates through five segments: Informa Markets, Informa Connect, Informa Festivals, Taylor & Francis, and Infroma TechTarget. The Informa Markets segment enable buyers, sellers, and decision makers to meet, discover, and showcase new products in various specialist markets, as well as delivers live events, including annual business-to-business exhibitions, specialist content, and services that help buyers and suppliers connect digitally comprising lead and demand generation solutions. Its Informa Connect segment delivers digital content; and creates content-led live and on demand events and experiences for professionals in finance, life sciences, foodservice, and other specialist markets through in-person, live, and online platforms that enables businesses and professionals to meet, network, discuss,…",
   "longName": "Informa plc",
-  "marketCap": 12520900608,
+  "marketCap": 12450253824,
   "numberOfAnalystOpinions": 15,
   "operatingCashflow": 843100032,
   "operatingMargins": 0.186,
   "payoutRatio": 1.2866,
-  "priceToBook": 2.0426,
+  "priceToBook": 2.031,
   "profitMargins": 0.0543,
   "quickRatio": 0.53,
   "quoteType": "EQUITY",
@@ -57,7 +57,7 @@
   "targetMeanPrice": 1093.333,
   "totalCash": 597600000,
   "totalDebt": 3701799936,
-  "trailingPE": 54.2118
+  "trailingPE": 53.9059
  },
  "v": 3
 }

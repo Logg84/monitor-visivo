@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-23",
+ "aggiornato": "2026-12-30",
  "dati": {
   "beta": 0.497,
   "bilancio_annuale": {
@@ -28,29 +28,29 @@
   "debito_netto": 95351000,
   "debito_netto_su_ebitda": 0.13,
   "debtToEquity": 5.749,
-  "dividendYield": 1.63,
+  "dividendYield": 1.56,
   "earningsGrowth": 0.157,
   "ebitda": 729166016,
-  "enterpriseToEbitda": 14.863,
+  "enterpriseToEbitda": 15.104,
   "fiftyTwoWeekHigh": 193.39,
   "fiftyTwoWeekLow": 121.04,
   "financialCurrency": "USD",
-  "forwardPE": 19.499,
+  "forwardPE": 19.3955,
   "freeCashflow": 403928256,
   "grossMargins": 0.4407,
   "industry": "Information Technology Services",
   "longBusinessSummary": "Jack Henry & Associates, Inc. operates as a financial technology company that connects people and financial institutions through technology solutions and payment processing services in the United States. It operates through four segments: Core, Payments, Complementary, and Corporate Services. The Core segment provides core information processing platforms to banks and credit unions, which consists of integrated applications required to process deposit, loan, general ledger transactions, and maintain centralized accountholder information. The Payments segment offers secure payment processing tools and services, including ATM, money movement and embedded payment capabilities, remote deposit capture processing, and risk management products and services, as well as debit and credit card processing services, and online and mobile bill pay solutions. The Complementary segment provides software, and hosted processing platforms and services comprising digital/mobile banking, treasury, online…",
   "longName": "Jack Henry & Associates, Inc.",
-  "marketCap": 10857037824,
+  "marketCap": 10784634880,
   "numberOfAnalystOpinions": 19,
   "operatingCashflow": 802622976,
   "operatingMargins": 0.2561,
   "payoutRatio": 0.331,
-  "priceToBook": 5.1783,
+  "priceToBook": 5.1438,
   "profitMargins": 0.1996,
   "quickRatio": 0.825,
   "quoteType": "EQUITY",
-  "recommendationKey": "buy",
+  "recommendationKey": "none",
   "returnOnAssets": 0.1334,
   "returnOnEquity": 0.243,
   "revenueGrowth": 0.088,
@@ -58,7 +58,7 @@
   "targetMeanPrice": 198.8421,
   "totalCash": 25356000,
   "totalDebt": 120707000,
-  "trailingPE": 21.4217
+  "trailingPE": 21.2788
  },
  "v": 3
 }

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-23",
+ "aggiornato": "2026-12-30",
  "dati": {
   "beta": 0.477,
   "bilancio_annuale": {
@@ -13,22 +13,22 @@
   "country": "South Africa",
   "currency": "GBp",
   "debito_netto": -5502048768,
-  "dividendYield": 7.12,
+  "dividendYield": 6.97,
   "earningsGrowth": 0.049,
   "fiftyTwoWeekHigh": 690.0,
   "fiftyTwoWeekLow": 531.0,
   "financialCurrency": "GBP",
-  "forwardPE": 5.8734,
+  "forwardPE": 5.9943,
   "grossMargins": 0.0,
   "industry": "Capital Markets",
   "longBusinessSummary": "Investec Group provides various financial products and services in South Africa, the United Kingdom, and internationally. It operates through four segments: Wealth & Investment, Private Banking, Corporate and Investment Banking and Other, and Group Investments. The Wealth & Investment segment offers wealth management and investment services to high-net-worth individuals, families, charities, and trusts. The Private Banking segment provides lending solutions, transactional banking, savings, bespoke foreign exchange, property finance, leverage finance, travel, insurance, legacy services, investments, trading, and offshore banking. The Corporate and Investment Banking segment delivers lending, advisory, and risk management services to corporate clients, private companies, private equity, listed companies, state-owned enterprises, public sector bodies, institutions, and intermediaries, including central treasury, and liability management. The Group Investments segment manages assets…",
   "longName": "Investec Group",
-  "marketCap": 3499655424,
+  "marketCap": 3571716352,
   "numberOfAnalystOpinions": 4,
   "operatingCashflow": -1933303040,
   "operatingMargins": 0.4289,
   "payoutRatio": 0.5013,
-  "priceToBook": 0.8531,
+  "priceToBook": 0.8706,
   "profitMargins": 0.3336,
   "quoteType": "EQUITY",
   "recommendationKey": "none",
@@ -39,7 +39,7 @@
   "targetMeanPrice": 721.675,
   "totalCash": 12632399872,
   "totalDebt": 7130351104,
-  "trailingPE": 7.2532
+  "trailingPE": 7.4026
  },
  "v": 3
 }

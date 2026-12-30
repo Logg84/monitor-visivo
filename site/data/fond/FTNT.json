@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-23",
+ "aggiornato": "2026-12-30",
  "dati": {
   "beta": 1.013,
   "bilancio_annuale": {
@@ -31,22 +31,22 @@
   "dividendYield": 0.0,
   "earningsGrowth": 0.387,
   "ebitda": 2753799936,
-  "enterpriseToEbitda": 50.948,
-  "fiftyTwoWeekHigh": 200.8517,
+  "enterpriseToEbitda": 53.958,
+  "fiftyTwoWeekHigh": 219.0,
   "fiftyTwoWeekLow": 73.55,
   "financialCurrency": "USD",
-  "forwardPE": 51.1122,
+  "forwardPE": 55.062,
   "freeCashflow": 2487812608,
   "grossMargins": 0.7975,
   "industry": "Software - Infrastructure",
   "longBusinessSummary": "Fortinet, Inc. provides cybersecurity and convergence of networking and security solutions worldwide. The company offers FortiOS, a unified operating system designed to address cybersecurity threats; FortiASIC application-specific integrated circuit (ASIC)-based security processing units; FortiCloud, a private cloud software as a service platform; FortiAI, which provides a dual-layered defense across the Fortinet Security Fabric; FortiEndpoint, which converges secure connectivity, endpoint protection, and capabilities into a single agent; and OT Security, which protect the engineered systems that underpin infrastructure and supply chains. It also provides secure networking solutions that focus on the convergence of networking and security; network firewall solutions comprising FortiGate data centers, hyperscale, and distributed firewalls; wireless local area network solutions; and secure connectivity solutions. In addition, the company offers the Fortinet Unified Secure Access Service…",
   "longName": "Fortinet, Inc.",
-  "marketCap": 146508480512,
+  "marketCap": 157830348800,
   "numberOfAnalystOpinions": 37,
   "operatingCashflow": 3686899968,
   "operatingMargins": 0.3291,
   "payoutRatio": 0.0,
-  "priceToBook": 65.188,
+  "priceToBook": 70.2256,
   "profitMargins": 0.2896,
   "quickRatio": 1.23,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 154.5208,
   "totalCash": 4799000064,
   "totalDebt": 560499968,
-  "trailingPE": 65.1667
+  "trailingPE": 70.2026
  },
  "v": 3
 }

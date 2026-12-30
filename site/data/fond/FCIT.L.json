@@ -1,6 +1,7 @@
 {
- "aggiornato": "2026-12-23",
+ "aggiornato": "2026-12-30",
  "dati": {
+  "beta": 0.403,
   "bilancio_annuale": {
    "utile_netto": {
     "2022": -491377000.0,
@@ -9,16 +10,36 @@
     "2025": 664860000.0
    }
   },
+  "country": "United States",
   "currency": "GBp",
+  "currentRatio": 1.207,
+  "debito_netto": 495317976,
+  "debtToEquity": 9.027,
+  "dividendYield": 1.16,
   "fiftyTwoWeekHigh": 1351.45,
   "fiftyTwoWeekLow": 292.71,
   "financialCurrency": "GBP",
+  "freeCashflow": 939946112,
+  "grossMargins": 1.0,
+  "industry": "Asset Management",
+  "longBusinessSummary": "F&C Investment Trust PLC operates closed ended fund. Its objective is to secure long term growth in capital and income from an international investment portfolio. F&C Management Limited manages the investment portfolio of the company. The company is based in London, the United Kingdom.",
   "longName": "F&C Investment Trust Ord",
-  "marketCap": 6266500608,
-  "priceToBook": 0.9336,
+  "marketCap": 6312912384,
+  "operatingCashflow": 60473000,
+  "operatingMargins": 0.9818,
+  "payoutRatio": 0.0554,
+  "priceToBook": 0.9407,
+  "profitMargins": 0.9657,
+  "quickRatio": 1.207,
   "quoteType": "EQUITY",
   "recommendationKey": "none",
-  "trailingPE": 4.4737
+  "returnOnAssets": 0.1334,
+  "returnOnEquity": 0.2312,
+  "revenueGrowth": 23.084,
+  "sector": "Financial Services",
+  "totalCash": 124257000,
+  "totalDebt": 619574976,
+  "trailingPE": 4.5079
  },
  "v": 3
 }

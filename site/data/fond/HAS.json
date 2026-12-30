@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-23",
+ "aggiornato": "2026-12-30",
  "dati": {
   "beta": 0.38,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 2423000064,
   "debito_netto_su_ebitda": 1.56,
   "debtToEquity": 410.35,
-  "dividendYield": 2.43,
+  "dividendYield": 2.63,
   "earningsGrowth": 0.689,
   "ebitda": 1548400000,
-  "enterpriseToEbitda": 11.295,
+  "enterpriseToEbitda": 11.189,
   "fiftyTwoWeekHigh": 124.62,
   "fiftyTwoWeekLow": 75.19,
   "financialCurrency": "USD",
-  "forwardPE": 15.3464,
+  "forwardPE": 14.8394,
   "freeCashflow": 804499968,
   "grossMargins": 0.6534,
   "industry": "Leisure",
   "longBusinessSummary": "Hasbro, Inc. operates as a toy and game company in the United States, Europe, Canada, Mexico, Latin America, Australia, China, and Hong Kong. The company offers trading cards and collectibles, action figures, arts and crafts and creative play products, dolls, play sets, preschool toys, plush products, vehicles and toy-related specialty products, sports action products and accessories, and other consumer products; and licensed products, such as apparel, publishing products, home goods and electronics, and toy products. It also engages in the sourcing, marketing, and sale of toy and game products; and promotes its brands through the out-licensing of trademarks, characters, and other brand and intellectual property rights to third parties through the sale of branded consumer products, such as toys and apparel. In addition, the company is involved in the promotion of its brands through the development of trading cards, role-playing, and digital game experiences based on Hasbro and Wizards…",
   "longName": "Hasbro, Inc.",
-  "marketCap": 15028235264,
+  "marketCap": 14531723264,
   "numberOfAnalystOpinions": 12,
   "operatingCashflow": 1310499968,
   "operatingMargins": 0.2752,
   "payoutRatio": 0.4173,
-  "priceToBook": 16.4801,
+  "priceToBook": 15.9356,
   "profitMargins": 0.1844,
   "quickRatio": 1.145,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 128.3333,
   "totalCash": 1426899968,
   "totalDebt": 3849900032,
-  "trailingPE": 16.0134
+  "trailingPE": 15.4844
  },
  "v": 3
 }

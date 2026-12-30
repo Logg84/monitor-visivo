@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-23",
+ "aggiornato": "2026-12-30",
  "dati": {
   "beta": 0.978,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 2390000128,
   "debito_netto_su_ebitda": 0.33,
   "debtToEquity": 42.287,
-  "dividendYield": 2.01,
+  "dividendYield": 1.99,
   "earningsGrowth": 0.629,
   "ebitda": 7197000192,
-  "enterpriseToEbitda": 10.531,
-  "fiftyTwoWeekHigh": 678.57,
+  "enterpriseToEbitda": 10.525,
+  "fiftyTwoWeekHigh": 669.8,
   "fiftyTwoWeekLow": 252.84,
   "financialCurrency": "USD",
-  "forwardPE": 10.7716,
+  "forwardPE": 10.6442,
   "freeCashflow": 6919499776,
   "grossMargins": 0.8063,
   "industry": "Software - Application",
   "longBusinessSummary": "Intuit Inc. provides financial management, payments and capital, compliance, and marketing products and services in the United States. The company operates in two segments: Global Business Solutions and Consumer. Its Global Business Solutions segment provides QuickBooks services, which include financial and business management online services, desktop software, payroll solutions, time tracking, merchant payment processing and bill pay solutions, checking accounts, and financing services for small and mid-market businesses; and Mailchimp, a marketing automation and customer relationship management. The Consumer segment provides TurboTax, a do-it-yourself and assisted income tax preparation products and services; Credit Karma, a personal finance solution that provides recommendations for credit card, home, auto, and personal loan, and insurance products; online savings and checking accounts; and access to its credit scores and reports, credit and identity monitoring, credit report…",
   "longName": "Intuit Inc.",
-  "marketCap": 73507954688,
+  "marketCap": 72638504960,
   "numberOfAnalystOpinions": 32,
   "operatingCashflow": 9262999552,
   "operatingMargins": 0.2976,
   "payoutRatio": 0.2834,
-  "priceToBook": 4.0477,
+  "priceToBook": 3.9998,
   "profitMargins": 0.2197,
   "quickRatio": 0.612,
   "quoteType": "EQUITY",
@@ -55,10 +55,10 @@
   "returnOnEquity": 0.2564,
   "revenueGrowth": 0.121,
   "sector": "Technology",
-  "targetMeanPrice": 356.2084,
+  "targetMeanPrice": 355.4897,
   "totalCash": 5320999936,
   "totalDebt": 7711000064,
-  "trailingPE": 15.8793
+  "trailingPE": 15.6915
  },
  "v": 3
 }

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-23",
+ "aggiornato": "2026-12-30",
  "dati": {
   "beta": 1.002,
   "bilancio_annuale": {
@@ -31,11 +31,11 @@
   "dividendYield": 1.81,
   "earningsGrowth": -0.111,
   "ebitda": 789600000,
-  "enterpriseToEbitda": 13.438,
+  "enterpriseToEbitda": 13.428,
   "fiftyTwoWeekHigh": 5965.0,
   "fiftyTwoWeekLow": 3519.416,
   "financialCurrency": "GBP",
-  "forwardPE": 20.3974,
+  "forwardPE": 20.3802,
   "freeCashflow": 457449984,
   "grossMargins": 0.5627,
   "industry": "Specialty Business Services",
@@ -45,11 +45,11 @@
   "operatingCashflow": 596700032,
   "operatingMargins": 0.1759,
   "payoutRatio": 0.8045,
-  "priceToBook": 8.5803,
+  "priceToBook": 8.5731,
   "profitMargins": 0.0907,
   "quickRatio": 1.079,
   "quoteType": "EQUITY",
-  "recommendationKey": "none",
+  "recommendationKey": "hold",
   "returnOnAssets": 0.1033,
   "returnOnEquity": 0.2994,
   "revenueGrowth": 0.059,
@@ -57,7 +57,7 @@
   "targetMeanPrice": 5937.909,
   "totalCash": 438600000,
   "totalDebt": 1903399936,
-  "trailingPE": 28.9512
+  "trailingPE": 28.9268
  },
  "v": 3
 }

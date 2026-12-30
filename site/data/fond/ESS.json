@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-23",
+ "aggiornato": "2026-12-30",
  "dati": {
   "beta": 0.678,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 6539067880,
   "debito_netto_su_ebitda": 5.1,
   "debtToEquity": 121.003,
-  "dividendYield": 3.83,
+  "dividendYield": 3.7,
   "earningsGrowth": -0.405,
   "ebitda": 1281131008,
-  "enterpriseToEbitda": 19.056,
+  "enterpriseToEbitda": 19.294,
   "fiftyTwoWeekHigh": 303.35,
   "fiftyTwoWeekLow": 238.46,
   "financialCurrency": "USD",
-  "forwardPE": 44.248,
+  "forwardPE": 43.8298,
   "freeCashflow": 1098009600,
   "grossMargins": 0.6842,
   "industry": "REIT - Residential",
   "longBusinessSummary": "Essex Property Trust, Inc., an S&P 500 company, is a fully integrated real estate investment trust. The firm acquires, develops, redevelops, and manages multifamily residential properties in selected West Coast markets. Essex currently has ownership interests in 258 apartment communities comprising over 62,000 apartment homes with an additional property in active development. Essex Property Trust, Inc. was incorporated in 1971 in Maryland and is based in San Mateo, United States.",
   "longName": "Essex Property Trust, Inc.",
-  "marketCap": 19200485376,
+  "marketCap": 19019010048,
   "numberOfAnalystOpinions": 25,
   "operatingCashflow": 1108807040,
   "operatingMargins": 0.3363,
   "payoutRatio": 1.9184,
-  "priceToBook": 3.3788,
+  "priceToBook": 3.3469,
   "profitMargins": 0.1753,
   "quickRatio": 0.18,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 295.94,
   "totalCash": 98559000,
   "totalDebt": 6637626880,
-  "trailingPE": 51.6252
+  "trailingPE": 51.1373
  },
  "v": 3
 }

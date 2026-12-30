@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-23",
+ "aggiornato": "2026-12-30",
  "dati": {
   "beta": 0.47,
   "bilancio_annuale": {
@@ -22,25 +22,25 @@
   "debito_netto": 3094221888,
   "debito_netto_su_ebitda": 1.87,
   "debtToEquity": 52.087,
-  "dividendYield": 0.95,
+  "dividendYield": 0.92,
   "earningsGrowth": -0.023,
   "ebitda": 1652884992,
-  "enterpriseToEbitda": 8.288,
+  "enterpriseToEbitda": 8.397,
   "fiftyTwoWeekHigh": 191.55,
   "fiftyTwoWeekLow": 135.07,
   "financialCurrency": "USD",
-  "forwardPE": 8.657,
+  "forwardPE": 8.6167,
   "freeCashflow": 1490551680,
   "grossMargins": 0.331,
   "industry": "Insurance - Life",
   "longBusinessSummary": "Globe Life Inc., through its subsidiaries, provides various life and supplemental health insurance products to lower middle- and middle-income families in the United States. It operates in three segments: Life Insurance, Supplemental Health Insurance, and Investments. The company offers whole, term, and other life insurance products, as well as life insurance for children; Medicare supplement and limited-benefit supplemental health insurance products, such as accident, cancer, critical illness, heart, intensive care, and other health products; and final expense, accidental death, mortgage protection, and hospital insurance products. It sells its products through direct-to-consumer channels, exclusive independent agents, general agency independent agents, and brokers. The company was formerly known as Torchmark Corporation and changed its name to Globe Life Inc. in August 2019. Globe Life Inc. was founded in 1900 and is headquartered in McKinney, Texas.",
   "longName": "Globe Life Inc.",
-  "marketCap": 10696599552,
+  "marketCap": 10646810624,
   "numberOfAnalystOpinions": 11,
   "operatingCashflow": 1411364992,
   "operatingMargins": 0.2583,
   "payoutRatio": 0.0843,
-  "priceToBook": 1.6295,
+  "priceToBook": 1.6219,
   "profitMargins": 0.1889,
   "quickRatio": 0.533,
   "quoteType": "EQUITY",
@@ -52,7 +52,7 @@
   "targetMeanPrice": 184.0,
   "totalCash": 353164992,
   "totalDebt": 3447386880,
-  "trailingPE": 9.4906
+  "trailingPE": 9.4465
  },
  "v": 3
 }

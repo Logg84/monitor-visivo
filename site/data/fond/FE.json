@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-23",
+ "aggiornato": "2026-12-30",
  "dati": {
   "beta": 0.37,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 30003999744,
   "debito_netto_su_ebitda": 5.85,
   "debtToEquity": 207.269,
-  "dividendYield": 4.18,
+  "dividendYield": 4.05,
   "earningsGrowth": 0.263,
   "ebitda": 5133000192,
-  "enterpriseToEbitda": 11.227,
+  "enterpriseToEbitda": 11.323,
   "fiftyTwoWeekHigh": 52.34,
   "fiftyTwoWeekLow": 42.67,
   "financialCurrency": "USD",
-  "forwardPE": 15.3895,
+  "forwardPE": 15.3674,
   "freeCashflow": -2547124992,
   "grossMargins": 0.6963,
   "industry": "Utilities - Regulated Electric",
   "longBusinessSummary": "FirstEnergy Corp., together with its subsidiaries, engages in the generation, distribution, and transmission of electricity in the United States. It operates through Distribution, Integrated, and Stand-Alone Transmission segments. The company owns and operates coal-fired, nuclear, hydroelectric, wind, and solar power generating facilities. The company operates 252,959 distribution line miles and 24,157 transmission line miles, including overhead pole line and underground conduit carrying primary, secondary, and street lighting circuits. The company serves customers in Ohio, Pennsylvania, New Jersey, West Virginia, Maryland, and New York. FirstEnergy Corp. was incorporated in 1996 and is headquartered in Akron, Ohio.",
   "longName": "FirstEnergy Corp.",
-  "marketCap": 26586898432,
+  "marketCap": 26545932288,
   "numberOfAnalystOpinions": 14,
   "operatingCashflow": 3193999872,
   "operatingMargins": 0.2112,
   "payoutRatio": 0.8792,
-  "priceToBook": 2.0269,
+  "priceToBook": 2.0238,
   "profitMargins": 0.0748,
   "quickRatio": 0.251,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 51.6786,
   "totalCash": 48000000,
   "totalDebt": 30051999744,
-  "trailingPE": 21.8413
+  "trailingPE": 21.913
  },
  "v": 3
 }

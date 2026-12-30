@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-23",
+ "aggiornato": "2026-12-30",
  "dati": {
   "beta": 0.434,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 30601482496,
   "debito_netto_su_ebitda": 5.17,
   "debtToEquity": 173.099,
-  "dividendYield": 2.63,
+  "dividendYield": 2.55,
   "earningsGrowth": 0.294,
   "ebitda": 5917136896,
-  "enterpriseToEbitda": 13.652,
+  "enterpriseToEbitda": 13.846,
   "fiftyTwoWeekHigh": 118.45,
   "fiftyTwoWeekLow": 90.92,
   "financialCurrency": "USD",
-  "forwardPE": 20.6219,
+  "forwardPE": 20.6512,
   "freeCashflow": -5097647616,
   "grossMargins": 0.4793,
   "industry": "Utilities - Regulated Electric",
   "longBusinessSummary": "Entergy Corporation, together with its subsidiaries, engages in the production and retail distribution of electricity in the United States. It generates, transmits, distributes, and sells electric power in portions of Arkansas, Louisiana, Mississippi, and Texas, including the City of New Orleans. It also engages in the ownership of interests in non-nuclear power plants that sell electric power to wholesale customers, as well as provides decommissioning services to other nuclear power plant owners. It generates electricity through gas, nuclear, coal, hydro, and solar power sources. The company sells energy to retail power providers, utilities, electric power co-operatives, power trading organizations, and other power generation companies. The company's power plants have approximately 25,000 megawatts of electric generating capacity. It delivers electricity to 3.1 million utility customers in Arkansas, Louisiana, Mississippi, and Texas. Entergy Corporation was founded in 1913 and is…",
   "longName": "Entergy Corporation",
-  "marketCap": 50372534272,
+  "marketCap": 50444210176,
   "numberOfAnalystOpinions": 21,
   "operatingCashflow": 6174752768,
   "operatingMargins": 0.2501,
   "payoutRatio": 0.5858,
-  "priceToBook": 2.5439,
+  "priceToBook": 2.5475,
   "profitMargins": 0.1456,
   "quickRatio": 0.833,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 122.9048,
   "totalCash": 4211040000,
   "totalDebt": 34812522496,
-  "trailingPE": 23.9591
+  "trailingPE": 24.1579
  },
  "v": 3
 }

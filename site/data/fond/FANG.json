@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-23",
+ "aggiornato": "2026-12-30",
  "dati": {
   "beta": 0.513,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 12672000128,
   "debito_netto_su_ebitda": 0.99,
   "debtToEquity": 29.313,
-  "dividendYield": 2.76,
+  "dividendYield": 2.67,
   "earningsGrowth": 0.621,
   "ebitda": 12778000384,
-  "enterpriseToEbitda": 5.255,
+  "enterpriseToEbitda": 5.334,
   "fiftyTwoWeekHigh": 216.9,
   "fiftyTwoWeekLow": 139.41,
   "financialCurrency": "USD",
-  "forwardPE": 8.2431,
+  "forwardPE": 8.428,
   "freeCashflow": 6040374784,
   "grossMargins": 0.7362,
   "industry": "Oil & Gas E&P",
   "longBusinessSummary": "Diamondback Energy, Inc., an independent oil and natural gas company, acquires, develops, explores, and exploits unconventional, onshore oil and natural gas reserves in the Permian Basin in West Texas, the United States. The company primarily focuses on the development of the Spraberry and Wolfcamp formations of the Midland Basin; and the Wolfcamp and Bone Spring formations of the Delaware Basin, both of which are part of the Permian Basin in West Texas and New Mexico. Diamondback Energy, Inc. was founded in 2007 and is headquartered in Midland, Texas.",
   "longName": "Diamondback Energy, Inc.",
-  "marketCap": 50746236928,
+  "marketCap": 51486007296,
   "numberOfAnalystOpinions": 30,
   "operatingCashflow": 10359000064,
   "operatingMargins": 0.1388,
   "payoutRatio": 0.572,
-  "priceToBook": 1.2339,
+  "priceToBook": 1.2519,
   "profitMargins": 0.1162,
   "quickRatio": 0.509,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 232.2,
   "totalCash": 558000000,
   "totalDebt": 13230000128,
-  "trailingPE": 23.1736
+  "trailingPE": 23.5114
  },
  "v": 3
 }

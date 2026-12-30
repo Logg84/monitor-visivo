@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-23",
+ "aggiornato": "2026-12-30",
  "dati": {
   "beta": 1.197,
   "bilancio_annuale": {
@@ -31,22 +31,22 @@
   "dividendYield": 0.31,
   "earningsGrowth": -0.262,
   "ebitda": 185515999232,
-  "enterpriseToEbitda": 18.691,
+  "enterpriseToEbitda": 18.402,
   "fiftyTwoWeekHigh": 408.61,
   "fiftyTwoWeekLow": 259.0,
   "financialCurrency": "USD",
-  "forwardPE": 18.7955,
+  "forwardPE": 18.2363,
   "freeCashflow": -1162499968,
   "grossMargins": 0.6086,
   "industry": "Internet Content & Information",
   "longBusinessSummary": "Alphabet Inc. offers various products and platforms in the United States, Europe, the Middle East, Africa, the Asia-Pacific, Canada, and Latin America. It operates through Google Services, Google Cloud, and Other Bets segments. The Google Services segment provides products and services, including ads, Android, Chrome, devices, Gmail, Google Drive, Google Maps, Google Photos, Google Play, Search, and YouTube. It is also involved in the sale of apps and in-app purchases and digital content in Google Play and YouTube; and devices, as well as the provision of YouTube consumer subscription services, such as YouTube TV, YouTube Music and Premium, NFL Sunday Ticket, and Google One. The Google Cloud segment offers consumption-based fees and subscriptions for AI solutions, including AI infrastructure, Vertex AI platform, and Gemini enterprise. It also provides cybersecurity, and data and analytics services; Google Workspace that include cloud-based communication and collaboration tools for…",
   "longName": "Alphabet Inc.",
-  "marketCap": 3558129532928,
+  "marketCap": 3467522342912,
   "numberOfAnalystOpinions": 56,
   "operatingCashflow": 179550994432,
   "operatingMargins": 0.3332,
   "payoutRatio": 0.0449,
-  "priceToBook": 5.395,
+  "priceToBook": 5.2576,
   "profitMargins": 0.5003,
   "quickRatio": 2.512,
   "quoteType": "EQUITY",
@@ -55,10 +55,10 @@
   "returnOnEquity": 0.4429,
   "revenueGrowth": 0.247,
   "sector": "Communication Services",
-  "targetMeanPrice": 391.7647,
+  "targetMeanPrice": 393.4379,
   "totalCash": 265098002432,
   "totalDebt": 150330998784,
-  "trailingPE": 14.9726
+  "trailingPE": 14.7285
  },
  "v": 3
 }

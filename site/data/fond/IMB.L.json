@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-23",
+ "aggiornato": "2026-12-30",
  "dati": {
   "beta": 0.056,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 9241000448,
   "debito_netto_su_ebitda": 2.15,
   "debtToEquity": 242.478,
-  "dividendYield": 4.89,
+  "dividendYield": 4.4,
   "earningsGrowth": 0.195,
   "ebitda": 4296000000,
-  "enterpriseToEbitda": 8.712,
-  "fiftyTwoWeekHigh": 3756.0,
+  "enterpriseToEbitda": 8.964,
+  "fiftyTwoWeekHigh": 3875.0,
   "fiftyTwoWeekLow": 2408.0,
   "financialCurrency": "GBP",
-  "forwardPE": 9.2106,
+  "forwardPE": 9.5925,
   "freeCashflow": 2668999936,
   "grossMargins": 0.3681,
   "industry": "Tobacco",
   "longBusinessSummary": "Imperial Brands PLC, together with its subsidiaries, manufactures, imports, markets, and sells tobacco and tobacco-related products in Europe, the Americas, Africa, the Asia, Australasia, and internationally. It offers a range of cigarettes, tobacco accessories, vapour, heated tobacco, and oral nicotine. The company sells its products under various brands, including JPS, Davidoff, Gauloises, West, Winston, Kool, Lambert & Butler, Fortuna, Nobel, News, Backwoods, Champion, Golden Virginia, FINE, Rizla, Blu, Pulze, Skruf, Black Buffalo, Helwit, and Zone. In addition, it engages in the distribution of tobacco and NGP products for tobacco and NGP product manufacturers; and various non-tobacco and NGP products and services, as well as owns the trademarks; and retails its products. Furthermore, the company is involved in research and development of e-vapour products. The company was formerly known as Imperial Tobacco Group PLC and changed its name to Imperial Brands PLC in February 2016.…",
   "longName": "Imperial Brands PLC",
-  "marketCap": 27300939776,
+  "marketCap": 28311058432,
   "numberOfAnalystOpinions": 8,
   "operatingCashflow": 3560000000,
   "operatingMargins": 0.1915,
   "payoutRatio": 0.6777,
-  "priceToBook": 6.8896,
+  "priceToBook": 7.159,
   "profitMargins": 0.0965,
   "quickRatio": 0.404,
   "quoteType": "EQUITY",
@@ -55,10 +55,10 @@
   "returnOnEquity": 0.4086,
   "revenueGrowth": 0.025,
   "sector": "Consumer Defensive",
-  "targetMeanPrice": 3593.75,
+  "targetMeanPrice": 3656.25,
   "totalCash": 1896000000,
   "totalDebt": 11137000448,
-  "trailingPE": 15.1116
+  "trailingPE": 15.7676
  },
  "v": 3
 }
