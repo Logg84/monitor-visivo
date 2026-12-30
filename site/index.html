@@ -9,7 +9,7 @@
 <script src="tema.js"></script>
 <style>
   .top,.oggi{max-width:1200px}
-  .oggi{margin:0 auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 36px;align-items:start}
+  .oggi{margin:0 auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 20px;align-items:start}
   .oggi h2{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:17px;font-weight:600;margin:16px 0 2px}
   .oggi h2 a{font-size:13px;font-weight:400}
   .riga{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--bordo);font-size:14px}
@@ -49,12 +49,12 @@
   <div>
     <section><h2>Ultimi allert <a href="allert.html">Tutti gli allert</a></h2><div id="allert"></div></section>
     <section><h2>Ultime uscite dal range <a href="unificato.html">Vista unificata</a></h2><div id="uscite"></div></section>
+    <section><h2>Notizie del giorno <a href="notizie.html">Tutte le notizie</a></h2><div id="notizie"></div></section>
   </div>
   <div>
     <section><h2>I tuoi titoli <a href="watchlist.html">Watchlist</a></h2><div id="miei"></div></section>
     <section><h2>Settori forti <a href="settori.html">Tutti i settori</a></h2><div id="settori"></div></section>
     <section><h2>Prossimi eventi <a href="calendario.html">Calendario</a></h2><div id="eventi"></div></section>
-    <section><h2>Notizie del giorno <a href="notizie.html">Tutte le notizie</a></h2><div id="notizie"></div></section>
     <section><h2>Punteggio più alto <a href="screening.html">Screening</a></h2><div id="forti"></div></section>
   </div>
 </main>
@@ -77,7 +77,7 @@
   fetch("/api/pagina/settori", { cache: "no-store" }).then((r) => r.json()).then((j) => {
     const g = ((j.dati || {}).gics || []).filter((r) => typeof r.Score === "number").sort((a, b) => b.Score - a.Score).slice(0, 3);
     document.getElementById("settori").innerHTML = g.map((r) =>
-      `<div class="riga"><b>${esc(r.Settore)}</b><div><span style="display:block;height:8px;border-radius:99px;background:var(--lato)"><span style="display:block;height:8px;border-radius:99px;background:var(--accento);width:${Math.max(0, Math.min(100, r.Score))}%"></span></span></div><span class="dx">${Math.round(r.Score)}</span></div>`).join("")
+      `<div class="riga"><b>${esc(r.Settore)}</b><div><span style="display:block;height:8px;border-radius:99px;background:var(--lato)"><span style="display:block;height:8px;border-radius:99px;background:${r.Score >= 70 ? 'var(--verde)' : r.Score >= 45 ? 'var(--ambra,#e3b341)' : 'var(--rosso)'};width:${Math.max(0, Math.min(100, r.Score))}%"></span></span></div><span class="dx">${Math.round(r.Score)}</span></div>`).join("")
       || '<p class="vuoto2">Settori non disponibili.</p>';
   }).catch(() => { document.getElementById("settori").innerHTML = '<p class="vuoto2">Settori non disponibili.</p>'; });
   fetch("/api/pagina/calendario", { cache: "no-store" }).then((r) => r.json()).then((j) => {
@@ -88,7 +88,10 @@
       `<div class="riga"><b>${esc(String(e.data_attesa).slice(5))}</b><div>${esc(e.nome || e.tipo || "Evento")}<small>${esc(e.ticker || e.settore || "")}</small></div><span class="dx">${esc(e.tipo || "")}</span></div>`).join("")
       || '<p class="vuoto2">Nessun evento in arrivo.</p>';
   }).catch(() => { document.getElementById("eventi").innerHTML = '<p class="vuoto2">Eventi non disponibili.</p>'; });
-  fetch("/api/pagina/macro", { cache: "no-store" }).then((r) => r.json()).then((d) => { document.getElementById("c-regime").textContent = (d.dati && d.dati.corrente && d.dati.corrente.regime) || "Vedi"; }).catch(() => { document.getElementById("c-regime").textContent = "Vedi"; });
+  fetch("/api/pagina/macro", { cache: "no-store" }).then((r) => r.json()).then((d) => { const rg = (d.dati && d.dati.corrente && d.dati.corrente.regime) || "Vedi";
+    const el = document.getElementById("c-regime"); el.textContent = rg;
+    const col = { Espansione: "var(--verde)", Reflazione: "#F0883E", Stagflazione: "var(--rosso)", Rallentamento: "#58A6FF" }[rg];
+    if (col) { el.closest("a").style.borderTop = "3px solid " + col; el.closest("a").querySelector(".ic").style.color = col; } }).catch(() => { document.getElementById("c-regime").textContent = "Vedi"; });
   fetch("data/notizie/index.json", { cache: "no-store" }).then((r) => r.json())
     .then((idx) => fetch(`data/notizie/${idx.edizioni[0].data}.json`, { cache: "no-store" }).then((r) => r.json()))
     .then((d) => {
