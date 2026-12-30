@@ -25,14 +25,15 @@ UNIVERSO: list[tuple[str, str, str, bool]] = [
         ("AVGO", "Broadcom", False), ("TSM", "TSMC", False), ("MA", "Mastercard", False), ("COST", "Costco", False),
         ("WMT", "Walmart", False), ("JPM", "JPMorgan", True), ("BRK-B", "Berkshire Hathaway", True),
         ("JNJ", "Johnson & Johnson", False), ("PG", "Procter & Gamble", False), ("KO", "Coca-Cola", False),
-        ("ORCL", "Oracle", False), ("NFLX", "Netflix", False))],
+        ("ORCL", "Oracle", False), ("NFLX", "Netflix", False), ("ANT", "Anthropic", False), ("SPCX", "SpaceX", False))],
     *[(t, n, "^STOXX", False) for t, n in (
         ("ASML.AS", "ASML"), ("SAP.DE", "SAP"), ("MC.PA", "LVMH"), ("RMS.PA", "Hermès"), ("NOVO-B.CO", "Novo Nordisk"))],
 ]
 INDICI = sorted({u[2] for u in UNIVERSO})
 
 PERCENTILI = (0.70, 0.85, 0.95)   # tranche 1, 2, 3: calo più profondo di quello del 70/85/95% delle giornate passate
-MIN_BARRE = 504                   # due anni: sotto, la storia del calo non dice nulla
+MIN_BARRE = 504                   # due anni: sotto, la storia del calo non dice nulla (niente tranche)
+MIN_BARRE_NUOVA = 25              # neo quotate: scheda ridotta, mai «proposta»
 PUNTI_PROPOSTA = 4
 MAX_PROPOSTE = 3
 GIORNI_TRIMESTRALE = 10
@@ -97,16 +98,20 @@ def punto_prezzo(f: dict) -> bool | None:
 
 def analizza(df: pd.DataFrame, indice: pd.DataFrame | None, f: dict, banca: bool = False,
              trimestrale: dt.date | None = None, oggi: dt.date | None = None) -> dict | None:
-    """Scheda di un titolo, oppure None se la storia è troppo corta."""
+    """Scheda di un titolo, oppure None se la storia è troppo corta. Sotto due anni: «nuova quotazione», senza tranche."""
     df = df.dropna(subset=["Close", "Low"])
-    if len(df) < MIN_BARRE:
+    if len(df) < MIN_BARRE_NUOVA:
         return None
+    nuova = len(df) < MIN_BARRE
     oggi = oggi or dt.date.today()
     close = df["Close"]
     prezzo = float(close.iloc[-1])
     massimo = float(close.tail(252).max())
     calo = 1 - prezzo / massimo
-    soglie = soglie_calo(close)
+    if nuova:
+        massimo = float(close.max())   # dal massimo dalla quotazione
+        calo = 1 - prezzo / massimo
+    soglie = [] if nuova else soglie_calo(close)
     zona = sum(calo >= s and s > 0 for s in soglie)
     sma20, sma200 = float(close.tail(20).mean()), float(close.tail(200).mean())
     poc = zona_volume(df)
@@ -116,7 +121,7 @@ def analizza(df: pd.DataFrame, indice: pd.DataFrame | None, f: dict, banca: bool
     criteri = {
         "caduta": bool(prezzo > sma20 or df["Low"].tail(20).min() > df["Low"].iloc[-40:-20].min()),
         "volumi": punto_volumi(df, poc),
-        "sconto": zona >= 1,
+        "sconto": None if nuova else zona >= 1,
         "forza": None if forza is None else forza > 0,
         "conti": punto_conti(f, banca),
         "prezzo": punto_prezzo(f),
@@ -129,13 +134,16 @@ def analizza(df: pd.DataFrame, indice: pd.DataFrame | None, f: dict, banca: bool
     mancanti = [k for k, v in criteri.items() if v is None]
     if mancanti:
         avvisi.append("dati non disponibili: " + ", ".join(mancanti))
-    stato = "proposta" if zona >= 1 and criteri["caduta"] and punti >= PUNTI_PROPOSTA else "attesa" if zona >= 1 else "fuori zona"
+    if nuova:
+        avvisi.insert(0, f"quotata da {len(df)} sedute: storia troppo corta per le tranche")
+        sma200 = None
+    stato = "nuova quotazione" if nuova else "proposta" if zona >= 1 and criteri["caduta"] and punti >= PUNTI_PROPOSTA else "attesa" if zona >= 1 else "fuori zona"
     return {
         "punti": punti, "stato": stato, "zona": zona, "criteri": criteri, "avvisi": avvisi,
         "data_prezzo": str(df.index[-1])[:10], "prezzo": round(prezzo, 2), "valuta": f.get("currency"),
         "calo": round(calo * 100, 1), "soglie_calo": [round(s * 100, 1) for s in soglie],
         "livelli": [round(massimo * (1 - s), 2) for s in soglie],
-        "sma200": round(sma200, 2), "zona_volume": None if poc is None else round(poc, 2),
+        "sma200": None if sma200 is None else round(sma200, 2), "zona_volume": None if poc is None else round(poc, 2),
         "pe_atteso": f.get("forwardPE"), "margine_operativo": f.get("operatingMargins"),
         "roe": f.get("returnOnEquity"), "crescita_ricavi": f.get("revenueGrowth"),
     }

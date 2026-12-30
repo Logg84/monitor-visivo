@@ -15,10 +15,19 @@ const chiama = async (email) => worker.fetch(new Request("https://x/api/proposte
 assert.equal((await chiama(null)).status, 401); ok("senza login: 401");
 assert.equal((await chiama("altro@x.it")).status, 403); ok("utente non amministratore: 403");
 let r = await chiama(ADMIN);
-assert.equal(r.status, 200); assert.deepEqual(await r.json(), { data: null, run_utc: null, righe: [], storico: [] }); ok("tabella assente: vuoto");
+assert.equal(r.status, 200); assert.deepEqual(await r.json(), { data: null, run_utc: null, righe: [], storico: [], aggiunti: [], candidati: [] }); ok("tabella assente: vuoto");
 db.exec("CREATE TABLE proposte (data TEXT, livello TEXT, ticker TEXT, punti INTEGER, stato TEXT, extra TEXT, run_utc TEXT)");
 const ins = db.prepare("INSERT INTO proposte VALUES (?,?,?,?,?,?,?)");
 ins.run("2027-01-04", "core", "AAA", 5, "proposta", '{"prezzo":1}', "x");
 ins.run("2027-01-05", "core", "BBB", 2, "fuori zona", "rotto", "y");
 const j = await (await chiama(ADMIN)).json();
 assert.deepEqual(j.righe.map((x) => x.ticker), ["BBB"]); assert.deepEqual(j.storico.map((x) => [x.ticker, x.prezzo]), [["AAA", 1]]); ok("ultimo giro + storico delle proposte");
+
+const scrivi = async (email, corpo, tipo = "application/json") => worker.fetch(new Request("https://x/api/proposte/universo", { method: "POST", headers: { ...(await accesso(email)), "content-type": tipo }, body: JSON.stringify(corpo) }), env, {});
+assert.equal((await scrivi("altro@x.it", { ticker: "ANT", azione: "aggiungi" })).status, 403);
+assert.equal((await scrivi(ADMIN, { ticker: "ANT", azione: "aggiungi" }, "text/plain")).status, 415);
+assert.equal((await scrivi(ADMIN, { ticker: "<x>", azione: "aggiungi" })).status, 400);
+assert.equal((await scrivi(ADMIN, { ticker: " tsla ", azione: "aggiungi" })).status, 200);
+assert.deepEqual((await (await chiama(ADMIN)).json()).aggiunti, ["TSLA"]);
+await scrivi(ADMIN, { ticker: "TSLA", azione: "togli" });
+assert.deepEqual((await (await chiama(ADMIN)).json()).aggiunti, []); ok("elenco del lungo: aggiungi e togli solo per l'amministratore");

@@ -187,6 +187,24 @@ window.Scheda = (() => {
     if (prop) {
       const bx = el("section", "sintesi"); bx.append(el("h3", null, prop.titolo));
       const ul = el("ul"); for (const f of prop.righe) ul.append(el("li", null, f)); bx.append(ul); corpo.append(bx);
+      if ((prop.notizie || []).length) {
+        const nx = el("section", "sintesi"); nx.append(el("h3", null, "Notizie"));
+        const l = el("ul");
+        for (const n of prop.notizie) {
+          const li = el("li"), a = el("a", "link", n.titolo); a.href = /^https?:\/\//.test(n.link) ? n.link : "#"; a.target = "_blank"; a.rel = "noopener noreferrer";
+          li.append(a, document.createTextNode(` · ${n.fonte} ${n.data}`)); l.append(li);
+        }
+        const bt = el("button", "az", "Riassumi in italiano"), out = el("p", "nota"); bt.type = "button";
+        bt.addEventListener("click", async () => {
+          bt.disabled = true; out.textContent = "Sto riassumendo…";
+          try {
+            const r = await fetch(`/api/proposte/riassunto?t=${encodeURIComponent(ticker)}`), j = await r.json().catch(() => ({}));
+            if (!r.ok) throw new Error(j.errore || "errore " + r.status);
+            out.textContent = j.testo + " (riassunto automatico dei soli titoli)";
+          } catch (e) { out.textContent = "❌ " + e.message; bt.disabled = false; }
+        });
+        nx.append(l, bt, out); corpo.append(nx);
+      }
     }
     const leggiSerie = (u) => fetch(u, { cache: "no-cache" }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
     const serie = (await leggiSerie(`data/serie/${nomeFile(ticker)}.json`)) || (prop ? await leggiSerie(`/api/proposte/serie?t=${encodeURIComponent(ticker)}`) : null);

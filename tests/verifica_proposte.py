@@ -48,7 +48,9 @@ check("ai massimi: fuori zona, niente proposta", a["zona"] == 0 and a["stato"] =
 m = pc.analizza(giu, piatto, {})
 check("conti mancanti: niente punto e avviso, mai inventati", m["criteri"]["conti"] is None and m["punti"] == 4
       and any("non disponibili" in x for x in m["avvisi"]))
-check("storia corta: nessuna scheda", pc.analizza(giu.tail(200), piatto, BUONI) is None)
+nq = pc.analizza(giu.tail(200), piatto, BUONI)
+check("neo quotata: scheda senza tranche, mai proposta", nq["stato"] == "nuova quotazione" and nq["livelli"] == [] and nq["criteri"]["sconto"] is None)
+check("troppo nuova: nessuna scheda", pc.analizza(giu.tail(10), piatto, BUONI) is None)
 t = pc.analizza(giu, piatto, BUONI, trimestrale=pd.Timestamp("2026-01-10").date(), oggi=pd.Timestamp("2026-01-05").date())
 check("avviso trimestrale vicina", any("trimestrale il 10/01" in x for x in t["avvisi"]))
 check("banca: solo ROE e margine netto", pc.punto_conti({"returnOnEquity": 0.12, "profitMargins": 0.3}, True) is True)
@@ -75,19 +77,25 @@ def prezzi(tickers):
     return {x: (piatto if x in pc.INDICI else giu) for x in tickers}
 
 
+NOTIZIE = lambda t: [{"titolo": "Regulator opens probe", "fonte": "x", "data": "2027-01-04", "link": "https://x.it/a"}]
+QUOTAZIONI = lambda: [{"symbol": "ZZBIG", "longName": "Zeta Big Corp", "marketCap": 500e9},
+                      {"symbol": "GOOG", "longName": "Alphabet Inc.", "marketCap": 3e12},
+                      {"symbol": "ZZPIC", "longName": "Piccola", "marketCap": 1e9}]
+db.execute("CREATE TABLE proposte_universo (ticker TEXT PRIMARY KEY, aggiunto TEXT)")
+db.execute("INSERT INTO proposte_universo VALUES ('ZZNEW', 'x')")
 log = io.StringIO()
 with contextlib.redirect_stdout(log), contextlib.redirect_stderr(log):
-    cod = proposte.main({}, q, prezzi, lambda x: dict(BUONI), lambda x, o: None)
+    cod = proposte.main({}, q, prezzi, lambda x: dict(BUONI), lambda x, o: None, NOTIZIE, QUOTAZIONI)
 log = log.getvalue()
 check("giro completo riuscito", cod == 0)
 n, p = db.execute("SELECT COUNT(*), SUM(stato='proposta') FROM proposte WHERE livello='core'").fetchone()
-check("una riga per titolo, 3 proposte", n == len(pc.UNIVERSO) and p == 3)
+check("una riga per titolo, 3 proposte", n == len(pc.UNIVERSO) + 1 and p == 3)
 check("log senza ticker né nomi", not any(u[1] in log or u[0] + "'" in log or f" {u[0]} " in log for u in pc.UNIVERSO)
       and "Failed download" not in log and "150" not in log)
 check("Telegram mai senza PROPOSTE_CHAT_ID", proposte.invia("x", {"TELEGRAM_BOT_TOKEN": "t", "TELEGRAM_CHAT_ID": "1"}) is None)
 check("messaggio con nessuna proposta", "Nessuna proposta" in proposte.messaggio({}, "2026-01-05"))
 with contextlib.redirect_stdout(io.StringIO()):
-    cod = proposte.main({}, q, lambda x: {}, lambda x: {}, lambda x, o: None)
+    cod = proposte.main({}, q, lambda x: {}, lambda x: {}, lambda x, o: None, NOTIZIE, QUOTAZIONI)
 check("Yahoo giù: esce con errore e non cancella il giro precedente", cod == 1
       and db.execute("SELECT COUNT(*) FROM proposte WHERE livello='core'").fetchone()[0] == n)
 check("extra è JSON valido", json.loads(db.execute("SELECT extra FROM proposte LIMIT 1").fetchone()[0])["punti"] >= 0)
@@ -114,3 +122,11 @@ def dopo(n):
 s7 = ps.breve(av, dopo(7), {})
 check("breve oltre 5 sedute: resta, con nota", s7 and s7["sedute"] == 7 and any("oltre le 5" in x for x in s7["avvisi"]))
 check("breve a 10 sedute: tolta", ps.breve(av, dopo(10), {}) is None)
+
+from basewatch import proposte_extra as px  # noqa: E402
+check("candidati: solo grandi e non già seguiti", db.execute("SELECT ticker FROM proposte_candidati").fetchall() == [("ZZBIG",)])
+x = json.loads(db.execute("SELECT extra FROM proposte WHERE livello='core' AND ticker='ZZNEW'").fetchone()[0])
+check("titolo aggiunto dal portale calcolato, con notizie e avviso", x["notizie"] and any("notizie da leggere" in a for a in x["avvisi"]) and "ZZNEW" not in log)
+nuovo = {"content": {"title": "T", "pubDate": "2027-01-04T10:00:00Z", "provider": {"displayName": "P"}, "canonicalUrl": {"url": "https://a.it"}}}
+check("notizie: due formati, link non http scartati", len(px.leggi_notizie([nuovo, {"title": "V", "link": "https://b.it", "providerPublishTime": 1800000000},
+                                                                           {"title": "J", "link": "javascript:alert(1)"}])) == 2)
