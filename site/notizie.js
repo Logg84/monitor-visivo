@@ -18,7 +18,7 @@
   };
   const nomeCat = (c) => (CATS.find(([k]) => k === c) || [c, c])[1];
   const card = (x) => `<article class="nz-card"><div class="nz-testa"><span class="nz-ticker">${esc(x.ticker || "Mercato")}</span>`
-    + (x.categorie || []).map((c) => `<span class="nz-badge">${esc(nomeCat(c))}</span>`).join("")
+    + (x.categorie || []).map((c) => `<span class="nz-badge nz-cat-${esc(c)}">${esc(nomeCat(c))}</span>`).join("")
     + (x.stato_portale ? `<span class="nz-badge">${esc(x.stato_portale)}</span>` : "") + `</div>`
     + `<p>${esc(x.notizia || x.motivo || x.testo || "")}</p>` + fonte(x.fonte) + parere(x.parere)
     + (x.rischio ? `<p><b>Rischio:</b> ${esc(x.rischio)}</p>` : "") + `</article>`;
