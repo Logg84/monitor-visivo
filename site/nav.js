@@ -89,7 +89,7 @@
     ["Titoli", [["basi.html", "Basi di accumulo"], ["screening.html", "Screening"], ["unificato.html", "Vista unificata"]]],
     ["I miei", [["watchlist.html", "Watchlist"], ["portafoglio.html", "Portafoglio"], ["condiviso.html", "Condiviso"], ["allert.html", "Allert"]]],
     ["Mercato", [["macro.html", "Regimi macro"], ["settori.html", "Settori"], ["strumenti.html", "Indici / Materie prime"], ["calendario.html", "Calendario"], ["insider.html", "Insider"]]],
-    ["Analisi", [["report.html", "Report"], ["briefing.html", "Briefing LLM"], ["backtest.html", "Backtest"]]],
+    ["Analisi", [["report.html", "Report"], ["briefing.html", "Briefing LLM"], ["notizie.html", "Notizie"], ["backtest.html", "Backtest"]]],
     ["Il mio accesso", [["profilo.html", "Profilo"]]]];
   const corrente = (location.pathname.split("/").pop() || "").replace(/\.html$/, "") || "index";
   const nomeFile = (h) => (h === "./" ? "index" : h.replace(/\.html$/, ""));

@@ -1,0 +1,163 @@
+{
+  "data": "2026-12-30",
+  "generato_il": "2026-12-30T09:45:00+01:00",
+  "titolo": "Ricerca online mirata",
+  "macro": [
+    {
+      "testo": "Verbali FOMC oggi alle 20:00 CET, catalizzatore macro per i titoli USA.",
+      "fonte": {
+        "nome": "stampa",
+        "url": "https://www.fool.com/investing/2026/12/29/wednesdays-fed-minutes-could-set-the-tone-for-the-stock-market-heading-into-2027/",
+        "data": "2026-12-29",
+        "tipo": "stampa"
+      }
+    }
+  ],
+  "osservati": [
+    {
+      "ticker": "TIT.MI",
+      "stato_portale": "IN ATTESA",
+      "notizia": "Perfezionato il nuovo assetto del Polo Strategico Nazionale (TIM 45%, Leonardo 35%, Poste 20%); rinuncia alla gigafactory AI secondo indiscrezione Reuters, scadenza bando oggi 17:00.",
+      "fonte": {
+        "nome": "PSN / Reuters via Global Banking & Finance",
+        "url": "https://www.polostrategiconazionale.it/media/stampa/polo-strategico-nazionale-nuovo-assetto-azionario-a-sostegno-della-trasformazione-digitale-della-pubblica-amministrazione/",
+        "data": "2026-12-29",
+        "tipo": "ufficiale + indiscrezione"
+      },
+      "parere": {
+        "inclinazione": "favorevole",
+        "forza": "debole",
+        "causa": "Meno capex in un progetto politico a ritorno incerto, assetto PSN stabilizzato.",
+        "conseguenza": "Più disciplina di cassa; possibile lettura contraria del mercato per perdita del catalizzatore AI.",
+        "orizzonte": "settimane",
+        "scenario_contrario": "Pressioni politiche o perdita di contratti PA collegati.",
+        "smentita": "Penali o esclusione da gare PA."
+      }
+    },
+    {
+      "ticker": "RHM.DE",
+      "stato_portale": "IN ATTESA",
+      "notizia": "Nessuna novità materiale dopo ordini e tagli di guidance; Skyranger con ritardi secondo stampa 20/12, programma Arminius atteso Q1 2027.",
+      "fonte": {
+        "nome": "riepilogo stampa",
+        "url": "https://www.tradingview.com/symbols/XETR-RHM/news/",
+        "data": "2026-12-20",
+        "tipo": "stampa"
+      },
+      "parere": {
+        "inclinazione": "contraria",
+        "forza": "media",
+        "causa": "Ordini enormi già prezzati, esecuzione in ritardo.",
+        "conseguenza": "Ricavi e cassa spostati in avanti, multiplo sotto pressione nel breve.",
+        "orizzonte": "breve-medio",
+        "scenario_contrario": "Consegne puntuali e cassa in ripresa.",
+        "smentita": "Q1 con consegne e FCF in miglioramento."
+      }
+    },
+    {
+      "ticker": "DG",
+      "stato_portale": "IN ATTESA",
+      "notizia": "Nuovo CEO dal 01/01/2027; risposta causa FTC/stati attesa 19/01/2027; guidance EPS include circa 0,25 USD di rimborsi tariffari.",
+      "fonte": {
+        "nome": "stampa",
+        "url": "https://www.ainvest.com/news/stifles-170-target-on-dollar-general-is-mostly-a-multiple-bet-2612/",
+        "data": "2026-12",
+        "tipo": "stampa"
+      },
+      "parere": {
+        "inclinazione": "contraria",
+        "forza": "media",
+        "causa": "Utili sostenuti da componenti una tantum, legale aperto, cambio CEO.",
+        "conseguenza": "Qualità degli utili 2027 in dubbio, rischio compressione multiplo.",
+        "orizzonte": "medio",
+        "scenario_contrario": "Vendite comparabili in accelerazione operativa.",
+        "smentita": "Crescita senza aiuti una tantum."
+      }
+    },
+    {
+      "ticker": "NVDA",
+      "stato_portale": "core IN ATTESA",
+      "notizia": "Controlli export USA in vigore dal 01/01/2027 secondo stampa: Blackwell verso la Cina vietato, H200 con licenze più rigide.",
+      "fonte": {
+        "nome": "stampa",
+        "url": "https://cryptorank.io/news/feed/a0c64-nvidia-stock-faces-fresh-china-chip-restrictions-is-more-downside-ahead",
+        "data": "2026-12-29",
+        "tipo": "stampa"
+      },
+      "parere": {
+        "inclinazione": "neutra",
+        "forza": "media",
+        "causa": "Ricavi data-center Cina già esclusi dalla guidance.",
+        "conseguenza": "Impatto diretto limitato; rischio vero la ritorsione cinese su terre rare e supply chain.",
+        "orizzonte": "gennaio",
+        "scenario_contrario": "Licenze generose, nessuna ritorsione.",
+        "smentita": "Restrizioni cinesi su materiali critici."
+      }
+    },
+    {
+      "ticker": "ORCL",
+      "stato_portale": "lungo IN ATTESA",
+      "notizia": "Cloud infrastructure +146% ma FCF trimestrale -24,4 miliardi USD, debito circa 135 miliardi, backlog concentrato su OpenAI secondo S&P.",
+      "fonte": {
+        "nome": "Fast Company",
+        "url": "https://www.fastcompany.com/91660131/oracles-300-billion-openai-deal-is-at-the-heart-of-its-risky-ai-bet",
+        "data": "2026-12-17",
+        "tipo": "stampa"
+      },
+      "parere": {
+        "inclinazione": "contraria",
+        "forza": "forte",
+        "causa": "Sconto legato a rischio di finanziamento e concentrazione cliente.",
+        "conseguenza": "Se OpenAI rallenta o i tassi restano alti, finanziamento più caro o diluitivo.",
+        "orizzonte": "medio-lungo",
+        "scenario_contrario": "FCF positivo e backlog diversificato.",
+        "smentita": "Cassa operativa in ripresa strutturale."
+      }
+    },
+    {
+      "ticker": "MC.PA",
+      "stato_portale": "lungo IN ATTESA",
+      "notizia": "Stime di settore: vendite Louis Vuitton in Cina in calo fino al 23% nel Q4; Jefferies Hold, target 370 EUR.",
+      "fonte": {
+        "nome": "riepilogo stampa",
+        "url": "https://www.tradingview.com/symbols/EURONEXT-MC/news/",
+        "data": "2026-12-27",
+        "tipo": "stampa/indiscrezione"
+      },
+      "parere": {
+        "inclinazione": "contraria",
+        "forza": "media",
+        "causa": "Nessuna ripresa cinese provata.",
+        "conseguenza": "Sconto a rischio trappola di valore senza motore di crescita.",
+        "orizzonte": "medio",
+        "scenario_contrario": "Cina in stabilizzazione ai risultati annuali.",
+        "smentita": "Margini tenuti e Cina in miglioramento."
+      }
+    }
+  ],
+  "spunti_fuori_portale": [
+    {
+      "ticker": "FLEX / AXM",
+      "motivo": "Spin-off Axiom (cloud e power per data center), distribuzione attesa 04/01/2027, outlook ricavi 2027 20-21 miliardi USD.",
+      "fonte": {
+        "nome": "filing riassunti",
+        "url": "https://flashfinanceusa.com/stock/FLEX/8-k-filings/",
+        "data": "2026-12-18",
+        "tipo": "ufficiale/stampa"
+      },
+      "rischio": "Numeri non revisionati, leva, vendite forzate tipiche degli spin-off nei primi giorni."
+    },
+    {
+      "ticker": "MITT",
+      "motivo": "Cluster insider: acquisti a mercato di CIO e CEO per circa 1,24 milioni USD, Form 4 del 24 e 29/12.",
+      "fonte": {
+        "nome": "SEC Form 4",
+        "url": "https://www.sec.gov/Archives/edgar/data/1514281/000162828026081421/xslF345X06/wk-form4_1798580103.xml",
+        "data": "2026-12-29",
+        "tipo": "ufficiale"
+      },
+      "rischio": "Small-cap mortgage REIT: leva e sensibilità ai tassi."
+    }
+  ],
+  "avvertenza": "Proposte non ancora validate statisticamente. Pareri analitici, decisione operativa dell'utente."
+}

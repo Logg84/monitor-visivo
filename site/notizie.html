@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Notizie · basewatch</title>
+<link rel="stylesheet" href="style.css">
+<script src="tema.js"></script>
+<style>
+  .nz-wrap{max-width:980px;margin:0 auto;padding:0 16px 40px}
+  .nz-card{background:var(--superficie);border:1px solid var(--bordo);border-radius:14px;padding:16px 18px;margin:14px 0}
+  .nz-testa{display:flex;flex-wrap:wrap;gap:8px;align-items:baseline}
+  .nz-ticker{font-size:1.15rem;font-weight:700}
+  .nz-badge{border:1px solid var(--bordo);border-radius:999px;padding:2px 10px;font-size:.8rem;color:var(--muto)}
+  .nz-fav{color:var(--verde);border-color:var(--verde)} .nz-con{color:var(--rosso);border-color:var(--rosso)} .nz-neu{color:var(--ambra);border-color:var(--ambra)}
+  .nz-fonte{font-size:.85rem;color:var(--muto)} .nz-fonte a{color:var(--accento)}
+  .nz-parere{border-left:3px solid var(--accento);padding:8px 12px;margin-top:10px;background:var(--lato);border-radius:0 10px 10px 0}
+  .nz-parere p{margin:6px 0} .nz-sec{margin:28px 0 4px}
+  .nz-data{margin:8px 0} select{background:var(--superficie);color:var(--testo);border:1px solid var(--bordo);border-radius:8px;padding:6px 10px}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="titolo">
+    <h1>Notizie</h1>
+    <p id="sottotitolo" class="muted">Ricerca online mirata: titoli sotto osservazione e spunti fuori portale</p>
+  </div>
+  <div id="riepilogo" class="chips"></div>
+  <nav class="menu" id="menu" aria-label="Pagine"></nav>
+</header>
+<main class="nz-wrap">
+  <p class="nz-data"><label>Edizione <select id="nz-edizione" aria-label="Scegli edizione"></select></label>
+  <span id="nz-generato" class="muted"></span></p>
+  <div id="nz-contenuto" aria-live="polite"><p class="muted">Caricamento…</p></div>
+</main>
+<footer class="piede">Fatti e parere sono separati: ogni notizia riporta fonte, data e tipo. Il parere è un giudizio analitico con causa, conseguenza probabile e scenario contrario; non è un ordine né una consulenza. Proposte non ancora validate statisticamente.</footer>
+<script src="nav.js"></script>
+<script src="notizie.js"></script>
+</body>
+</html>
