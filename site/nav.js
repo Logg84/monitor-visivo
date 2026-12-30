@@ -86,11 +86,11 @@
   };
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", avviaIcone); else setTimeout(avviaIcone, 0);
   const GRUPPI = [["", [["./", "Oggi"]]],
-    ["Titoli", [["basi.html", "Basi di accumulo"], ["screening.html", "Screening"], ["unificato.html", "Vista unificata"]]],
+    ["Titoli", [["screening.html", "Screening"], ["basi.html", "Basi di accumulo"], ["unificato.html", "Vista unificata"]]],
     ["I miei", [["watchlist.html", "Watchlist"], ["portafoglio.html", "Portafoglio"], ["condiviso.html", "Condiviso"], ["allert.html", "Allert"]]],
-    ["Mercato", [["macro.html", "Regimi macro"], ["settori.html", "Settori"], ["strumenti.html", "Indici / Materie prime"], ["calendario.html", "Calendario"], ["insider.html", "Insider"]]],
-    ["Analisi", [["report.html", "Report"], ["briefing.html", "Briefing LLM"], ["notizie.html", "Notizie"], ["backtest.html", "Backtest"]]],
-    ["Il mio accesso", [["profilo.html", "Profilo"]]]];
+    ["Mercato", [["notizie.html", "Notizie"], ["macro.html", "Macro"], ["settori.html", "Settori"], ["strumenti.html", "Indici / Materie prime"], ["calendario.html", "Calendario"], ["insider.html", "Insider"]]],
+    ["Analisi", [["report.html", "Report"], ["briefing.html", "Briefing del giorno"], ["backtest.html", "Backtest"]]],
+    ["Account", [["profilo.html", "Profilo"]]]];
   const corrente = (location.pathname.split("/").pop() || "").replace(/\.html$/, "") || "index";
   const nomeFile = (h) => (h === "./" ? "index" : h.replace(/\.html$/, ""));
   const nav = document.getElementById("menu"); if (!nav) return;
@@ -121,7 +121,7 @@
   const barra = el("nav", "barra"); barra.setAttribute("aria-label", "Sezioni");
   const icona = (d) => `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="${d}"/></svg>`;
   for (const [href, nome, d, attiva] of [["./", "Oggi", "M3 11l9-8 9 8v10H3z", corrente === "index"], ["basi.html", "Titoli", "M3 17l5-6 4 4 8-9", gruppo && gruppo[0] === "Titoli"],
-    ["watchlist.html", "I miei", "M6 3h12v18l-6-4-6 4z", gruppo && gruppo[0] === "I miei"]]) {
+    ["watchlist.html", "I miei", "M6 3h12v18l-6-4-6 4z", gruppo && gruppo[0] === "I miei"], ["notizie.html", "Mercato", "M4 5h16v14H4zM7 9h6M7 13h10M7 17h7", gruppo && gruppo[0] === "Mercato"]]) {
     const a = el("a"); a.href = href; a.innerHTML = icona(d) + nome; if (attiva) a.setAttribute("aria-current", "page"); barra.append(a);
   }
   const bm = el("button"); bm.type = "button"; bm.id = "apri-menu"; bm.innerHTML = icona("M4 6h16M4 12h16M4 18h16") + "Menu"; bm.setAttribute("aria-expanded", "false");
