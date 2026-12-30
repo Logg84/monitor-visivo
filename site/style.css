@@ -184,7 +184,11 @@ body{padding-left:260px;padding-right:28px}
 .menu a:hover{background:var(--superficie)}
 .menu a[aria-current]{background:var(--superficie);box-shadow:inset 3px 0 0 var(--accento);font-weight:600}
 .nb{display:inline-block;min-width:17px;padding:0 6px;border-radius:999px;background:var(--rosso);color:#fff;font-size:11px;font-weight:700;line-height:17px;text-align:center}
-.barra,.sotto,.apri{display:none}
+.barra,.apri{display:none}
+.sotto{display:flex;gap:6px;overflow-x:auto;width:100%;margin-top:10px}
+.sotto a{flex:none;padding:6px 14px;border:1px solid var(--bordo);border-radius:999px;font-size:13px;color:var(--testo);text-decoration:none;background:var(--superficie)}
+.sotto a:hover{border-color:var(--accento)}
+.sotto a[aria-current]{background:var(--accento);border-color:var(--accento);color:var(--su-accento);font-weight:600}
 /* indicatore di posizione del prezzo nel range: i due estremi e il punto */
 .rg{display:inline-block;position:relative;width:88px;height:14px;vertical-align:middle;margin:0 16px 0 8px;border-inline:2px solid var(--muto);flex:none}
 .rg::before{content:"";position:absolute;left:0;right:0;top:6px;border-top:2px dashed var(--bordo)}

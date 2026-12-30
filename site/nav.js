@@ -89,7 +89,7 @@
     ["Titoli", [["screening.html", "Screening"], ["basi.html", "Basi di accumulo"], ["unificato.html", "Vista unificata"]]],
     ["I miei", [["watchlist.html", "Watchlist"], ["portafoglio.html", "Portafoglio"], ["condiviso.html", "Condiviso"], ["allert.html", "Allert"]]],
     ["Mercato", [["notizie.html", "Notizie"], ["macro.html", "Macro"], ["settori.html", "Settori"], ["strumenti.html", "Indici / Materie prime"], ["calendario.html", "Calendario"], ["insider.html", "Insider"]]],
-    ["Analisi", [["report.html", "Report"], ["briefing.html", "Briefing del giorno"], ["backtest.html", "Backtest"]]],
+    ["Analisi", [["proposte.html", "Proposte"], ["report.html", "Report"], ["briefing.html", "Briefing del giorno"], ["backtest.html", "Backtest"]]],
     ["Account", [["profilo.html", "Profilo"]]]];
   const corrente = (location.pathname.split("/").pop() || "").replace(/\.html$/, "") || "index";
   const nomeFile = (h) => (h === "./" ? "index" : h.replace(/\.html$/, ""));
@@ -155,15 +155,12 @@
     const agg = () => { b.hidden = window.scrollY < 400; };
     addEventListener("scroll", agg, { passive: true }); agg();
     (document.body || document.documentElement).append(b); }
-  // Solo l'amministratore vede «Utenti» (richieste di accesso) e «Proposte»; per gli altri le voci non esistono.
+  // Solo l'amministratore vede «Utenti» (richieste di accesso); «Proposte» è visibile a tutti; per gli altri le voci non esistono.
   fetch("/api/utenti/me", { cache: "no-store" }).then((r) => (r.ok ? r.json() : null)).then((m) => {
     if (m && m.abilitato === false) { location.replace("richiedi.html"); return; }     // verificato da Access ma non ancora abilitato
     if (!m || !m.admin) return;
     const a = document.createElement("a"); a.href = "utenti.html"; a.textContent = "Utenti";
     if (corrente === "utenti") a.setAttribute("aria-current", "page");
     nav.append(a);
-    const b = document.createElement("a"); b.href = "proposte.html"; b.textContent = "Proposte";
-    if (corrente === "proposte") b.setAttribute("aria-current", "page");
-    nav.append(b);
   }).catch(() => {});
 })();
