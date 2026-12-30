@@ -52,6 +52,8 @@
   </div>
   <div>
     <section><h2>I tuoi titoli <a href="watchlist.html">Watchlist</a></h2><div id="miei"></div></section>
+    <section><h2>Settori forti <a href="settori.html">Tutti i settori</a></h2><div id="settori"></div></section>
+    <section><h2>Prossimi eventi <a href="calendario.html">Calendario</a></h2><div id="eventi"></div></section>
     <section><h2>Notizie del giorno <a href="notizie.html">Tutte le notizie</a></h2><div id="notizie"></div></section>
     <section><h2>Punteggio più alto <a href="screening.html">Screening</a></h2><div id="forti"></div></section>
   </div>
@@ -72,6 +74,20 @@
     document.getElementById("c-allert").textContent = conta("allert") || "—";
     document.getElementById("c-uscite").textContent = conta("uscite") || "—";
   }, 2500);
+  fetch("/api/pagina/settori", { cache: "no-store" }).then((r) => r.json()).then((j) => {
+    const g = ((j.dati || {}).gics || []).filter((r) => typeof r.Score === "number").sort((a, b) => b.Score - a.Score).slice(0, 3);
+    document.getElementById("settori").innerHTML = g.map((r) =>
+      `<div class="riga"><b>${esc(r.Settore)}</b><div><span style="display:block;height:8px;border-radius:99px;background:var(--lato)"><span style="display:block;height:8px;border-radius:99px;background:var(--accento);width:${Math.max(0, Math.min(100, r.Score))}%"></span></span></div><span class="dx">${Math.round(r.Score)}</span></div>`).join("")
+      || '<p class="vuoto2">Settori non disponibili.</p>';
+  }).catch(() => { document.getElementById("settori").innerHTML = '<p class="vuoto2">Settori non disponibili.</p>'; });
+  fetch("/api/pagina/calendario", { cache: "no-store" }).then((r) => r.json()).then((j) => {
+    const oggi = new Date().toISOString().slice(0, 10);
+    const ev = ((j.dati || {}).eventi || []).filter((e) => String(e.data_attesa || "") >= oggi)
+      .sort((a, b) => String(a.data_attesa).localeCompare(String(b.data_attesa))).slice(0, 4);
+    document.getElementById("eventi").innerHTML = ev.map((e) =>
+      `<div class="riga"><b>${esc(String(e.data_attesa).slice(5))}</b><div>${esc(e.nome || e.tipo || "Evento")}<small>${esc(e.ticker || e.settore || "")}</small></div><span class="dx">${esc(e.tipo || "")}</span></div>`).join("")
+      || '<p class="vuoto2">Nessun evento in arrivo.</p>';
+  }).catch(() => { document.getElementById("eventi").innerHTML = '<p class="vuoto2">Eventi non disponibili.</p>'; });
   fetch("/api/pagina/macro", { cache: "no-store" }).then((r) => r.json()).then((d) => { document.getElementById("c-regime").textContent = (d.dati && d.dati.corrente && d.dati.corrente.regime) || "Vedi"; }).catch(() => { document.getElementById("c-regime").textContent = "Vedi"; });
   fetch("data/notizie/index.json", { cache: "no-store" }).then((r) => r.json())
     .then((idx) => fetch(`data/notizie/${idx.edizioni[0].data}.json`, { cache: "no-store" }).then((r) => r.json()))
