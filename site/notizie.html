@@ -17,7 +17,7 @@
   .nz-fonte{font-size:.85rem;color:var(--muto)} .nz-fonte a{color:var(--accento)}
   .nz-parere{border-left:3px solid var(--accento);padding:8px 12px;margin-top:10px;background:var(--lato);border-radius:0 10px 10px 0}
   .nz-parere p{margin:6px 0} .nz-sec{margin:28px 0 4px}
-  .nz-data{margin:8px 0} select{background:var(--superficie);color:var(--testo);border:1px solid var(--bordo);border-radius:8px;padding:6px 10px}
+  .nz-data{margin:8px 0} .nz-filtri{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0} .nz-filtri button{border:1px solid var(--bordo);background:var(--superficie);color:var(--testo);border-radius:999px;padding:7px 14px;cursor:pointer;font:inherit} .nz-filtri button[aria-pressed="true"]{background:var(--accento);color:var(--su-accento);border-color:var(--accento);font-weight:700} select{background:var(--superficie);color:var(--testo);border:1px solid var(--bordo);border-radius:8px;padding:6px 10px}
 </style>
 </head>
 <body>
@@ -32,6 +32,7 @@
 <main class="nz-wrap">
   <p class="nz-data"><label>Edizione <select id="nz-edizione" aria-label="Scegli edizione"></select></label>
   <span id="nz-generato" class="muted"></span></p>
+  <nav class="nz-filtri" id="nz-filtri" aria-label="Filtra per categoria"></nav>
   <div id="nz-contenuto" aria-live="polite"><p class="muted">Caricamento…</p></div>
 </main>
 <footer class="piede">Fatti e parere sono separati: ogni notizia riporta fonte, data e tipo. Il parere è un giudizio analitico con causa, conseguenza probabile e scenario contrario; non è un ordine né una consulenza. Proposte non ancora validate statisticamente.</footer>

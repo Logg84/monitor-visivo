@@ -1,6 +1,6 @@
 {
   "data": "2026-12-30",
-  "generato_il": "2026-12-30T09:55:00+01:00",
+  "generato_il": "2026-12-30T09:58:00+01:00",
   "titolo": "Ricerca online mirata",
   "macro": [
     {
@@ -10,7 +10,10 @@
         "url": "https://www.fool.com/investing/2026/12/29/wednesdays-fed-minutes-could-set-the-tone-for-the-stock-market-heading-into-2027/",
         "data": "2026-12-29",
         "tipo": "stampa"
-      }
+      },
+      "categorie": [
+        "generico"
+      ]
     }
   ],
   "osservati": [
@@ -32,7 +35,10 @@
         "orizzonte": "breve",
         "scenario_contrario": "Chiusura sotto 130,50 EUR annulla la rottura.",
         "smentita": "Volume in espansione sopra il top."
-      }
+      },
+      "categorie": [
+        "medio"
+      ]
     },
     {
       "ticker": "TIT.MI",
@@ -52,7 +58,10 @@
         "orizzonte": "settimane",
         "scenario_contrario": "Pressioni politiche o perdita di contratti PA collegati.",
         "smentita": "Penali o esclusione da gare PA."
-      }
+      },
+      "categorie": [
+        "medio"
+      ]
     },
     {
       "ticker": "RHM.DE",
@@ -72,7 +81,11 @@
         "orizzonte": "breve-medio",
         "scenario_contrario": "Consegne puntuali e cassa in ripresa.",
         "smentita": "Q1 con consegne e FCF in miglioramento."
-      }
+      },
+      "categorie": [
+        "breve",
+        "medio"
+      ]
     },
     {
       "ticker": "DG",
@@ -92,7 +105,11 @@
         "orizzonte": "medio",
         "scenario_contrario": "Vendite comparabili in accelerazione operativa.",
         "smentita": "Crescita senza aiuti una tantum."
-      }
+      },
+      "categorie": [
+        "breve",
+        "medio"
+      ]
     },
     {
       "ticker": "NVDA",
@@ -112,7 +129,10 @@
         "orizzonte": "gennaio",
         "scenario_contrario": "Licenze generose, nessuna ritorsione.",
         "smentita": "Restrizioni cinesi su materiali critici."
-      }
+      },
+      "categorie": [
+        "lungo"
+      ]
     },
     {
       "ticker": "ORCL",
@@ -132,7 +152,10 @@
         "orizzonte": "medio-lungo",
         "scenario_contrario": "FCF positivo e backlog diversificato.",
         "smentita": "Cassa operativa in ripresa strutturale."
-      }
+      },
+      "categorie": [
+        "lungo"
+      ]
     },
     {
       "ticker": "MC.PA",
@@ -152,7 +175,10 @@
         "orizzonte": "medio",
         "scenario_contrario": "Cina in stabilizzazione ai risultati annuali.",
         "smentita": "Margini tenuti e Cina in miglioramento."
-      }
+      },
+      "categorie": [
+        "lungo"
+      ]
     },
     {
       "ticker": "MSFT",
@@ -172,7 +198,10 @@
         "orizzonte": "trimestrale",
         "scenario_contrario": "Azure sotto guidance o capex in ulteriore accelerazione.",
         "smentita": "FCF in ripresa con Azure in linea."
-      }
+      },
+      "categorie": [
+        "lungo"
+      ]
     },
     {
       "ticker": "GOOGL",
@@ -192,7 +221,10 @@
         "orizzonte": "medio",
         "scenario_contrario": "Rimedi strutturali su Search.",
         "smentita": "Appello favorevole o rimedi leggeri."
-      }
+      },
+      "categorie": [
+        "lungo"
+      ]
     },
     {
       "ticker": "LLY",
@@ -212,7 +244,10 @@
         "orizzonte": "medio",
         "scenario_contrario": "Erosione quota più rapida del previsto.",
         "smentita": "Volumi in crescita nonostante i prezzi."
-      }
+      },
+      "categorie": [
+        "lungo"
+      ]
     },
     {
       "ticker": "NFLX",
@@ -232,7 +267,10 @@
         "orizzonte": "21/01/2027",
         "scenario_contrario": "Guidance debole su pubblicità e margini.",
         "smentita": "Guidance 2027 sopra consenso."
-      }
+      },
+      "categorie": [
+        "lungo"
+      ]
     },
     {
       "ticker": "UNH",
@@ -252,7 +290,10 @@
         "orizzonte": "gennaio",
         "scenario_contrario": "Stretta Medicare Advantage o sviluppi penali.",
         "smentita": "EPS e outlook confermati senza nuove strette."
-      }
+      },
+      "categorie": [
+        "lungo"
+      ]
     }
   ],
   "spunti_fuori_portale": [
@@ -265,7 +306,10 @@
         "data": "2026-12-18",
         "tipo": "ufficiale/stampa"
       },
-      "rischio": "Numeri non revisionati, leva, vendite forzate tipiche degli spin-off nei primi giorni."
+      "rischio": "Numeri non revisionati, leva, vendite forzate tipiche degli spin-off nei primi giorni.",
+      "categorie": [
+        "fuori_radar"
+      ]
     },
     {
       "ticker": "MITT",
@@ -276,7 +320,10 @@
         "data": "2026-12-29",
         "tipo": "ufficiale"
       },
-      "rischio": "Small-cap mortgage REIT: leva e sensibilità ai tassi."
+      "rischio": "Small-cap mortgage REIT: leva e sensibilità ai tassi.",
+      "categorie": [
+        "fuori_radar"
+      ]
     },
     {
       "ticker": "Seatrium (SGX:5E2)",
@@ -287,7 +334,10 @@
         "data": "2026-12-29",
         "tipo": "stampa"
       },
-      "rischio": "Decisione finale di investimento del progetto non presa, contenzioso ambientale, margini e pagamenti ND."
+      "rischio": "Decisione finale di investimento del progetto non presa, contenzioso ambientale, margini e pagamenti ND.",
+      "categorie": [
+        "fuori_radar"
+      ]
     }
   ],
   "avvertenza": "Proposte non ancora validate statisticamente. Pareri analitici, decisione operativa dell'utente."
