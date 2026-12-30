@@ -20,7 +20,10 @@
   .riga.nuovo b{box-shadow:inset 3px 0 0 var(--accento);padding-left:8px}
   .vuoto2{color:var(--muto);font-size:14px;margin:8px 0}
   .cruscotto{max-width:1200px;margin:6px auto 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
-  .cruscotto a{background:var(--superficie);border:1px solid var(--bordo);border-radius:14px;padding:14px 16px;text-decoration:none;color:var(--testo)}
+  .cruscotto a{background:var(--superficie);border:1px solid var(--bordo);border-radius:16px;padding:18px;text-decoration:none;color:var(--testo);display:flex;gap:14px;align-items:center;box-shadow:0 6px 18px rgba(0,0,0,.18)}
+  .cruscotto .ic{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--lato);color:var(--accento)}
+  .cruscotto .ic svg{width:22px;height:22px}
+  .oggi section{background:var(--superficie);border:1px solid var(--bordo);border-radius:16px;padding:6px 18px 12px;margin:14px 0;box-shadow:0 6px 18px rgba(0,0,0,.14)}
   .cruscotto a:hover{border-color:var(--accento)}
   .cruscotto small{display:block;color:var(--muto);font-size:12px}
   .cruscotto b{font-size:22px;font-weight:700}
@@ -37,10 +40,10 @@
   <nav class="menu" id="menu" aria-label="Pagine"></nav>
 </header>
 <section class="cruscotto" aria-label="Riepilogo">
-  <a href="notizie.html"><small>Notizie del giorno</small><b id="c-notizie">…</b></a>
-  <a href="allert.html"><small>Ultimi allert</small><b id="c-allert">…</b></a>
-  <a href="unificato.html"><small>Uscite dal range</small><b id="c-uscite">…</b></a>
-  <a href="macro.html"><small>Regime macro</small><b id="c-regime">Vedi</b></a>
+  <a href="macro.html"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg></span><span><small>Regime macro</small><b id="c-regime">…</b></span></a>
+  <a href="allert.html"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 16V11a6 6 0 0112 0v5l2 2H4zM10 21h4"/></svg></span><span><small>Ultimi allert</small><b id="c-allert">…</b></span></a>
+  <a href="unificato.html"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 17l5-6 4 3 7-8M15 6h5v5"/></svg></span><span><small>Uscite dal range</small><b id="c-uscite">…</b></span></a>
+  <a href="notizie.html"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 5h16v14H4zM7 9h6M7 13h10M7 17h7"/></svg></span><span><small>Notizie del giorno</small><b id="c-notizie">…</b></span></a>
 </section>
 <main class="oggi">
   <div>
@@ -69,6 +72,7 @@
     document.getElementById("c-allert").textContent = conta("allert") || "—";
     document.getElementById("c-uscite").textContent = conta("uscite") || "—";
   }, 2500);
+  fetch("/api/pagina/macro", { cache: "no-store" }).then((r) => r.json()).then((d) => { document.getElementById("c-regime").textContent = (d.corrente && d.corrente.regime) || "Vedi"; }).catch(() => { document.getElementById("c-regime").textContent = "Vedi"; });
   fetch("data/notizie/index.json", { cache: "no-store" }).then((r) => r.json())
     .then((idx) => fetch(`data/notizie/${idx.edizioni[0].data}.json`, { cache: "no-store" }).then((r) => r.json()))
     .then((d) => {
