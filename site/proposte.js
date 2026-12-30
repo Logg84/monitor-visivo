@@ -1,4 +1,4 @@
-// Proposte (solo amministratore): breve, medio e lungo dal giro giornaliero salvato in D1.
+// Proposte (lettura per tutti gli abilitati, gestione dell'elenco solo amministratore): breve, medio e lungo dal giro giornaliero salvato in D1.
 (() => {
   const esc = (x) => String(x ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const num = (x) => (typeof x === "number" ? x.toLocaleString("it-IT", { maximumFractionDigits: 2 }) : "n.d.");
@@ -48,10 +48,10 @@
     mostra.addEventListener("change", disegna); punteggio.addEventListener("change", disegna); disegna();
   }
   // dati e linee della proposta nella finestra del titolo (usati da scheda.js)
-  function extraScheda(righe) {
+  function extraScheda(righe, admin) {
     const out = {};
     for (const r of righe) {
-      const x = out[r.ticker] || (out[r.ticker] = { titolo: "Proposta", righe: [], linee: [] });
+      const x = out[r.ticker] || (out[r.ticker] = { titolo: "Proposta", righe: [], linee: [], riassunto: admin });
       if (r.livello === "core") {
         x.righe.push(`Lungo: ${r.punti}/6, ${r.stato}. ${criteri(r.criteri)}`);
         x.righe.push(`Tranche: ${(r.livelli || []).map(num).join(" / ")}. P/E atteso ${num(r.pe_atteso)}.`);
@@ -94,7 +94,8 @@
     .then(async (r) => { const j = await r.json().catch(() => ({})); if (!r.ok) throw new Error(j.errore || `errore ${r.status}`); return j; })
     .then((d) => {
       sotto.textContent = d.data ? `Giro del ${data(d.data)}` : "Nessun giro ancora eseguito.";
-      window.SchedaExtra = extraScheda(d.righe);
+      window.SchedaExtra = extraScheda(d.righe, d.admin === true);
+      document.getElementById("gestione").hidden = d.admin !== true;
       const di = (l) => ordina(d.righe.filter((r) => r.livello === l));
       conFiltro("tab-breve", SEGNALI, di("breve"), rigaSegnale, "Nessuna proposta: nessun avviso valido.", true);
       conFiltro("tab-medio", SEGNALI, di("medio"), rigaSegnale, "Nessuna proposta: nessun avviso valido.", false);

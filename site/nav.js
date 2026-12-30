@@ -89,8 +89,7 @@
     ["Titoli", [["screening.html", "Screening"], ["basi.html", "Basi di accumulo"], ["unificato.html", "Vista unificata"]]],
     ["I miei", [["watchlist.html", "Watchlist"], ["portafoglio.html", "Portafoglio"], ["condiviso.html", "Condiviso"], ["allert.html", "Allert"]]],
     ["Mercato", [["notizie.html", "Notizie"], ["macro.html", "Macro"], ["settori.html", "Settori"], ["strumenti.html", "Indici / Materie prime"], ["calendario.html", "Calendario"], ["insider.html", "Insider"]]],
-    ["Analisi", [["proposte.html", "Proposte"], ["report.html", "Report"], ["briefing.html", "Briefing del giorno"], ["backtest.html", "Backtest"]]],
-    ["Account", [["profilo.html", "Profilo"]]]];
+    ["Analisi", [["proposte.html", "Proposte"], ["report.html", "Report"], ["briefing.html", "Briefing del giorno"], ["backtest.html", "Backtest"]]]];
   const corrente = (location.pathname.split("/").pop() || "").replace(/\.html$/, "") || "index";
   const nomeFile = (h) => (h === "./" ? "index" : h.replace(/\.html$/, ""));
   const nav = document.getElementById("menu"); if (!nav) return;
@@ -105,6 +104,9 @@
   const marchio = el("div", "marchio");
   marchio.innerHTML = '<svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true" fill="none"><path d="M2 5h18M2 17h18" stroke="var(--muto)" stroke-width="2" stroke-dasharray="3 2"/><path d="M3 14l4-4 3 3 4-5 5-6" stroke="var(--accento)" stroke-width="2.4"/></svg>';
   marchio.append("basewatch");
+  { const a = link("profilo.html", "", "profilo"); a.title = "Profilo"; a.setAttribute("aria-label", "Profilo");
+    a.innerHTML = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 12a4 4 0 100-8 4 4 0 000 8zM4 21c0-4 4-6 8-6s8 2 8 6"/></svg>';
+    marchio.append(a); }
   nav.append(marchio);
   for (const [titolo, voci] of GRUPPI) {
     if (titolo) nav.append(el("p", "gr", titolo));
@@ -120,7 +122,7 @@
   }
   const barra = el("nav", "barra"); barra.setAttribute("aria-label", "Sezioni");
   const icona = (d) => `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="${d}"/></svg>`;
-  for (const [href, nome, d, attiva] of [["./", "Oggi", "M3 11l9-8 9 8v10H3z", corrente === "index"], ["basi.html", "Titoli", "M3 17l5-6 4 4 8-9", gruppo && gruppo[0] === "Titoli"],
+  for (const [href, nome, d, attiva] of [["./", "Oggi", "M3 11l9-8 9 8v10H3z", corrente === "index"], ["screening.html", "Titoli", "M3 17l5-6 4 4 8-9", gruppo && gruppo[0] === "Titoli"],
     ["watchlist.html", "I miei", "M6 3h12v18l-6-4-6 4z", gruppo && gruppo[0] === "I miei"], ["notizie.html", "Mercato", "M4 5h16v14H4zM7 9h6M7 13h10M7 17h7", gruppo && gruppo[0] === "Mercato"]]) {
     const a = el("a"); a.href = href; a.innerHTML = icona(d) + nome; if (attiva) a.setAttribute("aria-current", "page"); barra.append(a);
   }
@@ -161,6 +163,6 @@
     if (!m || !m.admin) return;
     const a = document.createElement("a"); a.href = "utenti.html"; a.textContent = "Utenti";
     if (corrente === "utenti") a.setAttribute("aria-current", "page");
-    nav.append(a);
+    nav.append(el("p", "gr", "Amministrazione"), a);
   }).catch(() => {});
 })();

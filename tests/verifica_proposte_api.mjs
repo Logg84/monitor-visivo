@@ -1,4 +1,4 @@
-// /api/proposte: solo amministratore; tabella assente → vuoto; ultimo giro e storico.
+// /api/proposte: lettura per gli abilitati, gestione solo amministratore; tabella assente → vuoto; ultimo giro e storico.
 import assert from "node:assert/strict";
 import { DatabaseSync } from "node:sqlite";
 import worker from "../src/worker.js";
@@ -15,7 +15,7 @@ const chiama = async (email) => worker.fetch(new Request("https://x/api/proposte
 assert.equal((await chiama(null)).status, 401); ok("senza login: 401");
 assert.equal((await chiama("altro@x.it")).status, 403); ok("utente non amministratore: 403");
 let r = await chiama(ADMIN);
-assert.equal(r.status, 200); assert.deepEqual(await r.json(), { data: null, run_utc: null, righe: [], storico: [], aggiunti: [], candidati: [] }); ok("tabella assente: vuoto");
+assert.equal(r.status, 200); assert.deepEqual(await r.json(), { data: null, run_utc: null, righe: [], storico: [], aggiunti: [], candidati: [], admin: true }); ok("tabella assente: vuoto");
 db.exec("CREATE TABLE proposte (data TEXT, livello TEXT, ticker TEXT, punti INTEGER, stato TEXT, extra TEXT, run_utc TEXT)");
 const ins = db.prepare("INSERT INTO proposte VALUES (?,?,?,?,?,?,?)");
 ins.run("2027-01-04", "core", "AAA", 5, "proposta", '{"prezzo":1}', "x");
@@ -31,3 +31,11 @@ assert.equal((await scrivi(ADMIN, { ticker: " tsla ", azione: "aggiungi" })).sta
 assert.deepEqual((await (await chiama(ADMIN)).json()).aggiunti, ["TSLA"]);
 await scrivi(ADMIN, { ticker: "TSLA", azione: "togli" });
 assert.deepEqual((await (await chiama(ADMIN)).json()).aggiunti, []); ok("elenco del lungo: aggiungi e togli solo per l'amministratore");
+
+db.prepare("INSERT INTO utenti (email, uid, nome, creato, attivo) VALUES (?,?,?,?,1)").run("altro@x.it", "altro", "Altro", "2027-01-01");   // utente abilitato non amministratore
+await scrivi(ADMIN, { ticker: "TSLA", azione: "aggiungi" });
+const u = await chiama("altro@x.it"); assert.equal(u.status, 200);
+const ju = await u.json(); assert.equal(ju.admin, false); assert.deepEqual(ju.aggiunti, []); assert.deepEqual(ju.candidati, []); assert.deepEqual(ju.righe.map((x) => x.ticker), ["BBB"]);
+assert.equal((await scrivi("altro@x.it", { ticker: "ANT", azione: "aggiungi" })).status, 403);
+assert.equal((await worker.fetch(new Request("https://x/api/proposte/riassunto?t=BBB", { headers: await accesso("altro@x.it") }), env, {})).status, 403);
+ok("utente abilitato: sola lettura, senza elenco di gestione né riassunto AI");

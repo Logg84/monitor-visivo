@@ -203,7 +203,7 @@ window.Scheda = (() => {
             out.textContent = j.testo + " (riassunto automatico dei soli titoli)";
           } catch (e) { out.textContent = "❌ " + e.message; bt.disabled = false; }
         });
-        nx.append(l, bt, out); corpo.append(nx);
+        nx.append(l); if (prop.riassunto) nx.append(bt, out); corpo.append(nx);
       }
     }
     const leggiSerie = (u) => fetch(u, { cache: "no-cache" }).then((r) => (r.ok ? r.json() : null)).catch(() => null);

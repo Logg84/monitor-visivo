@@ -362,12 +362,12 @@ export default {
       catch (e) { return json({ errore: "database non raggiungibile: " + e.message }, 502); }
     }
 
-    if (url.pathname === "/api/proposte" || url.pathname.startsWith("/api/proposte/")) {        // proposte operative: SOLO amministratore
+    if (url.pathname === "/api/proposte" || url.pathname.startsWith("/api/proposte/")) {        // proposte operative: lettura a tutti gli abilitati; modifiche e riassunto AI solo amministratore
       const scrittura = url.pathname === "/api/proposte/universo";
       if (request.method !== (scrittura ? "POST" : "GET")) return json({ errore: "metodo non consentito" }, 405);
       const io = await identita(request, env);
       if (!io) return json({ errore: "non autenticato" }, 401);
-      if (!io.admin) return json({ errore: "riservato all'amministratore" }, 403);
+      if (!io.admin && (scrittura || url.pathname === "/api/proposte/riassunto")) return json({ errore: "riservato all'amministratore" }, 403);
       if (!env.DB) return json({ errore: "database non collegato" }, 503);
       try {
         if (scrittura) return await modificaUniverso(request, env.DB);
@@ -378,7 +378,8 @@ export default {
           catch (e) { if (!/no such table/i.test(e.message)) throw e; }
           return r ? new Response(r.serie, { headers: { "content-type": "application/json", "cache-control": "no-store" } }) : json({ errore: "serie non disponibile" }, 404);
         }
-        return json(await leggiProposte(env.DB));
+        const p = await leggiProposte(env.DB);
+        return json(io.admin ? { ...p, admin: true } : { ...p, admin: false, aggiunti: [], candidati: [] });   // la gestione dell'elenco resta all'amministratore
       }
       catch (e) { return json({ errore: "database non raggiungibile" }, 502); }
     }
