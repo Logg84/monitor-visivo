@@ -72,7 +72,7 @@
     document.getElementById("c-allert").textContent = conta("allert") || "—";
     document.getElementById("c-uscite").textContent = conta("uscite") || "—";
   }, 2500);
-  fetch("/api/pagina/macro", { cache: "no-store" }).then((r) => r.json()).then((d) => { document.getElementById("c-regime").textContent = (d.corrente && d.corrente.regime) || "Vedi"; }).catch(() => { document.getElementById("c-regime").textContent = "Vedi"; });
+  fetch("/api/pagina/macro", { cache: "no-store" }).then((r) => r.json()).then((d) => { document.getElementById("c-regime").textContent = (d.dati && d.dati.corrente && d.dati.corrente.regime) || "Vedi"; }).catch(() => { document.getElementById("c-regime").textContent = "Vedi"; });
   fetch("data/notizie/index.json", { cache: "no-store" }).then((r) => r.json())
     .then((idx) => fetch(`data/notizie/${idx.edizioni[0].data}.json`, { cache: "no-store" }).then((r) => r.json()))
     .then((d) => {
