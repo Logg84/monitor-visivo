@@ -9,28 +9,43 @@
   const nome = (r) => `<b class="tk" data-scheda="${esc(r.ticker)}">${esc(r.ticker)}</b> <span class="muted">${esc(r.nome)}</span>`;
   const punti = (r) => (r.origine === "candelona" ? "candelona" : window.Segni ? window.Segni.punti(r.punti) : `${r.punti}/6`);
   const prezzo = (r) => `${num(r.prezzo)} ${esc(r.valuta)}`;
-  const SEGNALI = ["Titolo", "Segnale", "Stato", "Avviso del", "Prezzo", "Entrata", "Stop", "Obiettivo", "R/R", "Note"];
+  const SEGNALI = ["Titolo", "Segnale", "Stato", "Avviso del", "Prezzo", "Da ATH", "Entrata", "Stop", "Obiettivo", "R/R", "Note"];
+  const calo = (x) => (typeof x === "number" ? (x ? `-${num(x)}%` : "0%") : "n.d.");
   const rigaSegnale = (r) => [nome(r), punti(r), esc(r.stato) + (typeof r.sedute === "number" ? ` (seduta ${r.sedute + 1})` : ""), data(r.avviso_del),
-    prezzo(r), num(r.entrata), num(r.stop), num(r.obiettivo), num(r.rr), esc((r.avvisi || []).join("; "))];
-  const CORE = ["Titolo", "Punti", "Stato", "Prezzo", "Dal massimo", "Tranche 1 / 2 / 3", "Media 200g", "Criteri", "Avvisi"];
+    prezzo(r), calo(r.dal_ath), num(r.entrata), num(r.stop), num(r.obiettivo), num(r.rr), esc((r.avvisi || []).join("; "))];
+  const CORE = ["Titolo", "Punti", "Stato", "Prezzo", "Dal max 52 sett.", "Tranche 1 / 2 / 3", "Media 200g", "Criteri", "Avvisi"];
   const rigaCore = (r) => [nome(r), punti(r), esc(r.stato) + (r.zona ? ` (zona ${r.zona})` : ""), prezzo(r),
     typeof r.calo === "number" ? `-${num(r.calo)}%` : "n.d.", (r.livelli || []).map(num).join(" / "), num(r.sma200),
     esc(criteri(r.criteri)), esc((r.avvisi || []).join("; "))];
+  // ordine di lettura: stato, punteggio (candelona = 5), poi avviso più recente (lungo: calo maggiore)
   const ORDINE = { proposta: 0, valida: 1, "da confermare": 2, attesa: 3, "nuova quotazione": 4, "fuori zona": 5 };
-  const ordina = (l) => [...l].sort((a, b) => ORDINE[a.stato] - ORDINE[b.stato] || b.punti - a.punti);
-  // filtro per punteggio, uno per tabella; le candelone non hanno punteggio e hanno la loro voce
-  function conFiltro(id, testa, righe, rigaHtml, vuoto, candelone) {
+  const peso = (r) => (r.origine === "candelona" ? 5 : r.punti);
+  const ordina = (l) => [...l].sort((a, b) => ORDINE[a.stato] - ORDINE[b.stato] || peso(b) - peso(a)
+    || String(b.avviso_del || "").localeCompare(String(a.avviso_del || "")) || (b.calo || 0) - (a.calo || 0));
+  const QUANTI = 10;
+  const VALIDI = ["proposta", "valida"], IN_ZONA = ["proposta", "valida", "attesa"];
+  function scelta(id, etichetta, voci) {
+    const et = document.createElement("label"); et.className = "muted"; et.textContent = `${etichetta}: `; et.style.marginRight = "14px";
+    const sel = document.createElement("select"); sel.id = id;
+    for (const [v, n] of voci) sel.add(new Option(n, v));
+    et.append(sel); return [et, sel];
+  }
+  // «Mostra» (di partenza i 10 migliori tra i validi) e filtro per punteggio; le candelone non hanno punteggio e hanno la loro voce
+  function conFiltro(id, testa, righe, rigaHtml, vuoto, candelone, validi = VALIDI) {
     const box = document.getElementById(id).closest(".tabella-wrap");
-    const et = document.createElement("label"); et.className = "muted"; et.textContent = "Punteggio: ";
-    const sel = document.createElement("select"); sel.id = "f-" + id;
-    for (const [v, n] of [["0", "tutti"], ["6", "6"], ["5", "5 o più"], ["4", "4 o più"], ["3", "3 o più"], ...(candelone ? [["c", "candelone"]] : [])]) sel.add(new Option(n, v));
-    et.append(sel); box.before(et);
+    const [etM, mostra] = scelta("m-" + id, "Mostra", [["top", `migliori ${QUANTI}`], ["validi", "tutti i validi"], ["tutti", "tutti"]]);
+    const [etP, punteggio] = scelta("f-" + id, "Punteggio", [["0", "tutti"], ["6", "6"], ["5", "5 o più"], ["4", "4 o più"], ["3", "3 o più"], ...(candelone ? [["c", "candelone"]] : [])]);
+    const conta = document.createElement("span"); conta.className = "muted"; conta.id = "n-" + id;
+    const barra = document.createElement("div"); barra.style.margin = "0 0 8px"; barra.append(etM, etP, conta); box.before(barra);
     const disegna = () => {
-      const v = sel.value;
-      const scelte = righe.filter((r) => (v === "0" ? true : v === "c" ? r.origine === "candelona" : r.origine !== "candelona" && r.punti >= Number(v)));
-      tabella(id, testa, scelte.map(rigaHtml), v === "0" ? vuoto : "Nessun titolo con questo punteggio.");
+      const v = punteggio.value;
+      let l = righe.filter((r) => (v === "0" ? true : v === "c" ? r.origine === "candelona" : r.origine !== "candelona" && r.punti >= Number(v)));
+      if (mostra.value !== "tutti") l = l.filter((r) => validi.includes(r.stato));
+      if (mostra.value === "top") l = l.slice(0, QUANTI);
+      conta.textContent = righe.length ? `${l.length} di ${righe.length} titoli` : "";
+      tabella(id, testa, l.map(rigaHtml), !righe.length ? vuoto : "Nessun titolo valido con queste scelte: prova «Mostra: tutti».");
     };
-    sel.addEventListener("change", disegna); disegna();
+    mostra.addEventListener("change", disegna); punteggio.addEventListener("change", disegna); disegna();
   }
   // dati e linee della proposta nella finestra del titolo (usati da scheda.js)
   function extraScheda(righe) {
@@ -83,7 +98,7 @@
       const di = (l) => ordina(d.righe.filter((r) => r.livello === l));
       conFiltro("tab-breve", SEGNALI, di("breve"), rigaSegnale, "Nessuna proposta: nessun avviso valido.", true);
       conFiltro("tab-medio", SEGNALI, di("medio"), rigaSegnale, "Nessuna proposta: nessun avviso valido.", false);
-      conFiltro("tab-core", CORE, di("core"), rigaCore, "Nessun dato.", false);
+      conFiltro("tab-core", CORE, di("core"), rigaCore, "Nessun dato.", false, IN_ZONA);
       document.getElementById("aggiunti").replaceChildren(...(d.aggiunti || []).map(bottoneTogli));
       tabella("tab-candidati", ["Simbolo", "Azienda", "Miliardi $", ""], (d.candidati || []).map((c) =>
         [`<b>${esc(c.ticker)}</b>`, esc(c.nome), num(c.capitalizzazione), `<button type="button" class="az" data-aggiungi="${esc(c.ticker)}">Aggiungi</button>`]), "La ricerca parte al prossimo giro.");

@@ -124,6 +124,20 @@ check("breve oltre 5 sedute: resta, con nota", s7 and s7["sedute"] == 7 and any(
 check("breve a 10 sedute: tolta", ps.breve(av, dopo(10), {}) is None)
 
 from basewatch import proposte_extra as px  # noqa: E402
+i = pd.bdate_range("2022-01-03", periods=300)
+c = np.linspace(100, 130, 300)
+c[-60] = 200.0   # massimo vecchio e lontano: obiettivo alto
+su = pd.DataFrame({"Open": c, "High": c * 1.01, "Low": c * 0.99, "Close": c, "Volume": 1.0}, index=i)
+oggi = i[-1].date() + dt.timedelta(days=1)
+avm = {"ticker": "X", "punti": 4, "verde": False, "creato": ora}
+giu_w = su.copy()
+giu_w.iloc[-10:, giu_w.columns.get_loc("Close")] = np.linspace(130, 120, 10)
+giu_w["Low"], giu_w["High"] = giu_w["Close"] * 0.99, su["High"]   # minimi coerenti con le chiusure: entrata sopra lo stop
+m1 = ps.medio(avm, giu_w, dict(BUONI), oggi)
+check("medio: settimana non confermata è solo una nota", m1["stato"] == "proposta" and "manca la conferma settimanale" in m1["avvisi"])
+m2 = ps.medio(avm, su, {}, oggi)
+check("medio: senza conti resta da confermare", m2["stato"] == "da confermare")
+check("distanza dal massimo storico", abs(m2["dal_ath"] - (1 - 130 / 202) * 100) < 0.1)
 check("candidati: solo grandi e non già seguiti", db.execute("SELECT ticker FROM proposte_candidati").fetchall() == [("ZZBIG",)])
 x = json.loads(db.execute("SELECT extra FROM proposte WHERE livello='core' AND ticker='ZZNEW'").fetchone()[0])
 check("titolo aggiunto dal portale calcolato, con notizie e avviso", x["notizie"] and any("notizie da leggere" in a for a in x["avvisi"]) and "ZZNEW" not in log)

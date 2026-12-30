@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import contextlib
 import datetime as dt
+import functools
 import io
 import json
 import logging
@@ -34,10 +35,10 @@ DDL_CANDIDATI = "CREATE TABLE IF NOT EXISTS proposte_candidati (ticker TEXT PRIM
 MIN_TITOLI = 0.6   # sotto questa quota di titoli letti il giro fallisce e non scrive (Yahoo giù)
 
 
-def scarica(tickers: list[str], anni: int = 10) -> dict[str, pd.DataFrame]:
+def scarica(tickers: list[str], anni: int | str = 10) -> dict[str, pd.DataFrame]:
     """OHLC + volume, solo barre chiuse (la barra di oggi è scartata)."""
     import yfinance as yf
-    raw = yf.download(tickers, period=f"{anni}y", interval="1d", auto_adjust=True, group_by="ticker", threads=True, progress=False)
+    raw = yf.download(tickers, period="max" if anni == "max" else f"{anni}y", interval="1d", auto_adjust=True, group_by="ticker", threads=True, progress=False)
     oggi = pd.Timestamp(dt.datetime.now(dt.timezone.utc).date())
     out = {}
     for t in tickers:
@@ -230,7 +231,9 @@ def main(env: dict | None = None, q=None, prezzi_fn=scarica, fond=fondamentali, 
     br, me, prezzi_s = {}, {}, {}
     try:
         with contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
-            br, me, prezzi_s = calcola_segnali(leggi_avvisi(q, adesso), prezzi_fn, fond, trimestrale, adesso)
+            # breve e medio: tutto lo storico, serve per il massimo storico
+            storico = functools.partial(scarica, anni="max") if prezzi_fn is scarica else prezzi_fn
+            br, me, prezzi_s = calcola_segnali(leggi_avvisi(q, adesso), storico, fond, trimestrale, adesso)
             aggiungi_notizie({"breve": br, "medio": me}, notizie)
         scrivi(q, {"breve": br, "medio": me}, giorno, run)
         print(f"Breve: {len(br)} titoli, medio: {len(me)} titoli.")

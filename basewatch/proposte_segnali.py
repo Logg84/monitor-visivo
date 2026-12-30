@@ -2,7 +2,8 @@
 
 Calcolo puro, nessuna rete e nessuna stampa. Regole non validate.
   breve  Candelona (Sifrediana) o Reversal verde >= 5/6, indicativamente 5 sedute (tetto 10). Stop 1,5×ATR, obiettivo 2× il rischio.
-  medio  Reversal >= 4/6 delle ultime 2 settimane: conferma settimanale + conti solidi + R/R >= 1,5.
+  medio  Reversal >= 4/6 delle ultime 2 settimane: «proposta» con conti solidi. Conferma settimanale e R/R < 1,5 sono solo
+         note (30/12/2026: nella simulazione sugli avvisi, come filtri peggioravano il risultato).
          Stop sotto il minimo di 20 sedute, obiettivo al massimo di 126 sedute.
 """
 from __future__ import annotations
@@ -53,12 +54,17 @@ def atr(df: pd.DataFrame, n: int = 14) -> float:
     return float(tr.tail(n).mean())
 
 
+def dal_massimo_storico(df: pd.DataFrame) -> float:
+    """Calo % (positivo) dell'ultima chiusura dal massimo di tutta la serie ricevuta (nel giro: tutto lo storico Yahoo)."""
+    return round(max(0.0, 1 - float(df["Close"].iloc[-1]) / float(df["High"].max())) * 100, 1)
+
+
 def _scheda(avviso: dict, df: pd.DataFrame, f: dict, entrata: float, stop: float, obiettivo: float) -> dict:
     return {"punti": avviso["punti"] or 0, "origine": "candelona" if avviso["punti"] is None else "reversal",
             "avviso_del": avviso["creato"].date().isoformat(), "data_prezzo": str(df.index[-1])[:10],
             "prezzo": round(float(df["Close"].iloc[-1]), 2), "valuta": f.get("currency"),
             "nome": f.get("longName") or avviso["ticker"], "entrata": round(entrata, 2), "stop": round(stop, 2),
-            "obiettivo": round(obiettivo, 2), "avvisi": []}
+            "obiettivo": round(obiettivo, 2), "dal_ath": dal_massimo_storico(df), "avvisi": []}
 
 
 def breve(avviso: dict, df: pd.DataFrame, f: dict) -> dict | None:
@@ -96,15 +102,17 @@ def medio(avviso: dict, df: pd.DataFrame, f: dict, oggi: dt.date) -> dict | None
         return None
     rr = (obiettivo - entrata) / (entrata - stop)
     conti = pc.punto_conti(f, f.get("sector") == "Financial Services")
-    motivi = []
-    if not settimana_confermata(df, oggi):
-        motivi.append("manca la conferma settimanale")
+    blocchi, note = [], []
     if conti is not True:
-        motivi.append("conti non disponibili" if conti is None else "conti non solidi")
+        blocchi.append("conti non disponibili" if conti is None else "conti non solidi")
+    if round(rr, 1) <= 0:
+        blocchi.append("già sul massimo: nessun obiettivo")
+    if not settimana_confermata(df, oggi):
+        note.append("manca la conferma settimanale")
     if rr < RR_MINIMO:
-        motivi.append(f"rischio/rendimento {rr:.1f}")
+        note.append(f"rischio/rendimento {rr:.1f}")
     s = _scheda(avviso, df, f, entrata, stop, obiettivo)
-    s.update(stato="da confermare" if motivi else "proposta", rr=round(rr, 1), avvisi=motivi)
+    s.update(stato="da confermare" if blocchi else "proposta", rr=round(rr, 1), avvisi=blocchi + note)
     return s
 
 
