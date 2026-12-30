@@ -1,6 +1,6 @@
 {
   "data": "2026-12-30",
-  "generato_il": "2026-12-30T09:50:00+01:00",
+  "generato_il": "2026-12-30T09:55:00+01:00",
   "titolo": "Ricerca online mirata",
   "macro": [
     {
@@ -14,6 +14,26 @@
     }
   ],
   "osservati": [
+    {
+      "ticker": "CAP.PA",
+      "stato_portale": "IN ATTESA",
+      "notizia": "Nessuna novità materiale negli ultimi 7 giorni oltre la riduzione di capitale del 17/12; guidance 2026 alzata a ottobre contro settore IT debole; risultati annuali 16/02/2027.",
+      "fonte": {
+        "nome": "GlobeNewswire / stampa",
+        "url": "https://www.globenewswire.com/",
+        "data": "2026-12-17",
+        "tipo": "ufficiale/stampa"
+      },
+      "parere": {
+        "inclinazione": "neutra",
+        "forza": "debole",
+        "causa": "Rottura fresca ma settore debole e volumi non confermati.",
+        "conseguenza": "Senza conferma di volume resta fragile.",
+        "orizzonte": "breve",
+        "scenario_contrario": "Chiusura sotto 130,50 EUR annulla la rottura.",
+        "smentita": "Volume in espansione sopra il top."
+      }
+    },
     {
       "ticker": "TIT.MI",
       "stato_portale": "IN ATTESA",
@@ -133,6 +153,106 @@
         "scenario_contrario": "Cina in stabilizzazione ai risultati annuali.",
         "smentita": "Margini tenuti e Cina in miglioramento."
       }
+    },
+    {
+      "ticker": "MSFT",
+      "stato_portale": "core IN ATTESA",
+      "notizia": "Citi riduce target a 650 USD mantenendo giudizio positivo; Morgan Stanley ed Evercore lo includono tra i preferiti software 2027. Risultati attesi circa 27/01/2027 non confermati; test su Azure +49-50% contro capex elevato e concentrazione OpenAI circa 11% dei ricavi trimestrali.",
+      "fonte": {
+        "nome": "stampa",
+        "url": "https://www.tradingview.com/symbols/NASDAQ-MSFT/news/",
+        "data": "2026-12-28",
+        "tipo": "stampa"
+      },
+      "parere": {
+        "inclinazione": "neutra",
+        "forza": "media",
+        "causa": "Crescita cloud forte ma investimenti enormi da ripagare.",
+        "conseguenza": "Il multiplo dipende dalla prova che il capex AI genera cassa.",
+        "orizzonte": "trimestrale",
+        "scenario_contrario": "Azure sotto guidance o capex in ulteriore accelerazione.",
+        "smentita": "FCF in ripresa con Azure in linea."
+      }
+    },
+    {
+      "ticker": "GOOGL",
+      "stato_portale": "core IN ATTESA",
+      "notizia": "Proposta sanzione Waymo 2,5 milioni USD contestata; accordo FTC da 1 miliardo USD su Gemini e minori in attesa di approvazione del giudice; a gennaio discussioni sull'appello antitrust Search, data ND.",
+      "fonte": {
+        "nome": "stampa",
+        "url": "https://www.tradingview.com/symbols/NASDAQ-GOOGL/news/",
+        "data": "2026-12-24",
+        "tipo": "stampa"
+      },
+      "parere": {
+        "inclinazione": "neutra",
+        "forza": "debole",
+        "causa": "Rischi legali noti e in gran parte prezzati.",
+        "conseguenza": "Impatto limitato salvo esiti antitrust strutturali.",
+        "orizzonte": "medio",
+        "scenario_contrario": "Rimedi strutturali su Search.",
+        "smentita": "Appello favorevole o rimedi leggeri."
+      }
+    },
+    {
+      "ticker": "LLY",
+      "stato_portale": "core IN ATTESA",
+      "notizia": "Nessuna novità materiale negli ultimi 7 giorni. Lancio USA a inizio gennaio di Glemway (Novo Nordisk) possibile erosione quota Zepbound; Foundayo con indicazione diabete e autorizzazione europea a dicembre; prezzi realizzati -15% nel Q3.",
+      "fonte": {
+        "nome": "stampa",
+        "url": "https://www.tradingview.com/symbols/NYSE-LLY/news/",
+        "data": "2026-12-17",
+        "tipo": "stampa"
+      },
+      "parere": {
+        "inclinazione": "neutra",
+        "forza": "media",
+        "causa": "Concorrenza orale in arrivo e pressione sui prezzi.",
+        "conseguenza": "Quota e margini da difendere nel 2027.",
+        "orizzonte": "medio",
+        "scenario_contrario": "Erosione quota più rapida del previsto.",
+        "smentita": "Volumi in crescita nonostante i prezzi."
+      }
+    },
+    {
+      "ticker": "NFLX",
+      "stato_portale": "lungo IN ATTESA",
+      "notizia": "Risultati Q4 e prima guidance completa 2027 il 21/01/2027; forecast ricavi pubblicitari 2026 ridotto a circa 2,7 miliardi USD; utili LTM gonfiati da penale Warner Bros. da 2,8 miliardi, multiplo reale più alto.",
+      "fonte": {
+        "nome": "stampa",
+        "url": "https://www.tradingview.com/symbols/NASDAQ-NFLX/news/",
+        "data": "2026-12",
+        "tipo": "stampa"
+      },
+      "parere": {
+        "inclinazione": "neutra",
+        "forza": "media",
+        "causa": "Sconto apparente, valutazione reale più esigente.",
+        "conseguenza": "La guidance 2027 decide se lo sconto è vero.",
+        "orizzonte": "21/01/2027",
+        "scenario_contrario": "Guidance debole su pubblicità e margini.",
+        "smentita": "Guidance 2027 sopra consenso."
+      }
+    },
+    {
+      "ticker": "UNH",
+      "stato_portale": "lungo IN ATTESA",
+      "notizia": "Risultati 15/01/2027; scadenza commenti regola CMS anti-frode 19/01/2027; outlook 2027 EPS rettificato sopra 23,50 USD; rigettata il 14/12 la causa DOJ da 2,1 miliardi a favore, ma indagine penale DOJ aperta e possibile stretta Medicare Advantage.",
+      "fonte": {
+        "nome": "stampa",
+        "url": "https://www.tradingview.com/symbols/NYSE-UNH/news/",
+        "data": "2026-12-14",
+        "tipo": "stampa"
+      },
+      "parere": {
+        "inclinazione": "neutra",
+        "forza": "media",
+        "causa": "Sconto ampio con rischio regolatorio e penale aperto.",
+        "conseguenza": "Risultati e regola CMS sono i due test di gennaio.",
+        "orizzonte": "gennaio",
+        "scenario_contrario": "Stretta Medicare Advantage o sviluppi penali.",
+        "smentita": "EPS e outlook confermati senza nuove strette."
+      }
     }
   ],
   "spunti_fuori_portale": [
@@ -157,6 +277,17 @@
         "tipo": "ufficiale"
       },
       "rischio": "Small-cap mortgage REIT: leva e sensibilità ai tassi."
+    },
+    {
+      "ticker": "Seatrium (SGX:5E2)",
+      "motivo": "Contratto EPCIC oltre 3 miliardi SGD per Amigo LNG in Messico, lavori da Q1 2027, consegna Q4 2029.",
+      "fonte": {
+        "nome": "Reuters",
+        "url": "https://www.reuters.com/",
+        "data": "2026-12-29",
+        "tipo": "stampa"
+      },
+      "rischio": "Decisione finale di investimento del progetto non presa, contenzioso ambientale, margini e pagamenti ND."
     }
   ],
   "avvertenza": "Proposte non ancora validate statisticamente. Pareri analitici, decisione operativa dell'utente."
