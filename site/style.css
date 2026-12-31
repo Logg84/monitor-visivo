@@ -177,7 +177,7 @@ main.col>p.muted{max-width:none}
 input,select,button,textarea{font-family:inherit}
 h1{font-size:27px;font-weight:600}
 body{padding-left:260px;padding-right:28px}
-.menu{position:fixed;left:0;top:0;bottom:0;width:232px;background:var(--lato);border-right:1px solid var(--bordo);padding:20px 12px 70px;overflow-y:auto;z-index:45;display:flex;flex-direction:column;gap:1px}
+.menu{position:fixed;left:0;top:0;bottom:0;width:232px;background:var(--lato);border-right:1px solid var(--bordo);padding:20px 12px 8px;border-bottom:60px solid var(--lato);overflow-y:auto;z-index:45;display:flex;flex-direction:column;gap:1px}
 .menu .marchio{display:flex;align-items:center;gap:9px;font-weight:700;font-size:18px;padding:0 10px 12px}
 .menu .gr{margin:14px 0 3px;padding:0 10px;font-size:12px;color:var(--muto)}
 .menu a{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:6px 10px;border-radius:7px;color:var(--testo);text-decoration:none;font-size:14px;flex:none}
