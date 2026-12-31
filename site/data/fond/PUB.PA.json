@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-24",
+ "aggiornato": "2026-12-31",
  "dati": {
   "beta": 0.628,
   "bilancio_annuale": {
@@ -28,29 +28,29 @@
   "debito_netto": 3321999872,
   "debito_netto_su_ebitda": 1.14,
   "debtToEquity": 51.925,
-  "dividendYield": 3.58,
+  "dividendYield": 3.55,
   "earningsGrowth": -0.031,
   "ebitda": 2926000128,
-  "enterpriseToEbitda": 10.076,
+  "enterpriseToEbitda": 10.144,
   "fiftyTwoWeekHigh": 109.55,
   "fiftyTwoWeekLow": 68.14,
   "financialCurrency": "EUR",
-  "forwardPE": 12.1277,
+  "forwardPE": 12.0933,
   "freeCashflow": 2018625024,
   "grossMargins": 0.4667,
   "industry": "Advertising Agencies",
   "longBusinessSummary": "Publicis Groupe S.A., together with its subsidiaries, provides marketing, communications, and digital business transformation services in North America, Europe, the Asia Pacific, Latin America, Africa, and the Middle East, and internationally. The company offers power of one, publicis communications; publicis sapient; publicis media; publicis health; and other services. Publicis Groupe S.A. was founded in 1926 and is headquartered in Paris, France.",
   "longName": "Publicis Groupe S.A.",
-  "marketCap": 26408003584,
+  "marketCap": 26333085696,
   "numberOfAnalystOpinions": 16,
   "operatingCashflow": 2696999936,
   "operatingMargins": 0.1486,
   "payoutRatio": 0.5841,
-  "priceToBook": 2.5105,
+  "priceToBook": 2.5034,
   "profitMargins": 0.0919,
   "quickRatio": 0.903,
   "quoteType": "EQUITY",
-  "recommendationKey": "buy",
+  "recommendationKey": "none",
   "returnOnAssets": 0.043,
   "returnOnEquity": 0.1618,
   "revenueGrowth": 0.03,
@@ -58,7 +58,7 @@
   "targetMeanPrice": 118.3125,
   "totalCash": 2128000000,
   "totalDebt": 5449999872,
-  "trailingPE": 16.472
+  "trailingPE": 16.4252
  },
  "v": 3
 }

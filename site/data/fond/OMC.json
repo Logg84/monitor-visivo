@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-24",
+ "aggiornato": "2026-12-31",
  "dati": {
   "beta": 0.692,
   "bilancio_annuale": {
@@ -28,29 +28,29 @@
   "debito_netto": 7564600320,
   "debito_netto_su_ebitda": 1.82,
   "debtToEquity": 107.252,
-  "dividendYield": 3.73,
+  "dividendYield": 3.49,
   "earningsGrowth": 0.36,
   "ebitda": 4159600128,
-  "enterpriseToEbitda": 7.958,
+  "enterpriseToEbitda": 7.98,
   "fiftyTwoWeekHigh": 96.6,
   "fiftyTwoWeekLow": 66.33,
   "financialCurrency": "USD",
-  "forwardPE": 8.3304,
+  "forwardPE": 8.1999,
   "freeCashflow": 4594287616,
   "grossMargins": 0.1933,
   "industry": "Advertising Agencies",
   "longBusinessSummary": "Omnicom Group Inc., together with its subsidiaries, offers advertising, marketing, and corporate communications services. It provides a range of services in the areas of media and advertising, precision marketing, public relations, healthcare, branding and retail commerce, experiential, execution, and support. The company's services include advertising, branding, content marketing, crisis communications, customer data analytics and data-driven decision making, customer relationship management, decision sciences, digital experience design, digital transformation, e-commerce optimization, entertainment marketing, experiential marketing, field marketing, healthcare marketing and communications, in-store design, investor relations, and marketing research.Its services also comprise media planning and buying, merchandising and point of sale, mobile marketing, multi-cultural marketing, organizational communications, package design, performance marketing, product placement, promotional…",
   "longName": "Omnicom Group Inc.",
-  "marketCap": 24897331200,
+  "marketCap": 24507158528,
   "numberOfAnalystOpinions": 11,
   "operatingCashflow": 3075200000,
   "operatingMargins": 0.1449,
   "payoutRatio": 3.2323,
-  "priceToBook": 2.5021,
+  "priceToBook": 2.4628,
   "profitMargins": 0.0285,
   "quickRatio": 0.667,
   "quoteType": "EQUITY",
-  "recommendationKey": "buy",
+  "recommendationKey": "none",
   "returnOnAssets": 0.0571,
   "returnOnEquity": 0.0994,
   "revenueGrowth": 0.591,
@@ -58,7 +58,7 @@
   "targetMeanPrice": 104.2727,
   "totalCash": 3796400128,
   "totalDebt": 11361000448,
-  "trailingPE": 92.1717
+  "trailingPE": 90.7273
  },
  "v": 3
 }

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-24",
+ "aggiornato": "2026-12-31",
  "dati": {
   "beta": 0.979,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 1765882040,
   "debito_netto_su_ebitda": 1.81,
   "debtToEquity": 57.051,
-  "dividendYield": 1.18,
+  "dividendYield": 1.16,
   "earningsGrowth": 0.199,
   "ebitda": 978038016,
-  "enterpriseToEbitda": 20.309,
+  "enterpriseToEbitda": 20.11,
   "fiftyTwoWeekHigh": 340.68,
   "fiftyTwoWeekLow": 239.25,
   "financialCurrency": "USD",
-  "forwardPE": 22.6073,
+  "forwardPE": 21.9654,
   "freeCashflow": 613459392,
   "grossMargins": 0.5488,
   "industry": "Specialty Industrial Machinery",
   "longBusinessSummary": "Nordson Corporation engineers, manufactures, and markets products and systems to dispense, apply, and control adhesives, coatings, polymers, sealants, biomaterials, medical components, and other fluids. The Industrial Precision Solutions segment provides dispensing, coating, and laminating systems for adhesives, lotions, liquids, and fibers to disposable products and roll goods; automated adhesive dispensing systems; components and systems for thermoplastic and biopolymer melt stream; fluid components, such as nozzles, pumps, and filters; smart components that measure and control the flow, quantity and location of dispensed fluid; control systems; and product assembly solutions. It also offers automated and manual dispensing products and systems for cold materials, container coating, liquid finishing, and powder coating, as well as ultraviolet equipment. The Medical and Fluid Solutions segment offers precision manual and semi-automated dispensers, plastic molded syringes, cartridges,…",
   "longName": "Nordson Corporation",
-  "marketCap": 18096791552,
+  "marketCap": 17582907392,
   "numberOfAnalystOpinions": 8,
   "operatingCashflow": 818089984,
   "operatingMargins": 0.2706,
   "payoutRatio": 0.3263,
-  "priceToBook": 5.4737,
+  "priceToBook": 5.3182,
   "profitMargins": 0.1898,
   "quickRatio": 0.925,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 355.875,
   "totalCash": 123437000,
   "totalDebt": 1889319040,
-  "trailingPE": 31.3292
+  "trailingPE": 30.4395
  },
  "v": 3
 }

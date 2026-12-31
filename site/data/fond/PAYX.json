@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-24",
+ "aggiornato": "2026-12-31",
  "dati": {
   "beta": 0.777,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 3814199808,
   "debito_netto_su_ebitda": 1.24,
   "debtToEquity": 126.52,
-  "dividendYield": 4.43,
+  "dividendYield": 4.16,
   "earningsGrowth": 0.024,
   "ebitda": 3085299968,
-  "enterpriseToEbitda": 14.268,
+  "enterpriseToEbitda": 14.427,
   "fiftyTwoWeekHigh": 127.98,
   "fiftyTwoWeekLow": 85.45,
   "financialCurrency": "USD",
-  "forwardPE": 17.7362,
+  "forwardPE": 17.8866,
   "freeCashflow": 1902237440,
   "grossMargins": 0.7431,
   "industry": "Software - Application",
   "longBusinessSummary": "Paychex, Inc., together with its subsidiaries, provides human capital management solutions (HCM) for human resources, payroll processing, employee benefits, and insurance services for small to medium-sized businesses in the United States, Europe, Canada, India, and Israel. It offers technology and advisory solutions; and payroll tax administration services. The company also provides retirement solutions, such as plan implementation, ongoing compliance with government regulations, employee and employer reporting, participant and employer online access, electronic funds transfer, and other administrative services; HCM solutions from recruiting and hiring to retirement; and talent management and talent acquisition services. In addition, it offers payroll solutions, including calculation, preparation, and delivery of employee payroll checks; production of internal accounting records and management reports; preparation of federal, state, and local payroll tax returns; and collection and…",
   "longName": "Paychex, Inc.",
-  "marketCap": 40197316608,
-  "numberOfAnalystOpinions": 15,
+  "marketCap": 40539054080,
+  "numberOfAnalystOpinions": 16,
   "operatingCashflow": 2188499968,
   "operatingMargins": 0.3955,
   "payoutRatio": 0.919,
-  "priceToBook": 11.0134,
+  "priceToBook": 11.107,
   "profitMargins": 0.2716,
   "quickRatio": 0.516,
   "quoteType": "EQUITY",
@@ -55,10 +55,10 @@
   "returnOnEquity": 0.4811,
   "revenueGrowth": 0.044,
   "sector": "Technology",
-  "targetMeanPrice": 118.7333,
+  "targetMeanPrice": 118.5,
   "totalCash": 804800000,
   "totalDebt": 4618999808,
-  "trailingPE": 22.3162
+  "trailingPE": 22.5059
  },
  "v": 3
 }

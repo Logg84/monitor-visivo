@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-24",
+ "aggiornato": "2026-12-31",
  "dati": {
   "beta": 0.56,
   "bilancio_annuale": {
@@ -28,29 +28,29 @@
   "debito_netto": 20548000704,
   "debito_netto_su_ebitda": 5.31,
   "debtToEquity": 137.688,
-  "dividendYield": 3.48,
+  "dividendYield": 3.47,
   "earningsGrowth": 0.131,
   "ebitda": 3872000000,
-  "enterpriseToEbitda": 11.812,
+  "enterpriseToEbitda": 11.703,
   "fiftyTwoWeekHigh": 40.11,
   "fiftyTwoWeekLow": 31.56,
   "financialCurrency": "USD",
-  "forwardPE": 15.7916,
+  "forwardPE": 15.3999,
   "freeCashflow": -1881374976,
   "grossMargins": 0.4422,
   "industry": "Utilities - Regulated Electric",
   "longBusinessSummary": "PPL Corporation provides electricity and natural gas to approximately 3.6 million customers in the United States. It operates in three segments: Kentucky Regulated, Pennsylvania Regulated, and Rhode Island Regulated. The company engages in the transmission and distribution of electricity in eastern and central Pennsylvania; generation, transmission, distribution, and sale of electricity in Kentucky, Virginia, and Rhode Island; distribution and sale of natural gas in Kentucky and Rhode Island; sale of wholesale electricity in Kentucky; and generation of electricity from power plants in Kentucky. It generates electricity from coal, gas, hydro, and solar sources. The company was formerly known as PP&L Resources, Inc. and changed its name to PPL Corporation in 2000. PPL Corporation was founded in 1920 and is headquartered in Allentown, Pennsylvania.",
   "longName": "PPL Corporation",
-  "marketCap": 25186942976,
+  "marketCap": 24562163712,
   "numberOfAnalystOpinions": 18,
   "operatingCashflow": 2604000000,
   "operatingMargins": 0.2423,
   "payoutRatio": 0.648,
-  "priceToBook": 1.6556,
+  "priceToBook": 1.6145,
   "profitMargins": 0.1362,
   "quickRatio": 0.469,
   "quoteType": "EQUITY",
-  "recommendationKey": "buy",
+  "recommendationKey": "none",
   "returnOnAssets": 0.032,
   "returnOnEquity": 0.0888,
   "revenueGrowth": 0.115,
@@ -58,7 +58,7 @@
   "targetMeanPrice": 40.4444,
   "totalCash": 393000000,
   "totalDebt": 20941000704,
-  "trailingPE": 19.2299
+  "trailingPE": 18.7529
  },
  "v": 3
 }

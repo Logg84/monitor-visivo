@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-24",
+ "aggiornato": "2026-12-31",
  "dati": {
   "beta": 1.173,
   "bilancio_annuale": {
@@ -27,25 +27,25 @@
   "currentRatio": 1.834,
   "debito_netto": 2874999936,
   "debito_netto_su_ebitda": 1.98,
-  "dividendYield": 1.66,
+  "dividendYield": 1.68,
   "earningsGrowth": 0.3,
   "ebitda": 1450000000,
-  "enterpriseToEbitda": 12.478,
+  "enterpriseToEbitda": 12.307,
   "fiftyTwoWeekHigh": 88.6,
   "fiftyTwoWeekLow": 58.16,
   "financialCurrency": "USD",
-  "forwardPE": 16.5004,
+  "forwardPE": 15.852,
   "freeCashflow": 815625024,
   "grossMargins": 0.3661,
   "industry": "Building Products & Equipment",
   "longBusinessSummary": "Masco Corporation provides home improvement and building products in North America, Europe, and internationally. The company's Plumbing Products segment offers faucets, showerheads, handheld showers, valves, bath hardware and accessories, bathing units, shower bases and enclosures, shower drains, steam shower systems, water filtration systems, and sinks and kitchen accessories; acrylic tubs, bath and shower enclosures, and shower bases and trays; spas, exercise pools, and aquatic fitness systems and saunas; brass, copper, and composite plumbing system component and other non-decorative plumbing products; water products; and thermoplastic products, extruded plastic profiles, and specialized fabrication products, as well as PEX tubing products. This segment provides its products under the DELTA, BRIZO, PEERLESS, HANSGROHE, AXOR, KRAUS, NEWPORT BRASS, GINGER, WALTEC, BRISTAN, HERITAGE, MIROLIN, HOT SPRING, CALDERA, FREEFLOW SPAS, FANTASY SPAS, AQUATERRA, LIFESMART, ENDLESS POOLS, TYLO,…",
   "longName": "Masco Corporation",
-  "marketCap": 14962738176,
+  "marketCap": 14374792192,
   "numberOfAnalystOpinions": 19,
   "operatingCashflow": 1206000000,
   "operatingMargins": 0.1694,
   "payoutRatio": 0.2755,
-  "priceToBook": -33.3993,
+  "priceToBook": -32.0869,
   "profitMargins": 0.1208,
   "quickRatio": 1.125,
   "quoteType": "EQUITY",
@@ -56,7 +56,7 @@
   "targetMeanPrice": 83.0,
   "totalCash": 610000000,
   "totalDebt": 3484999936,
-  "trailingPE": 16.9107
+  "trailingPE": 16.2462
  },
  "v": 3
 }

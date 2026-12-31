@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-24",
+ "aggiornato": "2026-12-31",
  "dati": {
   "beta": 0.491,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 12537000320,
   "debito_netto_su_ebitda": 6.67,
   "debtToEquity": 160.899,
-  "dividendYield": 3.08,
+  "dividendYield": 3.05,
   "earningsGrowth": 0.395,
   "ebitda": 1880999936,
-  "enterpriseToEbitda": 16.498,
+  "enterpriseToEbitda": 16.349,
   "fiftyTwoWeekHigh": 78.81,
   "fiftyTwoWeekLow": 62.54,
   "financialCurrency": "USD",
-  "forwardPE": 19.3471,
+  "forwardPE": 18.8967,
   "freeCashflow": -1528625024,
   "grossMargins": 0.4505,
   "industry": "Utilities - Regulated Electric",
   "longBusinessSummary": "Alliant Energy Corporation operates as a utility holding company that provides regulated electric and natural gas services in the United States. It operates through IPL and WPL segments. The company's IPL segment engages primarily in the generation and distribution of electricity and the distribution and transportation of natural gas to retail customers in select markets in Iowa. This segment also sells electricity to wholesale customers in Minnesota, Illinois and Iowa; and generates and distributes steam for two customers in Cedar Rapids, Iowa. Its WPL segment generates and distributes electricity, and distributes and transports natural gas to retail customers in select markets in Wisconsin; and sells electricity to wholesale customers in Wisconsin. It serves retail customers in the farming, agriculture, industrial manufacturing, chemical, packaging, and food industries, as well as wholesale customers comprising municipalities and rural electric cooperatives. In addition, the company…",
   "longName": "Alliant Energy Corporation",
-  "marketCap": 18495078400,
+  "marketCap": 18064539648,
   "numberOfAnalystOpinions": 13,
   "operatingCashflow": 1178000000,
   "operatingMargins": 0.2223,
   "payoutRatio": 0.5884,
-  "priceToBook": 2.3687,
+  "priceToBook": 2.3136,
   "profitMargins": 0.2074,
   "quickRatio": 0.217,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 77.2308,
   "totalCash": 26000000,
   "totalDebt": 12563000320,
-  "trailingPE": 19.8635
+  "trailingPE": 19.4011
  },
  "v": 3
 }

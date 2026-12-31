@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-24",
+ "aggiornato": "2026-12-31",
  "dati": {
   "beta": 0.851,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 11631653760,
   "debito_netto_su_ebitda": 3.3,
   "debtToEquity": 80.106,
-  "dividendYield": 3.71,
+  "dividendYield": 3.73,
   "earningsGrowth": -0.354,
   "ebitda": 3524419072,
-  "enterpriseToEbitda": 22.188,
+  "enterpriseToEbitda": 21.898,
   "fiftyTwoWeekHigh": 345.89,
   "fiftyTwoWeekLow": 256.54,
   "financialCurrency": "USD",
-  "forwardPE": 37.1001,
+  "forwardPE": 35.8959,
   "freeCashflow": 2964851712,
   "grossMargins": 0.7429,
   "industry": "REIT - Industrial",
   "longBusinessSummary": "Public Storage is a REIT that primarily acquires, develops, owns, and operates self-storage facilities. At September 30, 2026, the firm: (i) owned and/or operated 4,764 self-storage facilities with approximately 339 million net rentable square feet located in 42 states, Puerto Rico and Canada and (ii) owned a 35% common equity interest in Shurgard Self Storage Limited, which owned 338 self-storage facilities located in seven Western European countries with approximately 19 million net rentable square feet operated under the Shurgard brand. Public Storage headquarters are in Frisco, Texas. Public Storage was incorporated in 1972 in Maryland.",
   "longName": "Public Storage",
-  "marketCap": 61131440128,
+  "marketCap": 59147165696,
   "numberOfAnalystOpinions": 18,
   "operatingCashflow": 3005678080,
   "operatingMargins": 0.4437,
   "payoutRatio": 1.2618,
-  "priceToBook": 6.249,
+  "priceToBook": 6.0462,
   "profitMargins": 0.3768,
   "quickRatio": 0.154,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 349.6667,
   "totalCash": 560379008,
   "totalDebt": 12192032768,
-  "trailingPE": 34.4038
+  "trailingPE": 33.2871
  },
  "v": 3
 }

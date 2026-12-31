@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-24",
+ "aggiornato": "2026-12-31",
  "dati": {
   "beta": 0.371,
   "bilancio_annuale": {
@@ -28,24 +28,24 @@
   "debito_netto": 10456999424,
   "debito_netto_su_ebitda": 2.47,
   "debtToEquity": 120.547,
-  "dividendYield": 5.94,
+  "dividendYield": 5.88,
   "ebitda": 4228999936,
-  "enterpriseToEbitda": 6.104,
+  "enterpriseToEbitda": 6.09,
   "fiftyTwoWeekHigh": 83.94,
-  "fiftyTwoWeekLow": 42.61,
+  "fiftyTwoWeekLow": 43.27,
   "financialCurrency": "USD",
-  "forwardPE": 7.8131,
+  "forwardPE": 7.8629,
   "freeCashflow": 1778625024,
   "grossMargins": 0.1456,
   "industry": "Specialty Chemicals",
   "longBusinessSummary": "LyondellBasell Industries N.V. operates as a chemical company in the United States, Germany, China, Mexico, Italy, Japan, France, Poland, the Netherlands, and internationally. It operates in five segments: Olefins and PolyolefinsAmericas; Olefins and PolyolefinsEurope, Asia, International; Intermediates and Derivatives; Advanced Polymer Solutions; and Technology. The company produces and markets olefins and co-products, such as ethylene, aromatics, propylene and butadiene; polyolefins; polyethylene; polypropylene homopolymers and copolymers; propylene oxide and derivatives; oxyfuels and related products; and intermediate chemicals, such as styrene monomer and acetyls. It also produces and markets compounding and solutions, including polypropylene compounds, engineered plastics, masterbatches, and engineered composites and colors. In addition, it develops and licenses chemical and polyolefin process technologies; and manufactures and sells polyolefin catalysts and serves food…",
   "longName": "LyondellBasell Industries N.V.",
-  "marketCap": 15234418688,
+  "marketCap": 15331391488,
   "numberOfAnalystOpinions": 18,
   "operatingCashflow": 3705999872,
   "operatingMargins": 0.0919,
   "payoutRatio": 0.8329,
-  "priceToBook": 1.3539,
+  "priceToBook": 1.3625,
   "profitMargins": 0.0405,
   "quickRatio": 1.026,
   "quoteType": "EQUITY",
@@ -57,7 +57,7 @@
   "targetMeanPrice": 65.4444,
   "totalCash": 3254000128,
   "totalDebt": 13710999552,
-  "trailingPE": 11.4116
+  "trailingPE": 11.4843
  },
  "v": 3
 }
