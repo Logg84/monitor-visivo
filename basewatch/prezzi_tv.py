@@ -6,7 +6,6 @@ Mai bloccante: senza secret, senza tabella (funzione mai usata) o con Yahoo giù
 """
 from __future__ import annotations
 
-import datetime as dt
 import os
 
 import pandas as pd
