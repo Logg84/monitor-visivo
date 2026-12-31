@@ -1,7 +1,7 @@
 """Esiti dal vivo delle proposte. Calcolo puro, nessuna rete e nessuna stampa.
 
 Regole fissate il 31/12/2026, PRIMA di vedere i risultati (lo stesso giorno: solo «proposta», scelta di Marco): non cambiarle a risultati visti.
-  Caso      prima comparsa di un titolo in un livello con stato «proposta» (le prime 3 del giorno).
+  Caso      prima comparsa di un titolo in un livello con stato «proposta» (le prime 3 del giorno; 5 dal 1/1/2027).
   Entrata   apertura della prima seduta dalla data della proposta (il giro esce prima dell'apertura USA).
   Breve     stop e obiettivo salvati, tetto 10 sedute. Medio: tetto 40. Stesso giorno stop e obiettivo = stop.
             Il caso si conta solo a finestra completa. Apertura già fuori da stop/obiettivo = non eseguibile.

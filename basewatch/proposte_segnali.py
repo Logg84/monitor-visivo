@@ -117,9 +117,9 @@ def medio(avviso: dict, df: pd.DataFrame, f: dict, oggi: dt.date) -> dict | None
 
 
 def scegli(schede: dict[str, dict]) -> dict[str, dict]:
-    """Al massimo 3 «proposta» (punti, candelona = 5; poi R/R); le altre restano «valida»."""
+    """Al massimo MAX_PROPOSTE «proposta» (punti, candelona = 5; poi R/R; poi avviso più recente); le altre restano «valida»."""
     ordine = sorted((t for t, s in schede.items() if s["stato"] == "proposta"),
-                    key=lambda t: (-(schede[t]["punti"] or 5), -schede[t]["rr"], t))
+                    key=lambda t: (-(schede[t]["punti"] or 5), -schede[t]["rr"], -dt.date.fromisoformat(schede[t]["avviso_del"]).toordinal(), t))
     for t in ordine[pc.MAX_PROPOSTE:]:
         schede[t]["stato"] = "valida"
     return schede

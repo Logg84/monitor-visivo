@@ -55,7 +55,10 @@ t = pc.analizza(giu, piatto, BUONI, trimestrale=pd.Timestamp("2026-01-10").date(
 check("avviso trimestrale vicina", any("trimestrale il 10/01" in x for x in t["avvisi"]))
 check("banca: solo ROE e margine netto", pc.punto_conti({"returnOnEquity": 0.12, "profitMargins": 0.3}, True) is True)
 tante = {f"T{i}": {"stato": "proposta", "punti": 6 - i % 2, "zona": 1, "calo": 10.0 + i} for i in range(6)}
-check("al massimo 3 proposte", sum(x["stato"] == "proposta" for x in pc.scegli(tante).values()) == 3)
+check("al massimo MAX_PROPOSTE proposte", sum(x["stato"] == "proposta" for x in pc.scegli(tante).values()) == min(pc.MAX_PROPOSTE, len(tante)))
+pari = {f"T{k}": {"stato": "proposta", "punti": 5, "rr": 2.0, "avviso_del": f"2027-01-0{k}"} for k in range(1, 8)}
+scelte = sorted(t for t, x in ps.scegli(pari).items() if x["stato"] == "proposta")
+check("breve a parità: avviso più recente, non ordine alfabetico", scelte == ["T3", "T4", "T5", "T6", "T7"])
 
 db = sqlite3.connect(":memory:")
 
@@ -89,7 +92,7 @@ with contextlib.redirect_stdout(log), contextlib.redirect_stderr(log):
 log = log.getvalue()
 check("giro completo riuscito", cod == 0)
 n, p = db.execute("SELECT COUNT(*), SUM(stato='proposta') FROM proposte WHERE livello='core'").fetchone()
-check("una riga per titolo, 3 proposte", n == len(pc.UNIVERSO) + 1 and p == 3)
+check("una riga per titolo, proposte nel limite", n == len(pc.UNIVERSO) + 1 and p == pc.MAX_PROPOSTE)
 check("log senza ticker né nomi", not any(u[1] in log or u[0] + "'" in log or f" {u[0]} " in log for u in pc.UNIVERSO)
       and "Failed download" not in log and "150" not in log)
 check("Telegram mai senza PROPOSTE_CHAT_ID", proposte.invia("x", {"TELEGRAM_BOT_TOKEN": "t", "TELEGRAM_CHAT_ID": "1"}) is None)

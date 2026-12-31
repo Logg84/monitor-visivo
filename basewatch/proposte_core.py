@@ -35,7 +35,7 @@ PERCENTILI = (0.70, 0.85, 0.95)   # tranche 1, 2, 3: calo più profondo di quell
 MIN_BARRE = 504                   # due anni: sotto, la storia del calo non dice nulla (niente tranche)
 MIN_BARRE_NUOVA = 25              # neo quotate: scheda ridotta, mai «proposta»
 PUNTI_PROPOSTA = 4
-MAX_PROPOSTE = 3
+MAX_PROPOSTE = 5   # dal 1/1/2027 (prima 3)
 GIORNI_TRIMESTRALE = 10
 
 
