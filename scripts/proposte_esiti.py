@@ -29,7 +29,7 @@ def leggi_universo(percorso: Path = ROOT / "data" / "universo_indici.txt") -> li
 
 def leggi_righe(q) -> list[dict]:
     out = []
-    for r in q("SELECT data, livello, ticker, stato, extra FROM proposte WHERE stato IN ('proposta','valida') ORDER BY data")["result"][0]["results"] or []:
+    for r in q("SELECT data, livello, ticker, stato, extra FROM proposte WHERE stato='proposta' ORDER BY data")["result"][0]["results"] or []:
         try:
             out.append({**r, "extra": json.loads(r["extra"])})
         except (TypeError, ValueError):

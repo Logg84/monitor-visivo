@@ -34,8 +34,8 @@ su, piatta = serie(1.0), serie(0.0)
 g = str(i[1].date())
 x = {"data_prezzo": str(i[0].date()), "prezzo": 100, "stop": 95, "obiettivo": 106}
 riga = lambda data, livello, stato="proposta", extra=x: {"data": data, "livello": livello, "ticker": "ZZUP", "stato": stato, "extra": extra}
-righe = [riga(g, "breve"), riga(str(i[2].date()), "breve"), riga(g, "core", "valida"), riga(g, "medio", "da confermare")]
-check("un caso per titolo e livello, solo proposta/valida", [(c["livello"], c["data"]) for c in pe.primi_casi(righe)] == [("breve", g), ("core", g)])
+righe = [riga(g, "breve"), riga(str(i[2].date()), "breve"), riga(g, "core"), riga(g, "medio", "valida")]
+check("un caso per titolo e livello, solo «proposta»", [(c["livello"], c["data"]) for c in pe.primi_casi(righe)] == [("breve", g), ("core", g)])
 e = pe.calcola(righe, {"ZZUP": su, "ZZFLAT": piatta}, ["ZZFLAT"], "2027-04-12")
 b = e["breve"]
 check("breve: obiettivo raggiunto, netto costi, contro il confronto", b["n"] == 1 and b["uscite"]["obiettivo"] == 1 and abs(b["medio"] - (100 * (106 / 101 - 1) - 0.2)) < 0.01 and abs(b["confronto"] + 0.2) < 0.01)

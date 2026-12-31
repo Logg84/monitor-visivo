@@ -77,7 +77,7 @@
     const voci = [["Breve", e.breve, `${e.breve.sedute} sedute al massimo`], ["Medio", e.medio, `${e.medio.sedute} sedute al massimo`],
       ...e.core.map((r) => ["Lungo", r, `dopo ${r.sedute} sedute`])];
     const maturi = e.giorni >= e.giorni_minimi && voci.slice(0, 2).every(([, r]) => r.n >= e.casi_minimi);
-    nota.innerHTML = `${maturi ? "" : `<b>Ancora troppo pochi casi per un giudizio</b> (servono ${e.giorni_minimi} giorni e ${e.casi_minimi} casi chiusi per livello). `}Proposte dal ${data(e.dal) || "—"}, calcolo del ${data(e.calcolato)}. Rendimento medio per proposta al netto dei costi; «Vantaggio» = differenza rispetto ai titoli degli indici negli stessi giorni con la stessa regola. Risultati passati, non una previsione.`;
+    nota.innerHTML = `${maturi ? "" : `<b>Ancora troppo pochi casi per un giudizio</b> (servono ${e.giorni_minimi} giorni e ${e.casi_minimi} casi chiusi per livello). `}Proposte dal ${data(e.dal) || "—"}, calcolo del ${data(e.calcolato)}. Contano solo i titoli segnati «proposta» (al massimo 3 al giorno per livello). Rendimento medio per proposta al netto dei costi; «Vantaggio» = differenza rispetto ai titoli degli indici negli stessi giorni con la stessa regola. Risultati passati, non una previsione.`;
     tabella("tab-esiti", ["Livello", "Misura", "Casi chiusi", "In corso", "Rendimento medio", "Confronto", "Vantaggio", "In guadagno"],
       voci.map(([l, r, m]) => [l, m, num(r.n), num(r.in_corso), perc(r.medio), perc(r.confronto), perc(r.vantaggio), r.n ? `${r.positivi}%` : "—"]), "");
   }
