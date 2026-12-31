@@ -1,0 +1,188 @@
+{
+  "data": "2026-12-31",
+  "generato_il": "2026-12-31T17:00:00+01:00",
+  "titolo": "Ricerca online mirata — eccezioni di fine anno",
+  "macro": [
+    {
+      "testo": "Bussola del portale passata da LONG a NEUTRO (composito -1,4, allert 31/12 08:04); regime macro Reflazione, SPY debole sotto media 50 e 200. Il regime modula la size, non è un filtro di ingresso.",
+      "fonte": {
+        "nome": "allert portale basewatch",
+        "url": "https://monitor-visivo.lorenzetti1984.workers.dev/",
+        "data": "2026-12-31",
+        "tipo": "ufficiale portale"
+      },
+      "categorie": [
+        "generico"
+      ]
+    }
+  ],
+  "osservati": [
+    {
+      "ticker": "CAP.PA",
+      "stato_portale": "IN ATTESA",
+      "notizia": "Retest della VAH del range tenuto: chiusura 131,8 EUR sopra VAH 130,5, punteggio 2/6, settore IT debole. Livelli scanner: ingresso indicativo 131,8, stop 127,5536, target 144,5393, R/R 3,0.",
+      "fonte": {
+        "nome": "email allert portale 30/12 23:32; Capgemini ufficiale 17/12",
+        "url": "https://investors.capgemini.com/en/publication/capgemini-ses-share-capital-reduction-2026",
+        "data": "2026-12-30",
+        "tipo": "ufficiale"
+      },
+      "parere": {
+        "inclinazione": "favorevole",
+        "forza": "debole",
+        "causa": "Retest tenuto e riduzione azioni proprie sostengono EPS e struttura.",
+        "conseguenza": "Possibile continuazione se i volumi confermano; settore contro limita la forza.",
+        "orizzonte": "settimane",
+        "scenario_contrario": "Chiusura sotto VAH 130,5 annulla la rottura.",
+        "smentita": "Volume in espansione sopra la VAH con settore in ripresa."
+      },
+      "categorie": [
+        "medio"
+      ]
+    },
+    {
+      "ticker": "SONO",
+      "stato_portale": "IN ATTESA",
+      "notizia": "Retest settimanale tenuto secondo allert: chiusura 19,52 USD sopra VAH 19,15. Controllo qualità prezzi: bases.json riporta ultimo settimanale 20,19 USD, discrepanza dichiarata, nessun livello usato finché non si chiarisce su candela chiusa.",
+      "fonte": {
+        "nome": "email allert portale 30/12 23:32",
+        "url": "https://monitor-visivo.lorenzetti1984.workers.dev/",
+        "data": "2026-12-30",
+        "tipo": "ufficiale portale"
+      },
+      "parere": {
+        "inclinazione": "neutra",
+        "forza": "debole",
+        "causa": "Struttura settimanale sopra la VAH ma dato prezzo discordante tra fonti.",
+        "conseguenza": "Prima chiarire la chiusura reale, poi validare volumi.",
+        "orizzonte": "settimane",
+        "scenario_contrario": "Chiusura settimanale sotto VAH 19,15.",
+        "smentita": "Chiusura confermata sopra la VAH con volume."
+      },
+      "categorie": [
+        "medio"
+      ]
+    },
+    {
+      "ticker": "TSCO",
+      "stato_portale": "IN ATTESA",
+      "notizia": "Allert radar 4/6, 36,15 USD, -40,5% dal massimo 5 anni, Bottom Score 77, Wyckoff 7/10. Validazione: dentro il range 28,76-40,37, RVOL 0,40, OBV ribassista, margine operativo Q3 sceso a 7,9% e guidance solo riaffermata.",
+      "fonte": {
+        "nome": "allert portale 31/12 08:04; stampa risultati",
+        "url": "https://stockrow.com/TSCO/earnings",
+        "data": "2026-12-31",
+        "tipo": "ufficiale portale + stampa"
+      },
+      "parere": {
+        "inclinazione": "contraria",
+        "forza": "debole",
+        "causa": "Sconto profondo ma margini compressi e volumi deboli dentro il range.",
+        "conseguenza": "Multiplo senza espansione finché comps e margine non si stabilizzano.",
+        "orizzonte": "settimane",
+        "scenario_contrario": "Comps Q4 positivi e margine stabile.",
+        "smentita": "Volume in accumulo verso la VAH 40,37 con OBV in inversione."
+      },
+      "categorie": [
+        "breve",
+        "medio"
+      ]
+    },
+    {
+      "ticker": "AZN.L",
+      "stato_portale": "IN ATTESA",
+      "notizia": "Evento segnalato 06/01/2027 chiarito: è la data stimata di completamento primario dello studio DAISY su anifrolumab nella sclerosi sistemica, non la pubblicazione dei risultati Fase 3. Nessun evento binario certo quel giorno.",
+      "fonte": {
+        "nome": "ClinicalTrials.gov NCT05925803",
+        "url": "https://clinicaltrials.gov/study/NCT05925803",
+        "data": "2026-12-31",
+        "tipo": "ufficiale"
+      },
+      "parere": {
+        "inclinazione": "neutra",
+        "forza": "debole",
+        "causa": "Data di completamento primario scambiata per risultati.",
+        "conseguenza": "Nessun catalizzatore binario il 6 gennaio; i risultati arrivano dopo analisi e comunicazione.",
+        "orizzonte": "settimane",
+        "scenario_contrario": "Comunicazione ufficiale anticipata dei risultati.",
+        "smentita": "Press release AstraZeneca con esiti dello studio."
+      },
+      "categorie": [
+        "generico",
+        "lungo"
+      ]
+    },
+    {
+      "ticker": "VOW3.DE",
+      "stato_portale": "IN ATTESA",
+      "notizia": "Rottura fresca sopra VAH 68,82 EUR. Livelli scanner 31/12: ingresso indicativo 69,58, stop 67,1514, target 75,28, R/R 2,35, non oltre 70,4028, durata circa 12 sedute, volumi ND. Da rivalidare il 04/01 con dati freschi.",
+      "fonte": {
+        "nome": "scanner portale 31/12",
+        "url": "https://monitor-visivo.lorenzetti1984.workers.dev/",
+        "data": "2026-12-31",
+        "tipo": "ufficiale portale"
+      },
+      "parere": {
+        "inclinazione": "neutra",
+        "forza": "debole",
+        "causa": "Rottura senza conferma volumi in sedute festive sottili.",
+        "conseguenza": "Rischio falso breakout finché il volume non conferma a gennaio.",
+        "orizzonte": "settimane",
+        "scenario_contrario": "Chiusura sotto VAH 68,82.",
+        "smentita": "Volume in espansione sopra la VAH alla ripresa."
+      },
+      "categorie": [
+        "breve",
+        "medio"
+      ]
+    },
+    {
+      "ticker": "DG",
+      "stato_portale": "IN ATTESA",
+      "notizia": "Intraday sceso a 141,23 USD sotto la VAH del range 141,64 dopo chiusura sopra ieri; conferma o smentita solo a candela chiusa. Nuovo CEO dal 01/01/2027, risposta causa FTC attesa 19/01/2027.",
+      "fonte": {
+        "nome": "verifica apertura USA 31/12 15:50; stampa",
+        "url": "https://monitor-visivo.lorenzetti1984.workers.dev/",
+        "data": "2026-12-31",
+        "tipo": "ufficiale portale + stampa"
+      },
+      "parere": {
+        "inclinazione": "contraria",
+        "forza": "debole",
+        "causa": "Rientro sotto la VAH e utili sostenuti da rimborsi tariffari una tantum.",
+        "conseguenza": "Rottura fragile finché non chiude di nuovo sopra la VAH con volume.",
+        "orizzonte": "settimane",
+        "scenario_contrario": "Chiusura sopra VAH con vendite comparabili in accelerazione.",
+        "smentita": "Chiusura confermata sopra 141,64 con RVOL sopra 1."
+      },
+      "categorie": [
+        "breve",
+        "medio"
+      ]
+    },
+    {
+      "ticker": "TRMB",
+      "stato_portale": "IN ATTESA",
+      "notizia": "Posizione reale separata dai segnali: chiusura 57,08 USD il 30/12 sopra VAH 55,77, retest tenuto, punteggio 4/6, RVOL 0,50 e OBV in divergenza ribassista. Struttura tiene, volumi no.",
+      "fonte": {
+        "nome": "screening portale 30/12",
+        "url": "https://monitor-visivo.lorenzetti1984.workers.dev/",
+        "data": "2026-12-30",
+        "tipo": "ufficiale portale"
+      },
+      "parere": {
+        "inclinazione": "neutra",
+        "forza": "debole",
+        "causa": "Prezzo sopra la VAH ma partecipazione volumetrica debole.",
+        "conseguenza": "Senza volume il retest resta esposto a rientro nel range.",
+        "orizzonte": "settimane",
+        "scenario_contrario": "Chiusura sotto VAH 55,77.",
+        "smentita": "Volume in espansione e OBV in inversione."
+      },
+      "categorie": [
+        "medio"
+      ]
+    }
+  ],
+  "spunti_fuori_portale": [],
+  "avvertenza": "Proposte non ancora validate statisticamente. Pareri analitici, decisione operativa dell'utente. NO TRADE: nessun setup validato il 31/12."
+}
