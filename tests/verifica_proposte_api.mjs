@@ -15,7 +15,7 @@ const chiama = async (email) => worker.fetch(new Request("https://x/api/proposte
 assert.equal((await chiama(null)).status, 401); ok("senza login: 401");
 assert.equal((await chiama("altro@x.it")).status, 403); ok("utente non amministratore: 403");
 let r = await chiama(ADMIN);
-assert.equal(r.status, 200); assert.deepEqual(await r.json(), { data: null, run_utc: null, righe: [], storico: [], aggiunti: [], candidati: [], admin: true }); ok("tabella assente: vuoto");
+assert.equal(r.status, 200); assert.deepEqual(await r.json(), { esiti: null, data: null, run_utc: null, righe: [], storico: [], aggiunti: [], candidati: [], admin: true }); ok("tabella assente: vuoto");
 db.exec("CREATE TABLE proposte (data TEXT, livello TEXT, ticker TEXT, punti INTEGER, stato TEXT, extra TEXT, run_utc TEXT)");
 const ins = db.prepare("INSERT INTO proposte VALUES (?,?,?,?,?,?,?)");
 ins.run("2027-01-04", "core", "AAA", 5, "proposta", '{"prezzo":1}', "x");

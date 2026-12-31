@@ -70,6 +70,17 @@
       ? righe.map((r) => `<tr>${r.map((c) => `<td>${c}</td>`).join("")}</tr>`).join("")
       : `<tr><td colspan="${testa.length}" class="muted">${vuoto}</td></tr>`}</tbody>`;
   }
+  const perc = (x) => (typeof x === "number" ? `${x > 0 ? "+" : ""}${num(x)}%` : "—");
+  function esiti(e) {
+    const nota = document.getElementById("esiti-nota"), vuota = document.getElementById("tab-esiti").closest(".tabella-wrap");
+    if (!e) { nota.textContent = "Il primo calcolo degli esiti non è ancora stato eseguito. Si aggiorna il sabato."; vuota.hidden = true; return; }
+    const voci = [["Breve", e.breve, `${e.breve.sedute} sedute al massimo`], ["Medio", e.medio, `${e.medio.sedute} sedute al massimo`],
+      ...e.core.map((r) => ["Lungo", r, `dopo ${r.sedute} sedute`])];
+    const maturi = e.giorni >= e.giorni_minimi && voci.slice(0, 2).every(([, r]) => r.n >= e.casi_minimi);
+    nota.innerHTML = `${maturi ? "" : `<b>Ancora troppo pochi casi per un giudizio</b> (servono ${e.giorni_minimi} giorni e ${e.casi_minimi} casi chiusi per livello). `}Proposte dal ${data(e.dal) || "—"}, calcolo del ${data(e.calcolato)}. Rendimento medio per proposta al netto dei costi; «Vantaggio» = differenza rispetto ai titoli degli indici negli stessi giorni con la stessa regola. Risultati passati, non una previsione.`;
+    tabella("tab-esiti", ["Livello", "Misura", "Casi chiusi", "In corso", "Rendimento medio", "Confronto", "Vantaggio", "In guadagno"],
+      voci.map(([l, r, m]) => [l, m, num(r.n), num(r.in_corso), perc(r.medio), perc(r.confronto), perc(r.vantaggio), r.n ? `${r.positivi}%` : "—"]), "");
+  }
   const sotto = document.getElementById("sottotitolo");
   const esito = document.getElementById("esito");
   async function universo(ticker, azione) {
@@ -94,6 +105,7 @@
     .then(async (r) => { const j = await r.json().catch(() => ({})); if (!r.ok) throw new Error(j.errore || `errore ${r.status}`); return j; })
     .then((d) => {
       sotto.textContent = d.data ? `Giro del ${data(d.data)}` : "Nessun giro ancora eseguito.";
+      esiti(d.esiti);
       window.SchedaExtra = extraScheda(d.righe, d.admin === true);
       document.getElementById("gestione").hidden = d.admin !== true;
       const di = (l) => ordina(d.righe.filter((r) => r.livello === l));

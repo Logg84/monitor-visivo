@@ -1,0 +1,32 @@
+name: proposte-esiti
+
+# Lo lancia il Worker (PIANO in src/dati.js), il sabato. Repo pubblico: risultati solo in D1, nei log solo conteggi.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: proposte
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Test sintetici
+        run: python tests/verifica_proposte_esiti.py
+      - name: Esiti
+        env:
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          CF_D1_DATABASE_ID: ${{ secrets.CF_D1_DATABASE_ID }}
+        run: python scripts/proposte_esiti.py

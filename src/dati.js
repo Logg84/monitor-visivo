@@ -50,6 +50,8 @@ export const PIANO = [
   // 29/12/2026: proposte core (risultati solo in D1). 07:45 UTC = 8:45 in Italia d'inverno. Acceso dopo il primo
   // lancio manuale (29/12) con log verificati puliti.
   pub("proposte", "proposte.yml", "07:45", LV),
+  // 31/12/2026: esiti dal vivo delle proposte, il sabato (solo numeri aggregati in D1).
+  pub("proposte-esiti", "proposte_esiti.yml", "08:30", [6]),
   // 19/11/2026: giro leggero dei prezzi di giornata (repo pubblico, 1-2 minuti, nessuno screening): site/data/prezzi_live.json.
   // 10:30 = borse europee aperte da 2 ore e mezza; 14:45 = Wall Street aperta da un quarto d'ora (ora solare). Il file vale 3 ore nel sito.
   pub("prezzi-live-1030", "prezzi_live.yml", "10:30", LV),

@@ -87,11 +87,13 @@ async function leggiProposte(db) {
     const u = await db.prepare("SELECT data, livello, ticker, punti, stato, extra, run_utc FROM proposte WHERE data=(SELECT MAX(data) FROM proposte) ORDER BY punti DESC, ticker").all();
     const st = await db.prepare("SELECT data, livello, ticker, punti, stato, extra FROM proposte WHERE stato='proposta' ORDER BY data DESC, punti DESC LIMIT 60").all();
     const tab = async (sql) => { try { return (await db.prepare(sql).all()).results; } catch (e) { if (/no such table/i.test(e.message)) return []; throw e; } };
-    return { data: u.results[0]?.data ?? null, run_utc: u.results[0]?.run_utc ?? null, righe: u.results.map(riga), storico: st.results.map(riga),
+    const es = await tab("SELECT json FROM proposte_esiti WHERE id=1");
+    let esiti = null; try { esiti = JSON.parse(es[0].json); } catch (e) { /* non ancora calcolati */ }
+    return { esiti, data: u.results[0]?.data ?? null, run_utc: u.results[0]?.run_utc ?? null, righe: u.results.map(riga), storico: st.results.map(riga),
       aggiunti: (await tab("SELECT ticker FROM proposte_universo ORDER BY ticker")).map((r) => r.ticker),
       candidati: await tab("SELECT ticker, nome, capitalizzazione FROM proposte_candidati ORDER BY capitalizzazione DESC") };
   } catch (e) {
-    if (/no such table/i.test(e.message)) return { data: null, run_utc: null, righe: [], storico: [], aggiunti: [], candidati: [] };
+    if (/no such table/i.test(e.message)) return { esiti: null, data: null, run_utc: null, righe: [], storico: [], aggiunti: [], candidati: [] };
     throw e;
   }
 }
