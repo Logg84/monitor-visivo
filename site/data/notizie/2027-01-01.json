@@ -1,8 +1,72 @@
 {
   "data": "2027-01-01",
-  "generato_il": "2027-01-01T07:00:00+01:00",
-  "titolo": "Ricerca online mirata — edizione mattutina 07:00, NO TRADE",
+  "generato_il": "2027-01-01T13:00:00+01:00",
+  "titolo": "Ricerca online mirata — edizione aggiornata 13:00, NO TRADE",
   "macro": [
+    {
+      "testo": "AGGIORNAMENTO 13:00 — Hormuz/Iran: dal 01/01 in vigore il divieto iraniano di transito per 24 mesi alle navi che scalano porti israeliani (annunciato 11/12, modalità di enforcement ND); domenica 03/01 attesi a Teheran ministri regionali (Qatar, Turchia, Arabia Saudita, Egitto, Pakistan secondo Axios/Reuters) e Trump frena su nuovi attacchi. Parere: causa rischio offerta petrolio → conseguenza premio su Brent (90,33 $ chiusura 31/12) e rendimenti finché i colloqui non chiariscono; scenario contrario: diplomazia riuscita domenica = gap ribassista su energia all'apertura 04/01; smentita: transiti regolari senza fermi e comunicato congiunto di de-escalation.",
+      "fonte": {
+        "nome": "Azeri Times/Al Jazeera; Il Politico Web (Axios/Reuters)",
+        "url": "https://azeritimes.com/iran-hormuz-ban-israeli-ports-azerbaijan-oil/",
+        "data": "2027-01-01",
+        "tipo": "stampa"
+      },
+      "categorie": [
+        "generico"
+      ]
+    },
+    {
+      "testo": "AGGIORNAMENTO 13:00 — Dazio rame USA in vigore: 15% sul raffinato importato dalle 00:01 ET del 01/01 (06:01 Roma), 30% dal 01/01/2028, esclusi minerali/concentrati/rottami; FCX +~13% il 31/12. Parere favorevole forte per FCX resta: causa ombrello tariffario domestico → conseguenza premio USA e leva su volumi Grasberg in risalita; scenario contrario: premio non si trasferisce a LME e domanda Cina debole; smentita: guidance 2027 tagliata o ritardi Grasberg.",
+      "fonte": {
+        "nome": "Reuters",
+        "url": "https://www.reuters.com/world/china/copper-miners-rise-trump-announces-tariffs-refined-copper-imports-2026-12-31/",
+        "data": "2026-12-31",
+        "tipo": "stampa"
+      },
+      "categorie": [
+        "generico",
+        "breve",
+        "medio"
+      ]
+    },
+    {
+      "testo": "AGGIORNAMENTO 13:00 — Capex AI 2027: consenso Visible Alpha (FT 30/12) ~1.200 mld USD per Alphabet/Amazon/Meta/Microsoft/Oracle, più del resto S&P 500; stime da 1.200 a 1.700 mld secondo definizioni, nessuna guidance numerica aziendale tranne Oracle. Parere neutro/contrario sul multiplo: causa spesa senza budget ufficiali → conseguenza trimestrali fine gennaio/inizio febbraio decidono ordini NVDA/AVGO e FCF GOOGL/MSFT/META; scenario contrario: capex alto con ricavi cloud in accelerazione = tesi intatta; smentita: guidance capex 2027 contenuta con FCF in ripresa.",
+      "fonte": {
+        "nome": "24/7 Wall St/FT via BudFox; VLSI",
+        "url": "https://budfox.ai/big-tech-heads-into-2027-with-1-2t-capex-bill-exceeding-rest-of-s-p-500-combined",
+        "data": "2026-12-31",
+        "tipo": "stampa"
+      },
+      "categorie": [
+        "generico",
+        "lungo"
+      ]
+    },
+    {
+      "testo": "AGGIORNAMENTO 13:00 — Auto: firmato il 30/12 il Connected Vehicle Security Act, divieto USA almeno 15 anni (fino al 2042, prorogabile) su veicoli/software legati a Cina/Russia/Iran/Corea del Nord, in vigore 01/01. Parere: causa chiusura mercato USA a BYD/Geely/SAIC → conseguenza protezione margini per costruttori USA e chi produce in USA (impianto Audi Georgia per VOW3.DE resta opzione strategica), ma concorrenza cinese si sposta su Europa; scenario contrario: esenzioni/waiver allargati; smentita: regole attuative Commerce con ampie deroghe.",
+      "fonte": {
+        "nome": "AP/Fast Company; CNN",
+        "url": "https://www.fastcompany.com/91664812/trump-chinese-car-ban-bill",
+        "data": "2026-12-31",
+        "tipo": "stampa"
+      },
+      "categorie": [
+        "generico",
+        "medio"
+      ]
+    },
+    {
+      "testo": "AGGIORNAMENTO 13:00 — Italia/UK dal 01/01: Tobin tax italiana raddoppia 0,4%→0,8% sulle transazioni azionarie (competitività Piazza Affari da monitorare sui volumi dal 04/01); UK CBAM in vigore su alluminio/cemento/fertilizzanti/idrogeno/acciaio importati (aliquote Q1 1,55-10,43 £/tCO2e, soglia 50.000 £, esenzione UE/SEE/Svizzera in bozza), impatto su MTLN.L/BALL da quantificare solo con mix importazioni UK, per ora ND. Parere neutro: costi di transazione e carbonio salgono → conseguenza volumi/margini importatori sotto pressione; scenario contrario: esenzione UE approvata retroattiva annulla gran parte CBAM per fornitori europei.",
+      "fonte": {
+        "nome": "EuroBorsa; HMRC via PolicyQuant",
+        "url": "https://euroborsa.it/rincari-2027-tobin-tax-pedaggi-autostradali-sigarette-telefonia-bollette-inflazione.aspx",
+        "data": "2027-01-01",
+        "tipo": "stampa"
+      },
+      "categorie": [
+        "generico"
+      ]
+    },
     {
       "testo": "Chiusura 2026 USA debole: 31/12 S&P 500 7.265,61 (-0,90%, +6,14% nel 2026), Nasdaq 24.493,17 (-0,96%, +5,38%), Dow 49.520,78 (-0,88%, +3,03%); quarta seduta in calo e quarto mese consecutivo in perdita per S&P 500. Allert portale 01/01 00:00: SPY 723,41 sotto media 200 giorni per due chiusure, RSI 48. NO TRADE: nessun setup validato; mercati chiusi il 01/01, rivalidazione dal 04/01.",
       "fonte": {
@@ -803,5 +867,5 @@
       ]
     }
   ],
-  "avvertenza": "Proposte non ancora validate statisticamente. Pareri analitici, decisione operativa dell'utente. NO TRADE: nessun setup validato il 01/01/2027, mercati chiusi, rivalidazione dal 04/01 con grafico, volumi e fondamentali. Il portale segnala titoli interessanti, non dà livelli operativi salvo scanner citato."
+  "avvertenza": "Proposte non ancora validate statisticamente. Pareri analitici, decisione operativa dell'utente. NO TRADE: nessun setup validato il 01/01/2027, mercati chiusi, rivalidazione dal 04/01 con grafico, volumi e fondamentali. Aggiornamento 13:00: nessuna nuova email/allert portale dopo le 00:00, nessuna novità materiale sui singoli candidati/core oltre alle voci macro aggiunte in testa. Il portale segnala titoli interessanti, non dà livelli operativi salvo scanner citato."
 }
