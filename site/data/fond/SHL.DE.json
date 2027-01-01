@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-25",
+ "aggiornato": "2027-01-01",
  "dati": {
   "beta": 0.874,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 12195000320,
   "debito_netto_su_ebitda": 2.99,
   "debtToEquity": 73.992,
-  "dividendYield": 2.17,
+  "dividendYield": 2.16,
   "earningsGrowth": -0.008,
   "ebitda": 4084999936,
-  "enterpriseToEbitda": 15.585,
+  "enterpriseToEbitda": 15.662,
   "fiftyTwoWeekHigh": 47.26,
   "fiftyTwoWeekLow": 32.81,
   "financialCurrency": "EUR",
-  "forwardPE": 17.6235,
+  "forwardPE": 17.7307,
   "freeCashflow": 1856249984,
   "grossMargins": 0.3857,
   "industry": "Medical Devices",
   "longBusinessSummary": "Siemens Healthineers AG, through its subsidiaries, develops, manufactures, and sells a range of diagnostic and therapeutic products and services to healthcare providers in Germany, the United States, rest of Europe, CIS, Africa, the Middle East, the Americas, the Asia Pacific, Japan, and China. It operates in four segments: Imaging, Diagnostics, Varian, and Advanced Therapies. The Imaging segment offers magnetic resonance imaging, computed tomography, X-ray, molecular imaging, and ultrasound systems; and software solutions to support the reading and structured reporting of diagnostic images from different modalities. Its Diagnostics segment provides in-vitro diagnostic products and services to healthcare providers in the fields of general and specialty laboratory, and point-of-care diagnostics; and workflow solutions for laboratories and informatics products. The Varian segment offers microwave, cryoablation, and embolization technologies, as well as clinical professional services for…",
   "longName": "Siemens Healthineers AG",
-  "marketCap": 51403493376,
+  "marketCap": 51716182016,
   "numberOfAnalystOpinions": 18,
   "operatingCashflow": 3287000064,
   "operatingMargins": 0.1352,
   "payoutRatio": 0.5076,
-  "priceToBook": 2.5897,
+  "priceToBook": 2.6055,
   "profitMargins": 0.0937,
   "quickRatio": 0.797,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 47.6667,
   "totalCash": 2542000128,
   "totalDebt": 14737000448,
-  "trailingPE": 23.3655
+  "trailingPE": 23.5076
  },
  "v": 3
 }

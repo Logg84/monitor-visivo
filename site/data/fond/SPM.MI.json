@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-25",
+ "aggiornato": "2027-01-01",
  "dati": {
   "beta": 1.57,
   "bilancio_annuale": {
@@ -27,26 +27,26 @@
   "debito_netto": 578000000,
   "debito_netto_su_ebitda": 0.48,
   "debtToEquity": 42.651,
-  "dividendYield": 3.16,
+  "dividendYield": 3.05,
   "ebitda": 1200000000,
-  "enterpriseToEbitda": 9.172,
-  "fiftyTwoWeekHigh": 5.424,
-  "fiftyTwoWeekLow": 2.395,
+  "enterpriseToEbitda": 9.482,
+  "fiftyTwoWeekHigh": 5.624,
+  "fiftyTwoWeekLow": 2.449,
   "financialCurrency": "EUR",
-  "forwardPE": 17.0549,
+  "forwardPE": 17.6642,
   "grossMargins": 0.3192,
   "industry": "Oil & Gas Equipment & Services",
   "longBusinessSummary": "Saipem SpA provides energy and infrastructure solutions worldwide. It operates through Asset Based Services, Offshore Drilling, and Energy Carriers segments. The company offers development of subsea fields and pipelaying; installation and lifting of offshore structures; engages in engineering, implementation, installation, maintenance, modification, and decommissioning activities, as well as offshore engineering and construction, and wind activities. It is also involved in onshore engineering and construction, sustainable infrastructures, and robotics and industrialized solutions; and design and construction of infrastructure projects, such as railway lines in high speed/high capacity lines. In addition, the company provides procurement, project management, and construction services to oil and gas, civil and marine infrastructure, and environmental markets. The company was founded in 1957 and is headquartered in Milan, Italy.",
   "longName": "Saipem SpA",
-  "marketCap": 10427079680,
+  "marketCap": 10799613952,
   "numberOfAnalystOpinions": 18,
   "operatingCashflow": 1704999936,
   "operatingMargins": 0.0424,
   "payoutRatio": 1.3077,
-  "priceToBook": 4.3061,
+  "priceToBook": 4.4599,
   "profitMargins": 0.0188,
   "quoteType": "EQUITY",
-  "recommendationKey": "buy",
+  "recommendationKey": "none",
   "returnOnAssets": 0.0849,
   "returnOnEquity": 0.1186,
   "revenueGrowth": 0.091,
@@ -54,7 +54,7 @@
   "targetMeanPrice": 5.3333,
   "totalCash": 455000000,
   "totalDebt": 1033000000,
-  "trailingPE": 41.3385
+  "trailingPE": 42.8154
  },
  "v": 3
 }

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-25",
+ "aggiornato": "2027-01-01",
  "dati": {
   "beta": 1.506,
   "bilancio_annuale": {
@@ -31,26 +31,26 @@
   "dividendYield": 0.0,
   "earningsGrowth": 3.348,
   "ebitda": 586718016,
-  "enterpriseToEbitda": 43.348,
+  "enterpriseToEbitda": 42.862,
   "fiftyTwoWeekHigh": 308.4,
   "fiftyTwoWeekLow": 105.0,
   "financialCurrency": "USD",
-  "forwardPE": 25.7173,
+  "forwardPE": 25.4488,
   "freeCashflow": 1077864576,
   "grossMargins": 0.4861,
   "industry": "Software - Infrastructure",
   "longBusinessSummary": "Twilio Inc., together with its subsidiaries, provides customer engagement platform solutions in the United States and internationally. The company provides various application programming interfaces and software solutions for communications between customers and end users, including messaging, voice, email, video interactions, digital engagement centers, marketing campaigns, and user authentication and identity solutions. It also offers software products to build direct and personalized relationships with their end users, such as Segment, a platform that provides tools to harness the power of contextual data by unifying real-time information collected throughout each customer's journey into a unique profile. Twilio Inc. was incorporated in 2008 and is headquartered in San Francisco, California.",
   "longName": "Twilio Inc.",
-  "marketCap": 27267231744,
+  "marketCap": 26982520832,
   "numberOfAnalystOpinions": 29,
   "operatingCashflow": 1186310016,
   "operatingMargins": 0.0768,
   "payoutRatio": 0.0,
-  "priceToBook": 2.9736,
+  "priceToBook": 2.9426,
   "profitMargins": 0.2182,
   "quickRatio": 4.09,
   "quoteType": "EQUITY",
-  "recommendationKey": "buy",
+  "recommendationKey": "none",
   "returnOnAssets": 0.0269,
   "returnOnEquity": 0.1492,
   "revenueGrowth": 0.199,
@@ -58,7 +58,7 @@
   "targetMeanPrice": 262.3848,
   "totalCash": 2891471104,
   "totalDebt": 1057000000,
-  "trailingPE": 21.3859
+  "trailingPE": 21.1626
  },
  "v": 3
 }

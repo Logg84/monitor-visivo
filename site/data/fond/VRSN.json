@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-25",
+ "aggiornato": "2027-01-01",
  "dati": {
   "beta": 0.646,
   "bilancio_annuale": {
@@ -27,25 +27,25 @@
   "currentRatio": 0.415,
   "debito_netto": 1315700064,
   "debito_netto_su_ebitda": 1.09,
-  "dividendYield": 0.95,
+  "dividendYield": 0.93,
   "earningsGrowth": 0.035,
   "ebitda": 1205200000,
-  "enterpriseToEbitda": 26.573,
-  "fiftyTwoWeekHigh": 343.88,
+  "enterpriseToEbitda": 27.14,
+  "fiftyTwoWeekHigh": 354.84,
   "fiftyTwoWeekLow": 208.86,
   "financialCurrency": "USD",
-  "forwardPE": 31.2301,
+  "forwardPE": 31.9243,
   "freeCashflow": 800412480,
   "grossMargins": 0.8857,
   "industry": "Software - Infrastructure",
   "longBusinessSummary": "VeriSign, Inc., together with its subsidiaries, provides internet infrastructure and domain name registry services that enable internet navigation for various recognized domain names worldwide. The company provides root zone maintainer services operating two of thirteen internet root servers; and registration services and authoritative resolution for the .com and .net domains, which support global e-commerce. It also operates directory for .name and .cc; and back-end systems for .edu domain names. The company was incorporated in 1995 and is headquartered in Reston, Virginia.",
   "longName": "VeriSign, Inc.",
-  "marketCap": 30710589440,
+  "marketCap": 31393206272,
   "numberOfAnalystOpinions": 5,
   "operatingCashflow": 1061900032,
   "operatingMargins": 0.6806,
   "payoutRatio": 0.3445,
-  "priceToBook": -13.4569,
+  "priceToBook": -13.756,
   "profitMargins": 0.4907,
   "quickRatio": 0.368,
   "quoteType": "EQUITY",
@@ -56,7 +56,7 @@
   "targetMeanPrice": 347.4,
   "totalCash": 476100000,
   "totalDebt": 1791800064,
-  "trailingPE": 36.3065
+  "trailingPE": 37.1135
  },
  "v": 3
 }

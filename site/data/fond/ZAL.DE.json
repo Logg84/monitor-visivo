@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-25",
+ "aggiornato": "2027-01-01",
  "dati": {
   "beta": 1.499,
   "bilancio_annuale": {
@@ -30,22 +30,22 @@
   "debtToEquity": 52.241,
   "dividendYield": 0.0,
   "ebitda": 710800000,
-  "enterpriseToEbitda": 9.638,
+  "enterpriseToEbitda": 9.649,
   "fiftyTwoWeekHigh": 30.43,
   "fiftyTwoWeekLow": 18.61,
   "financialCurrency": "EUR",
-  "forwardPE": 13.3824,
+  "forwardPE": 13.3975,
   "freeCashflow": 834362496,
   "grossMargins": 0.3968,
   "industry": "Internet Retail",
   "longBusinessSummary": "Zalando SE operates an online platform for fashion and lifestyle products in Germany and internationally. The company operates through Business-to-Business and Business-to-Consumer segments. It engages in the development, sourcing, marketing, retail, and commission sale of various type of goods, including shoes, apparel, accessories, and beauty products with free delivery and returns, as well as various payment options. The company sells its products through Lounge by Zalando and its outlets. Zalando SE was founded in 2008 and is headquartered in Berlin, Germany.",
   "longName": "Zalando SE",
-  "marketCap": 6462234112,
+  "marketCap": 6469561344,
   "numberOfAnalystOpinions": 23,
   "operatingCashflow": 859500032,
   "operatingMargins": 0.0319,
   "payoutRatio": 0.0,
-  "priceToBook": 2.6497,
+  "priceToBook": 2.6527,
   "profitMargins": 0.0045,
   "quickRatio": 0.418,
   "quoteType": "EQUITY",
@@ -57,7 +57,7 @@
   "targetMeanPrice": 35.6957,
   "totalCash": 1294800000,
   "totalDebt": 1341500032,
-  "trailingPE": 115.0435
+  "trailingPE": 115.1739
  },
  "v": 3
 }

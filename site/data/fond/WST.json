@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-25",
+ "aggiornato": "2027-01-01",
  "dati": {
   "beta": 1.159,
   "bilancio_annuale": {
@@ -28,29 +28,29 @@
   "debito_netto": -150200000,
   "debito_netto_su_ebitda": -0.15,
   "debtToEquity": 10.575,
-  "dividendYield": 0.27,
+  "dividendYield": 0.28,
   "earningsGrowth": 0.573,
   "ebitda": 970499968,
-  "enterpriseToEbitda": 27.377,
+  "enterpriseToEbitda": 26.822,
   "fiftyTwoWeekHigh": 438.27,
   "fiftyTwoWeekLow": 223.83,
   "financialCurrency": "USD",
-  "forwardPE": 37.0284,
+  "forwardPE": 36.2821,
   "freeCashflow": 351312512,
   "grossMargins": 0.3759,
   "industry": "Medical Instruments & Supplies",
   "longBusinessSummary": "West Pharmaceutical Services, Inc. designs, manufactures, and sells containment and delivery systems for injectable drugs and healthcare products in the Americas, Europe, the Middle East, Africa, and the Asia Pacific. It operates in two segments, Proprietary Products and Contract-Manufactured Products. The Proprietary Products segment offers stoppers and seals for injectable packaging systems; syringe and cartridge components, including custom solutions for the needs of injectable drug applications, as well as administration systems that enhance the safe delivery of drugs through advanced reconstitution, mixing, and transfer technologies; and films, coatings, washing, and vision inspection and sterilization processes and services to enhance the quality of packaging products. This segment also provides drug containment solutions in the form of vials, syringes, and cartridges; and self-injection devices; and a range of integrated solutions, including analytical lab services,…",
   "longName": "West Pharmaceutical Services, Inc.",
-  "marketCap": 26719188992,
+  "marketCap": 26180708352,
   "numberOfAnalystOpinions": 16,
   "operatingCashflow": 654499968,
   "operatingMargins": 0.2315,
   "payoutRatio": 0.0988,
-  "priceToBook": 9.0198,
+  "priceToBook": 8.8381,
   "profitMargins": 0.1881,
   "quickRatio": 1.905,
   "quoteType": "EQUITY",
-  "recommendationKey": "strong_buy",
+  "recommendationKey": "none",
   "returnOnAssets": 0.1203,
   "returnOnEquity": 0.2123,
   "revenueGrowth": 0.087,
@@ -58,7 +58,7 @@
   "targetMeanPrice": 460.0,
   "totalCash": 464100000,
   "totalDebt": 313900000,
-  "trailingPE": 42.808
+  "trailingPE": 41.9453
  },
  "v": 3
 }

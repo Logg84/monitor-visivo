@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-25",
+ "aggiornato": "2027-01-01",
  "dati": {
   "beta": 0.801,
   "bilancio_annuale": {
@@ -28,29 +28,29 @@
   "debito_netto": 1518500000,
   "debito_netto_su_ebitda": 0.91,
   "debtToEquity": 28.186,
-  "dividendYield": 1.09,
+  "dividendYield": 1.12,
   "earningsGrowth": 0.129,
   "ebitda": 1677900032,
-  "enterpriseToEbitda": 15.521,
+  "enterpriseToEbitda": 15.127,
   "fiftyTwoWeekHigh": 269.44,
   "fiftyTwoWeekLow": 195.14,
   "financialCurrency": "USD",
-  "forwardPE": 20.2446,
+  "forwardPE": 19.6354,
   "freeCashflow": 822287488,
   "grossMargins": 0.443,
   "industry": "Medical Devices",
   "longBusinessSummary": "STERIS plc provides infection prevention products and services in the United States, Ireland, and internationally. It operates through three segments: Healthcare, Applied Sterilization Technologies, and Life Sciences. The company offers cleaning chemistries and sterility assurance products, automated endoscope reprocessing system and tracking products, endoscopy accessories, instruments, washers, and sterilizers and other pieces of capital equipment, as well as equipment used directly in the procedure rooms, including surgical tables, lights, equipment management services, and connectivity solutions; and various preventive maintenance programs, repair services, custom process improvement consulting, and outsourced instrument sterile processing, as well as instrument, devices, and endoscope repair and maintenance services. It also provides process controls and monitoring systems, as well as integrated sterilization equipment, such as accelerators, product handling, and automation; and…",
   "longName": "STERIS plc",
-  "marketCap": 24509812736,
+  "marketCap": 23848513536,
   "numberOfAnalystOpinions": 7,
   "operatingCashflow": 1289699968,
   "operatingMargins": 0.1918,
   "payoutRatio": 0.3061,
-  "priceToBook": 3.377,
+  "priceToBook": 3.2859,
   "profitMargins": 0.1341,
   "quickRatio": 1.272,
   "quoteType": "EQUITY",
-  "recommendationKey": "buy",
+  "recommendationKey": "none",
   "returnOnAssets": 0.07,
   "returnOnEquity": 0.1161,
   "revenueGrowth": 0.088,
@@ -58,7 +58,7 @@
   "targetMeanPrice": 281.4286,
   "totalCash": 531100000,
   "totalDebt": 2049600000,
-  "trailingPE": 29.9407
+  "trailingPE": 29.1329
  },
  "v": 3
 }

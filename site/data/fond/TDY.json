@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-25",
+ "aggiornato": "2027-01-01",
  "dati": {
   "beta": 0.874,
   "bilancio_annuale": {
@@ -31,26 +31,26 @@
   "dividendYield": 0.0,
   "earningsGrowth": 0.252,
   "ebitda": 1656899968,
-  "enterpriseToEbitda": 19.424,
+  "enterpriseToEbitda": 19.039,
   "fiftyTwoWeekHigh": 697.67,
-  "fiftyTwoWeekLow": 510.7,
+  "fiftyTwoWeekLow": 510.73,
   "financialCurrency": "USD",
-  "forwardPE": 24.0699,
+  "forwardPE": 23.5707,
   "freeCashflow": 953875008,
   "grossMargins": 0.436,
   "industry": "Scientific & Technical Instruments",
   "longBusinessSummary": "Teledyne Technologies Incorporated provides enabling technologies for industrial growth markets in the United States, Europe, Asia, and internationally. The Digital Imaging segment provides visible spectrum sensors and digital cameras; and infrared, ultraviolet, visible, and X-ray spectrum products, as well as micro-electromechanical systems and semiconductors, such as analog-to-digital and digital-to-analog converters. This segment offers cooled and uncooled infrared or thermal products, including sensors, camera cores, and camera systems; high-resolution, low-dose X-ray sensors, high-power microwave, and high-energy X-ray subsystems; and instruments for the measurement of physical properties and maritime products, as well as develops and manufactures multi-spectrum electro-optic/infrared imaging systems and associated products, such as lasers, optics, radars, CBRNE (chemical, biological, radiological, nuclear, and explosive) detectors, and unmanned air and ground systems. The…",
   "longName": "Teledyne Technologies Incorporated",
-  "marketCap": 30717798400,
+  "marketCap": 30080653312,
   "numberOfAnalystOpinions": 13,
   "operatingCashflow": 1280700032,
   "operatingMargins": 0.2017,
   "payoutRatio": 0.0,
-  "priceToBook": 2.7694,
+  "priceToBook": 2.712,
   "profitMargins": 0.1575,
   "quickRatio": 1.277,
   "quoteType": "EQUITY",
-  "recommendationKey": "buy",
+  "recommendationKey": "none",
   "returnOnAssets": 0.0531,
   "returnOnEquity": 0.0947,
   "revenueGrowth": 0.094,
@@ -58,7 +58,7 @@
   "targetMeanPrice": 770.6154,
   "totalCash": 562400000,
   "totalDebt": 2027800064,
-  "trailingPE": 30.5517
+  "trailingPE": 29.918
  },
  "v": 3
 }

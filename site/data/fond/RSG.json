@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-25",
+ "aggiornato": "2027-01-01",
  "dati": {
   "beta": 0.313,
   "bilancio_annuale": {
@@ -28,25 +28,25 @@
   "debito_netto": 14181000448,
   "debito_netto_su_ebitda": 2.64,
   "debtToEquity": 116.609,
-  "dividendYield": 1.08,
+  "dividendYield": 1.07,
   "earningsGrowth": 0.097,
   "ebitda": 5377999872,
-  "enterpriseToEbitda": 16.71,
+  "enterpriseToEbitda": 16.801,
   "fiftyTwoWeekHigh": 256.79,
   "fiftyTwoWeekLow": 196.41,
   "financialCurrency": "USD",
-  "forwardPE": 31.0599,
+  "forwardPE": 31.2453,
   "freeCashflow": 1928999936,
   "grossMargins": 0.4301,
   "industry": "Waste Management",
   "longBusinessSummary": "Republic Services, Inc., together with its subsidiaries, offers environmental services in the United States and Canada. It is involved in the collection and processing of recyclable, solid waste, and industrial waste materials; transportation and disposal of non-hazardous and hazardous waste streams; and other environmental solutions. Its residential collection services include curbside collection of material for transport to transfer stations, landfills, recycling centers, and organics processing facilities; supply of recycling and waste containers; and renting of compactors. The company also engages in the processing and sale of old corrugated containers, old newsprint, aluminum, glass, and other materials; and provision of landfill services. It serves small-container, large-container, and residential customers. The company was incorporated in 1996 and is based in Phoenix, Arizona.",
   "longName": "Republic Services, Inc.",
-  "marketCap": 75684675584,
+  "marketCap": 76175147008,
   "numberOfAnalystOpinions": 25,
   "operatingCashflow": 4499999744,
   "operatingMargins": 0.2012,
   "payoutRatio": 0.3525,
-  "priceToBook": 6.1917,
+  "priceToBook": 6.2318,
   "profitMargins": 0.1292,
   "quickRatio": 0.654,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 260.76,
   "totalCash": 92000000,
   "totalDebt": 14273000448,
-  "trailingPE": 34.41
+  "trailingPE": 34.633
  },
  "v": 3
 }

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-25",
+ "aggiornato": "2027-01-01",
  "dati": {
   "beta": 2.229,
   "bilancio_annuale": {
@@ -31,22 +31,22 @@
   "dividendYield": 0.51,
   "earningsGrowth": 2.123,
   "ebitda": 5866999808,
-  "enterpriseToEbitda": 23.758,
+  "enterpriseToEbitda": 23.715,
   "fiftyTwoWeekHigh": 1145.0,
-  "fiftyTwoWeekLow": 274.27,
+  "fiftyTwoWeekLow": 277.69,
   "financialCurrency": "USD",
-  "forwardPE": 9.2908,
+  "forwardPE": 9.2738,
   "freeCashflow": 2296750080,
   "grossMargins": 0.5035,
   "industry": "Computer Hardware",
   "longBusinessSummary": "Seagate Technology Holdings plc engages in providing data storage solutions in Singapore, the United States, the Netherlands, and internationally. The company offers External and internal hard drives; external and internal solid-state drives (SSDs); enterprise hard drives and SSDs; data storage systems; network attached storage (NAS) hard drives; video and analytics hard drives; and hyperscale and cloud solution. It offers its products for Healthcare, Media & Entertainment, Surveillance & Security, and telecommunication industry. The company sells its products primarily to original equipment manufacturers, distributors, and retailers. The company was founded in 1978 and is based in Singapore.",
   "longName": "Seagate Technology Holdings plc",
-  "marketCap": 137973121024,
+  "marketCap": 137720594432,
   "numberOfAnalystOpinions": 24,
   "operatingCashflow": 4832000000,
   "operatingMargins": 0.4049,
   "payoutRatio": 0.1552,
-  "priceToBook": 39.9834,
+  "priceToBook": 39.9102,
   "profitMargins": 0.3186,
   "quickRatio": 1.077,
   "quoteType": "EQUITY",
@@ -58,7 +58,7 @@
   "targetMeanPrice": 957.9583,
   "totalCash": 1258000000,
   "totalDebt": 2672000000,
-  "trailingPE": 31.517
+  "trailingPE": 31.4594
  },
  "v": 3
 }

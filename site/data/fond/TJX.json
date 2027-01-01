@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-25",
+ "aggiornato": "2027-01-01",
  "dati": {
   "beta": 0.588,
   "bilancio_annuale": {
@@ -28,29 +28,29 @@
   "debito_netto": 8807000064,
   "debito_netto_su_ebitda": 0.98,
   "debtToEquity": 125.007,
-  "dividendYield": 1.38,
+  "dividendYield": 1.39,
   "earningsGrowth": 0.086,
   "ebitda": 8952000512,
-  "enterpriseToEbitda": 18.044,
+  "enterpriseToEbitda": 17.902,
   "fiftyTwoWeekHigh": 170.0,
   "fiftyTwoWeekLow": 122.78,
   "financialCurrency": "USD",
-  "forwardPE": 24.4952,
+  "forwardPE": 24.2916,
   "freeCashflow": 4483624960,
   "grossMargins": 0.3134,
   "industry": "Apparel Retail",
   "longBusinessSummary": "The TJX Companies, Inc., together with its subsidiaries, operates as an off-price apparel and home fashions retailer worldwide. It operates through four segments: Marmaxx, HomeGoods, TJX Canada, and TJX International. The company provides family apparel comprising footwear; accessories, such as beauty and jewelry; home fashion products, including home basics, decorative accessories and giftware, as well as furniture, rugs, lighting, soft home, decorative accessories, tabletop, and cookware; pet and gourmet food; and other merchandise. It also offers home decor, furniture, and seasonal home merchandise. The company sells its products through stores and e-commerce sites. The TJX Companies, Inc. was incorporated in 1962 and is headquartered in Framingham, Massachusetts.",
   "longName": "The TJX Companies, Inc.",
-  "marketCap": 152720490496,
+  "marketCap": 151451287552,
   "numberOfAnalystOpinions": 20,
   "operatingCashflow": 8199000064,
   "operatingMargins": 0.1203,
   "payoutRatio": 0.3285,
-  "priceToBook": 14.2341,
+  "priceToBook": 14.1158,
   "profitMargins": 0.0976,
   "quickRatio": 0.382,
   "quoteType": "EQUITY",
-  "recommendationKey": "buy",
+  "recommendationKey": "none",
   "returnOnAssets": 0.1297,
   "returnOnEquity": 0.614,
   "revenueGrowth": 0.055,
@@ -58,7 +58,7 @@
   "targetMeanPrice": 165.15,
   "totalCash": 4609999872,
   "totalDebt": 13416999936,
-  "trailingPE": 25.3321
+  "trailingPE": 25.1216
  },
  "v": 3
 }
