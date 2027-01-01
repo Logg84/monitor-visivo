@@ -1,0 +1,807 @@
+{
+  "data": "2027-01-01",
+  "generato_il": "2027-01-01T07:00:00+01:00",
+  "titolo": "Ricerca online mirata — edizione mattutina 07:00, NO TRADE",
+  "macro": [
+    {
+      "testo": "Chiusura 2026 USA debole: 31/12 S&P 500 7.265,61 (-0,90%, +6,14% nel 2026), Nasdaq 24.493,17 (-0,96%, +5,38%), Dow 49.520,78 (-0,88%, +3,03%); quarta seduta in calo e quarto mese consecutivo in perdita per S&P 500. Allert portale 01/01 00:00: SPY 723,41 sotto media 200 giorni per due chiusure, RSI 48. NO TRADE: nessun setup validato; mercati chiusi il 01/01, rivalidazione dal 04/01.",
+      "fonte": {
+        "nome": "Reuters via SRN News; allert portale basewatch",
+        "url": "https://srnnews.com/us-stocks-stumble-to-end-2026-down-for-fourth-straight-day/",
+        "data": "2026-12-31",
+        "tipo": "stampa + ufficiale portale"
+      },
+      "categorie": [
+        "generico"
+      ]
+    },
+    {
+      "testo": "Europa meglio degli USA nel 2026: Euro Stoxx 50 6.300,81 (-0,17% il 31/12, +8,93% anno), STOXX 600 +11,9%, FTSE MIB 51.683,41 il 30/12 (+14,99% anno); Milano e Francoforte chiuse il 31/12. Rischio 2027 europeo più da valutazione/posizionamento che da sconto.",
+      "fonte": {
+        "nome": "Borsa Italiana/Radiocor",
+        "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/prima-pagina/dettaglio/borsa-milano-sfiora-15-in-2026-amsterdam-maglia-rosa-a-20-rco-nRC_30122026_1752_464189668.html",
+        "data": "2026-12-30",
+        "tipo": "stampa"
+      },
+      "categorie": [
+        "generico"
+      ]
+    },
+    {
+      "testo": "Fed alzato il 09/12 al 4,00%-4,25%, verbali orientati a ulteriori rialzi 2027, mercato ~90% su rialzo il 27/01/2027; BCE deposito 2,75%, attesa ferma il 04/02. EUR/USD debole: 1,0603 il 30/12 (BCE), allert portale 1,0574 vicino ai massimi a 5 anni del cambio inverso, RSI 28: dichiarata la discrepanza di convenzione/prezzo, chiusura esatta 31/12 ND univoca.",
+      "fonte": {
+        "nome": "FOREX.com; allert portale basewatch",
+        "url": "https://www.forex.com/ie/news-and-analysis/eur-usd-outlook-euro-closes-2026-at-fresh-lows/",
+        "data": "2026-12-31",
+        "tipo": "stampa + ufficiale portale"
+      },
+      "categorie": [
+        "generico"
+      ]
+    },
+    {
+      "testo": "Shock materie prime 31/12: Brent 90,33 $ (+~7%, +48% nel 2026), WTI 80,87 $ (+5,9%), rame COMEX 6,026 $/lb (+9,38%) dopo dazio USA 15% sul raffinato dal 01/01/2027, oro ~3.584,80 $ (+1,45%, rilevazioni discordanti), litio carbonato Cina 13.117 $/t (-22,6% anno), Bitcoin ~49.319 $ (-43,64% anno), rendimento USA 10 anni 5,21%. Se Brent resta sopra 90 $, rischio inflazione e Fed più dura.",
+      "fonte": {
+        "nome": "Capitalist Labs/CNBC-Yahoo; MetalAPI",
+        "url": "https://capitalistlabs.com/2026/12/31/market-wrap-december-31-2026/",
+        "data": "2026-12-31",
+        "tipo": "stampa"
+      },
+      "categorie": [
+        "generico"
+      ]
+    },
+    {
+      "testo": "Calendario prima settimana 2027: 04/01 PMI manifatturiero eurozona/USA, 05/01 inflazione Germania/Francia e ISM manifatturiero USA, 06/01 inflazione eurozona e ADP, 07/01 ISM servizi e sussidi USA, 08/01 payroll USA dicembre (consenso +40.000, disoccupazione 4,1%, salari +3,2% a/a) e Michigan preliminare. Payroll/salari forti = rendimenti su; deboli = sollievo tassi ma timore crescita.",
+      "fonte": {
+        "nome": "WSJ settimana dal 04/01/2027",
+        "url": "https://www.wsj.com/economy/central-banking/week-ahead-for-fx-bonds-u-s-jobs-data-in-focus-in-first-trading-week-of-2027-a07f1880",
+        "data": "2026-12-31",
+        "tipo": "stampa"
+      },
+      "categorie": [
+        "generico"
+      ]
+    },
+    {
+      "testo": "Cambio settori portale 31/12 23:30: Consumer Staples da FORTE a IN MIGLIORAMENTO (68/100, 3m +10,5%), Materials da NEUTRO a DEBOLE (39/100, 3m +1,6%). Contesto, non modifica segnale/priorità: spiega perché FCX/ALB forti sul radar hanno settore contro.",
+      "fonte": {
+        "nome": "allert portale basewatch 31/12 23:30",
+        "url": "https://monitor-visivo.lorenzetti1984.workers.dev/",
+        "data": "2026-12-31",
+        "tipo": "ufficiale portale"
+      },
+      "categorie": [
+        "generico"
+      ]
+    }
+  ],
+  "osservati": [
+    {
+      "ticker": "FCX",
+      "stato_portale": "IN ATTESA",
+      "notizia": "Allert portale 31/12 22:34: segnale 6/6, 56,47 USD, -29,2% dal massimo 5 anni, RSI 60, Bottom Score 44, Wyckoff 2/10, settore Materials debole. Proclamazione USA 30/12: dazio 15% rame raffinato dal 01/01/2027, 30% dal 2028. Grasberg ~67% nel Q3, obiettivo ~80% metà 2027, guidance vendite rame 2027 ~3,7 mld lb (+oltre 20%). Da validare su grafico/volumi il 04/01, nessun livello dal portale.",
+      "fonte": {
+        "nome": "allert portale; Reuters/Hindu BusinessLine",
+        "url": "https://www.thehindubusinessline.com/markets/commodities/trump-imposes-15-tariff-on-refined-copper-imports-from-january-2027/article71875215.ece",
+        "data": "2026-12-31",
+        "tipo": "ufficiale + stampa"
+      },
+      "parere": {
+        "inclinazione": "favorevole",
+        "forza": "forte",
+        "causa": "Ombrello tariffario sul raffinato USA mentre volumi Grasberg risalgono.",
+        "conseguenza": "Premio domestico e leva operativa; EBITDA 2027 molto sensibile a prezzo x volume.",
+        "orizzonte": "breve-medio",
+        "scenario_contrario": "Dazio non solleva LME, domanda Cina debole, settore Materials debole.",
+        "smentita": "Ritardi Grasberg oltre metà 2027 o guidance 2027 tagliata alla Q4."
+      },
+      "categorie": [
+        "breve",
+        "medio"
+      ]
+    },
+    {
+      "ticker": "ALB",
+      "stato_portale": "IN ATTESA",
+      "notizia": "Allert 31/12 22:34: 4/6, 80,74 USD, -72,1% dal massimo 5 anni, RSI 44, Bottom Score 93. Mancato riavvio Kemerton con oneri Q4 2,3-2,6 mld USD in gran parte non-cash, volumi 2027 invariati; indiscrezione vendita 4 raffinerie cinesi; nuovo CEO dal 01/02/2027. Litio carbonato Cina -22,6% nel 2026.",
+      "fonte": {
+        "nome": "allert portale; stampa Kemerton/Bloomberg",
+        "url": "https://www.webull.com/news/16059353104909312",
+        "data": "2026-12-31",
+        "tipo": "ufficiale + indiscrezione"
+      },
+      "parere": {
+        "inclinazione": "neutra",
+        "forza": "media",
+        "causa": "Uscita da conversione a basso margine, focus su risorse a basso costo.",
+        "conseguenza": "Leva pura sul prezzo litio: EBITDA molto diverso tra ~10 e ~20 USD/kg.",
+        "orizzonte": "medio",
+        "scenario_contrario": "Write-down oltre range o vendita Cina a prezzi depressi = distruzione capitale già avvenuta.",
+        "smentita": "Q4 con onere fuori range, volumi 2027 tagliati o litio in nuovo calo sostenuto."
+      },
+      "categorie": [
+        "breve",
+        "medio"
+      ]
+    },
+    {
+      "ticker": "MSTR",
+      "stato_portale": "IN ATTESA",
+      "notizia": "Allert 31/12 22:34: 4/6, 63,59 USD, -86,6% dal massimo 5 anni, Bottom Score 94, Wyckoff 7/10. 8-K 28/12: zero acquisti Bitcoin dopo 8 settimane, vendute azioni per 300 mln USD netti usati per riacquistare preferred STRC; detenzione 855.000 BTC costo medio 75.340 USD, Bitcoin ~49.319 $ a fine anno.",
+      "fonte": {
+        "nome": "allert portale; filing SEC 8-K via The White Report",
+        "url": "https://thewhitereport.com/f/saylor-strategy-skips-bitcoin-buy/",
+        "data": "2026-12-28",
+        "tipo": "ufficiale"
+      },
+      "parere": {
+        "inclinazione": "contraria",
+        "forza": "media",
+        "causa": "Capitale a ridurre dividendi preferred invece di accumulare BTC sotto costo medio.",
+        "conseguenza": "Si spegne il bid marginale e il catalizzatore narrativo sul multiplo NAV.",
+        "orizzonte": "breve-medio",
+        "scenario_contrario": "Ridurre STRC abbassa rischio rifinanziamento; pausa tattica possibile.",
+        "smentita": "Prossimo 8-K con ripresa acquisti BTC rilevanti senza diluizione accelerata."
+      },
+      "categorie": [
+        "breve",
+        "medio"
+      ]
+    },
+    {
+      "ticker": "BG",
+      "stato_portale": "IN ATTESA",
+      "notizia": "Allert 31/12 22:34: 4/6+ con buying cluster insider, 91,08 USD, -29,7% dal massimo 5 anni, Bottom Score 62, Wyckoff 7/10. Cluster non nuovo: 3 director ~2,1 mln USD in 90 giorni, ultimo acquisto 14/12, nessuna vendita; nessun executive operativo compratore.",
+      "fonte": {
+        "nome": "allert portale; dati SEC Form 4",
+        "url": "https://theinsidersscoop.com/companies/bg",
+        "data": "2026-12-30",
+        "tipo": "ufficiale"
+      },
+      "parere": {
+        "inclinazione": "favorevole",
+        "forza": "debole",
+        "causa": "Acquisti ripetuti di director in area 88-93 USD.",
+        "conseguenza": "Possibile percezione interna di margini/cassa migliori; supporto multiplo se trimestrale conferma.",
+        "orizzonte": "medio",
+        "scenario_contrario": "Importi piccoli, soli director, CEO senza acquisti open-market in 12 mesi.",
+        "smentita": "Margini per tonnellata in calo alla trimestrale o vendite insider."
+      },
+      "categorie": [
+        "medio"
+      ]
+    },
+    {
+      "ticker": "EME",
+      "stato_portale": "IN ATTESA",
+      "notizia": "Priorità validazione 04/01 da allert 30/12. Accordo acquisizione P1 Construction: ricavi attesi 2026 600-650 mln USD, EBITDA rett. ~60 mln, prezzo cash ND, closing Q1 2027. Backlog RPO record 18,57 mld USD (+47%), data center 8,74 mld; guidance 2026 alzata ricavi 20,6-21,0 mld USD.",
+      "fonte": {
+        "nome": "StockRow/comunicati; Seeking Alpha",
+        "url": "https://stockrow.com/EME/news",
+        "data": "2026-12-24",
+        "tipo": "ufficiale + stampa"
+      },
+      "parere": {
+        "inclinazione": "favorevole",
+        "forza": "media",
+        "causa": "Backlog data center quasi metà del totale più capacità elettrica via M&A.",
+        "conseguenza": "Visibilità ricavi 2027 e potere di prezzo su manodopera scarsa.",
+        "orizzonte": "medio",
+        "scenario_contrario": "Prezzo P1 ND può assorbire cassa; rallentamento capex data center.",
+        "smentita": "Closing P1 rinviato o RPO in calo alla prossima trimestrale."
+      },
+      "categorie": [
+        "breve",
+        "medio"
+      ]
+    },
+    {
+      "ticker": "TRMB",
+      "stato_portale": "IN ATTESA",
+      "notizia": "Posizione reale confermata (ingresso 56,99 USD, quantità ND), separata dai segnali. Cessione Transportation & Logistics per 2,2 mld USD cash (2,1 mld netti imposte, 15,8x EBITDA), closing H1 2027, discontinued da Q4 2026; buyback fino a 1,7 mld USD entro fine 2028; guidance 2027 a febbraio.",
+      "fonte": {
+        "nome": "comunicato/call Trimble via Newsfilter",
+        "url": "https://newsfilter.io/articles/trimble-to-divest-its-transportation-and-logistics-business-trimble-inc-593c8328b8025ef88e6f1c7f62443d3f",
+        "data": "2026-12-15",
+        "tipo": "ufficiale"
+      },
+      "parere": {
+        "inclinazione": "favorevole",
+        "forza": "media",
+        "causa": "Uscita T&L: mix più software/ARR e proventi a buyback.",
+        "conseguenza": "EPS e ROIC in salita anche a crescita organica invariata.",
+        "orizzonte": "medio-lungo",
+        "scenario_contrario": "Approvazioni/costi stranded erodono proventi; ARR organica già rivista a ~10%.",
+        "smentita": "Closing H1 2027 mancato o guidance febbraio sotto target lungo 7-9%."
+      },
+      "categorie": [
+        "medio",
+        "lungo"
+      ]
+    },
+    {
+      "ticker": "RNO.PA",
+      "stato_portale": "IN ATTESA",
+      "notizia": "Allert retest 31/12 23:32: retest settimanale tenuto, chiusura 28,73 EUR sopra VAH del range 27,59 dopo uscita 28/12, minimo 31/12 nella zona VAH, punteggio 2/6, -39,5% dal massimo 5 anni. Nessuna novità societaria dicembre trovata; guidance 2026 confermata a fine ottobre (margine operativo ~5,5%, FCF auto ~1 mld EUR), risultati annuali attesi metà febbraio.",
+      "fonte": {
+        "nome": "allert portale basewatch",
+        "url": "https://monitor-visivo.lorenzetti1984.workers.dev/",
+        "data": "2026-12-31",
+        "tipo": "ufficiale portale"
+      },
+      "parere": {
+        "inclinazione": "neutra",
+        "forza": "debole",
+        "causa": "Struttura settimanale sopra VAH ma punteggio basso e settore auto debole.",
+        "conseguenza": "Continuazione solo con volumi alla ripresa; altrimenti falso breakout festivo.",
+        "orizzonte": "medio",
+        "scenario_contrario": "Chiusura settimanale sotto VAH 27,59 annulla.",
+        "smentita": "Volume in espansione sopra VAH con guidance annuale confermata."
+      },
+      "categorie": [
+        "medio"
+      ]
+    },
+    {
+      "ticker": "CHRW",
+      "stato_portale": "IN ATTESA",
+      "notizia": "Allert 31/12 18:05: 4/6, 145,42 USD su chiusura precedente, -30,0% dal massimo 5 anni, Bottom Score 48, Wyckoff 4/10; ultimo prezzo intraday 150,05 (+3,2%, snapshot non close). Nessuna novità materiale ultimi 7 giorni. Da rivalidare 04/01.",
+      "fonte": {
+        "nome": "allert portale basewatch 31/12 18:05",
+        "url": "https://monitor-visivo.lorenzetti1984.workers.dev/",
+        "data": "2026-12-31",
+        "tipo": "ufficiale portale"
+      },
+      "parere": {
+        "inclinazione": "neutra",
+        "forza": "debole",
+        "causa": "Segnale radar senza catalizzatore societario fresco.",
+        "conseguenza": "Movimento intraday da confermare a candela chiusa con volumi.",
+        "orizzonte": "breve-medio",
+        "scenario_contrario": "Settore Industrials debole (35/100), snapshot intraday non è chiusura.",
+        "smentita": "Chiusura confermata con volume e notizia fondamentale a supporto."
+      },
+      "categorie": [
+        "breve",
+        "medio"
+      ]
+    },
+    {
+      "ticker": "COO",
+      "stato_portale": "IN ATTESA",
+      "notizia": "Allert 31/12 18:05: 4/6, 58,32 USD, -47,2% dal massimo 5 anni, Bottom Score 75, Wyckoff 7/10, settore Health Care LONG 69/100; intraday 57,90 (-0,7%). Q4 del 03/12 già noto, ricerca CEO in corso, nessuna novità 7 giorni.",
+      "fonte": {
+        "nome": "allert portale basewatch 31/12 18:05",
+        "url": "https://monitor-visivo.lorenzetti1984.workers.dev/",
+        "data": "2026-12-31",
+        "tipo": "ufficiale portale"
+      },
+      "parere": {
+        "inclinazione": "neutra",
+        "forza": "debole",
+        "causa": "Sconto profondo e Wyckoff alto ma leadership in transizione.",
+        "conseguenza": "Rerating solo con CEO/guidance chiari e volumi.",
+        "orizzonte": "medio",
+        "scenario_contrario": "Vacanza CEO e fondamentali da riverificare.",
+        "smentita": "Nomina CEO con piano e conferma guidance."
+      },
+      "categorie": [
+        "medio"
+      ]
+    },
+    {
+      "ticker": "MTLN.L",
+      "stato_portale": "IN ATTESA",
+      "notizia": "Allert 31/12 18:05: Metlen Energy & Metals PLC (non Mettler-Toledo), 4/6, prezzo allert 41,12 con valuta dichiarata $ da verificare (Londra, EUR/GBp secondo titolo), -25,1% dal massimo 5 anni, Bottom Score 61, Wyckoff 5/10. Controllo qualità prezzi: valuta da chiarire prima di qualsiasi livello. Nessuna novità materiale 7 giorni.",
+      "fonte": {
+        "nome": "allert portale basewatch 31/12 18:05",
+        "url": "https://monitor-visivo.lorenzetti1984.workers.dev/",
+        "data": "2026-12-31",
+        "tipo": "ufficiale portale"
+      },
+      "parere": {
+        "inclinazione": "neutra",
+        "forza": "debole",
+        "causa": "Segnale radar con dato valuta ambiguo.",
+        "conseguenza": "Prima chiarire prezzo/valuta, poi validare fondamentali energia/metalli.",
+        "orizzonte": "medio",
+        "scenario_contrario": "Dato sporco può invalidare lettura di sconto.",
+        "smentita": "Prezzo/valuta confermati da fonte ufficiale con volume."
+      },
+      "categorie": [
+        "medio"
+      ]
+    },
+    {
+      "ticker": "RTO.L",
+      "stato_portale": "IN ATTESA",
+      "notizia": "Allert 31/12 18:05: Rentokil Initial 4/6 da rivalidare; solo buyback RNS fino al 22/12, nessuna novità materiale ultimi 7 giorni. TSCO resta solo osservazione nonostante Bottom Score 77 (validazione 30/12).",
+      "fonte": {
+        "nome": "allert portale basewatch 31/12 18:05",
+        "url": "https://monitor-visivo.lorenzetti1984.workers.dev/",
+        "data": "2026-12-31",
+        "tipo": "ufficiale portale"
+      },
+      "parere": {
+        "inclinazione": "neutra",
+        "forza": "debole",
+        "causa": "Radar senza catalizzatore fresco.",
+        "conseguenza": "Serve validazione grafico/volumi/fondamentali il 04/01.",
+        "orizzonte": "medio",
+        "scenario_contrario": "Buyback da solo non è tesi.",
+        "smentita": "Guidance o ordini con conferma volumi."
+      },
+      "categorie": [
+        "medio"
+      ]
+    },
+    {
+      "ticker": "STJ.L",
+      "stato_portale": "IN ATTESA",
+      "notizia": "Allert 31/12 12:05: St. James's Place 4/6, prezzo allert 1094,50 dichiarato $ ma Londra in pence (GBp): controllo qualità prezzi, non USD. -36,5% dal massimo 5 anni, RSI 55, Bottom Score 63, Wyckoff 9/10, settore Financials LONG 60/100; intraday 1087,00 GBp (-0,7%). Nessuna novità materiale 7 giorni.",
+      "fonte": {
+        "nome": "allert portale basewatch 31/12 12:05",
+        "url": "https://monitor-visivo.lorenzetti1984.workers.dev/",
+        "data": "2026-12-31",
+        "tipo": "ufficiale portale"
+      },
+      "parere": {
+        "inclinazione": "neutra",
+        "forza": "debole",
+        "causa": "Wyckoff alto e settore a favore, ma valuta allert errata da correggere mentalmente in GBp.",
+        "conseguenza": "Validazione possibile il 04/01 su grafico/volumi in GBp.",
+        "orizzonte": "medio",
+        "scenario_contrario": "Punteggio senza catalizzatore societario fresco.",
+        "smentita": "Notizia su flussi/consulenti o guidance con volumi."
+      },
+      "categorie": [
+        "medio"
+      ]
+    },
+    {
+      "ticker": "VOW3.DE",
+      "stato_portale": "IN ATTESA",
+      "notizia": "Candidato breve/medio IN ATTESA, livelli scanner 31/12 ingresso indicativo 69,58 EUR sopra VAH 68,82, stop 67,1514, target 75,28, R/R 2,35. Dicembre: oneri ristrutturazione 3,5 mld EUR (~15.000 uscite), outlook 2026 tagliato, vendita 51% Everllence a Bain, impianto Audi USA Georgia ~4,2 mld USD, domanda fiscale India ~1,2 mld USD.",
+      "fonte": {
+        "nome": "scanner portale; stampa ristrutturazione",
+        "url": "https://alphai.io/news/article/12-11/a39e7b9f1d0ab25c/volkswagen-flags-35bn-job-cut-hit-trims-outlook",
+        "data": "2026-12-31",
+        "tipo": "ufficiale portale + stampa"
+      },
+      "parere": {
+        "inclinazione": "contraria",
+        "forza": "media",
+        "causa": "Costi fissi tedeschi, Cina debole e dazi USA schiacciano margine ora.",
+        "conseguenza": "Tesi di esecuzione 2027-2028, non di trimestrale; rottura tecnica senza conferma volumi.",
+        "orizzonte": "breve-medio",
+        "scenario_contrario": "Risparmi Sprint anticipati possono accelerare recupero.",
+        "smentita": "Guidance 2027 (09/03) senza recupero margine o chiusura sotto VAH 68,82."
+      },
+      "categorie": [
+        "breve",
+        "medio"
+      ]
+    },
+    {
+      "ticker": "CAP.PA",
+      "stato_portale": "IN ATTESA",
+      "notizia": "Candidato IN ATTESA, retest VAH 130,5 EUR tenuto, chiusura scanner 131,8, stop 127,5536, target 144,5393, R/R 3,0, settore IT debole. Nessuna novità materiale ultimi 7 giorni; da rivalidare 04/01 con volumi.",
+      "fonte": {
+        "nome": "scanner/allert portale",
+        "url": "https://monitor-visivo.lorenzetti1984.workers.dev/",
+        "data": "2026-12-31",
+        "tipo": "ufficiale portale"
+      },
+      "parere": {
+        "inclinazione": "neutra",
+        "forza": "debole",
+        "causa": "Retest tenuto senza catalizzatore fresco e settore contro.",
+        "conseguenza": "Continuazione solo con volume alla ripresa.",
+        "orizzonte": "breve-medio",
+        "scenario_contrario": "Chiusura sotto VAH 130,5 annulla rottura.",
+        "smentita": "Volume in espansione sopra VAH con settore in ripresa."
+      },
+      "categorie": [
+        "breve",
+        "medio"
+      ]
+    },
+    {
+      "ticker": "AZO/BALL/KHC",
+      "stato_portale": "IN ATTESA",
+      "notizia": "Nomi da validare dal 04/01 (EME in testa, poi AZO e BALL, KHC solo osservazione): nessuna novità materiale ultimi 7 giorni su AZO (Q1 08/12 noto, buyback +1,5 mld USD 16/12), BALL (verificare cassa Q4) e KHC (volumi Nord America e debito restano il nodo). Nessuna ripetizione di stati già noti come novità.",
+      "fonte": {
+        "nome": "ricerca mirata 01/01; allert portale 30/12",
+        "url": "https://monitor-visivo.lorenzetti1984.workers.dev/",
+        "data": "2027-01-01",
+        "tipo": "stampa + ufficiale portale"
+      },
+      "parere": {
+        "inclinazione": "neutra",
+        "forza": "debole",
+        "causa": "Assenza di catalizzatori freschi in settimana festiva.",
+        "conseguenza": "Validazione rimandata a grafico/volumi/fondamentali con dati freschi il 04/01.",
+        "orizzonte": "medio",
+        "scenario_contrario": "KHC possibile trappola da dividendo finché volumi NA non si stabilizzano.",
+        "smentita": "Trimestrali/guidance o volumi in accumulo confermati."
+      },
+      "categorie": [
+        "medio"
+      ]
+    },
+    {
+      "ticker": "TIT.MI",
+      "stato_portale": "IN ATTESA",
+      "notizia": "Reuters 28/12: TIM ha cancellato CdA 29/12 per candidatura AI gigafactory UE (sostegno fino a 1 mld EUR); consorzio con Poste riteneva investimento troppo rischioso, società non commentano.",
+      "fonte": {
+        "nome": "Reuters via MWC Radio",
+        "url": "https://cpanel.mwcradio.com/news/articles/2026/dec/28/tim-drops-board-review-of-italys-bid-for-eu-backed-ai-gigafactory-sources-say/1564667/?refer-section=technology",
+        "data": "2026-12-28",
+        "tipo": "indiscrezione"
+      },
+      "parere": {
+        "inclinazione": "neutra",
+        "forza": "debole",
+        "causa": "Disciplina capex ma rinuncia a opzione strategica sovvenzionata.",
+        "conseguenza": "FCF/deleveraging protetti, fuori da perimetro AI infrastrutturale UE.",
+        "orizzonte": "medio",
+        "scenario_contrario": "Consorzio rivale vince e monetizza, TIM perde posizionamento B2B/cloud.",
+        "smentita": "Candidatura presentata comunque o nuovo piano AI equivalente."
+      },
+      "categorie": [
+        "medio"
+      ]
+    },
+    {
+      "ticker": "ZTS",
+      "stato_portale": "IN ATTESA",
+      "notizia": "Candidato medio IN ATTESA, rottura fallita sotto VAH 83,18 USD il 31/12 (chiusura 82,14). Reuters 15/12: Commissione UE prepara contestazioni antitrust attese inizio 2027 per presunto blocco farmaco antidolorifico rivale per cani; nessuna notifica formale ancora.",
+      "fonte": {
+        "nome": "verifica portale 31/12; Reuters via Business Wire",
+        "url": "https://www.businesswire.com/news/home/20261217457639/en/Lost-Money-on-Zoetis-Inc.-Stock-Glancy-Prongay-Wolke-Rotter-LLP-Investigates-Possible-Securities-Fraud-After-3.41-Share-Price-Drop",
+        "data": "2026-12-31",
+        "tipo": "indiscrezione + ufficiale portale"
+      },
+      "parere": {
+        "inclinazione": "contraria",
+        "forza": "media",
+        "causa": "Charge sheet UE può aprire concorrenza nel pain companion animal.",
+        "conseguenza": "Multiplo sotto pressione finché perimetro/multa/rimedi ignoti.",
+        "orizzonte": "medio",
+        "scenario_contrario": "Atto preliminare, difesa e tempi lunghi neutralizzano.",
+        "smentita": "Nessuna notifica UE entro Q1 2027 o contestazione senza rimedi commerciali."
+      },
+      "categorie": [
+        "medio"
+      ]
+    },
+    {
+      "ticker": "TPL",
+      "stato_portale": "IN ATTESA",
+      "notizia": "Candidato breve IN ATTESA, rientro sotto VAH 279,70 USD il 31/12 (chiusura 275,18). Form S-4 30/12 per fusione all-equity EagleRock Land (~3,0 mld USD impliciti): +~59.000 acri, acqua +49%, azionisti TPL ~86% combinata, closing H1 2027.",
+      "fonte": {
+        "nome": "filing SEC via AlphaTribe",
+        "url": "https://alphatribe.io/news?category=earnings%2Cdeals%2Cleadership%2Cvotes&page=2",
+        "data": "2026-12-30",
+        "tipo": "ufficiale"
+      },
+      "parere": {
+        "inclinazione": "favorevole",
+        "forza": "debole",
+        "causa": "Più superficie/royalty e acqua Permian senza debito.",
+        "conseguenza": "Crescita royalty a costi marginali bassi se perforazioni tenant tengono.",
+        "orizzonte": "medio",
+        "scenario_contrario": "Diluzione se pro-forma EagleRock non scalano; tecnica rientrata sotto VAH.",
+        "smentita": "Closing H1 2027 mancato o sinergie riviste al ribasso."
+      },
+      "categorie": [
+        "breve",
+        "medio"
+      ]
+    },
+    {
+      "ticker": "DG",
+      "stato_portale": "IN ATTESA",
+      "notizia": "Candidato breve IN ATTESA, rottura fallita sotto VAH 141,64 USD il 31/12 (chiusura 140,80). Vendite insider 11-24/12 per 3,18 mln USD, nuovo CEO dal 01/01/2027, risposta causa FTC attesa 19/01/2027.",
+      "fonte": {
+        "nome": "verifica portale 31/12; stampa insider/CEO",
+        "url": "https://monitor-visivo.lorenzetti1984.workers.dev/",
+        "data": "2026-12-31",
+        "tipo": "ufficiale portale + stampa"
+      },
+      "parere": {
+        "inclinazione": "contraria",
+        "forza": "debole",
+        "causa": "Rientro sotto VAH più vendite insider in transizione CEO.",
+        "conseguenza": "Serve conferma fondamentale prima di rivalutare.",
+        "orizzonte": "breve-medio",
+        "scenario_contrario": "Nuovo CEO può rilanciare esecuzione negozi.",
+        "smentita": "Chiusura sopra VAH con volume e guidance confermata."
+      },
+      "categorie": [
+        "breve",
+        "medio"
+      ]
+    },
+    {
+      "ticker": "NVDA",
+      "stato_portale": "IN ATTESA",
+      "notizia": "Core/lungo: Reuters 29/12 cancellazioni ordini presso alcuni distributori, scrutinio export e finanziamenti più stretti, domanda ancora sopra offerta; dal 01/01 legge USA più restrittiva chip AI verso Cina; clienti più aperti a Google/AMD. Fondamentali forti: ricavi trimestrali +103% a 115,8 mld USD, guidance Q4 fiscale 130 mld USD.",
+      "fonte": {
+        "nome": "TipRanks/Reuters-Bloomberg",
+        "url": "https://www.tipranks.com/news/nvidia-stock-ends-2026-down-nearly-27-as-leadership-turmoil-and-order-cancellations-hit-stock",
+        "data": "2026-12-31",
+        "tipo": "stampa"
+      },
+      "parere": {
+        "inclinazione": "contraria",
+        "forza": "media",
+        "causa": "Export control e diversificazione clienti minacciano quota/mix/multiplo.",
+        "conseguenza": "Rischio su multiplo anche con utili forti; sconto lungo da verificare su prezzo, non assunto.",
+        "orizzonte": "lungo",
+        "scenario_contrario": "Cancellazioni marginali, guidance assume zero data-center Cina.",
+        "smentita": "Trimestrale fine febbraio in linea/sopra guidance con backlog confermato."
+      },
+      "categorie": [
+        "lungo"
+      ]
+    },
+    {
+      "ticker": "GOOGL",
+      "stato_portale": "IN ATTESA",
+      "notizia": "Core/lungo: 8-K 29/12 Item 1.05, intruso 24-25/12 ha copiato codice Gemini 4 Hydrogen/Carbon da ambiente cloud test isolato; nessun accesso dichiarato a dati clienti/training o modelli non rilasciati, pesi modello non chiariti. In parallelo Meta affitterebbe gran parte capacità TPU 2027 Crux AI (~375 MW su 500 target).",
+      "fonte": {
+        "nome": "filing SEC via Sanctity; Reuters via Read The Signal",
+        "url": "https://www.sanctity.ai/signal/alphabet-gemini-code-theft-e184",
+        "data": "2026-12-29",
+        "tipo": "ufficiale + stampa"
+      },
+      "parere": {
+        "inclinazione": "neutra",
+        "forza": "media",
+        "causa": "Furto IP AI contro validazione esterna TPU da hyperscaler.",
+        "conseguenza": "Premio rischio Gemini/Cloud contro nuova linea ricavi TPU; netto da quantificare.",
+        "orizzonte": "lungo",
+        "scenario_contrario": "Ambiente isolato e modelli già disponibili: danno contenuto; accordo TPU non formalizzato.",
+        "smentita": "8-K integrativo su pesi/valore codice e capex/impegni TPU alle trimestrali."
+      },
+      "categorie": [
+        "lungo"
+      ]
+    },
+    {
+      "ticker": "META",
+      "stato_portale": "IN ATTESA",
+      "notizia": "Lungo mega-cap: Reuters 29/12, Meta ha concordato di affittare maggior parte capacità TPU 2027 Crux AI (JV Google-Blackstone), circa 375 MW su target 500 MW secondo Bloomberg 02/12; termini non confermati dalle società.",
+      "fonte": {
+        "nome": "Reuters via Read The Signal",
+        "url": "https://readthesignal.net/article/nvda-google-tpu-output-match-nvidia-meta-crux-2027/",
+        "data": "2026-12-29",
+        "tipo": "stampa"
+      },
+      "parere": {
+        "inclinazione": "favorevole",
+        "forza": "debole",
+        "causa": "Diversificazione fornitori AI oltre Nvidia.",
+        "conseguenza": "Meno dipendenza singola fonte, ma impegni spesa pluriennali elevati.",
+        "orizzonte": "lungo",
+        "scenario_contrario": "Capacità 2027 da energizzare, prezzo/esecuzione incerti.",
+        "smentita": "Smentita ufficiale o assenza nei capex/impegni 2027."
+      },
+      "categorie": [
+        "lungo"
+      ]
+    },
+    {
+      "ticker": "TSLA",
+      "stato_portale": "IN ATTESA",
+      "notizia": "Lungo mega-cap: consenso sell-side compilato da Tesla 29/12 a 481.871 consegne Q4 2026 (+~15% a/a) e 16,8 GWh storage; dati ufficiali attesi 02/01/2027, anno appena sotto record 2023 se confermato.",
+      "fonte": {
+        "nome": "consenso Tesla via TradingView/Stocktwits",
+        "url": "https://www.tradingview.com/news/stocktwits:bb0debfce094b:0-tesla-q4-deliveries-forecast-to-rise-15-yoy-despite-slight-sequential-dip/",
+        "data": "2026-12-30",
+        "tipo": "ufficiale"
+      },
+      "parere": {
+        "inclinazione": "neutra",
+        "forza": "media",
+        "causa": "Ritorno crescita consegne dopo tre anni di calo, in attesa dato.",
+        "conseguenza": "Supporto ricavi auto/narrativa energia; delusione riapre tema domanda/prezzi.",
+        "orizzonte": "lungo",
+        "scenario_contrario": "Mix altri modelli basso e USA/Cina deboli pesano margini.",
+        "smentita": "Consegne 02/01 sotto 479-482 mila o storage sotto 16,8 GWh."
+      },
+      "categorie": [
+        "lungo"
+      ]
+    },
+    {
+      "ticker": "AVGO/ORCL",
+      "stato_portale": "IN ATTESA",
+      "notizia": "Lungo mega-cap: The Information 29/12 identifica Broadcom finanziatore Oracle fino a 15,7 mld USD al 5,5% fisso per chip AI custom Jalapeño con OpenAI in leasing a OpenAI; filing SEC con termini coincidenti senza nominare controparte, linea non utilizzata al 30/11.",
+      "fonte": {
+        "nome": "Motley Fool/The Information",
+        "url": "https://www.fool.com/investing/2026/12/30/should-you-buy-broadcom-stock-after-it-reportedly-agreed-to-lend-oracle-up-to-usd15-7-billion/",
+        "data": "2026-12-30",
+        "tipo": "indiscrezione"
+      },
+      "parere": {
+        "inclinazione": "neutra",
+        "forza": "media",
+        "causa": "Vendor financing sblocca ordini/backlog ma trasferisce rischio credito su Broadcom.",
+        "conseguenza": "ORCL costo capitale giù, AVGO esposizione concentrazione OpenAI su.",
+        "orizzonte": "lungo",
+        "scenario_contrario": "Linea inutilizzata può restare opzione efficiente.",
+        "smentita": "Filing senza utilizzi/garanzie crescenti e backlog convertito in cassa."
+      },
+      "categorie": [
+        "lungo"
+      ]
+    },
+    {
+      "ticker": "ASML",
+      "stato_portale": "IN ATTESA",
+      "notizia": "Lungo mega-cap Europa: filing SK hynix ordine scanner DUV ASML circa 6,9 mld USD inclusi installazione/adattamento, consegne fino fine 2028. Sfondo MATCH Act USA dal 01/01 su vendite/servicing Cina.",
+      "fonte": {
+        "nome": "filing cliente via TradingView/GuruFocus",
+        "url": "https://www.tradingview.com/news/gurufocus:8a5f4927f094b:0-asml-wins-6-9-billion-sk-hynix-order-with-deliveries-through-2028/",
+        "data": "2026-12-30",
+        "tipo": "ufficiale"
+      },
+      "parere": {
+        "inclinazione": "favorevole",
+        "forza": "media",
+        "causa": "Domanda memoria AI/HBM dà visibilità pluriennale.",
+        "conseguenza": "Compensa parzialmente rischio Cina su ricavi scanner/servizi.",
+        "orizzonte": "lungo",
+        "scenario_contrario": "DUV non EUV, pagamenti spalmati, restrizioni Cina su servizi.",
+        "smentita": "Guidance 2027 ordini deboli o impatto MATCH superiore a nuovi ordini."
+      },
+      "categorie": [
+        "lungo"
+      ]
+    },
+    {
+      "ticker": "NFLX",
+      "stato_portale": "IN ATTESA",
+      "notizia": "Lungo mega-cap: record streaming NFL Natale, media 35,8-36 mln spettatori USA Bills-Broncos e 30,2-30,3 mln Packers-Bears. Trimestrale Q4 attesa 21/01/2027 con conteggio abbonati e guidance 2027.",
+      "fonte": {
+        "nome": "Front Office Sports",
+        "url": "https://frontofficesports.com/article/netflix-builds-world-cup-momentum-with-record-nfl-viewership/",
+        "data": "2026-12-31",
+        "tipo": "stampa"
+      },
+      "parere": {
+        "inclinazione": "favorevole",
+        "forza": "debole",
+        "causa": "Eventi live di massa sostengono retention e pubblicità.",
+        "conseguenza": "Supporto potere negoziale diritti sportivi; monetizzazione da provare il 21/01.",
+        "orizzonte": "lungo",
+        "scenario_contrario": "Audience record non equivale a abbonati/ricavi, costi diritti alti.",
+        "smentita": "21/01 guidance sotto attese o abbonati deboli."
+      },
+      "categorie": [
+        "lungo"
+      ]
+    },
+    {
+      "ticker": "JPM",
+      "stato_portale": "IN ATTESA",
+      "notizia": "Lungo mega-cap: trimestrale Q4 attesa 14/01/2027 prima apertura, consenso riportato EPS ~5,82 USD ricavi ~51,0 mld USD; tetto surcharge G-SIB 2027 4,5% contro 5% atteso.",
+      "fonte": {
+        "nome": "StockNews.AI; Barchart",
+        "url": "https://stocknews.ai/earnings/jpm",
+        "data": "2026-12-31",
+        "tipo": "stampa"
+      },
+      "parere": {
+        "inclinazione": "favorevole",
+        "forza": "debole",
+        "causa": "Minore surcharge capitale libera flessibilità buyback/dividendi.",
+        "conseguenza": "Termometro banche su credito/mercati/spese il 14/01.",
+        "orizzonte": "lungo",
+        "scenario_contrario": "Costi/accantonamenti/guidance NII deludenti dominano beneficio.",
+        "smentita": "Guidance 2027 spese forti o credito in deterioramento."
+      },
+      "categorie": [
+        "lungo"
+      ]
+    },
+    {
+      "ticker": "MSFT/V/LLY",
+      "stato_portale": "SODDISFATTE",
+      "notizia": "Core senza novità materiali ultimi 7 giorni: MSFT trimestrale stimata 26-27/01/2027 data ND univoca; V stato core SODDISFATTE già noto da 28/12 (trigger sopra 442,23 USD, non è novità né occasione nuova), trimestrale stimata fine gennaio; LLY driver dicembre già noti (retatrutide, buyback 30 mld USD, dividendo +15% il 07/12), Q4 inizio febbraio, filing retatrutide entro Q1 2027. Altre mega-cap AAPL AMZN BRK.B MA WMT COST XOM UNH SAP MC NOVO-B SHEL HSBA SIE: nessuna novità materiale comparabile trovata, UNH solo tema M&A Surgery Partners/antitrust da seguire.",
+      "fonte": {
+        "nome": "ricerca mirata 01/01; registro portale",
+        "url": "https://monitor-visivo.lorenzetti1984.workers.dev/",
+        "data": "2027-01-01",
+        "tipo": "stampa + ufficiale portale"
+      },
+      "parere": {
+        "inclinazione": "neutra",
+        "forza": "debole",
+        "causa": "Assenza catalizzatori freschi in settimana festiva.",
+        "conseguenza": "Attesa trimestrali gennaio/febbraio; nessuno sconto lungo nuovo verificato.",
+        "orizzonte": "lungo",
+        "scenario_contrario": "Mercato debole e tassi alti possono creare sconto flash da monitorare ai checkpoint.",
+        "smentita": "Trimestrali/guidance o ribasso flash con tesi intatta."
+      },
+      "categorie": [
+        "lungo"
+      ]
+    }
+  ],
+  "spunti_fuori_portale": [
+    {
+      "ticker": "AXM",
+      "motivo": "Spin-off Flex (FLEX): distribuzione 88% Axiom Solutions cloud/power infrastructure, 1 azione Axiom per azione Flex, record 21/12/2026, distribuzione prima apertura 04/01/2027; Axiom entra S&P 500 sostituendo Aptiv, Flex resta. Solo osservazione, nessun livello/stato.",
+      "fonte": {
+        "nome": "comunicato Flex/PR Newswire; Nasdaq Trader Alert 2026-947",
+        "url": "https://www.wcia.com/business/press-releases/cision/20261211SF17535/flex-board-of-directors-approves-spin-off-of-axiom/",
+        "data": "2026-12-11",
+        "tipo": "ufficiale"
+      },
+      "parere": {
+        "inclinazione": "favorevole",
+        "forza": "media",
+        "causa": "Flusso fondi indice e tema data center/power.",
+        "conseguenza": "Domanda tecnica iniziale, valore fondamentale standalone da validare.",
+        "orizzonte": "breve",
+        "scenario_contrario": "Vendite forzate azionisti Flex, concentrazione clienti, guidance debole.",
+        "smentita": "Conti standalone/guidance deboli o separazione rinviata."
+      },
+      "rischio": "Prezzo when-issued volatile, debito/cassa allocati ND.",
+      "categorie": [
+        "fuori_radar"
+      ]
+    },
+    {
+      "ticker": "TZIC",
+      "motivo": "Spin-off KBR: Mission Technology Solutions in Trinzic, distribuzione 80,1%, 1 azione Trinzic ogni 2 KBR, record 28/12/2026, trading NYSE dal 04/01/2027. Solo osservazione.",
+      "fonte": {
+        "nome": "GlobeNewswire/KBR",
+        "url": "https://www.globenewswire.com/news-release/2026/12/16/3423140/0/en/kbr-board-of-directors-approves-spin-off-of-trinzic.html",
+        "data": "2026-12-16",
+        "tipo": "ufficiale"
+      },
+      "parere": {
+        "inclinazione": "neutra",
+        "forza": "debole",
+        "causa": "Pure-play servizi governativi/tecnologia mission può meritare multiplo diverso.",
+        "conseguenza": "Verifica backlog/margini/debito prima di qualsiasi radar.",
+        "orizzonte": "breve-medio",
+        "scenario_contrario": "Dipendenza contratti pubblici, tagli spesa federale, vendite azionisti originari.",
+        "smentita": "Guidance/backlog deboli alla quotazione."
+      },
+      "rischio": "Liquidità iniziale e allocazione costi/debito ND.",
+      "categorie": [
+        "fuori_radar"
+      ]
+    },
+    {
+      "ticker": "MTDR",
+      "motivo": "Matador Resources: 02-31/12/2026 9 insider compratori per circa 1,5 mln USD complessivi, nessun venditore nel campione, CEO incluso; coerente con Brent 90 $ fine anno. Solo osservazione.",
+      "fonte": {
+        "nome": "TradeInsight su Form 4 SEC",
+        "url": "https://tradeinsight.info/insiders/most-bought-stocks",
+        "data": "2026-12-31",
+        "tipo": "ufficiale"
+      },
+      "parere": {
+        "inclinazione": "favorevole",
+        "forza": "debole",
+        "causa": "Cluster ampio più significativo del singolo acquisto.",
+        "conseguenza": "Allineamento insider in energia, importo modesto rispetto a capitalizzazione ND.",
+        "orizzonte": "medio",
+        "scenario_contrario": "Acquisti routine/segnalazione, Brent rientra per diplomazia Iran.",
+        "smentita": "Vendite insider o guidance produzione/costi deludente."
+      },
+      "rischio": "Ciclicità energia, costi perforazione, debito/hedging ND.",
+      "categorie": [
+        "fuori_radar"
+      ]
+    }
+  ],
+  "avvertenza": "Proposte non ancora validate statisticamente. Pareri analitici, decisione operativa dell'utente. NO TRADE: nessun setup validato il 01/01/2027, mercati chiusi, rivalidazione dal 04/01 con grafico, volumi e fondamentali. Il portale segnala titoli interessanti, non dà livelli operativi salvo scanner citato."
+}
