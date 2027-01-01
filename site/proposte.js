@@ -81,6 +81,14 @@
     tabella("tab-esiti", ["Livello", "Misura", "Casi chiusi", "In corso", "Rendimento medio", "Confronto", "Vantaggio", "In guadagno"],
       voci.map(([l, r, m]) => [l, m, num(r.n), num(r.in_corso), perc(r.medio), perc(r.confronto), perc(r.vantaggio), r.n ? `${r.positivi}%` : "—"]), "");
   }
+  // riepilogo dei segnali dello scanner (rotture di base), inviato dalla repo privata: solo numeri, solo amministratore
+  function scanner(s) {
+    document.getElementById("scanner").hidden = !s;
+    if (!s) return;
+    document.getElementById("scanner-nota").textContent = `Segnali dal ${data(s.dal) || "—"}, calcolo del ${data(s.calcolato)}. Confronto solo indicativo: durata fino a ${s.sedute} sedute, nessun confronto con gli indici, e i casi contano appena chiusi (all'inizio pesano di più gli stop). Rendimento al netto dei costi; R al lordo.`;
+    tabella("tab-scanner", ["Registrati", "In attesa", "Aperti", "Casi chiusi", "Rendimento medio", "In guadagno", "Media R", "Somma R"],
+      [[num(s.registrati), num(s.in_attesa), num(s.aperti), num(s.chiusi), perc(s.rendimento_medio), s.chiusi ? `${s.positivi}%` : "—", s.chiusi ? num(s.media_r) : "—", s.chiusi ? num(s.somma_r) : "—"]], "");
+  }
   const sotto = document.getElementById("sottotitolo");
   const esito = document.getElementById("esito");
   async function universo(ticker, azione) {
@@ -106,6 +114,7 @@
     .then((d) => {
       sotto.textContent = d.data ? `Giro del ${data(d.data)}` : "Nessun giro ancora eseguito.";
       esiti(d.esiti);
+      scanner(d.scanner);
       window.SchedaExtra = extraScheda(d.righe, d.admin === true);
       document.getElementById("gestione").hidden = d.admin !== true;
       const di = (l) => ordina(d.righe.filter((r) => r.livello === l));

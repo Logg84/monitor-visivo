@@ -89,11 +89,12 @@ async function leggiProposte(db) {
     const tab = async (sql) => { try { return (await db.prepare(sql).all()).results; } catch (e) { if (/no such table/i.test(e.message)) return []; throw e; } };
     const es = await tab("SELECT json FROM proposte_esiti WHERE id=1");
     let esiti = null; try { esiti = JSON.parse(es[0].json); } catch (e) { /* non ancora calcolati */ }
-    return { esiti, data: u.results[0]?.data ?? null, run_utc: u.results[0]?.run_utc ?? null, righe: u.results.map(riga), storico: st.results.map(riga),
+    let scanner = null; try { scanner = JSON.parse((await tab("SELECT json FROM scanner_esiti WHERE id=1"))[0].json); } catch (e) { /* non ancora inviato */ }
+    return { esiti, scanner, data: u.results[0]?.data ?? null, run_utc: u.results[0]?.run_utc ?? null, righe: u.results.map(riga), storico: st.results.map(riga),
       aggiunti: (await tab("SELECT ticker FROM proposte_universo ORDER BY ticker")).map((r) => r.ticker),
       candidati: await tab("SELECT ticker, nome, capitalizzazione FROM proposte_candidati ORDER BY capitalizzazione DESC") };
   } catch (e) {
-    if (/no such table/i.test(e.message)) return { esiti: null, data: null, run_utc: null, righe: [], storico: [], aggiunti: [], candidati: [] };
+    if (/no such table/i.test(e.message)) return { esiti: null, scanner: null, data: null, run_utc: null, righe: [], storico: [], aggiunti: [], candidati: [] };
     throw e;
   }
 }
@@ -381,7 +382,7 @@ export default {
           return r ? new Response(r.serie, { headers: { "content-type": "application/json", "cache-control": "no-store" } }) : json({ errore: "serie non disponibile" }, 404);
         }
         const p = await leggiProposte(env.DB);
-        return json(io.admin ? { ...p, admin: true } : { ...p, admin: false, aggiunti: [], candidati: [] });   // la gestione dell'elenco resta all'amministratore
+        return json(io.admin ? { ...p, admin: true } : { ...p, admin: false, scanner: null, aggiunti: [], candidati: [] });   // gestione dell'elenco e scanner restano all'amministratore
       }
       catch (e) { return json({ errore: "database non raggiungibile" }, 502); }
     }

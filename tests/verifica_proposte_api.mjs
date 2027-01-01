@@ -15,7 +15,7 @@ const chiama = async (email) => worker.fetch(new Request("https://x/api/proposte
 assert.equal((await chiama(null)).status, 401); ok("senza login: 401");
 assert.equal((await chiama("altro@x.it")).status, 403); ok("utente non amministratore: 403");
 let r = await chiama(ADMIN);
-assert.equal(r.status, 200); assert.deepEqual(await r.json(), { esiti: null, data: null, run_utc: null, righe: [], storico: [], aggiunti: [], candidati: [], admin: true }); ok("tabella assente: vuoto");
+assert.equal(r.status, 200); assert.deepEqual(await r.json(), { esiti: null, scanner: null, data: null, run_utc: null, righe: [], storico: [], aggiunti: [], candidati: [], admin: true }); ok("tabella assente: vuoto");
 db.exec("CREATE TABLE proposte (data TEXT, livello TEXT, ticker TEXT, punti INTEGER, stato TEXT, extra TEXT, run_utc TEXT)");
 const ins = db.prepare("INSERT INTO proposte VALUES (?,?,?,?,?,?,?)");
 ins.run("2027-01-04", "core", "AAA", 5, "proposta", '{"prezzo":1}', "x");
@@ -39,3 +39,8 @@ const ju = await u.json(); assert.equal(ju.admin, false); assert.deepEqual(ju.ag
 assert.equal((await scrivi("altro@x.it", { ticker: "ANT", azione: "aggiungi" })).status, 403);
 assert.equal((await worker.fetch(new Request("https://x/api/proposte/riassunto?t=BBB", { headers: await accesso("altro@x.it") }), env, {})).status, 403);
 ok("utente abilitato: sola lettura, senza elenco di gestione né riassunto AI");
+
+db.exec("CREATE TABLE scanner_esiti (id INTEGER PRIMARY KEY, json TEXT)");
+db.prepare("INSERT INTO scanner_esiti VALUES (1, ?)").run('{"chiusi":2}');
+assert.deepEqual((await (await chiama(ADMIN)).json()).scanner, { chiusi: 2 });
+assert.equal((await (await chiama("altro@x.it")).json()).scanner, null); ok("riepilogo dello scanner: solo amministratore");
