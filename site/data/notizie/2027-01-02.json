@@ -1,15 +1,15 @@
 {
   "data": "2027-01-02",
-  "generato_il": "2027-01-02T07:00:00+01:00",
-  "titolo": "Ricerca online mirata — edizione mattutina 07:00, NO TRADE",
+  "generato_il": "2027-01-02T13:00:00+01:00",
+  "titolo": "Ricerca online mirata — aggiornamento 13:00, NO TRADE",
   "macro": [
     {
-      "testo": "NO TRADE in testa: nessun setup validato, mercati chiusi sabato 02/01, rivalidazione dal 04/01 con grafico, volumi e fondamentali. Iran/Hormuz: la sera del 01/01 USA e Israele hanno colpito l'Iran (primo grande attacco USA da oltre 3 mesi secondo Reuters via stampa), Trump ha minacciato l'infrastruttura energetica iraniana se Teheran colpisce impianti regionali; petroliere colpite al largo dell'Oman e, secondo TV di Stato iraniana via Reuters, quattro in fiamme dopo mine vicino a Hormuz; Regno Unito ha ritirato temporaneamente il personale dall'Iran. Vertice Teheran del 03/01 (Egitto, Pakistan, Qatar, Arabia Saudita, Turchia) in dubbio. Brent chiuso 31/12 a 90,33 USD (+7,1%) prima degli attacchi; indicazioni offshore non ufficiali sopra 94 USD la sera del 01/01 NON sono chiusure. Futures petrolio riaprono domenica 03/01 18:00 ET.",
+      "testo": "NO TRADE in testa: nessun setup validato, mercati chiusi sabato 02/01, rivalidazione dal 04/01 con grafico, volumi e fondamentali. AGGIORNAMENTO 13:00 Iran/Hormuz: dopo gli attacchi USA-Israele della notte 01-02/01 (esplosioni segnalate in almeno 11 città iraniane, Fordow colpita secondo l'organizzazione atomica iraniana senza rischio radiazioni dichiarato, bomba GBU-43 su un'isola IRGC nello Stretto secondo CENTCOM via stampa), l'IRGC ha vietato l'ormeggio delle petroliere ai terminal petroliferi del Golfo Persico e del Golfo di Oman dalle 17:00 ora di Teheran di oggi, cioè 14:30 italiane (13:30 GMT), senza data di fine né esenzioni: terminal che viola il divieto = «bersaglio legittimo». Il divieto copre anche Fujairah (Golfo di Oman), l'uscita che aggira Hormuz. Gli USA avrebbero sospeso il supporto di sicurezza ai transiti Hormuz (Bloomberg via Reuters, fonti shipping) e il porto di Sohar (Oman) avrebbe detto alle navi di spostarsi in acque internazionali (due fonti Reuters via stampa). Flussi Hormuz già ridotti: circa 10,9 mln b/g nella settimana al 29/12 contro media pre-guerra 17,1 (Kpler via stampa); transiti nave -75% circa in 7 giorni secondo UKMTO via Gulf News. Ritorsione iraniana con missili/droni su Israele e basi USA nel Golfo; sorte della guida suprema Mojtaba Khamenei non confermata (Trump al NYT dice di ritenere possa essere stato ucciso: dichiarazione, non verifica). Brent chiuso 31/12 a 90,33 USD (+7,1%) prima degli attacchi; indicazioni offshore sopra 94 USD NON sono chiusure. Futures petrolio riaprono domenica 03/01 18:00 ET, prima vera reazione ai prezzi.",
       "fonte": {
-        "nome": "MarketRadar/Reuters; TradersUnion/FT",
-        "url": "https://marketradarpk.com/news/oil-price-today-us-strikes-iran-brent-9033/",
+        "nome": "Defapress (comunicato IRGC); Al Jazeera/Reuters via stampa",
+        "url": "https://defapress.ir/en/news/88459/oil-tanker-docking-at-oil-terminals-in-the-persian-gulf-and-the-gulf-of-oman-is-prohibited",
         "data": "2027-01-02",
-        "tipo": "stampa"
+        "tipo": "ufficiale IRGC + stampa"
       },
       "categorie": [
         "generico"
@@ -64,9 +64,21 @@
       ]
     },
     {
-      "testo": "Casella lorenzetti-muse@muse.ai controllata per intero: nessun nuovo allert o Briefing LLM dopo la mezzanotte del 01/01; ultimo arrivo l'allert portale 01/01 00:00 (SPY sotto media 200 giorni, EUR/USD), già elaborato nell'edizione del 01/01. Nessun Briefing LLM del 02/01, coerente con sabato/festività.",
+      "testo": "Casella lorenzetti-muse@muse.ai controllata per intero alle 13:00: arrivato stamattina il digest settimanale del portale 26/12-02/01 (vedi segnalazione dedicata, non segnalato nell'edizione delle 07:00: correzione esplicita), nessun nuovo allert né Briefing LLM dopo il digest; ultimo allert 01/01 00:00 già elaborato ieri. Nessun Briefing LLM del 02/01, coerente con sabato.",
       "fonte": {
-        "nome": "casella Muse, controllo 02/01 07:00",
+        "nome": "casella Muse, controllo 02/01 13:00",
+        "url": "https://monitor-visivo.lorenzetti1984.workers.dev/",
+        "data": "2027-01-02",
+        "tipo": "ufficiale portale"
+      },
+      "categorie": [
+        "generico"
+      ]
+    },
+    {
+      "testo": "Digest settimanale portale 26/12-02/01 arrivato in casella Muse stamattina: regime NEUTRO -7/100; segnali settimana 22 a 6/6, 70 a 5/6, 110 a 4/6, 202 totali ≥4/6; 6/6 includono FCX (31/12), BMPS.MI, EFX, MCO tra i primi elencati; sconti 31/12: 272 titoli ≥25% sotto il massimo, 51 ≥60%; insider settimana 66 acquisti Form 4, in testa ECHO (6 acquisti, 28,8 mln USD), WDAY (17,9 mln), DDOG (9,7 mln), EME 2 acquisti per 1,9 mln USD a supporto della priorità di validazione del 04/01; candidati alla conferma settimana 04-10/01: 70 titoli 5/6, tra cui BALL e AAPL. Cache earnings non fresca nel digest: ND, non stimata.",
+      "fonte": {
+        "nome": "email portale a lorenzetti-muse@muse.ai, digest 26/12-02/01",
         "url": "https://monitor-visivo.lorenzetti1984.workers.dev/",
         "data": "2027-01-02",
         "tipo": "ufficiale portale"
@@ -315,7 +327,7 @@
     {
       "ticker": "EME/AZO/BALL/ALB/BG/COO/MTLN.L/RTO.L/CAP.PA/TPL/TSCO",
       "stato_portale": "IN ATTESA",
-      "notizia": "Nessuna novità materiale nuova datata 01-02/01 né aggiornamento sostanziale ultimi 7 giorni rispetto a ieri su EME (priorità validazione 04/01), AZO, BALL (verificare cassa Q4), ALB (Kemerton già noto), BG (solo movimento prezzo 31/12 senza causa nuova), COO, MTLN.L (valuta allert da chiarire), RTO.L, CAP.PA (retest VAH del range 130,5 EUR tenuto già noto), TPL (fusione EagleRock già nota), TSCO solo osservazione. Stati già noti, non novità: validazione grafico/volumi/fondamentali dal 04/01.",
+      "notizia": "Nessuna novità materiale nuova datata 01-02/01 né aggiornamento sostanziale ultimi 7 giorni rispetto a ieri su EME (priorità validazione 04/01), AZO, BALL (verificare cassa Q4), ALB (Kemerton già noto), BG (solo movimento prezzo 31/12 senza causa nuova), COO, MTLN.L (valuta allert da chiarire), RTO.L, CAP.PA (retest VAH del range 130,5 EUR tenuto già noto), TPL (fusione EagleRock già nota), TSCO solo osservazione. Stati già noti, non novità: validazione grafico/volumi/fondamentali dal 04/01. Aggiornamento 13:00: ricerca mirata di metà giornata senza novità materiali nuove su questi nomi; dal digest settimanale, EME con 2 acquisti insider Form 4 per 1,9 mln USD nella settimana e BALL tra i 70 candidati 5/6 alla conferma per il 04-10/01 (dati portale, da validare).",
       "fonte": {
         "nome": "ricerca mirata 02/01; allert portale",
         "url": "https://monitor-visivo.lorenzetti1984.workers.dev/",
@@ -363,11 +375,11 @@
     {
       "ticker": "TSLA",
       "stato_portale": "IN ATTESA",
-      "notizia": "Lungo mega-cap: consegne Q4 2026 attese oggi 02/01 ma NON ancora uscite in mattinata CET, nessun dato ufficiale pubblicato nelle ricerche. Consenso compilato da Tesla (28 analisti, 29/12, Tesla non lo avalla) 481.871 consegne, mediana 484.831, Model 3/Y 475.961; anno atteso 1.805.986, circa 2.000 sotto record 2023 di 1.808.581 (soglia record Q4: 483.901). Stime banche citate da circa 482.500 a circa 510.000. Storage atteso circa 16,8 GWh secondo una fonte. Prima reazione di mercato lunedì 04/01.",
+      "notizia": "Lungo mega-cap, aggiornamento 13:00: consegne Q4 2026 attese oggi 02/01 ma alle 13:00 CET ancora NON pubblicate nelle ricerche (nessun comunicato ufficiale trovato); Tesla non ha confermato formalmente la data secondo stampa, possibile slittamento a lunedì 04/01. Consenso compilato da Tesla (28 analisti, 29/12, Tesla non lo avalla) 481.871 consegne, mediana 484.831, Model 3/Y 475.961; anno atteso 1.805.986, circa 2.000 sotto record 2023 di 1.808.581 (soglia record Q4: 483.901). Stime banche citate da circa 482.500 a circa 510.000; storage atteso circa 16,8 GWh secondo una fonte. Prima reazione di mercato lunedì 04/01.",
       "fonte": {
-        "nome": "The Electric Viking; BullBuzz",
-        "url": "https://theelectricviking.com/tesla-forecast-deliver-481871-vehicles-q4-just-short-record-year/",
-        "data": "2027-01-01",
+        "nome": "BullBuzz; InvestedAlpha (consenso Tesla 29/12)",
+        "url": "https://www.bullbuzz.io/news/tesla-deliveries-today-analysts-expect-481871-record-483901",
+        "data": "2027-01-02",
         "tipo": "stampa"
       },
       "parere": {
@@ -409,7 +421,7 @@
     {
       "ticker": "NVDA",
       "stato_portale": "IN ATTESA",
-      "notizia": "Core/lungo: legge export dal 01/01, Blackwell fascia restricted con licenze Cina da negare senza periodo di grazia secondo CBS via fonte, H200 fascia covered licenziabile con notifica Congresso e tetto 50%. Una fonte riporta 2,4 mld USD vendite Hopper licenziate in Cina nel trimestre di novembre poi spedizioni fermate, guidance senza data-center Cina. Catalizzatore sessione Jensen Huang al CES 05/01 secondo fonti, date fiera divergenti tra fonti (05/01 eventi stampa, 06-09/01 fiera) da riverificare.",
+      "notizia": "Core/lungo: legge export dal 01/01, Blackwell fascia restricted con licenze Cina da negare senza periodo di grazia secondo CBS via fonte, H200 fascia covered licenziabile con notifica Congresso e tetto 50%. Una fonte riporta 2,4 mld USD vendite Hopper licenziate in Cina nel trimestre di novembre poi spedizioni fermate, guidance senza data-center Cina. Catalizzatore sessione Jensen Huang al CES 05/01 secondo fonti, date fiera divergenti tra fonti (05/01 eventi stampa, 06-09/01 fiera) da riverificare. Aggiornamento 13:00: pezzo Motley Fool del 02/01 riporta target mediano analisti 220 USD contro chiusura 31/12 a 134,85 USD (-1,33% quel giorno, -28% nel 2026 secondo la fonte) e stime capex hyperscaler 2027 riviste a circa 1.200 mld USD (Goldman) / 1.600 mld (Morgan Stanley includendo altri): opinione/ricerca, non fatto nuovo, peso limitato contro legge export già nota.",
       "fonte": {
         "nome": "Admiral Markets; BotsHardware/Reuters",
         "url": "https://admiralmarkets.com/analytics/traders-blog/chip-export-law-1-january-2027-blackwell-china",
@@ -455,7 +467,7 @@
     {
       "ticker": "LLY",
       "stato_portale": "IN ATTESA",
-      "notizia": "Core/lungo: tagli listino USA dal 01/01, Basaglar U-100 KwikPen circa -71% e penne Trulicity monodose circa -40% sul Wholesale Acquisition Cost, senza aggiustamento scorte standard farmacie secondo trade notice citate. Listino non è prezzo netto: impatto dipende da rebate e mix.",
+      "notizia": "Core/lungo: tagli listino USA dal 01/01, Basaglar U-100 KwikPen circa -71% e penne Trulicity monodose circa -40% sul Wholesale Acquisition Cost, senza aggiustamento scorte standard farmacie secondo trade notice citate. Listino non è prezzo netto: impatto dipende da rebate e mix. Aggiornamento 13:00: programma risparmio Zepbound self-pay, sconto 100 USD su ciascuna delle prime due ricariche mensili dal 01/01 al 31/03/2027 secondo aggregatore: difesa volumi/accesso coerente con la guerra prezzi già segnalata, impatto ricavi ND.",
       "fonte": {
         "nome": "HealthcareQuant, trade notice Lilly",
         "url": "https://healthcarequant.com/news/eli-lilly-basaglar-71-trulicity-40-wac-list-price-cuts-jan-2027/",
@@ -731,5 +743,5 @@
       ]
     }
   ],
-  "avvertenza": "Proposte non ancora validate statisticamente. Pareri analitici, decisione operativa dell'utente. NO TRADE: nessun setup validato il 02/01/2027, mercati chiusi sabato, rivalidazione dal 04/01 con grafico, volumi e fondamentali. Il portale segnala titoli interessanti, non dà livelli operativi salvo scanner citato. Divergenze tra fonti dichiarate, non mediate: payroll atteso, probabilità rialzo Fed gennaio, EPS JPM atteso, date CES, Brent offshore non ufficiale contro chiusura ufficiale 90,33 USD."
+  "avvertenza": "Proposte non ancora validate statisticamente. Pareri analitici, decisione operativa dell'utente. NO TRADE: nessun setup validato il 02/01/2027, mercati chiusi sabato, rivalidazione dal 04/01 con grafico, volumi e fondamentali. Aggiornamento 13:00: edizione completa, nessuna segnalazione del mattino tagliata; aggiunta 1 segnalazione macro (digest settimanale) e aggiornate Iran/Hormuz, TSLA, NVDA, LLY, EME/BALL e casella Muse. Il portale segnala titoli interessanti, non dà livelli operativi salvo scanner citato. Divergenze tra fonti dichiarate, non mediate: payroll atteso, probabilità rialzo Fed gennaio, EPS JPM atteso, date CES, Brent offshore non ufficiale contro chiusura ufficiale 90,33 USD, flussi Hormuz Kpler contro transiti UKMTO, sorte Khamenei non confermata."
 }
