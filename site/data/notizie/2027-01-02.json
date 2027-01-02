@@ -1,0 +1,735 @@
+{
+  "data": "2027-01-02",
+  "generato_il": "2027-01-02T07:00:00+01:00",
+  "titolo": "Ricerca online mirata — edizione mattutina 07:00, NO TRADE",
+  "macro": [
+    {
+      "testo": "NO TRADE in testa: nessun setup validato, mercati chiusi sabato 02/01, rivalidazione dal 04/01 con grafico, volumi e fondamentali. Iran/Hormuz: la sera del 01/01 USA e Israele hanno colpito l'Iran (primo grande attacco USA da oltre 3 mesi secondo Reuters via stampa), Trump ha minacciato l'infrastruttura energetica iraniana se Teheran colpisce impianti regionali; petroliere colpite al largo dell'Oman e, secondo TV di Stato iraniana via Reuters, quattro in fiamme dopo mine vicino a Hormuz; Regno Unito ha ritirato temporaneamente il personale dall'Iran. Vertice Teheran del 03/01 (Egitto, Pakistan, Qatar, Arabia Saudita, Turchia) in dubbio. Brent chiuso 31/12 a 90,33 USD (+7,1%) prima degli attacchi; indicazioni offshore non ufficiali sopra 94 USD la sera del 01/01 NON sono chiusure. Futures petrolio riaprono domenica 03/01 18:00 ET.",
+      "fonte": {
+        "nome": "MarketRadar/Reuters; TradersUnion/FT",
+        "url": "https://marketradarpk.com/news/oil-price-today-us-strikes-iran-brent-9033/",
+        "data": "2027-01-02",
+        "tipo": "stampa"
+      },
+      "categorie": [
+        "generico"
+      ]
+    },
+    {
+      "testo": "Calendario settimana dal 04/01: 04/01 PMI manifatturieri finali eurozona, 05/01 ISM manifatturiero e JOLTS USA, 06/01 inflazione flash eurozona dicembre (novembre 3,7%) e ADP, 07/01 sussidi e bilancia commerciale USA, 08/01 payroll USA dicembre 14:30 CET (previsioni divergenti dichiarate: +40.000 con disoccupazione 4,1% e salari +3,2% a/a secondo WSJ, circa +70.000 secondo altra fonte; novembre -6.000, disoccupazione 4,0%). CPI USA 13/01. Nessuna decisione Fed/BCE in settimana.",
+      "fonte": {
+        "nome": "WSJ Week Ahead",
+        "url": "https://www.wsj.com/economy/central-banking/week-ahead-for-fx-bonds-u-s-jobs-data-in-focus-in-first-trading-week-of-2027-a07f1880",
+        "data": "2027-01-01",
+        "tipo": "stampa"
+      },
+      "categorie": [
+        "generico"
+      ]
+    },
+    {
+      "testo": "Fed/BCE: verbali Fed 8-9/12 pubblicati 30/12, quasi tutti i partecipanti vedono ulteriori rialzi probabilmente appropriati (un paio voleva +50 pb); tasso 4,00-4,25%, FOMC 26-27/01, mercato circa 80-87% su rialzo a gennaio secondo fonte (intervallo dichiarato). BCE deposito 2,75% dopo rialzo 17/12, attesa ferma. Treasury 10 anni fine anno 5,20-5,21% secondo fonti. Con petrolio e rame in salita da shock di offerta, rischio Fed che stringe dentro un rallentamento.",
+      "fonte": {
+        "nome": "Eagle Economist; WSJ",
+        "url": "https://eagle-economist.com/2027/01/01/central-bank-watch-fed-minutes-point-to-more-hikes-as-the-10-year-yield-ends-the-year-above-5/",
+        "data": "2027-01-01",
+        "tipo": "stampa"
+      },
+      "categorie": [
+        "generico"
+      ]
+    },
+    {
+      "testo": "Dazio USA rame in vigore dal 01/01: 15% su raffinato e leghe importati, 30% dal 01/01/2028 (proclama Section 232 del 30/12). Reazione 31/12: rame COMEX circa +10% a 6,031 USD/libbra, LME 3 mesi +6,8% a 12.820,50 USD/t secondo WSJ Market Talk. Oro circa 3.577-3.585 USD/oncia, EUR/USD chiuso 31/12 a 1,0540 (-0,54%) secondo fonte, minimo da inizio marzo 2025. Secondo shock da costi insieme al petrolio: inflazionistico, pro-rialzo Fed.",
+      "fonte": {
+        "nome": "WSJ Basic Materials Roundup; Divergent Markets",
+        "url": "https://www.wsj.com/business/basic-materials-roundup-market-talk-6926a429",
+        "data": "2027-01-01",
+        "tipo": "stampa"
+      },
+      "categorie": [
+        "generico"
+      ]
+    },
+    {
+      "testo": "Legge USA controlli export chip in vigore dal 01/01 (Export Controls Modernization Act 2026): chip top tipo Blackwell, licenze Cina da negare; chip covered tipo H200 licenziabili con notifica al Congresso 15 giorni prima e tetto spedizioni Cina/Macao al 50% di quelle USA secondo una fonte. Regole remote/cloud entro circa 02/03, controlli attrezzature entro circa 31/05. Scadenza 10/01: sospensione cinese delle regole terre rare di ottobre 2025 (Reuters via Admiral Markets), possibile ritorsione.",
+      "fonte": {
+        "nome": "Admiral Markets (AP/CBS/Reuters)",
+        "url": "https://admiralmarkets.com/analytics/traders-blog/chip-export-law-1-january-2027-blackwell-china",
+        "data": "2027-01-01",
+        "tipo": "stampa"
+      },
+      "categorie": [
+        "generico"
+      ]
+    },
+    {
+      "testo": "Casella lorenzetti-muse@muse.ai controllata per intero: nessun nuovo allert o Briefing LLM dopo la mezzanotte del 01/01; ultimo arrivo l'allert portale 01/01 00:00 (SPY sotto media 200 giorni, EUR/USD), già elaborato nell'edizione del 01/01. Nessun Briefing LLM del 02/01, coerente con sabato/festività.",
+      "fonte": {
+        "nome": "casella Muse, controllo 02/01 07:00",
+        "url": "https://monitor-visivo.lorenzetti1984.workers.dev/",
+        "data": "2027-01-02",
+        "tipo": "ufficiale portale"
+      },
+      "categorie": [
+        "generico"
+      ]
+    }
+  ],
+  "osservati": [
+    {
+      "ticker": "FCX",
+      "stato_portale": "IN ATTESA",
+      "notizia": "Reazione 31/12 alla notizia già nota: FCX +12,5% in chiusura anno in scia al dazio rame raffinato (allert portale 31/12 22:34: 6/6, 56,47 USD prima del movimento). Il mercato ha prezzato in una seduta gran parte del beneficio tariffario: da qui contano Grasberg (circa 67% Q3, obiettivo circa 80% metà 2027) e prezzo rame, non più la notizia. Da validare su grafico/volumi il 04/01, nessun livello dal portale.",
+      "fonte": {
+        "nome": "WSJ recap 31/12; allert portale",
+        "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-31-2026/card/stocks-to-watch-freeport-mcmoran-strategy-exxonmobil-B56DDgDnw2EVZXahvmOx",
+        "data": "2026-12-31",
+        "tipo": "stampa + ufficiale portale"
+      },
+      "parere": {
+        "inclinazione": "neutra",
+        "forza": "media",
+        "causa": "Premio tariffario già incorporato dal +12,5% in una seduta.",
+        "conseguenza": "Rapporto rischio/rendimento si sposta su esecuzione Grasberg e tenuta COMEX.",
+        "orizzonte": "breve-medio",
+        "scenario_contrario": "Ulteriore premio domestico se dazio crea scarsità raffinato USA.",
+        "smentita": "Dettagli proclama con esenzioni che riducono il vantaggio, o crollo rame COMEX."
+      },
+      "categorie": [
+        "breve",
+        "medio"
+      ]
+    },
+    {
+      "ticker": "MSTR",
+      "stato_portale": "IN ATTESA",
+      "notizia": "Dettaglio 8-K già noto nella sostanza: settimana 21-27/12 vendute azioni ordinarie per 300 mln USD netti, 242,6 mln USD usati per riacquistare 2.477.886 privilegiate STRC a media circa 97,91 USD, tagliando circa 29,7 mln USD/anno di dividendi al tasso 12%; BTC fermi a 855.000 al 27/12, zero acquisti. Titolo +2,7% il 31/12 in scia a rimbalzo crypto.",
+      "fonte": {
+        "nome": "CryptoOnions su Form 8-K SEC",
+        "url": "https://cryptoonions.com/2026/12/31/strategy-directs-242-6-million-of-common-stock-proceeds-to-strc-buybacks-buys-no-bitcoin/",
+        "data": "2026-12-31",
+        "tipo": "stampa su filing ufficiale"
+      },
+      "parere": {
+        "inclinazione": "neutra",
+        "forza": "media",
+        "causa": "Disciplina sul costo del capitale privilegiato finanziata diluendo l'ordinaria a prezzi depressi.",
+        "conseguenza": "Meno onere dividendi, ma si spegne il bid marginale su BTC.",
+        "orizzonte": "breve-medio",
+        "scenario_contrario": "Pausa tattica e riduzione rischio rifinanziamento.",
+        "smentita": "Ripresa acquisti BTC con nuova emissione privilegiata costosa."
+      },
+      "categorie": [
+        "breve",
+        "medio"
+      ]
+    },
+    {
+      "ticker": "CHRW",
+      "stato_portale": "IN ATTESA",
+      "notizia": "Novità 31/12: premi assicurativi 2027 contingent auto liability ed excess casualty in salita di circa 15 mln USD sul 2026, sotto 25 punti base dei ricavi, senza modifiche materiali a limiti/franchigie (esclusa proposta acquisizione RXO). Titolo +3,3% il 31/12 secondo GuruFocus, dopo allert portale 4/6 a 145,42 USD su chiusura precedente.",
+      "fonte": {
+        "nome": "Morningstar/Business Wire, comunicato società",
+        "url": "https://www.morningstar.com/news/business-wire/20261231935458/ch-robinson-provides-update-on-2027-insurance-renewal",
+        "data": "2026-12-31",
+        "tipo": "ufficiale"
+      },
+      "parere": {
+        "inclinazione": "favorevole",
+        "forza": "media",
+        "causa": "Dopo contenziosi pesanti 2026 nel brokeraggio autotrasporto, escalation costi assicurativi contenuta.",
+        "conseguenza": "Margini operativi 2027 protetti se claims non esplodono.",
+        "orizzonte": "medio",
+        "scenario_contrario": "Costo reale emerge dai sinistri, non dai premi; integrazione RXO cambia profilo rischio.",
+        "smentita": "Guidance Q4 con claims in aumento o stima assicurativa rivista al rialzo."
+      },
+      "categorie": [
+        "breve",
+        "medio"
+      ]
+    },
+    {
+      "ticker": "DG",
+      "stato_portale": "IN ATTESA",
+      "notizia": "Nuovo CEO Jerry W. Fleeman Jr. in carica dal 01/01 come programmato, Vasos senior adviser fino al 02/04 e nel board. Piano immobiliare FY2027: 4.725 progetti (circa 450 nuovi store USA, 2.000 remodel, 2.250 refresh). Dividendo trimestrale 0,59 USD pagabile entro 19/01, record 05/01. Candidato breve IN ATTESA, rientro sotto VAH del range 141,64 USD il 31/12 (chiusura 140,80) già noto.",
+      "fonte": {
+        "nome": "Trend & Ticker su filing SEC",
+        "url": "https://trendandticker.com/news/markets/retail/2027-01-01/dollar-general-dg-jj-fleeman-ceo-hiring-pay",
+        "data": "2027-01-01",
+        "tipo": "stampa"
+      },
+      "parere": {
+        "inclinazione": "neutra",
+        "forza": "debole",
+        "causa": "Transizione programmata, profilo grocery/digitale, fuoco su remodel ed efficienza.",
+        "conseguenza": "Primo test Q4 FY2026 e guidance FY2027; benefici assortimento/traffico da provare.",
+        "orizzonte": "breve-medio",
+        "scenario_contrario": "Discontinuità esecutiva e capex remodel pesano su cassa prima dei benefici.",
+        "smentita": "Guidance FY2027 debole o taglio piano progetti/dividendo."
+      },
+      "categorie": [
+        "breve",
+        "medio"
+      ]
+    },
+    {
+      "ticker": "ZTS",
+      "stato_portale": "IN ATTESA",
+      "notizia": "Dividendo Q1 2027 dichiarato 0,55 USD/azione, +3,8% sul tasso 2026, pagamento 02/03, record 20/01. Catalizzatori: J.P. Morgan Healthcare Conference 11/01, risultati Q4/FY2026 11/02 con guidance 2027. Resta il rischio contestazione antitrust UE attesa inizio 2027 già segnalato; rottura fallita sotto VAH del range 83,18 USD il 31/12 già nota.",
+      "fonte": {
+        "nome": "Business Wire, comunicato società",
+        "url": "https://www.businesswire.com/news/home/20261230197600/en/Zoetis-to-Host-Webcast-and-Conference-Call-on-Fourth-Quarter-and-Full-Year-2026-Financial-Results",
+        "data": "2026-12-30",
+        "tipo": "ufficiale"
+      },
+      "parere": {
+        "inclinazione": "favorevole",
+        "forza": "debole",
+        "causa": "Aumento dividendo modesto coerente con cassa difensiva.",
+        "conseguenza": "Veri driver: toni JPM su domanda animal health e guidance 11/02.",
+        "orizzonte": "medio",
+        "scenario_contrario": "Rallentamento visite veterinarie o charge sheet UE rendono dividendo irrilevante.",
+        "smentita": "Guidance 2027 sotto consenso o commenti negativi alla JPM."
+      },
+      "categorie": [
+        "medio"
+      ]
+    },
+    {
+      "ticker": "VOW3.DE",
+      "stato_portale": "IN ATTESA",
+      "notizia": "Scioperi di avvertimento da gennaio approvati da IG Metall dopo due tornate inconcludenti; pace sindacale scaduta 31/12. Trattativa su circa 120.000 dipendenti tedeschi: azienda chiede congelamento salari 2027-2028, sindacato +5% su 12 mesi; VW avverte che fermi produttivi aggiungono costi. Si aggiunge a oneri ristrutturazione 3,5 mld EUR già noti. Candidato IN ATTESA, ingresso indicativo scanner 69,58 EUR sopra VAH del range 68,82, stop 67,1514, target 75,28, R/R 2,35 (livelli scanner 31/12).",
+      "fonte": {
+        "nome": "TradingView News, fonti dpa-AFX",
+        "url": "https://www.tradingview.com/news/tradingview:95a90d84602cf:0-weekly-recap-volkswagen-approves-january-warning-strikes-and-warns-stoppages-add-costs/",
+        "data": "2026-12-28",
+        "tipo": "stampa"
+      },
+      "parere": {
+        "inclinazione": "contraria",
+        "forza": "media",
+        "causa": "Gennaio diventa mese del rischio operativo concreto su costi fissi tedeschi.",
+        "conseguenza": "Fermi anche brevi colpiscono volumi/mix e rafforzano narrativa costi troppo alti.",
+        "orizzonte": "breve-medio",
+        "scenario_contrario": "Scioperi simbolici e accordo su produttività chiudono senza impatto materiale.",
+        "smentita": "Accordo IG Metall-VW a gennaio senza fermi significativi."
+      },
+      "categorie": [
+        "breve",
+        "medio"
+      ]
+    },
+    {
+      "ticker": "TIT.MI",
+      "stato_portale": "IN ATTESA",
+      "notizia": "Aggiornamento AI Gigafactory: dopo cancellazione CdA TIM 29/12, consorzio TIM/Poste non ha presentato offerta; Commissione UE ha confermato il 30/12 cinque offerte (Germania, Italia, Spagna, Portogallo), stampa attribuisce offerta italiana a Domyn (fonte anonima Reuters, capofila non ufficiale). Apertura offerte prevista 07/01. TIM/Poste senza commento.",
+      "fonte": {
+        "nome": "01net su Reuters 30/12",
+        "url": "https://www.01net.it/domyn-ai-gigafactory-italia-tim-poste/",
+        "data": "2026-12-31",
+        "tipo": "stampa/indiscrezione"
+      },
+      "parere": {
+        "inclinazione": "neutra",
+        "forza": "debole",
+        "causa": "Passo indietro evita capex plurimiliardario con domanda compute incerta.",
+        "conseguenza": "Bilancio e deleveraging protetti, rinuncia a ruolo guida cloud/AI sovrano.",
+        "orizzonte": "medio",
+        "scenario_contrario": "Gigafactory italiana vince con altri capofila, TIM rientra come fornitore connettività/data center.",
+        "smentita": "Dettagli ufficiali EuroHPC 07/01 con TIM nel consorzio, o comunicato che riapre partecipazione."
+      },
+      "categorie": [
+        "medio"
+      ]
+    },
+    {
+      "ticker": "KHC",
+      "stato_portale": "IN ATTESA",
+      "notizia": "Solo osservazione difensiva: Penmark Research 31/12 inizializzazione Hold, target 12 mesi 21,55 USD contro prezzo 23,98 USD del 30/12, EPS adjusted FY27 stimato 1,88 USD circa 7,5% sotto consenso citato, pricing FY27 +2,0% contro +2,5% atteso. Boutique, peso limitato. Test decisivo guidance metà febbraio 2027.",
+      "fonte": {
+        "nome": "Penmark Research",
+        "url": "https://penmarkresearch.com/reports/khc-initiation-2026-12-31",
+        "data": "2026-12-31",
+        "tipo": "stampa/ricerca"
+      },
+      "parere": {
+        "inclinazione": "contraria",
+        "forza": "debole",
+        "causa": "Rafforza tesi trappola da dividendo: pricing insufficiente contro inflazione costi citata circa 5%.",
+        "conseguenza": "Margini e volumi Nord America sotto pressione, dividendo non compensa.",
+        "orizzonte": "medio",
+        "scenario_contrario": "Pricing +2,5% o più, volumi stabili e proventi cessione coffee ribaltano quadro.",
+        "smentita": "Guidance febbraio 2027 con pricing/volumi migliori delle stime Penmark."
+      },
+      "categorie": [
+        "medio"
+      ]
+    },
+    {
+      "ticker": "RNO.PA",
+      "stato_portale": "IN ATTESA",
+      "notizia": "Catalizzatore, non sorpresa: Brussels Motor Show 08-17/01, oltre 20 veicoli Renault/Dacia più Alpine, anteprima mondiale nuovo Kangoo, Twingo E-Tech finalista Car of the Year 2027 (annuncio 08/01). Retest settimanale tenuto sopra VAH del range 27,59 EUR, chiusura 28,73, punteggio 2/6 già noto da allert 31/12.",
+      "fonte": {
+        "nome": "newmobility.news",
+        "url": "https://newmobility.news/en/2026/12/30/renault-groups-brussels-offensive-from-affordable-evs-to-high-tech-vans/",
+        "data": "2026-12-30",
+        "tipo": "stampa"
+      },
+      "parere": {
+        "inclinazione": "neutra",
+        "forza": "debole",
+        "causa": "Vetrina EV accessibili e van elettrici contro concorrenza cinese.",
+        "conseguenza": "Impatto finanziario diretto nullo; ordini/prezzi Kangoo e Twingo termometro competitività 2027.",
+        "orizzonte": "medio",
+        "scenario_contrario": "Lancio tiepido o prezzi non competitivi confermano pressione segmenti entry.",
+        "smentita": "Ordini/prezzi annunciati a Bruxelles nettamente sopra attese, con volumi sopra VAH."
+      },
+      "categorie": [
+        "medio"
+      ]
+    },
+    {
+      "ticker": "STJ.L",
+      "stato_portale": "IN ATTESA",
+      "notizia": "Vendita PDMR: James Rainbow, CEO SJP Wealth Management, ha esercitato opzioni nil-cost su 25.968 azioni il 29/12 e venduto tutto per 287.379,34 GBP, notifica RNS 30/12, nessun trading update. Prezzo in GBp, non USD (controllo qualità prezzi già segnalato). Test veri: flussi Q4 28/01/2027 e risultati/strategia Amplify 24/02/2027 secondo ricerca di settore.",
+      "fonte": {
+        "nome": "Investegate/RNS",
+        "url": "https://www.investegate.co.uk/announcement/rns/st-james-s-place--stj/director-pdmr-shareholding/9949230",
+        "data": "2026-12-30",
+        "tipo": "ufficiale"
+      },
+      "parere": {
+        "inclinazione": "contraria",
+        "forza": "debole",
+        "causa": "Vendita integrale post-esercizio, entità piccola legata a buyout awards 2025.",
+        "conseguenza": "Segnale allineamento non positivo, fondamentali invariati.",
+        "orizzonte": "medio",
+        "scenario_contrario": "Vendita fiscale/personale, prassi comune dopo esercizio nil-cost.",
+        "smentita": "Acquisti PDMR successivi o flussi Q4 sopra attese."
+      },
+      "categorie": [
+        "medio"
+      ]
+    },
+    {
+      "ticker": "EME/AZO/BALL/ALB/BG/COO/MTLN.L/RTO.L/CAP.PA/TPL/TSCO",
+      "stato_portale": "IN ATTESA",
+      "notizia": "Nessuna novità materiale nuova datata 01-02/01 né aggiornamento sostanziale ultimi 7 giorni rispetto a ieri su EME (priorità validazione 04/01), AZO, BALL (verificare cassa Q4), ALB (Kemerton già noto), BG (solo movimento prezzo 31/12 senza causa nuova), COO, MTLN.L (valuta allert da chiarire), RTO.L, CAP.PA (retest VAH del range 130,5 EUR tenuto già noto), TPL (fusione EagleRock già nota), TSCO solo osservazione. Stati già noti, non novità: validazione grafico/volumi/fondamentali dal 04/01.",
+      "fonte": {
+        "nome": "ricerca mirata 02/01; allert portale",
+        "url": "https://monitor-visivo.lorenzetti1984.workers.dev/",
+        "data": "2027-01-02",
+        "tipo": "stampa + ufficiale portale"
+      },
+      "parere": {
+        "inclinazione": "neutra",
+        "forza": "debole",
+        "causa": "Assenza catalizzatori freschi in settimana festiva.",
+        "conseguenza": "Attesa dati freschi 04/01 prima di qualsiasi rivalutazione.",
+        "orizzonte": "medio",
+        "scenario_contrario": "Notizia materiale nel weekend può cambiare quadro prima della riapertura.",
+        "smentita": "Trimestrali, guidance o volumi in accumulo confermati dal 04/01."
+      },
+      "categorie": [
+        "breve",
+        "medio"
+      ]
+    },
+    {
+      "ticker": "TRMB",
+      "stato_portale": "IN ATTESA",
+      "notizia": "Posizione reale confermata (ingresso 56,99 USD, quantità ND), separata dai segnali: nessuna novità materiale 01-02/01, solo recap della cessione Transportation & Logistics per 2,2 mld USD già nota, closing H1 2027, guidance 2027 a febbraio. Nessun P/L senza chiusura confermata e quantità.",
+      "fonte": {
+        "nome": "ricerca mirata 02/01; comunicato Trimble già noto",
+        "url": "https://monitor-visivo.lorenzetti1984.workers.dev/",
+        "data": "2027-01-02",
+        "tipo": "stampa + ufficiale"
+      },
+      "parere": {
+        "inclinazione": "neutra",
+        "forza": "debole",
+        "causa": "Nessun catalizzatore fresco sulla posizione.",
+        "conseguenza": "Attesa closing e guidance febbraio per mix software/ARR e buyback.",
+        "orizzonte": "medio-lungo",
+        "scenario_contrario": "Approvazioni o costi stranded erodono proventi cessione.",
+        "smentita": "Closing H1 2027 mancato o guidance febbraio sotto target lungo."
+      },
+      "categorie": [
+        "medio",
+        "lungo"
+      ]
+    },
+    {
+      "ticker": "TSLA",
+      "stato_portale": "IN ATTESA",
+      "notizia": "Lungo mega-cap: consegne Q4 2026 attese oggi 02/01 ma NON ancora uscite in mattinata CET, nessun dato ufficiale pubblicato nelle ricerche. Consenso compilato da Tesla (28 analisti, 29/12, Tesla non lo avalla) 481.871 consegne, mediana 484.831, Model 3/Y 475.961; anno atteso 1.805.986, circa 2.000 sotto record 2023 di 1.808.581 (soglia record Q4: 483.901). Stime banche citate da circa 482.500 a circa 510.000. Storage atteso circa 16,8 GWh secondo una fonte. Prima reazione di mercato lunedì 04/01.",
+      "fonte": {
+        "nome": "The Electric Viking; BullBuzz",
+        "url": "https://theelectricviking.com/tesla-forecast-deliver-481871-vehicles-q4-just-short-record-year/",
+        "data": "2027-01-01",
+        "tipo": "stampa"
+      },
+      "parere": {
+        "inclinazione": "neutra",
+        "forza": "media",
+        "causa": "Numero binario per narrativa fine calo biennale più record contro quasi record.",
+        "conseguenza": "Sopra 483.901 favorevole a momentum, sotto consenso delusione; margini/mix ignoti fino a trimestrale fine gennaio.",
+        "orizzonte": "lungo",
+        "scenario_contrario": "Slittamento a lunedì 04/01 a mercati aperti aumenta volatilità intraday.",
+        "smentita": "Comunicato ufficiale Tesla con produzione, consegne e storage."
+      },
+      "categorie": [
+        "lungo"
+      ]
+    },
+    {
+      "ticker": "GOOGL",
+      "stato_portale": "IN ATTESA",
+      "notizia": "Core/lungo: nessun aggiornamento nuovo 01-02/01 oltre disclosure 29/12 sul furto codice Gemini 4 Hydrogen/Carbon da ambiente cloud test isolato (8-K incidente materiale, nessun accesso dichiarato a dati clienti/training o modelli non rilasciati, impatto finanziario e quantità codice non quantificati, FBI coinvolta secondo FT via stampa). Collaterale riportato 01/01: anche Anthropic presa di mira, CEO su X via Reuters dice evitato compromissione, non confermato indipendentemente. Trimestrale attesa 03/02 secondo una fonte, da riverificare. Valutazione prima tranche resta decisione di Marco, nessuno sconto nuovo verificato.",
+      "fonte": {
+        "nome": "The Desk; The AI Report (Reuters/FT)",
+        "url": "https://thedesk.market/article/alphabet-discloses-gemini-code-theft-as-material-cyber-incident-without-explaining-why-dd6c48fc",
+        "data": "2027-01-02",
+        "tipo": "stampa"
+      },
+      "parere": {
+        "inclinazione": "contraria",
+        "forza": "debole",
+        "causa": "Rischio proprietà intellettuale e fiducia enterprise/cloud, non fatturato immediato dichiarato.",
+        "conseguenza": "Vuoto quantificazione riempito dal mercato alla trimestrale; vantaggio Gemini erodibile se codice aiuta distillazione rivale.",
+        "orizzonte": "lungo",
+        "scenario_contrario": "Codice di modelli già disponibili, nessun peso futuro coinvolto: episodio chiuso.",
+        "smentita": "Aggiornamento ufficiale con quantificazione impatto, o prove su pesi/modelli non rilasciati."
+      },
+      "categorie": [
+        "lungo"
+      ]
+    },
+    {
+      "ticker": "NVDA",
+      "stato_portale": "IN ATTESA",
+      "notizia": "Core/lungo: legge export dal 01/01, Blackwell fascia restricted con licenze Cina da negare senza periodo di grazia secondo CBS via fonte, H200 fascia covered licenziabile con notifica Congresso e tetto 50%. Una fonte riporta 2,4 mld USD vendite Hopper licenziate in Cina nel trimestre di novembre poi spedizioni fermate, guidance senza data-center Cina. Catalizzatore sessione Jensen Huang al CES 05/01 secondo fonti, date fiera divergenti tra fonti (05/01 eventi stampa, 06-09/01 fiera) da riverificare.",
+      "fonte": {
+        "nome": "Admiral Markets; BotsHardware/Reuters",
+        "url": "https://admiralmarkets.com/analytics/traders-blog/chip-export-law-1-january-2027-blackwell-china",
+        "data": "2027-01-01",
+        "tipo": "stampa"
+      },
+      "parere": {
+        "inclinazione": "contraria",
+        "forza": "media",
+        "causa": "Tetto legale permanente al mercato cinese fascia alta più concorrenza TPU.",
+        "conseguenza": "Crescita dipende ancora più da hyperscaler USA e prezzi; ogni licenza H200 diventa voto politico.",
+        "orizzonte": "lungo",
+        "scenario_contrario": "Licenze H200 fluide e annuncio CES forte spostano attenzione sulla domanda.",
+        "smentita": "Prime decisioni licenze H200 e commenti ufficiali Nvidia su ricavi Cina."
+      },
+      "categorie": [
+        "lungo"
+      ]
+    },
+    {
+      "ticker": "META",
+      "stato_portale": "IN ATTESA",
+      "notizia": "Lungo mega-cap: Reuters 29/12 ripresa 01/01, Meta affitterebbe gran parte capacità TPU 2027 Crux AI (JV Google-Blackstone, obiettivo circa 500 MW), Bloomberg 02/12 circa 375 MW, possibile durata 5 anni e decine di miliardi USD, più accordo separato Google Cloud. Nessuna conferma ufficiale: Google e Crux declinano commenti, Meta e Nvidia non rispondono secondo Reuters. Volumi TPU Google 2027 grossomodo pari a Nvidia secondo due fonti Reuters, stime JPMorgan TPU 9,5 mln contro Nvidia 10,3 mln, UBS circa 9 mln contro 8,8 mln.",
+      "fonte": {
+        "nome": "MetaPress/Reuters; BotsHardware/Reuters",
+        "url": "https://metapress.com/meta-google-tpu-lease-nvidia-ai-chip-leverage/",
+        "data": "2027-01-01",
+        "tipo": "indiscrezione"
+      },
+      "parere": {
+        "inclinazione": "favorevole",
+        "forza": "media",
+        "causa": "Seconda fonte di calcolo oltre Nvidia, potere negoziale clienti in salita.",
+        "conseguenza": "Capex più flessibile ma dipendenza da concorrente; pressione prezzi GPU medio periodo.",
+        "orizzonte": "lungo",
+        "scenario_contrario": "Lease piccolo o non firmato, volumi TPU in gran parte interni Google.",
+        "smentita": "Conferma ufficiale o capex/ordini Nvidia di Meta invariati in trimestrale."
+      },
+      "categorie": [
+        "lungo"
+      ]
+    },
+    {
+      "ticker": "LLY",
+      "stato_portale": "IN ATTESA",
+      "notizia": "Core/lungo: tagli listino USA dal 01/01, Basaglar U-100 KwikPen circa -71% e penne Trulicity monodose circa -40% sul Wholesale Acquisition Cost, senza aggiustamento scorte standard farmacie secondo trade notice citate. Listino non è prezzo netto: impatto dipende da rebate e mix.",
+      "fonte": {
+        "nome": "HealthcareQuant, trade notice Lilly",
+        "url": "https://healthcarequant.com/news/eli-lilly-basaglar-71-trulicity-40-wac-list-price-cuts-jan-2027/",
+        "data": "2027-01-02",
+        "tipo": "stampa"
+      },
+      "parere": {
+        "inclinazione": "contraria",
+        "forza": "debole",
+        "causa": "Guerra prezzi e pressione politica listini su insulina e GLP-1 più vecchio.",
+        "conseguenza": "Difesa volumi/accesso a scapito prezzo, rischio lettura come anticipo pressione su Mounjaro/Zepbound.",
+        "orizzonte": "lungo",
+        "scenario_contrario": "Tagli già scontati nei netti e volumi GLP-1 in forte crescita compensano.",
+        "smentita": "Trimestrale inizio febbraio con ricavi netti e prezzo realizzato per prodotto."
+      },
+      "categorie": [
+        "lungo"
+      ]
+    },
+    {
+      "ticker": "NOVO-B",
+      "stato_portale": "IN ATTESA",
+      "notizia": "Lungo mega-cap Europa: listino USA semaglutide uniforme 675 USD/mese dal 01/01 per Wegovy, Ozempic e Rybelsus (circa -50% Wegovy da circa 1.349 USD, circa -35% Ozempic da circa 1.028 USD), self-pay NovoCare invariato secondo Novo (penna 349 USD maggior parte dosi), prezzo negoziato Medicare 274 USD/30 giorni in vigore. Pagine NovoCare controllate 01/01 mostravano ancora vecchi listini secondo più fonti: attuazione da riverificare.",
+      "fonte": {
+        "nome": "HealthcareQuant",
+        "url": "https://healthcarequant.com/news/novo-nordisk-675-list-price-wegovy-ozempic-rybelsus-jan-2027/",
+        "data": "2027-01-01",
+        "tipo": "stampa"
+      },
+      "parere": {
+        "inclinazione": "contraria",
+        "forza": "debole",
+        "causa": "Accesso e volumi difesi con prezzo, margini GLP-1 sotto pressione strutturale.",
+        "conseguenza": "Vince chi abbassa costo produzione e allarga base pazienti contro Lilly.",
+        "orizzonte": "lungo",
+        "scenario_contrario": "Elasticità volumi alta e netti già allineati: ricavi stabili o in crescita.",
+        "smentita": "Ricavi netti e volumi semaglutide in trimestrale, pagine prezzi ufficiali aggiornate."
+      },
+      "categorie": [
+        "lungo"
+      ]
+    },
+    {
+      "ticker": "AVGO/ORCL",
+      "stato_portale": "IN ATTESA",
+      "notizia": "Lungo mega-cap: Oracle avrebbe organizzato prestito fino a 15,7 mld USD da Broadcom per chip custom OpenAI Jalapeño e leasing capacità a OpenAI (The Information via stampa 01/01); filing descrivono facility anonime pari importo, tasso 5,5%, tiraggi fino 29/03/2029, rimborso trimestrale 5 anni, zero utilizzato al 30/11 secondo Oracle via fonte. Contesto capex hyperscaler circa 1.200 mld USD già segnalato ieri.",
+      "fonte": {
+        "nome": "TheStreet/The Information",
+        "url": "https://www.thestreet.com/technology/oracle-and-broadcom-line-up-15-7-billion-bet-on-openai",
+        "data": "2027-01-01",
+        "tipo": "indiscrezione"
+      },
+      "parere": {
+        "inclinazione": "neutra",
+        "forza": "media",
+        "causa": "Vendor financing circolare sostiene volumi Broadcom e backlog Oracle concentrando rischio credito/tecnologico.",
+        "conseguenza": "Se OpenAI rallenta, Oracle resta con hardware e debito, Broadcom con esposizione verso Oracle.",
+        "orizzonte": "lungo",
+        "scenario_contrario": "Facility mai tirata o poco, contratti OpenAI con pagamenti garantiti.",
+        "smentita": "Disclosure ufficiali con tiraggi, garanzie e ricavi cloud Oracle."
+      },
+      "categorie": [
+        "lungo"
+      ]
+    },
+    {
+      "ticker": "ASML",
+      "stato_portale": "IN ATTESA",
+      "notizia": "Lungo mega-cap Europa: legge USA richiede licenze servicing strumenti coperti in Paesi di interesse, certificazione alleati entro circa 31/05, lista attrezzature chokepoint attesa circa 01/04 secondo una fonte. Installed Base Management oltre 28% vendite ultimo trimestre (3.289 mln EUR) e Cina 23% vendite sistemi netti secondo una fonte; stime citate UBS 2,9-4,8 mld USD ricavi annui esposti, Bank of America scenario peggiore -14/15% ricavi. Cuscinetto ordine SK hynix circa 6,53 mld EUR scanner DUV entro 31/12/2028. Trimestrale attesa 27/01 secondo calendario.",
+      "fonte": {
+        "nome": "The Signal; KleverStock/TheStreet",
+        "url": "https://readthesignal.net/article/asml-export-controls-modernization-act-servicing-2027/",
+        "data": "2027-01-01",
+        "tipo": "stampa"
+      },
+      "parere": {
+        "inclinazione": "contraria",
+        "forza": "media",
+        "causa": "Erosione lenta ricavi ricorrenti alto margine in Cina e accelerazione alternative domestiche cinesi.",
+        "conseguenza": "Ordine SK hynix conferma domanda memoria AI fuori Cina e copre parte del buco.",
+        "orizzonte": "lungo",
+        "scenario_contrario": "Paesi Bassi certificati allineati e licenze servicing concesse: impatto minimo.",
+        "smentita": "Lista attrezzature 01/04, certificazione 31/05, guidance 27/01 su Cina/servicing."
+      },
+      "categorie": [
+        "lungo"
+      ]
+    },
+    {
+      "ticker": "JPM",
+      "stato_portale": "IN ATTESA",
+      "notizia": "Lungo mega-cap: trimestrale Q4 giovedì 14/01/2027 prima apertura, consenso EPS divergente dichiarato 5,81 USD in più fonti e 5,92 USD in altre, ricavi attesi circa 51 mld USD secondo una fonte, movimento implicito opzioni circa ±5,0% al 31/12 secondo una fonte.",
+      "fonte": {
+        "nome": "AnalystBro calendario; Barchart",
+        "url": "https://www.barchart.com/story/news/9493642/dear-jpmorgan-stock-fans-mark-your-calendars-for-january-14",
+        "data": "2027-01-01",
+        "tipo": "stampa"
+      },
+      "parere": {
+        "inclinazione": "neutra",
+        "forza": "media",
+        "causa": "Call su credito, dealmaking e outlook 2027 dà tono a finanziari e ciclici con tassi alti e petrolio in salita.",
+        "conseguenza": "Surprise accantonamenti energia/credito consumo è il rischio principale.",
+        "orizzonte": "lungo",
+        "scenario_contrario": "Beat mercati/dealmaking e guidance capitale positiva trascina banche.",
+        "smentita": "Risultati e guidance del 14/01."
+      },
+      "categorie": [
+        "lungo"
+      ]
+    },
+    {
+      "ticker": "UNH",
+      "stato_portale": "IN ATTESA",
+      "notizia": "Lungo mega-cap: Lee Health (sud-ovest Florida) fuori rete UnitedHealthcare dal 01/01; disputa AdventHealth non risolta su Medicare Advantage, employer, individuali e Medicaid, possibile aumento costi 356 mln USD in 5 anni secondo assicuratore via fonte; pagamenti contestati Lee Health oltre 150 mln USD. Outlook 2027 citato EPS adjusted oltre 23,50 USD.",
+      "fonte": {
+        "nome": "News Impact Screener",
+        "url": "https://www.newsimpactscreener.com/articles/unitedhealth-stock-s-first-up-year-since-2022-ends-in-a-florida-breakup",
+        "data": "2027-01-01",
+        "tipo": "stampa"
+      },
+      "parere": {
+        "inclinazione": "contraria",
+        "forza": "debole",
+        "causa": "Dispute provider significano medical loss ratio più alto o perdita membri.",
+        "conseguenza": "Pressione margini mentre titolo prezza recupero; allargamento ad altri Stati rischia guidance.",
+        "orizzonte": "lungo",
+        "scenario_contrario": "Accordi rapidi con rientro in rete e costi contenuti.",
+        "smentita": "Annunci accordo o conferma guidance in trimestrale."
+      },
+      "categorie": [
+        "lungo"
+      ]
+    },
+    {
+      "ticker": "AAPL/SAP",
+      "stato_portale": "IN ATTESA",
+      "notizia": "Lungo mega-cap: AAPL solo indiscrezione FT via stampa 01/01, primi occhiali smart attesi 2027 con accesso Siri senza iPhone, nessuna specifica/prezzo/data ufficiale, prodotto non annunciato. SAP nessuna novità materiale, catalizzatore ufficiale risultati Q4/FY2026 28/01/2027 ore 06:00 CET, teleconferenza 07:00 CET da pagina investor relations.",
+      "fonte": {
+        "nome": "QuantumRun/FT; SAP Investor Relations",
+        "url": "https://www.sap.com/investors/en/financial-documents-and-events/events.html",
+        "data": "2027-01-01",
+        "tipo": "indiscrezione + ufficiale"
+      },
+      "parere": {
+        "inclinazione": "neutra",
+        "forza": "debole",
+        "causa": "Occhiali smart senza annuncio ufficiale non muovono fondamentali; SAP in attesa cloud/AI.",
+        "conseguenza": "Attesa trimestrali gennaio per entrambi i nomi.",
+        "orizzonte": "lungo",
+        "scenario_contrario": "Annuncio ufficiale Apple o guidance SAP forte su cloud cambiano quadro.",
+        "smentita": "Comunicazione ufficiale Apple; risultati e guidance SAP 28/01."
+      },
+      "categorie": [
+        "lungo"
+      ]
+    },
+    {
+      "ticker": "MSFT/V",
+      "stato_portale": "IN ATTESA",
+      "notizia": "Core senza novità materiali confermate 01-02/01: MSFT solo voci deboli non confermate (ritardo console Xbox Project Helix al 2028 secondo briefing stampa, programma uscita volontaria dipendenti chiuso 31/12 secondo altra fonte), tema vero capex AI e monetizzazione Copilot in trimestrale. V solo flash non verificato su attacco Prisma con banche che bloccherebbero carte Visa/Mastercard, senza dettagli né conferme: indiscrezione, non fatto. Stato core V SODDISFATTE già noto da 28/12, non è novità né occasione nuova.",
+      "fonte": {
+        "nome": "QuillaNews Executive Briefing",
+        "url": "https://quillanews.com/en/newsletter/edition-2027-01-01",
+        "data": "2027-01-01",
+        "tipo": "indiscrezione"
+      },
+      "parere": {
+        "inclinazione": "neutra",
+        "forza": "debole",
+        "causa": "Assenza catalizzatori confermati in settimana festiva.",
+        "conseguenza": "Attesa trimestrali fine gennaio; flash pagamenti da verificare prima di qualsiasi peso.",
+        "orizzonte": "lungo",
+        "scenario_contrario": "Conferma ufficiale ritardo Xbox con svalutazioni, o attacco pagamenti confermato con costi frode.",
+        "smentita": "Comunicati ufficiali Microsoft, Visa/Mastercard o banche coinvolte."
+      },
+      "categorie": [
+        "lungo"
+      ]
+    },
+    {
+      "ticker": "AMZN/BRK.B/MA/WMT/COST/XOM/NFLX/MC/SHEL/HSBA/SIE",
+      "stato_portale": "IN ATTESA",
+      "notizia": "Lungo mega-cap senza novità materiali datate 01-02/01 nelle ricerche mirate. Note anti-confusione: WMT solo vendita insider 142.600 USD riportata 01/01 e ordini informativi FTC su prezzi personalizzati del 28/12 secondo aggregatore, sotto soglia materiale; buyback Siemens Energy (ENR, non SIE) fino a 1 mld EUR dal 04/01 secondo stampa, non attribuire a Siemens AG; XOM e SHEL esposte positivamente a petrolio senza notizie societarie nuove. Nessuno sconto lungo nuovo verificato, ribassi flash da monitorare ai checkpoint dal 04/01.",
+      "fonte": {
+        "nome": "ricerca mirata 02/01; ChartDetector AI aggregatore",
+        "url": "https://chartdetectorai.com/en/markets/walmart/walmart-s-stock-dips-1-1-amid-insider-selling-and-ftc-probe-into-2027-01-02",
+        "data": "2027-01-02",
+        "tipo": "stampa"
+      },
+      "parere": {
+        "inclinazione": "neutra",
+        "forza": "debole",
+        "causa": "Assenza catalizzatori freschi, esposizione energia positiva da macro.",
+        "conseguenza": "Attesa trimestrali e riapertura mercati per eventuali dislocazioni.",
+        "orizzonte": "lungo",
+        "scenario_contrario": "Shock Hormuz può creare ribasso flash ciclici o rialzo energia da verificare con tesi intatta.",
+        "smentita": "Notizie societarie ufficiali o movimento flash con causa classificata dal 04/01."
+      },
+      "categorie": [
+        "lungo"
+      ]
+    }
+  ],
+  "spunti_fuori_portale": [
+    {
+      "ticker": "AXM",
+      "motivo": "Spin-off Flex aggiornamento when-issued: volume AXMVV salito mercoledì 30/12 a 521.261 azioni, oltre dieci volte il martedì, chiusura 59,80 USD; FLEXV ex-Axiom 28,50 USD; somma parti 88,30 USD circa 2,7% sopra Flex regolare 85,99 USD. Distribuzione 1 AXM per 1 FLEX, circa 88% distribuito, trading regolare dal 04/01. Solo osservazione, nessun livello/stato.",
+      "fonte": {
+        "nome": "Stock Spinoffs su dati Yahoo Finance",
+        "url": "https://www.stockspinoffs.com/2026/12/31/axiom-axm-when-issued-flex-spinoff-valuation/",
+        "data": "2026-12-31",
+        "tipo": "stampa"
+      },
+      "parere": {
+        "inclinazione": "favorevole",
+        "forza": "media",
+        "causa": "Price discovery when-issued più credibile, mercato attribuisce circa 70% valore Flex a data center/power.",
+        "conseguenza": "Possibile sblocco valore con multiplo standalone diverso dal manifatturiero residuo.",
+        "orizzonte": "breve",
+        "scenario_contrario": "Apertura 04/01 debole con volumi alti e FLEX residua sotto when-issued: premio era illiquidità.",
+        "smentita": "Guidance standalone deludente o debito più pesante del previsto."
+      },
+      "rischio": "Volatilità spin-off, vendite forzate, quota trattenuta Flex circa 12% come overhang, concentrazione clienti data center.",
+      "categorie": [
+        "fuori_radar"
+      ]
+    },
+    {
+      "ticker": "ESLSHIP",
+      "motivo": "Demerger parziale Aspo registrato 31/12: azionisti Aspo ricevono 1 azione ESL Shipping Group per azione Aspo, trading Nasdaq Helsinki dal lunedì 04/01 con codice ESLSHIP; società residua diventa Telko Group, codice TELKO dal 04/01. Solo osservazione.",
+      "fonte": {
+        "nome": "comunicato ESL Shipping Group/Aspo via Nasdaq",
+        "url": "https://view.news.eu.nasdaq.com/view?id=b853f31cbdd361eccbc4ff86e270252f2&lang=en&src=socialmedia",
+        "data": "2026-12-31",
+        "tipo": "ufficiale"
+      },
+      "parere": {
+        "inclinazione": "neutra",
+        "forza": "debole",
+        "causa": "Separazione shipping nordico da distribuzione industriale, valutazioni separate senza sconto conglomerata.",
+        "conseguenza": "Prima seduta dice se mercato paga pure-play logistica marittima nordica o small-cap illiquida.",
+        "orizzonte": "breve",
+        "scenario_contrario": "Spread larghi, volumi minimi e calo verso valore implicito pre-demerger: assenza domanda istituzionale.",
+        "smentita": "Outlook standalone debole su volumi Baltic/Northern Bothnian Bay."
+      },
+      "rischio": "Small-cap Helsinki, liquidità bassa, ciclicità dry-bulk, vendita meccanica azionisti Telko.",
+      "categorie": [
+        "fuori_radar"
+      ]
+    },
+    {
+      "ticker": "BORR",
+      "motivo": "Borr Drilling, cluster insider per importo ultimi 30 giorni secondo Form 4: 4 insider, 22,0 mln USD acquisti open-market, ultimo 30/12, prezzo medio pagato 4,16 USD contro 4,66 USD riportati dalla fonte. Concentrazione da dichiarare: singolo direttore Tor Olav Troim per 4.000.000 azioni a 4,55 USD, cioè 18,2 mln USD, filing 30/12. Solo osservazione.",
+      "fonte": {
+        "nome": "FinQuota su Form 4 SEC; Stock Insider",
+        "url": "https://finquota.com:443/best/insider-cluster-buys/",
+        "data": "2027-01-02",
+        "tipo": "ufficiale"
+      },
+      "parere": {
+        "inclinazione": "favorevole",
+        "forza": "debole",
+        "causa": "Acquisti open-market rilevanti fine anno possono segnalare fiducia su day-rate jack-up, backlog e riduzione leva.",
+        "conseguenza": "Se confermati da nuovi contratti, segnale insider diventa catalizzatore revisione multipli.",
+        "orizzonte": "medio",
+        "scenario_contrario": "Cluster dominato da singolo insider influente, meno corale di quanto sembri; prezzo già circa +12% sopra medio pagato secondo fonte.",
+        "smentita": "Vendite nei prossimi filing, contratti 2027 a day-rate inferiori o rifinanziamento debito costoso."
+      },
+      "rischio": "Offshore ciclico, leva finanziaria, possibile effetto vetrina fine anno.",
+      "categorie": [
+        "fuori_radar"
+      ]
+    }
+  ],
+  "avvertenza": "Proposte non ancora validate statisticamente. Pareri analitici, decisione operativa dell'utente. NO TRADE: nessun setup validato il 02/01/2027, mercati chiusi sabato, rivalidazione dal 04/01 con grafico, volumi e fondamentali. Il portale segnala titoli interessanti, non dà livelli operativi salvo scanner citato. Divergenze tra fonti dichiarate, non mediate: payroll atteso, probabilità rialzo Fed gennaio, EPS JPM atteso, date CES, Brent offshore non ufficiale contro chiusura ufficiale 90,33 USD."
+}
